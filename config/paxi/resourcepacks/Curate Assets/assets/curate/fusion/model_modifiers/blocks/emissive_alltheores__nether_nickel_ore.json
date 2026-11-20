@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:nether_nickel_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/nether_nickel_ore"
+  ],
+  "show_breaking_overlay": false
+}

@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "powah:deepslate_uraninite_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/powah/deepslate_uraninite_ore"
+  ],
+  "show_breaking_overlay": false
+}

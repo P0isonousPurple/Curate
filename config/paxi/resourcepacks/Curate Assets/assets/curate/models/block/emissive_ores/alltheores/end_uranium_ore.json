@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "alltheores:block/end_uranium_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/alltheores/end_uranium_ore",
+    "down": "curate:block/emissive_ores/alltheores/end_uranium_ore",
+    "up": "curate:block/emissive_ores/alltheores/end_uranium_ore",
+    "north": "curate:block/emissive_ores/alltheores/end_uranium_ore",
+    "east": "curate:block/emissive_ores/alltheores/end_uranium_ore",
+    "south": "curate:block/emissive_ores/alltheores/end_uranium_ore",
+    "west": "curate:block/emissive_ores/alltheores/end_uranium_ore"
+  }
+}

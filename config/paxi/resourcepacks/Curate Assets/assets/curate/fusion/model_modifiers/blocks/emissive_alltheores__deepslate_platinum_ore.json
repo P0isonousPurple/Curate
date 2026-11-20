@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:deepslate_platinum_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/deepslate_platinum_ore"
+  ],
+  "show_breaking_overlay": false
+}

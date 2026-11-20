@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:deepslate_sulfur_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/deepslate_sulfur_ore"
+  ],
+  "show_breaking_overlay": false
+}

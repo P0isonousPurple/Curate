@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "alltheores:block/end_nickel_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/alltheores/end_nickel_ore",
+    "down": "curate:block/emissive_ores/alltheores/end_nickel_ore",
+    "up": "curate:block/emissive_ores/alltheores/end_nickel_ore",
+    "north": "curate:block/emissive_ores/alltheores/end_nickel_ore",
+    "east": "curate:block/emissive_ores/alltheores/end_nickel_ore",
+    "south": "curate:block/emissive_ores/alltheores/end_nickel_ore",
+    "west": "curate:block/emissive_ores/alltheores/end_nickel_ore"
+  }
+}

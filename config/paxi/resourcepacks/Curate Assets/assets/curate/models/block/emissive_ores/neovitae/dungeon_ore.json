@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "neovitae:block/dungeon_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/neovitae/dungeon_ore",
+    "down": "curate:block/emissive_ores/neovitae/dungeon_ore",
+    "up": "curate:block/emissive_ores/neovitae/dungeon_ore",
+    "north": "curate:block/emissive_ores/neovitae/dungeon_ore",
+    "east": "curate:block/emissive_ores/neovitae/dungeon_ore",
+    "south": "curate:block/emissive_ores/neovitae/dungeon_ore",
+    "west": "curate:block/emissive_ores/neovitae/dungeon_ore"
+  }
+}

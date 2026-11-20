@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "alltheores:block/other_silver_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/alltheores/other_silver_ore",
+    "down": "curate:block/emissive_ores/alltheores/other_silver_ore",
+    "up": "curate:block/emissive_ores/alltheores/other_silver_ore",
+    "north": "curate:block/emissive_ores/alltheores/other_silver_ore",
+    "east": "curate:block/emissive_ores/alltheores/other_silver_ore",
+    "south": "curate:block/emissive_ores/alltheores/other_silver_ore",
+    "west": "curate:block/emissive_ores/alltheores/other_silver_ore"
+  }
+}

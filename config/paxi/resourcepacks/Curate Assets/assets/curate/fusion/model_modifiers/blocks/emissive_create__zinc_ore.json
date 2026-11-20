@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "create:zinc_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/create/zinc_ore"
+  ],
+  "show_breaking_overlay": false
+}

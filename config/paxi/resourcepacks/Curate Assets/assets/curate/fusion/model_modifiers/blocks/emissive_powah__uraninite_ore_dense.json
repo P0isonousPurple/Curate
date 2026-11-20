@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "powah:uraninite_ore_dense"
+  ],
+  "append": [
+    "curate:block/emissive_ores/powah/uraninite_ore_dense"
+  ],
+  "show_breaking_overlay": false
+}

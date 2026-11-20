@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "goety:block/jade_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/goety/jade_ore",
+    "down": "curate:block/emissive_ores/goety/jade_ore",
+    "up": "curate:block/emissive_ores/goety/jade_ore",
+    "north": "curate:block/emissive_ores/goety/jade_ore",
+    "east": "curate:block/emissive_ores/goety/jade_ore",
+    "south": "curate:block/emissive_ores/goety/jade_ore",
+    "west": "curate:block/emissive_ores/goety/jade_ore"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "alltheores:block/other_aluminum_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/alltheores/other_aluminum_ore",
+    "down": "curate:block/emissive_ores/alltheores/other_aluminum_ore",
+    "up": "curate:block/emissive_ores/alltheores/other_aluminum_ore",
+    "north": "curate:block/emissive_ores/alltheores/other_aluminum_ore",
+    "east": "curate:block/emissive_ores/alltheores/other_aluminum_ore",
+    "south": "curate:block/emissive_ores/alltheores/other_aluminum_ore",
+    "west": "curate:block/emissive_ores/alltheores/other_aluminum_ore"
+  }
+}

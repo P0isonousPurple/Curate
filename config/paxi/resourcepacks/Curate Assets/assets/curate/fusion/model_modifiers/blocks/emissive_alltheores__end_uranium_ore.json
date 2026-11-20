@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:end_uranium_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/end_uranium_ore"
+  ],
+  "show_breaking_overlay": false
+}

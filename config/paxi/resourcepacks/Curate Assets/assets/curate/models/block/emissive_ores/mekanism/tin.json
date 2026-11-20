@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "mekanism:block/ore/tin",
+  "textures": {
+    "all": "curate:block/emissive_ores/mekanism/tin_ore",
+    "down": "curate:block/emissive_ores/mekanism/tin_ore",
+    "up": "curate:block/emissive_ores/mekanism/tin_ore",
+    "north": "curate:block/emissive_ores/mekanism/tin_ore",
+    "east": "curate:block/emissive_ores/mekanism/tin_ore",
+    "south": "curate:block/emissive_ores/mekanism/tin_ore",
+    "west": "curate:block/emissive_ores/mekanism/tin_ore"
+  }
+}

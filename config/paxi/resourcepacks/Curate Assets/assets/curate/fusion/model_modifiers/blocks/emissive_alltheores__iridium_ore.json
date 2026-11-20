@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:iridium_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/iridium_ore"
+  ],
+  "show_breaking_overlay": false
+}

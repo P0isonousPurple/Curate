@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "create:deepslate_zinc_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/create/deepslate_zinc_ore"
+  ],
+  "show_breaking_overlay": false
+}

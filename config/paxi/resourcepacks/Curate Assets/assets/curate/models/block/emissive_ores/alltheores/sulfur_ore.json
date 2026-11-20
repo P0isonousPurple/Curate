@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "alltheores:block/sulfur_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/alltheores/sulfur_ore",
+    "down": "curate:block/emissive_ores/alltheores/sulfur_ore",
+    "up": "curate:block/emissive_ores/alltheores/sulfur_ore",
+    "north": "curate:block/emissive_ores/alltheores/sulfur_ore",
+    "east": "curate:block/emissive_ores/alltheores/sulfur_ore",
+    "south": "curate:block/emissive_ores/alltheores/sulfur_ore",
+    "west": "curate:block/emissive_ores/alltheores/sulfur_ore"
+  }
+}

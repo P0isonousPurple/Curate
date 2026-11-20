@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "powah:block/deepslate_uraninite_ore_poor",
+  "textures": {
+    "all": "curate:block/emissive_ores/powah/deepslate_uraninite_ore_poor",
+    "down": "curate:block/emissive_ores/powah/deepslate_uraninite_ore_poor",
+    "up": "curate:block/emissive_ores/powah/deepslate_uraninite_ore_poor",
+    "north": "curate:block/emissive_ores/powah/deepslate_uraninite_ore_poor",
+    "east": "curate:block/emissive_ores/powah/deepslate_uraninite_ore_poor",
+    "south": "curate:block/emissive_ores/powah/deepslate_uraninite_ore_poor",
+    "west": "curate:block/emissive_ores/powah/deepslate_uraninite_ore_poor"
+  }
+}

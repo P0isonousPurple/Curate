@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "mekanism:fluorite_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/mekanism/fluorite"
+  ],
+  "show_breaking_overlay": false
+}

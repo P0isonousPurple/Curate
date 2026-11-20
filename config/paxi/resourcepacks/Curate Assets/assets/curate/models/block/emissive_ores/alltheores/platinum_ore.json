@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "alltheores:block/platinum_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/alltheores/platinum_ore",
+    "down": "curate:block/emissive_ores/alltheores/platinum_ore",
+    "up": "curate:block/emissive_ores/alltheores/platinum_ore",
+    "north": "curate:block/emissive_ores/alltheores/platinum_ore",
+    "east": "curate:block/emissive_ores/alltheores/platinum_ore",
+    "south": "curate:block/emissive_ores/alltheores/platinum_ore",
+    "west": "curate:block/emissive_ores/alltheores/platinum_ore"
+  }
+}

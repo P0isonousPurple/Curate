@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:cinnabar_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/cinnabar_ore"
+  ],
+  "show_breaking_overlay": false
+}

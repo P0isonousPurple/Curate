@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "actuallyadditions:black_quartz_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/actuallyadditions/black_quartz_ore"
+  ],
+  "show_breaking_overlay": false
+}

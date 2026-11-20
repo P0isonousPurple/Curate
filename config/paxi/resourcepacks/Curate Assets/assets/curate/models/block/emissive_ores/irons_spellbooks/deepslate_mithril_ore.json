@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "irons_spellbooks:block/deepslate_mithril_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/irons_spellbooks/deepslate_mithril_ore",
+    "down": "curate:block/emissive_ores/irons_spellbooks/deepslate_mithril_ore",
+    "up": "curate:block/emissive_ores/irons_spellbooks/deepslate_mithril_ore",
+    "north": "curate:block/emissive_ores/irons_spellbooks/deepslate_mithril_ore",
+    "east": "curate:block/emissive_ores/irons_spellbooks/deepslate_mithril_ore",
+    "south": "curate:block/emissive_ores/irons_spellbooks/deepslate_mithril_ore",
+    "west": "curate:block/emissive_ores/irons_spellbooks/deepslate_mithril_ore"
+  }
+}

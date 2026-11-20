@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "bigreactors:block/benitoite_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/bigreactors/benitoite_ore",
+    "down": "curate:block/emissive_ores/bigreactors/benitoite_ore",
+    "up": "curate:block/emissive_ores/bigreactors/benitoite_ore",
+    "north": "curate:block/emissive_ores/bigreactors/benitoite_ore",
+    "east": "curate:block/emissive_ores/bigreactors/benitoite_ore",
+    "south": "curate:block/emissive_ores/bigreactors/benitoite_ore",
+    "west": "curate:block/emissive_ores/bigreactors/benitoite_ore"
+  }
+}

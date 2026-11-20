@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "alltheores:block/sapphire_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/alltheores/sapphire_ore",
+    "down": "curate:block/emissive_ores/alltheores/sapphire_ore",
+    "up": "curate:block/emissive_ores/alltheores/sapphire_ore",
+    "north": "curate:block/emissive_ores/alltheores/sapphire_ore",
+    "east": "curate:block/emissive_ores/alltheores/sapphire_ore",
+    "south": "curate:block/emissive_ores/alltheores/sapphire_ore",
+    "west": "curate:block/emissive_ores/alltheores/sapphire_ore"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:tin_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/tin_ore"
+  ],
+  "show_breaking_overlay": false
+}

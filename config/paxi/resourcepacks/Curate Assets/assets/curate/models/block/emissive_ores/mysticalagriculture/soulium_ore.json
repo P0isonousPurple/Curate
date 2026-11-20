@@ -1,0 +1,9 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "mysticalagriculture:block/soulium_ore",
+  "textures": {
+    "overlay": "curate:block/emissive_ores/mysticalagriculture/soulium_ore",
+    "all": "curate:block/emissive_ores/empty"
+  }
+}

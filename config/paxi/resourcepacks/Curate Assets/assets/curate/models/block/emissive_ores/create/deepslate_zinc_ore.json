@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "create:block/deepslate_zinc_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/create/deepslate_zinc_ore",
+    "down": "curate:block/emissive_ores/create/deepslate_zinc_ore",
+    "up": "curate:block/emissive_ores/create/deepslate_zinc_ore",
+    "north": "curate:block/emissive_ores/create/deepslate_zinc_ore",
+    "east": "curate:block/emissive_ores/create/deepslate_zinc_ore",
+    "south": "curate:block/emissive_ores/create/deepslate_zinc_ore",
+    "west": "curate:block/emissive_ores/create/deepslate_zinc_ore"
+  }
+}

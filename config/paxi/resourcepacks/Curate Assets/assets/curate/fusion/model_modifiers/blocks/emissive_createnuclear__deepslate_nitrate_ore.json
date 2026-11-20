@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "createnuclear:deepslate_nitrate_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/createnuclear/deepslate_nitrate_ore"
+  ],
+  "show_breaking_overlay": false
+}

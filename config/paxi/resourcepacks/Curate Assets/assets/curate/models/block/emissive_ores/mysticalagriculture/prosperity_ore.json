@@ -1,0 +1,9 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "mysticalagriculture:block/prosperity_ore",
+  "textures": {
+    "overlay": "curate:block/emissive_ores/mysticalagriculture/prosperity_ore",
+    "all": "curate:block/emissive_ores/empty"
+  }
+}

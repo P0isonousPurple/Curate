@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:osmium_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/osmium_ore"
+  ],
+  "show_breaking_overlay": false
+}

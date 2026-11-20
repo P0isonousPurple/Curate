@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "alltheores:zinc_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/alltheores/zinc_ore"
+  ],
+  "show_breaking_overlay": false
+}

@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "mysticalagriculture:soulium_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/mysticalagriculture/soulium_ore"
+  ],
+  "show_breaking_overlay": false
+}

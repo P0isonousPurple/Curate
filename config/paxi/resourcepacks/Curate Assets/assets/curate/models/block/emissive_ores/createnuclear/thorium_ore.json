@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "createnuclear:block/thorium_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/createnuclear/thorium_ore",
+    "down": "curate:block/emissive_ores/createnuclear/thorium_ore",
+    "up": "curate:block/emissive_ores/createnuclear/thorium_ore",
+    "north": "curate:block/emissive_ores/createnuclear/thorium_ore",
+    "east": "curate:block/emissive_ores/createnuclear/thorium_ore",
+    "south": "curate:block/emissive_ores/createnuclear/thorium_ore",
+    "west": "curate:block/emissive_ores/createnuclear/thorium_ore"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "bigreactors:yellorite_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/bigreactors/yellorite_ore"
+  ],
+  "show_breaking_overlay": false
+}

@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "mekanism:deepslate_tin_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/mekanism/tin"
+  ],
+  "show_breaking_overlay": false
+}

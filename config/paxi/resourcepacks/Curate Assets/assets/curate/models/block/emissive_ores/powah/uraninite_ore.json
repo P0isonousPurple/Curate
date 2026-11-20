@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "powah:block/uraninite_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/powah/uraninite_ore",
+    "down": "curate:block/emissive_ores/powah/uraninite_ore",
+    "up": "curate:block/emissive_ores/powah/uraninite_ore",
+    "north": "curate:block/emissive_ores/powah/uraninite_ore",
+    "east": "curate:block/emissive_ores/powah/uraninite_ore",
+    "south": "curate:block/emissive_ores/powah/uraninite_ore",
+    "west": "curate:block/emissive_ores/powah/uraninite_ore"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "alltheores:block/other_fluorite_ore",
+  "textures": {
+    "all": "curate:block/emissive_ores/alltheores/other_fluorite_ore",
+    "down": "curate:block/emissive_ores/alltheores/other_fluorite_ore",
+    "up": "curate:block/emissive_ores/alltheores/other_fluorite_ore",
+    "north": "curate:block/emissive_ores/alltheores/other_fluorite_ore",
+    "east": "curate:block/emissive_ores/alltheores/other_fluorite_ore",
+    "south": "curate:block/emissive_ores/alltheores/other_fluorite_ore",
+    "west": "curate:block/emissive_ores/alltheores/other_fluorite_ore"
+  }
+}

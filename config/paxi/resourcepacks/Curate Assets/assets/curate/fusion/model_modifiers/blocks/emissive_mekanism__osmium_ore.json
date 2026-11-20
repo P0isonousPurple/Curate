@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "mekanism:osmium_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/mekanism/osmium"
+  ],
+  "show_breaking_overlay": false
+}

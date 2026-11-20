@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "mekanism:uranium_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/mekanism/uranium"
+  ],
+  "show_breaking_overlay": false
+}

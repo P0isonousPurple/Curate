@@ -1,0 +1,14 @@
+{
+  "loader": "fusion:model",
+  "type": "base",
+  "parent": "mekanism:block/ore/fluorite",
+  "textures": {
+    "all": "curate:block/emissive_ores/mekanism/fluorite_ore",
+    "down": "curate:block/emissive_ores/mekanism/fluorite_ore",
+    "up": "curate:block/emissive_ores/mekanism/fluorite_ore",
+    "north": "curate:block/emissive_ores/mekanism/fluorite_ore",
+    "east": "curate:block/emissive_ores/mekanism/fluorite_ore",
+    "south": "curate:block/emissive_ores/mekanism/fluorite_ore",
+    "west": "curate:block/emissive_ores/mekanism/fluorite_ore"
+  }
+}

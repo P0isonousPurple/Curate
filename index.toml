@@ -2058,7 +2058,7 @@ hash = "336ded1071dd3e92359ca259b6cac5d1d3555f166a244a3c4348ac88db18d298"
 
 [[files]]
 file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "a4791d4c1907c4734f3298b16b28e05a6af0ed2b0cf6741776c7d5db56296bda"
+hash = "caa7135c26eacccf99300aaf22e9ccff6967cba4de094289d73e4c37fa793bf1"
 
 [[files]]
 file = "config/jei/world/local/PackTest/lookupHistory.json"
@@ -2307,6 +2307,2006 @@ hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 [[files]]
 file = "config/paxi/resourcepack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_actuallyadditions__black_quartz_ore.json"
+hash = "f03347165e75d17f68f2d6bf73717d2efb12b5228405de99e873ee03c1904c11"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__aluminum_ore.json"
+hash = "3f7d9e2f842e2d7360ccc7b84ce40735313ab30dd53ac3a7ee7a09ae45f60edb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__cinnabar_ore.json"
+hash = "0659ac93d0b998559b75fb84e7bfb04fb0ecf23d710019422694d1f3c9baea79"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_aluminum_ore.json"
+hash = "a3d5360f7d822ff5af4eb3be3011f68bcdc8cbb82b1565b63f01bfe85339f5ef"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_cinnabar_ore.json"
+hash = "e7f5b7fd4d720e00c32ebc365a0fda879fa3b3c80b7e24f72ba7d56122267fbb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_fluorite_ore.json"
+hash = "bfe93bad439c5b1928d0601656a4f2ffb634d69006ccf91905a6b0b14894b595"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_iridium_ore.json"
+hash = "3e55d64c5884716f8ef4e9a5f269d407de5fee0662fbd0b890b9b579b1648443"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_lead_ore.json"
+hash = "3bb641a9f753839fb80213ce3555eec1746d7120b185db8d25410a2d3f8889c1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_nickel_ore.json"
+hash = "2ce9c8e3704dc756c319d555726b9459b5e8f0d471fa962b4a8945e66c338c7d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_osmium_ore.json"
+hash = "0a1ff3646d55ddf238d828ee60b5c852cb84c6bfb35987280afae72732e83878"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_peridot_ore.json"
+hash = "c800d189de97e1f873a95bb678e5f84b0e1b36167838a6f71c7ffe4bc8f794ba"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_platinum_ore.json"
+hash = "c0344c2fb8450f7bd755679d9ff2851dfe19a9572cf2183669a789d110cd10f9"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_ruby_ore.json"
+hash = "924b486cd10dc7dbaac6bf1a71c498d690de25d7a822df7a8494b5b170e0e45b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_salt_ore.json"
+hash = "3073bee59eaaa6972d5100fa27b3a2f3c0f9127558d09c14ae8e80bed80d142d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_sapphire_ore.json"
+hash = "2d25f51fca96a6d3947c9b007e6123c383033b01dc0709ab5eca0258162df8e0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_silver_ore.json"
+hash = "9fd7595b660594cefe2fe241977034376f6bca8f7163cd275b75bb2eefc55c39"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_sulfur_ore.json"
+hash = "190c8eced35f3d411b3a53b5f24513c72cb026c25423ba5e64046049f24fe707"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_tin_ore.json"
+hash = "7ac0a1c74fbeb2c493f3f392d11ba80957874a20ca394d47d6637f02139a4ab3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_uranium_ore.json"
+hash = "72b99fab0b1d3ff0e4ecc712fdaad628aadd4c2d6ea09bd3ff2057d3aa4c3a1e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__deepslate_zinc_ore.json"
+hash = "948872c3de5095b13357ff8bb796182ebb884b0a0ce748ad42c6abdb5803f7c5"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_aluminum_ore.json"
+hash = "121564d45cee0e671d7a07665bda72cf8dd03cdef0bef382dd03378a07dcfb6d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_cinnabar_ore.json"
+hash = "45c8a06d59497a71fc8408afb84ff73822eec5ebac33a4324bb259e254869418"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_fluorite_ore.json"
+hash = "65cca4eeeb0cb25fcb9d562a91c71eb102533cf9ebf696c1f261302ee07c5489"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_iridium_ore.json"
+hash = "f6c267ca2df1ed000c0488601beb928409affe329a8e6f0ae5c35bb91e0df7ba"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_lead_ore.json"
+hash = "d426f91342c546ff1f3ceaea8c4482cd6f97a961d62f83ab422937e63b622d31"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_nickel_ore.json"
+hash = "7764c2dd378e3b38dd97e9462ea406c7e670ad1a46ed2f51539bdbe48b0979a1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_osmium_ore.json"
+hash = "c9b1c34a9ff05006df03fc86ff0d1b4bd7f2bb8aa875c8416dfd86dc7492bf77"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_peridot_ore.json"
+hash = "5895e7bc9dc6ea33ef6500c823b71c09183f342bd2537262669e3663b9f225a2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_platinum_ore.json"
+hash = "1d8d4c55fe1bde438096c83aebf4bd4b0e22a8a5a42f0e1ff926b493da988f69"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_ruby_ore.json"
+hash = "28e36d9950427957814e445d2b3d936cf40746cbc3b2b0b20b5822fcbe71c7e1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_salt_ore.json"
+hash = "50d72eb377fa9e4a09bdb28569ff5122da4e48a596dbccd742ff6dfd65289bb0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_sapphire_ore.json"
+hash = "ebb1db8e7734c4ad48905b1de4d3e8007087c2c24d9a41b69184f983185c281d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_silver_ore.json"
+hash = "3864445e96807afb6c65bd9145d44a90746ee5f18f438d1ad243bac5bd6def24"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_sulfur_ore.json"
+hash = "7a298bfdb76baff9d82d58ced1966bbf800e6342bceee44f6df3253f6ca612f9"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_tin_ore.json"
+hash = "d81bc150850b4562be059759c20aa9f3ff04a688a16e411df1da6d4723ca9740"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_uranium_ore.json"
+hash = "ce3d9ca143f682249af4fc965340d663979e5ddf363d4ea4540a78aac2dc335a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__end_zinc_ore.json"
+hash = "c7491af366d9345f916e9640bad227a4995689cac8046fa77b179d6c4fe60d4a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__fluorite_ore.json"
+hash = "f7ef1f5c332d562da0eb041fa304f4f351c5d6bd3dea502d51dd4fa99d7b0fb8"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__iridium_ore.json"
+hash = "f1fba2f0edbfcb7cf1d2da6ae7a9d80e06bfae8ddbd1d9362ec7866f7fabc9c7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__lead_ore.json"
+hash = "fdd813b9eedc8d313417fae232f2ce2bfcd0fa9dd218ffed9633728f06322342"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_aluminum_ore.json"
+hash = "ecc969b65f2453f4ee196668f536438ca982427f25ab729df8005cae83dc4487"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_cinnabar_ore.json"
+hash = "6a994b81dd3450f9c9bdf467977ba44339504587ff4df70e0611695ecd7de652"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_fluorite_ore.json"
+hash = "5b6810d7327d2915ce4ed87bc7a1c940056b70dd4f19e8b63e3db4ae710744ca"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_iridium_ore.json"
+hash = "42081dca07b038a6b26a753f745257f90d04f28dac94a70c9516266a9644f9a3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_lead_ore.json"
+hash = "4e79e702e9c69a55ccf879ba3a4f8cc4932137aaf28abf6f267c98d5394b51fc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_nickel_ore.json"
+hash = "e5aeef313abfc24011103fe0448a24889055aacb8d0b04bb9124015329c969a0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_osmium_ore.json"
+hash = "a1ff8a68a40103bae851081d55560dc6a7b8980272c85b33122e5853eed85101"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_peridot_ore.json"
+hash = "4348c085b4f02955e855cab32e01cea0905182a524997243bad4333e34287d1f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_platinum_ore.json"
+hash = "5e6f3be02f62249c63a43d392dd5853786a8e26135fe99ce775116b021ab19f6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_ruby_ore.json"
+hash = "a49c591901d4a614f7cd01552ea53445ca4dc50f1ab666072517b9a9142e72fa"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_salt_ore.json"
+hash = "366cf979362a69629c5a51a5f3159c92410264e6edb1623b168bc96e58d8c4ba"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_sapphire_ore.json"
+hash = "8b54c2746dbbd75b87ba40d5ba7e1c5836b74dcb395af0b135f0ad45ba4d0022"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_silver_ore.json"
+hash = "a1d65a492a2c849c496dc9495ac495894f3547f7dfd013e34689b453db87f097"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_sulfur_ore.json"
+hash = "4b25cf34df7e2a20936169dc44445c766619a60ecc0173ddc6042a6d2f280006"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_tin_ore.json"
+hash = "06464ff27b326c9334145829109788b01631775b39505b4c522b1b81a25f1a0b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_uranium_ore.json"
+hash = "a6b8c35849ec57aff0e985c5c4ad017cbadeaa884294361cb48c1daec3e01456"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nether_zinc_ore.json"
+hash = "fb7238509dac2df93c6b2b2b932e6f3797e3d37d1788464f1be80be84249d8ce"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__nickel_ore.json"
+hash = "b33c87d8a0e8ec610ca9755c097de0d4cda86f53971c056bed9ae707d82787f6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__osmium_ore.json"
+hash = "e5b959ef2d61b0058fa50a595401f394beea2d770d1510dfb2c535589eb45ae2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_aluminum_ore.json"
+hash = "e13ba09940ae870e7f11d30587fc3f10541a8b95354483ccc67b742663588c62"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_cinnabar_ore.json"
+hash = "5daa0ac84a203a129cc43f9befba9cb048dbd25c947e5336e6ce0bc7beb8c3a2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_fluorite_ore.json"
+hash = "0e2a1f4973b501736de1fca0348a3417e41756859289e705879540fe42b8c7f4"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_iridium_ore.json"
+hash = "d6158f385a320a999ed742b8279a72b0b2e9001405fc7c1a7148d7c365a9326d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_lead_ore.json"
+hash = "bae7c03c424f05929aa3066cf92efa1c0af413e221461cba94faf18894585c12"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_nickel_ore.json"
+hash = "ce95dda29a898b14984981c6e24e5ae7dd6427d41144a19b35a13ce5422d2148"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_osmium_ore.json"
+hash = "92beafccd2e2b42845a75145ede220bb13722280ef7be87b4cd8879bfc43f310"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_peridot_ore.json"
+hash = "39dce0ede54072603322316c3e9006040433bfe20b20a7a9a76f36274600e723"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_platinum_ore.json"
+hash = "5c8b875fcdb684d7434a5745340f72016257e31e3bc394fb9cdcf88bef1508bf"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_ruby_ore.json"
+hash = "e9c801f251115235f99867a3faef4c117bce55c21e447fdbdd1ae52084926484"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_salt_ore.json"
+hash = "d87b712df82ff435cd0ffe3a4fa01b5e97fcbe64129e212d329d94b2a3035786"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_sapphire_ore.json"
+hash = "7e2405a0999aa589d03edac42b8206fe4a4f9b349f1bdbaea53434809b1d61d5"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_silver_ore.json"
+hash = "5f1f9060a9258333be452853e6f8adb5080d60b7242a109050cab6f508828295"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_sulfur_ore.json"
+hash = "7ae6f5869027d2debbf15fd5d0007980ccfcdebaa3c67c3f5b4654e41134274d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_tin_ore.json"
+hash = "c746f7f7fb0a3ad5ccf89b2def6fe98525af991ad359844d4c63833e08d30e4e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_uranium_ore.json"
+hash = "5b291a5d3a18ba8610658d5dc2a05be9f1a041894442e9893c7f8458d8fe7253"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__other_zinc_ore.json"
+hash = "1038c9f5caeacd4ce32b1b8008dd243add4e0de8aed89768476e34adcdf6d73c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__peridot_ore.json"
+hash = "5478200e7e8d636d905cf127bd924798876054fb98bcbcb512269924c839ac6e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__platinum_ore.json"
+hash = "4fa1bf6028324fd2c905594a81e541596314a62bff638dd6e5abae0d7732c3f5"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__ruby_ore.json"
+hash = "721903b70adc0931ce8343107ea9f9ff18a3ac9d244dd60574604dbaab5c05ac"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__salt_ore.json"
+hash = "c0239e6fb9b5289107e63144cb487adeaf43d97cb91f43c232aeb5c47adcac05"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__sapphire_ore.json"
+hash = "9400320b8316ab136f569a5afe0a4859a87ed82183671c001c3c6a8178562146"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__silver_ore.json"
+hash = "f7e7f0c45e4eb7245a455aacc900789a8d0d924b3acc981498c7ae61409b77de"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__sulfur_ore.json"
+hash = "f2eb45858cda60df49ea43d6f5b01027ad5a14046fe5e779fd31f2e442d6ba13"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__tin_ore.json"
+hash = "f48f0602812b88cd713bf0197d24cb9f11d5864f58e2bdc38401be7745c75d68"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__uranium_ore.json"
+hash = "cd9829859611c13ca81d0849e4edeb5cd1bbfd1a44e8acd4debc1d1dd9ac2f25"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_alltheores__zinc_ore.json"
+hash = "77fbd546413b9bdcb573b21ae888058e8a562669aa4927739c285bd880703d3b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_bigreactors__anglesite_ore.json"
+hash = "1ded166f9ab0c2e86af5c28fddd38058236c7cc32baca18e0468266533b991a3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_bigreactors__benitoite_ore.json"
+hash = "4130c3a5ec4de45fae7ac922483a306b4561e91c8b8f8d91838867bf95f7c42e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_bigreactors__yellorite_ore.json"
+hash = "cbeb20373c7a96a49414077df3aef6444773677e8c79b3c5851c277603e49bcf"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_create__deepslate_zinc_ore.json"
+hash = "7d5933f4e34b7ec16b397346454c404ffd71de2a506fa7885e54dca661d06f47"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_create__zinc_ore.json"
+hash = "968ec270ee3a99bb4e9eb94a3e062641c02944f909c55647679086fbadf83f93"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_create_new_age__thorium_ore.json"
+hash = "5ef7a0384edcafe8a2bc40ce97e92bc603d3a1df82998da2c5729c1ceaf02c19"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_createnuclear__deepslate_lead_ore.json"
+hash = "e8dbf712c6fd6908487f96a3428ab914e03aa351fcae77674fef8fcedb274e87"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_createnuclear__deepslate_nitrate_ore.json"
+hash = "dd3295701aea2cd566a43bb0d7c8a1e566daefd5c0e8490f4c43e156c71967eb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_createnuclear__deepslate_thorium_ore.json"
+hash = "be5535409d270fecedc6381ec587ada6fe59e88a76b57fa39df80d48ab740374"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_createnuclear__deepslate_uranium_ore.json"
+hash = "eb9681a633d1eab8d474a52de2c67e268d8f4d4c2f4975f5bbe6a3432b28c7ed"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_createnuclear__lead_ore.json"
+hash = "c913f2d0b3483e92a0a140fff612f80c8bb2ba25186c93422351182554e44aa8"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_createnuclear__nitrate_ore.json"
+hash = "f7f4a443e2866eb1657572fb3be0dd06e38bbc05a0f20b7e3fe3b2d11031dd1e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_createnuclear__thorium_ore.json"
+hash = "175f8cfddbbb3892e7db4cde574953d2f66802bbba8ae7d2176c4f919f664d1c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_createnuclear__uranium_ore.json"
+hash = "b25678d0f4d0567d9241614106bbb5e1f6a92c7e83d478675ec00035414ec4b1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_goety__jade_ore.json"
+hash = "ec4a00bf6e648d2f4d533e31fd87b12ee75af7f75cd13d9efd06b62916cd18c0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_irons_spellbooks__deepslate_mithril_ore.json"
+hash = "e08fa44227d8906bcb1cf6f386017c3c6e93b878828edb9cfb79247793f42aeb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_irons_spellbooks__mithril_ore.json"
+hash = "292d1c6de65a24d3396550064c269ec15a77dcd017ce591aec493b4ae2cd5692"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__deepslate_fluorite_ore.json"
+hash = "e58886c881a24b5fe4597a54ca55bee09402096b52f216f983e58b7508dfa32e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__deepslate_lead_ore.json"
+hash = "5727ebd451c4b9f967cda6161de5ceb46166b4fa24268c14e9dc78f5f8a30d58"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__deepslate_osmium_ore.json"
+hash = "aad119bea34e75ee7687e42e43f433143c759bd217fdf3cba4a623c8d6d6f2d3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__deepslate_tin_ore.json"
+hash = "c627fd57441d01eb41a5528c91b517892fa5bc1bf3fdef6c9beb4f68cdb023d8"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__deepslate_uranium_ore.json"
+hash = "6df8bbad2f565cd7a94174e6e597b4a57788ffa09b49363cabad186b97ec5e46"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__fluorite_ore.json"
+hash = "4e297eca6ddcdeec58ecd9abe875027b0da0782e451069cf5cc93ba638055780"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__lead_ore.json"
+hash = "649f51fb5181dad34ee2897898882e5b1836246aed974019357db7bbc9947de3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__osmium_ore.json"
+hash = "05e066ef7f43eae4d745accdf174b5369b52f30fea69788642c69c6b0b9b106a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__tin_ore.json"
+hash = "9a9fd557ee7bcce9d94a999867779f8a6e876cec36fd21190bcd84f8f93c211d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism__uranium_ore.json"
+hash = "a593b9c9db14baa51cb2d3561904e3940de67eb56b8c949745979b9273bda04d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism_extras__end_naquadah_ore.json"
+hash = "c4d6022b4b2d448bfbe18c3d0834c417d98fd43f80ad83c3588ee4a0d6830926"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mekanism_extras__naquadah_ore.json"
+hash = "461316367e1fa07f559a3ff5a1bdc489180d1825bdcd824bbdd6c718ee26705f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mysticalagriculture__deepslate_inferium_ore.json"
+hash = "1fd6ee1d23a82acb48f9c0248a911773b5a56d455177aef677be4ba07918fe2f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mysticalagriculture__deepslate_prosperity_ore.json"
+hash = "694bac15b890f4bfe64e44e49ced57d1476ba41c0d7be39773c9e0b48139a701"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mysticalagriculture__inferium_ore.json"
+hash = "148b6ebb702acc4da9911b2bef7cb90a88364e548da406f87c154cf3832e1cb3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mysticalagriculture__prosperity_ore.json"
+hash = "9d3ba784e1880b83f21a2af3615d1557e69da241f49acbc03acdb1145b85fec3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_mysticalagriculture__soulium_ore.json"
+hash = "b4938e7ad9fdb23a63d01e815e5d4d31e29532b9979dd75d0b5f26887d7190a6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_neovitae__dungeon_ore.json"
+hash = "2b65d03477b119a3a6795d77b2caa2688115272db81e77192fea2ebb8d08e4c1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_powah__deepslate_uraninite_ore.json"
+hash = "47ac2d85916e0a33a8c6ae09d230706b7332a0f4ecbf3c4fca31ba8ef54aa324"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_powah__deepslate_uraninite_ore_dense.json"
+hash = "9ea2acdfa3a79b720a8bd4646cc1618b911cb88eb18f25cf9c2a6dabc7d44f4e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_powah__deepslate_uraninite_ore_poor.json"
+hash = "2767dfd9627cd96c529b8a2f32267241174b5c821aa5df408c30f1692ebbc6df"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_powah__uraninite_ore.json"
+hash = "5d1f08d1202a3f26a2bf1a2c65071a35b12086a749bab6caf8abf466ddc2adf5"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_powah__uraninite_ore_dense.json"
+hash = "b4379c31969e26d7adb075581c5c9ee1e60c3767c8dab5ef516dd704b6bd1538"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/fusion/model_modifiers/blocks/emissive_powah__uraninite_ore_poor.json"
+hash = "90010399501e14fa556a37c3b05dc26c6022a6ed3b637569f0286f45655d613e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/actuallyadditions/black_quartz_ore.json"
+hash = "910ca4a47c22ee36e2317cbc1343119a666ed75752db2bda528f177c912f74f2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/aluminum_ore.json"
+hash = "6ff57f546fc765047d31ec65112051a8c0531a1b33994d027dfe47c68eb640d6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/cinnabar_ore.json"
+hash = "180d3c35d30505305b5ed9d39a820c49869fcaf31521ccd5b9427ac3230b6028"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_aluminum_ore.json"
+hash = "7f5a583757e9bf14647eb9876cb172a4a56f77c926b8fc1b0637264fc4480b35"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_cinnabar_ore.json"
+hash = "c7c98f51328f9d896c1046c457253c74ca84b8d78b23564811ad7edf907b274c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_fluorite_ore.json"
+hash = "e7ac5ac15cd314b5b40c768a029d80894c76d78cb90274f2698545bfd8480f24"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_iridium_ore.json"
+hash = "99b78b865bf307e1eaf98f96d92098148c4e30b96a31dfea5c2a5bdc25ec1ff6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_lead_ore.json"
+hash = "64a3fe1da6db529d093644aeeab41aa231fa02b08ce09b43d141547cfe532745"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_nickel_ore.json"
+hash = "beb539856bf4a20854fef82f6c4c59bf89c78c9c7fda7104b79a921d07469eea"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_osmium_ore.json"
+hash = "0e7459f4ed47b1a23aef9abd918cb49518b128f9a0a77477d14117c2773230de"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_peridot_ore.json"
+hash = "1b40570d9993f22d02b61b120d0e3b69a862dfc2ef959d605cf0c413be1303e2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_platinum_ore.json"
+hash = "ac79651c4e8b8cb87150b3a9ead2b8a66e8aeb34b923df0577371c110e6c5011"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_ruby_ore.json"
+hash = "c657f8ebbfc4e977d5bbe1190ecfd727fe9985c0550b4ee51f49158bae7a38f0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_salt_ore.json"
+hash = "f8f7ef6acdc5ee8ad07a1714bd763d31f554460415869e1cce2e8413c179f367"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_sapphire_ore.json"
+hash = "84ddd48aa322a6c679e28b5f06912004668bab0e1c09f45aee677950e09ad02e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_silver_ore.json"
+hash = "0b0263b50b04b9c1d8b0291a3339d091907860913635542f3552f6e478549633"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_sulfur_ore.json"
+hash = "3f99eb3e9d30f7783b8be3061a7f467b741686d6898104b3fc824bc273829a11"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_tin_ore.json"
+hash = "a6b490236e8e4cf4f4539fe97d7b424b6cc6bf29578e8c7029a59ff2e2e9ee86"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_uranium_ore.json"
+hash = "f1ace243a2e3648bd9b31def7e43b802f3da46b81f9031e57c938e6a57cfb250"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/deepslate_zinc_ore.json"
+hash = "bcbffe3148a8f60b7e12879e9bdb23ddeae4cc16ad6206422ab4b2e979481306"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_aluminum_ore.json"
+hash = "fe7bb9caf35a3429b0f32504ccc30ccab69afb07876cd0cf87ca704b6ffeb7e2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_cinnabar_ore.json"
+hash = "080461f53f01f33bfa10b242c580eaf48f729aff64e86268aa17302231ef5718"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_fluorite_ore.json"
+hash = "71267f6f0123d2719aaef7da8e949f0029c989c402bbad7d59b8dffde66abbf0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_iridium_ore.json"
+hash = "b7253d32768097318cd0c27896d489ddf871b500a8c6133a9b98b7569b703b85"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_lead_ore.json"
+hash = "497cb6989b6c64c9b4efdc2bb8644035b83dc43894861efa3d58243c3b61d2cc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_nickel_ore.json"
+hash = "16e270d0ffed5cd61dfb73e930557ba13965360890797ec5aa78c47d747edb9a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_osmium_ore.json"
+hash = "61f8c7f9e04ca6b852bb60c3c3f00843b1f4a089c77ad08f7bd39b2a731a499b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_peridot_ore.json"
+hash = "0b9f0eb2a952682f3125871a729b29dd3295d3f1c460a82fc190d2bd8064d15f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_platinum_ore.json"
+hash = "b3c685d403715021fd66ec2f83b9869dc9f3f30f2fdc6b0e0811503932557ee3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_ruby_ore.json"
+hash = "612429be46658ac6ce0ccfea8a551517d6dc24dbe79ad3e2960388cc067c108f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_salt_ore.json"
+hash = "f5f2f472109e5534218a958f83c965b19c01ea2afd3100f6975648ab728f0145"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_sapphire_ore.json"
+hash = "5f0017d228534c8688308487a0bb553d9087253ab9dd5c7aad4c86859d08905f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_silver_ore.json"
+hash = "367754877a0e44f2b9d5e5e21cdeef4ae6608b3b6b7f821c0d8aab2bfa8b903a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_sulfur_ore.json"
+hash = "71bf2a0f81a701a7f368979b4f43be2a4fd05607a1fde0ef7bae7ba9541ea1c1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_tin_ore.json"
+hash = "f4a8ab98354bfd9c4bc7bebb8d3e4258cf725b5cb321eb81e42d242b74b1b653"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_uranium_ore.json"
+hash = "db207f1923158615c0ff5b7d1dbcba5e84970516abac06d39306a0f44ae1b927"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/end_zinc_ore.json"
+hash = "875e8c315c86965d9293c43829cbc246787d9257de1ba48854e86dfc15e9a2d4"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/fluorite_ore.json"
+hash = "06b188022a0b48322b1dd0103e08875f46000b0b862493fa521942fc7e589fee"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/iridium_ore.json"
+hash = "df43dda4849d16cb00e9ee3600cd2442b092fed23dc1f74a2ae6cfacb574273a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/lead_ore.json"
+hash = "5c9c5359e76a4959480e30d6de3d15b6ec89e6789d5fb5b34a033fb74a28b597"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_aluminum_ore.json"
+hash = "d35fd811acb6f09b5ae043736b6690a4fa03010358dbe7b0383f517bf55aa04a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_cinnabar_ore.json"
+hash = "660a13af5a54bbd180f028006cc4367d47e07d3fd9a9eb5af6203071eef5e295"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_fluorite_ore.json"
+hash = "bd7ed0f1f5bbe7338b6cd79d748881ff8de39ad08f054264a8a302347faff531"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_iridium_ore.json"
+hash = "71be54e2cef10949a0a6823729a938a1e052241f2ae46b0f78b028004839fbbd"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_lead_ore.json"
+hash = "a29cb22f2ffe3b705b79362e701b3f0e8b1639aa7cd6afdc9fc1c35ab4e299fc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_nickel_ore.json"
+hash = "16ee7aafbab7f46ddbd671e5a84332aee3658bb4cd6d3a017f21762657db4f9d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_osmium_ore.json"
+hash = "bc86dad470c8e237e705c48ca6662d85e92a054424a1aeebad226ea612b06787"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_peridot_ore.json"
+hash = "746c3190a2bbe7ce6ea24f7cca3c6c3d18b339d937bf6526816c82ac63e97427"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_platinum_ore.json"
+hash = "290a25121a1dc88e7c0c3566ad8f4ebe2b0c82e8943e207026b7ffec0254b1c6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_ruby_ore.json"
+hash = "2ddd327447692090826facbaed3b975a4c1defd0969b9269b5cdc2f3983b67a7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_salt_ore.json"
+hash = "3269fa3451721afcef40c8c6fd99bdd5c99a8f9f1e2eb947027d20ea0172c331"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_sapphire_ore.json"
+hash = "0bffd8094ea0cd9fcfc5682cff47fb20e9c214c2cfddfb1c048d3a06b2f51d6f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_silver_ore.json"
+hash = "5c3936353bb9f5faf86fc3665eea2b288ff971db646769ed8955721fd9219878"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_sulfur_ore.json"
+hash = "73a665b03b7514d2b4c220038aab5516854c07a1b8a33c504b7f5383e1471246"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_tin_ore.json"
+hash = "03108037693a40899871fc542db33933964f34db91d4bae2531c2bc2cd4cfccc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_uranium_ore.json"
+hash = "d469e42b3a0c511b95664a6980188017801bcbb9b0df7a33705a0fa7f4dc4a5d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nether_zinc_ore.json"
+hash = "415f1fc120cd22ae3ef029d49ef96b67d3d347354dab503fc69ef28bfedbb098"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/nickel_ore.json"
+hash = "6e27431e49b31f91d85259f2adbfb85d1d90d9f7aceb65e037e05f35e3ab5128"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/osmium_ore.json"
+hash = "52fb313505b92fab903c3adc739e6f2cf0fefdf34c6a8bf2025522d1d8ffb281"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_aluminum_ore.json"
+hash = "aa458e63b0714a19799f08f61c763060bac27aff44228eed1ad82077c0c334c0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_cinnabar_ore.json"
+hash = "42ea185f0a6f8105fe6bdb94f980e34bfd7aa273a95f4b0ee6c63faf0bca00a3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_fluorite_ore.json"
+hash = "3fb62b4fd0088d359b97981f3a692bc81f6d1707bfedda5a6fb95481efba38aa"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_iridium_ore.json"
+hash = "813b8a732a10aa5202d4824f072227e5c9507a59d2a9467dd98aea6ddc050127"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_lead_ore.json"
+hash = "ccedaa8ecbe8461ec3438fe8b2089db1a9a384e0a443a7b42160f48c6225afd4"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_nickel_ore.json"
+hash = "e7d001cbefca01cd99b1a044d556308b1d760182cdc5d92f74ef926ca2e327f9"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_osmium_ore.json"
+hash = "5790aae809f941346e3cae859d49e911fab84adcbc8ea01a280c1eb82c4b9d18"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_peridot_ore.json"
+hash = "774eb8b107923cad1838f6ba8da87f7baadd1bc94b157e63132e9f0e4483c74a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_platinum_ore.json"
+hash = "9212881ac8091b0c23b853c40161cfd19f16824d57c027e11fa7b3ea6719f704"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_ruby_ore.json"
+hash = "4455aea288f4f09769caeca3b5faa30cd4bc600a0e00dc8b1741f359a32f68d0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_salt_ore.json"
+hash = "c576a6b2f87fe5a284d74af908f5361110c13d2462ea18d4b13de70c17218c4d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_sapphire_ore.json"
+hash = "f129d8994936487914b82a10b4d5ef01f3b16c2d96825893762a619076e55fe5"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_silver_ore.json"
+hash = "b7fba3a4a53ec6890e9f2845f222b626692cabbe56a5358cbb089caf4074fbbf"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_sulfur_ore.json"
+hash = "4243d7bc077acc11ddbbbc28a61a8d4648bc8d56f8779b1082c77b9763b16436"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_tin_ore.json"
+hash = "36ee7e9dc0b1cd4cbfe9c33ef9641c33c0f61f26ab80883dd3c367c294aae397"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_uranium_ore.json"
+hash = "761bb39ad127d19540f2cd4d346cd089aa0688a3b00925e87f0f6c517e5aca77"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/other_zinc_ore.json"
+hash = "be5ef99213f2c81b1ad47fb2ee3f11b27283f6bf41fa21bbde3d9aeb173b17cc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/peridot_ore.json"
+hash = "621a5f587a0f02589a1940e348259343adf4c0c915f6151814bc3b44888988b3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/platinum_ore.json"
+hash = "0a2e756704900b0595dfccc814ac1316fece7a235494aa0b9bbbfe0374fe4556"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/ruby_ore.json"
+hash = "3966e37c31478458f27e5685c7b26ade538b0bd64a32d2967b842fc411f7438f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/salt_ore.json"
+hash = "e68ef8c7ab141da0f43d73b9e836def993b1e52e9a7230718ad2eb2386586718"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/sapphire_ore.json"
+hash = "6e8892801c084ce4976c3e96ecfab04128f55df9350eb5f6e79e52c28704e86b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/silver_ore.json"
+hash = "25b31d77d2c91a565836ab59957e6d599f563f35c772dbccc7c1f39ba647f9c2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/sulfur_ore.json"
+hash = "095a7a68413617c09e9530d5fa568786d02377a7618d7740f13127d678795283"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/tin_ore.json"
+hash = "041c7aaa80109be4274141618dac415c7ac1cc079da41097f496449d317e71a7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/uranium_ore.json"
+hash = "137889791a0eed9c6a6dd8bc6ccd62724375be5173cca5cde3ea67cb9f63bd31"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/alltheores/zinc_ore.json"
+hash = "eff4804df242ca0c665390fc8fcb080e2d416a2fdbb5037e5ea50b8e28b7c649"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/bigreactors/anglesite_ore.json"
+hash = "ee98ae3d6a42489ceb56cc761b0ffbb4211965b90ba504967fd4f96b358fe87d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/bigreactors/benitoite_ore.json"
+hash = "b4bae9ab7f502ae768cff4dd33720f2bacf4f70617cc174ce54b105775e961c7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/bigreactors/yellorite_ore.json"
+hash = "ca38f2245dc02d8818f2e5ef96652be4b4208b8a1f64c6f1238b761c0aece572"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/create/deepslate_zinc_ore.json"
+hash = "32ef120a6056e9891cff40665261d1e4fcd0ca4d17dc42a9af055b92dba89a1e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/create/zinc_ore.json"
+hash = "f75ea1fa1d5b686ee377583ac02ce8a2cf31ba7a19f971c16e43f7ae8ab9f31c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/create_new_age/thorium_ore.json"
+hash = "8907747497edc777c375313468b23e8d40a67b0baf63d1eacd29ea12f86fb8c2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/createnuclear/deepslate_lead_ore.json"
+hash = "d50aac603885468449a8339c02751332148b362ccbc5c9e64fabcc2d9e9f577a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/createnuclear/deepslate_nitrate_ore.json"
+hash = "d29524166bc0f0192f6eea41c3d4c9054be0adfe1494e3a82b2181b3d41111d8"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/createnuclear/deepslate_thorium_ore.json"
+hash = "f5d47295f211f32fe01dd6129c6307c5dc8c1fee6af569fdb09acb6b65372249"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/createnuclear/deepslate_uranium_ore.json"
+hash = "fe052b31aa07ce4e0021915f387950271b73e55fff346211cc21b950af74aea7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/createnuclear/lead_ore.json"
+hash = "d456f701cb2223c35b871b5bf21bd9ffdcda4d2f1704c7785255fbb29208b86f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/createnuclear/nitrate_ore.json"
+hash = "880b043b479eaa07aa0d9a0a5fbfb5577f5dd7eaec5b0c679419e122c526f42a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/createnuclear/thorium_ore.json"
+hash = "8afe2641e510214a51c6bc76cd22939e6f57fb8787bab5ca34ed4ef5bbaa43f1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/createnuclear/uranium_ore.json"
+hash = "3308c0be4c30ae1f1e8e552d8ac549376dc9bd20be1b0f55e947ae68d238fb15"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/goety/jade_ore.json"
+hash = "2977be037ec11d388ab65111839a323564d72a6a56e93efdb898292dcac8f8bf"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/irons_spellbooks/deepslate_mithril_ore.json"
+hash = "9c0435b598df18ec3b3a55d318719e6071b1a02b98c32b1e1552383ebbbeba3d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/irons_spellbooks/mithril_ore.json"
+hash = "b12e5f0ff31c0f40aac0c2fa18fb92264e3e82f6ba7b1d54b93c95a6809dd9c5"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mekanism/fluorite.json"
+hash = "ac61a86155f3b7d084535ee1092bb14ac7047c48555c4fec1d043f2da143923e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mekanism/lead.json"
+hash = "4c51116c60d612b9c03f778e88a4d240acc22f51d9eaeea26b6f5f6c242698e8"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mekanism/osmium.json"
+hash = "fe99729f37b8ee8e44d47014d4dad26831e79ff70d04950b524191df38ea3b77"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mekanism/tin.json"
+hash = "4974f86db94a4128d66c3d43053e2d3ce77e146bf3f33c7672ace51a10199957"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mekanism/uranium.json"
+hash = "8ef8c154b4727bded2b0e9fe99ff0e12760b440eba5ca54166249db10c0133dd"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mekanism_extras/end_naquadah.json"
+hash = "f0f20aa763488d08c48ed0928894ad4dde11b0c11b259d5f36448a0bd14ab1cb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mekanism_extras/naquadah.json"
+hash = "287df5f9c296ec5d5d2788cb0a3e867efdfd21edc06496389e6e5f3721170495"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mysticalagriculture/deepslate_inferium_ore.json"
+hash = "ced34fd2c42e4135b9c7d6882aa59c668fe0e0b7f7cf19dab232dadde85ff814"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mysticalagriculture/deepslate_prosperity_ore.json"
+hash = "6b758b7bb9428eb253fe615d819310e58ea7127fc9204486298b0355bae489cf"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mysticalagriculture/inferium_ore.json"
+hash = "895fa1d2cc249654a8df1b32ac48d300a1915cf20861a6082cc69a12a88fe579"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mysticalagriculture/prosperity_ore.json"
+hash = "9c58d8a548ddf5e5630fcfbecb975379862167873014416766cc906e3987f978"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/mysticalagriculture/soulium_ore.json"
+hash = "05dcae25feb30e71cdd1f7ff1e890fa14c7c7e7b4e613da216f580894fbdcd43"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/neovitae/dungeon_ore.json"
+hash = "40aaa386cf6ed7f9406dc7f59d33177bd034be9588d66d9262c2fd7a645a091b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/powah/deepslate_uraninite_ore.json"
+hash = "3a1a05355764c46b6b91d093f01574945f8e8d8083c72ed93b9a6ec02ad3a8bc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/powah/deepslate_uraninite_ore_dense.json"
+hash = "2f56fb7eb73c3cdc47431b5426ff365f86d9c30b5cfc0a50626fb701d4909c81"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/powah/deepslate_uraninite_ore_poor.json"
+hash = "09dd60bf572d4d2f4c252abd6cb90987e66fcbad02a1ab7f97ca0c336ccfe411"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/powah/uraninite_ore.json"
+hash = "d7211c0b9fda095eb44d469a7783af31ea7462355d2280c4ef365d1f4766936b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/powah/uraninite_ore_dense.json"
+hash = "04085ae1b43bfbff1a1b3c5bee986d8beae55cfa7b0de97d720f68159f6751f3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/models/block/emissive_ores/powah/uraninite_ore_poor.json"
+hash = "6b4a1bf432c81811756d04199696393620d1e8bc6e3786ca48e383961b9f6afc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/actuallyadditions/black_quartz_ore.png"
+hash = "53ec121a5bc0c344744cfd6632640c546bd5c3c64d2c29fee7bc2081443fefbe"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/actuallyadditions/black_quartz_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/aluminum_ore.png"
+hash = "282d421340d6d58b92950248c2826485379cda7af8992d06bc2f7d6d86108197"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/aluminum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/cinnabar_ore.png"
+hash = "6e9eac5e0534e920452e8b6f05874a03a232bb456e934245d07a8e6a5164e555"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/cinnabar_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_aluminum_ore.png"
+hash = "5d78baa3ca3c0f82652d0e2abc61851c0610e6998198f5ef4988d63549bad560"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_aluminum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_cinnabar_ore.png"
+hash = "6e9eac5e0534e920452e8b6f05874a03a232bb456e934245d07a8e6a5164e555"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_cinnabar_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_fluorite_ore.png"
+hash = "8bfab51f1ef49156acca51ae42ea526fea6f94be56e77b11f4447fb3320d01b7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_fluorite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_iridium_ore.png"
+hash = "a457f252e02c1ad030621fe1880039c90a2b2cd7d1af3281e0d899e0d6e9f00b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_iridium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_lead_ore.png"
+hash = "acb43edc845d1c34aa65d68fbf1cd6e69f7d1050ed228d4fd3635f1a58774765"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_nickel_ore.png"
+hash = "1377cda42c22f66d7319dd4f338f731e3d68dd5b8f717a9cc5c0eb6a67724170"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_nickel_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_osmium_ore.png"
+hash = "4fc73c39cffd64d2442b5a7c22437d023d6702573bacda9dff81a23438389beb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_osmium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_peridot_ore.png"
+hash = "7474570607e7435025ec484e587f5fb6eb795af2c5a953c02d54e3c29f63e962"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_peridot_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_platinum_ore.png"
+hash = "80330d22f77a8bde337df8c9c580743f0e8b091cf017ac430b5812b35aa0d54c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_platinum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_ruby_ore.png"
+hash = "4ec6de4b7f79feb184ebd828c61632d9aff383ae1db94b22eca76157a543c2c4"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_ruby_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_salt_ore.png"
+hash = "e7df669fc666d7564f6cf5c135e8bd6600d1cb433c5645da35f0cfe08e41174e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_salt_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_sapphire_ore.png"
+hash = "9acff247a58b7ccd67c7da824cfda0218cf83ea05e8c3288cd6e190042d9fec6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_sapphire_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_silver_ore.png"
+hash = "6449fc5f1a996b65525307fb7deddb7539f5cf3654878b9fbce1931a81c08d24"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_silver_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_sulfur_ore.png"
+hash = "443baba0d2cacf5a9a8e0939b020ebaac366291cb97c58c8aaed7bc150ed61b7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_sulfur_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_tin_ore.png"
+hash = "82b74e4ed9a69ae20ce76eabe3bd1b87adfc91672900a6b9a6945903086ec6c6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_tin_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_uranium_ore.png"
+hash = "5213498e1395e03d7307f5ddf460c07f30c62aca500bfbe6635302a1b58dfc38"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_zinc_ore.png"
+hash = "25f2752be6819e8ee86e2d5867ee490ab7e8005e24f69b5471baa9df1509bcaa"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/deepslate_zinc_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_aluminum_ore.png"
+hash = "e91d326bc854a717949a276916d2acdc66921a8f48c70550afab18fe2fc06086"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_aluminum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_cinnabar_ore.png"
+hash = "6e9eac5e0534e920452e8b6f05874a03a232bb456e934245d07a8e6a5164e555"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_cinnabar_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_fluorite_ore.png"
+hash = "262e5038c1c7ab4f6bdda9e652fa22876c2c6c10b6bf11992d9536bcca574e4a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_fluorite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_iridium_ore.png"
+hash = "7d8caf74bad2b43f0b2a1cfec7f2203efd4b690e470e0872760d4a745e284be7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_iridium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_lead_ore.png"
+hash = "28ce41ba44050d6e74b0952a9e60d7f9806c3c59addefce73bd4c8ab7e5e7162"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_nickel_ore.png"
+hash = "2740d3f15a03a26bcb1358089011546d51f71cbcb3042f65f8d8ffe127e81233"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_nickel_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_osmium_ore.png"
+hash = "9a32a26fd80b9f1163ffc132945b4ebd733261637e96b77449b1bb3ce10fa8a4"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_osmium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_peridot_ore.png"
+hash = "65746725349824603f653cb23d8cbb5254d823ceb9e7b958c70013a9482b9ce6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_peridot_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_platinum_ore.png"
+hash = "3636efd0395fda34fa810d53aa83302e3f813033f8b6386309644932847b94eb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_platinum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_ruby_ore.png"
+hash = "c5d72091a0378c2fb3f11bf8ff5780dd5f7cc34a866f825e00877ac20a26ef27"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_ruby_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_salt_ore.png"
+hash = "059de7ba706f0b23479681fd803294f6b34c8fd463ba428c4848b7b4128c2c26"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_salt_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_sapphire_ore.png"
+hash = "9acff247a58b7ccd67c7da824cfda0218cf83ea05e8c3288cd6e190042d9fec6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_sapphire_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_silver_ore.png"
+hash = "0ef30ea512a959a02a942b392f712697351034db27fa0da09544a62637903755"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_silver_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_sulfur_ore.png"
+hash = "ebbd96aa6c97f47b24b6c7b5f0db5ce67c6a528bc4eb9fceffcf9ddf4943d256"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_sulfur_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_tin_ore.png"
+hash = "4df90125c15c29dd9b51c72e22161634ef002d3d3ea7c1933f0693b87b7783ff"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_tin_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_uranium_ore.png"
+hash = "555482a20eaaac09b93124b43cff90bb79e10662225e94d46b4a2f441ff221de"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_zinc_ore.png"
+hash = "25f2752be6819e8ee86e2d5867ee490ab7e8005e24f69b5471baa9df1509bcaa"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/end_zinc_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/fluorite_ore.png"
+hash = "a8d277d0efcf8430205584917dafc4e71aea13e79c6d7a82560390a0366a8242"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/fluorite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/iridium_ore.png"
+hash = "fe9a144669f593cb9fcbdad556f5df13396743ee0a1c3e11e5d021f95d726491"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/iridium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/lead_ore.png"
+hash = "028ce0797dc3e167db53d6cfecbb469c0bf086ec1d252baaf82dfbb31429cc28"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_aluminum_ore.png"
+hash = "0af20f5ed23d53a4f1afc10a168bc5a0223de719cf3b04aa78eaceac7eacb92e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_aluminum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_cinnabar_ore.png"
+hash = "6e9eac5e0534e920452e8b6f05874a03a232bb456e934245d07a8e6a5164e555"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_cinnabar_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_fluorite_ore.png"
+hash = "d7f4abe33acf689d9bd294c982508317bdaf5af4a4ab520e4581e680b053f021"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_fluorite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_iridium_ore.png"
+hash = "e451a31a0371f68312bb333b749789f1df87a41771ed25ac67be6104262fed14"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_iridium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_lead_ore.png"
+hash = "28ce41ba44050d6e74b0952a9e60d7f9806c3c59addefce73bd4c8ab7e5e7162"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_nickel_ore.png"
+hash = "1377cda42c22f66d7319dd4f338f731e3d68dd5b8f717a9cc5c0eb6a67724170"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_nickel_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_osmium_ore.png"
+hash = "9a32a26fd80b9f1163ffc132945b4ebd733261637e96b77449b1bb3ce10fa8a4"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_osmium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_peridot_ore.png"
+hash = "5059909cef1ed7a3926c918cb39443e26ebc49601b3f6a0c7bba382f880de67a"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_peridot_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_platinum_ore.png"
+hash = "0bb9d3e2ebac72c9ab69fbbd8148a9528e9871563e20f74618eb1f62ded25f35"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_platinum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_ruby_ore.png"
+hash = "6db8d4d8c090ae90c6469b210992709d8072eb8a99b83fb83d41b9516d2ea1d3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_ruby_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_salt_ore.png"
+hash = "4492a0a38c0884637f034b847b7415aa9e4ce0e52db007a545f0a85995afabf6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_salt_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_sapphire_ore.png"
+hash = "9acff247a58b7ccd67c7da824cfda0218cf83ea05e8c3288cd6e190042d9fec6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_sapphire_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_silver_ore.png"
+hash = "a0acd54297a9a762fd9ae343d6c92cd0ef3f6aa27e89abe43cbdfcaa7275df63"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_silver_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_sulfur_ore.png"
+hash = "8212438538925ab0400fb96fe358cf48a563e604cafa057ed4c558563278b7be"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_sulfur_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_tin_ore.png"
+hash = "6ee23eb04298141d299f988639753099851807bc5694985a674c008d3fc10ad5"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_tin_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_uranium_ore.png"
+hash = "4ffa2dfda6b38df9cb014d7bda40aecde0e8a5ef40b46e79d982a88d6c0a1eb6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_zinc_ore.png"
+hash = "a6de6cdea3fa38a70736bc0d990b140f4a5719d38083f5414b1226de36324b84"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nether_zinc_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nickel_ore.png"
+hash = "1377cda42c22f66d7319dd4f338f731e3d68dd5b8f717a9cc5c0eb6a67724170"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/nickel_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/osmium_ore.png"
+hash = "3b6573e30f4a1e2b2520e979a1ceeded4279ba17e4e616350d75238bbc7a729b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/osmium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_aluminum_ore.png"
+hash = "07a6e74d6306cb987865b1bedb2816d1155f43c0c91c4f852365247bcfdba755"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_aluminum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_cinnabar_ore.png"
+hash = "6e9eac5e0534e920452e8b6f05874a03a232bb456e934245d07a8e6a5164e555"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_cinnabar_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_fluorite_ore.png"
+hash = "177ec65b1803b0f202da7301f27cedd9a5dd60970f613dd74f06740660fea420"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_fluorite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_iridium_ore.png"
+hash = "860764bd3fb9653072a0c593749ad01c9c9203f8838924de260801b1c6f1adfa"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_iridium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_lead_ore.png"
+hash = "28ce41ba44050d6e74b0952a9e60d7f9806c3c59addefce73bd4c8ab7e5e7162"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_nickel_ore.png"
+hash = "23442f89582335aeacd4fcef959901f24f84d89d0381ba6396205e1d89a79158"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_nickel_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_osmium_ore.png"
+hash = "9a32a26fd80b9f1163ffc132945b4ebd733261637e96b77449b1bb3ce10fa8a4"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_osmium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_peridot_ore.png"
+hash = "7a8ee0d9ef3671385b50400da44d5a9b5eba1ea357d22048e81dc77a1d8ffb1d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_peridot_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_platinum_ore.png"
+hash = "3636efd0395fda34fa810d53aa83302e3f813033f8b6386309644932847b94eb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_platinum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_ruby_ore.png"
+hash = "8ebd71d0da760a9283065a3c544d9924d4de2cbd0b69a9f5803906a88e918c41"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_ruby_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_salt_ore.png"
+hash = "fd3429f240970ab9bcef12a5fa5ce0bc7d88488a85cfee37184ab95dc4b042c7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_salt_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_sapphire_ore.png"
+hash = "9acff247a58b7ccd67c7da824cfda0218cf83ea05e8c3288cd6e190042d9fec6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_sapphire_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_silver_ore.png"
+hash = "e5099a15cd3040f299fd3acf95eb37e55a22c9a82a28542a96607922ba7ce3ac"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_silver_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_sulfur_ore.png"
+hash = "ecef0fcd6ce73be76749ca375326917b7d3fae50fb5c3b082a2b0646bfe02ee2"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_sulfur_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_tin_ore.png"
+hash = "bf73172c6eba652313da8d1e1e79074085b9bf00d8df9f5e23667c07c1acc713"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_tin_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_uranium_ore.png"
+hash = "0753a9f1a9951faafcb0d872cb55f849de38c344a0c0e413d215e4c23e937635"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_zinc_ore.png"
+hash = "846584926806cea85c67c804e5026e4e7815959fad3bbdebe5c93e4d786d238e"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/other_zinc_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/peridot_ore.png"
+hash = "67b1d78616ddc71752310585c929c4d2876292bea13a678e1438e5262dd256f9"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/peridot_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/platinum_ore.png"
+hash = "3636efd0395fda34fa810d53aa83302e3f813033f8b6386309644932847b94eb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/platinum_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/ruby_ore.png"
+hash = "d51c600175d63d9bc961d5689fd54b6bf1d7211dd24aa9b530f7a9b65c176828"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/ruby_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/salt_ore.png"
+hash = "14c52c3980c0aa3285039cec5c7ce64f25006d552e6ae41e3e080c64ed4867d8"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/salt_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/sapphire_ore.png"
+hash = "9acff247a58b7ccd67c7da824cfda0218cf83ea05e8c3288cd6e190042d9fec6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/sapphire_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/silver_ore.png"
+hash = "20d351656e7bd3888543f9d540119de4fcb1d8e6452043541e889545cd4879bc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/silver_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/sulfur_ore.png"
+hash = "88a1b12714546195d83ee6de550f4413cdb949ea1d491c70dcb2e30e7444392f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/sulfur_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/tin_ore.png"
+hash = "82b74e4ed9a69ae20ce76eabe3bd1b87adfc91672900a6b9a6945903086ec6c6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/tin_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/uranium_ore.png"
+hash = "813f6a5c846d5d7f157f226d7c73b2e52851d11cef55852748d8d4e5c2b32875"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/zinc_ore.png"
+hash = "25f2752be6819e8ee86e2d5867ee490ab7e8005e24f69b5471baa9df1509bcaa"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/alltheores/zinc_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/bigreactors/anglesite_ore.png"
+hash = "2672ecfb73ab96fc76900c562c6ddbd5728c9b4324da993e631aa78a3787c87c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/bigreactors/anglesite_ore.png.mcmeta"
+hash = "3162e5a8298a5ca315d13eb01f44372298e47aec9290f578a8dce812d338197c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/bigreactors/benitoite_ore.png"
+hash = "65e9ecbbe73620ce8f2279c4c12b429f42c36ce9ef8e6e9dcee41d90435c36bf"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/bigreactors/benitoite_ore.png.mcmeta"
+hash = "3162e5a8298a5ca315d13eb01f44372298e47aec9290f578a8dce812d338197c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/bigreactors/yellorite_ore.png"
+hash = "123cab86ccaf06897f223953e524eb220258f33f91fb69458cad36b01c129e6c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/bigreactors/yellorite_ore.png.mcmeta"
+hash = "90f14a42d1e0077fb27b83c0e595fc7f570600f1f391baf78ed91e77dd4a5707"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/create/deepslate_zinc_ore.png"
+hash = "661016c640e6d590154ebce413ac647d8be1ad4f26c073dc5922c4855288bc64"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/create/deepslate_zinc_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/create/zinc_ore.png"
+hash = "1ed66ab891c3836ad4a85e16842ac298c762354d3aeb4cbb74136b1d13616a88"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/create/zinc_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/create_new_age/thorium_ore.png"
+hash = "c1efd38aafcc070c2762a7401c15142b2818d3f1c99b746cc128e1f7a45f370f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/create_new_age/thorium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/deepslate_lead_ore.png"
+hash = "460644cdd37a19a0b3157c004c40214713356943a1396f7043334fa888f80578"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/deepslate_lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/deepslate_nitrate_ore.png"
+hash = "3af92072e32a13882f9afb82c121221841ef34762fba6373b96021c875130cdb"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/deepslate_nitrate_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/deepslate_thorium_ore.png"
+hash = "8be2307f01833613fc045284b5af28d7fe7a97b864436c730f2eab97c819cd96"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/deepslate_thorium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/deepslate_uranium_ore.png"
+hash = "15c7d8da54c7e39e87c5c01c85cd6dcf26037beefaee84f3539072379c093dc1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/deepslate_uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/lead_ore.png"
+hash = "c5585af8a53702de9d0096b00eed3b0c44cb875d012fc34c80f5d19110d35966"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/nitrate_ore.png"
+hash = "b14c9419bc17dc720ffb34a7023f833a80d90ec2dd9c1e4cae1ea39e80b22c5b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/nitrate_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/thorium_ore.png"
+hash = "405f6849c3e51afa3e65d6abb52f291137cea325e05c52095b86f5602134def7"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/thorium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/uranium_ore.png"
+hash = "15c7d8da54c7e39e87c5c01c85cd6dcf26037beefaee84f3539072379c093dc1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/createnuclear/uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/empty.png"
+hash = "232c2eac760eae604f9dd43352c0b272396b7cfaf220081b54583b6d0cbc2320"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/goety/jade_ore.png"
+hash = "432baeea50e7eeea9a0cdad6e30ba96ea90ca1483c77ad95cf3f3673272e7e19"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/goety/jade_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/irons_spellbooks/deepslate_mithril_ore.png"
+hash = "1a330f67a7c3bca7fd98ed49cafd9a85dabf75628c7123dcdbff1b47946ec3b0"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/irons_spellbooks/deepslate_mithril_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/irons_spellbooks/mithril_ore.png"
+hash = "35064292347e06a092e117476a65ff49a07cea71c3837d69c6c819781df40fda"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/irons_spellbooks/mithril_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_fluorite_ore.png"
+hash = "f177d5b60789feff21ed6cd9f58b38ae11f53e608538e13ed780177104b92eb6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_fluorite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_lead_ore.png"
+hash = "2671b81bc08dfe83f19ebe57603c5d66ef8ffc4dee314f28ab1e39252553733c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_osmium_ore.png"
+hash = "8e9fe4d3842bfcfa277696d4bbf58e1a0b5d66fad638faf788e772242c92c51b"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_osmium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_tin_ore.png"
+hash = "e4276e633eadf70407936e24242400cd68fe8d95138543587e2744a9781410e6"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_tin_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_uranium_ore.png"
+hash = "e0f6ec018c29cf7b0af175d401aa16bae4828d8cfd4fd4f8a382d1d34f6f509f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/deepslate_uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/fluorite_ore.png"
+hash = "1fb601d6b637f2532348b6154ecef5e5ced7bedb40c8be210487e4d84bca2aa9"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/fluorite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/lead_ore.png"
+hash = "aca42fb55bebfebfbf692bd5f33702088dcf378adc149bfb312714cf74de36bd"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/lead_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/osmium_ore.png"
+hash = "2189b9e5c0d14dac9bd23292417e762675806334df18e3c6a8e5bc5bab145819"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/osmium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/tin_ore.png"
+hash = "e22437223112033d2f8a7dce4d85c9f3501b1e2954f11b0374a90d84f2c308b3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/tin_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/uranium_ore.png"
+hash = "363fede8c3f638d76b20cffdc1b4f2cb72fa173a33b58927e1fa77773687f51d"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism/uranium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism_extras/end_naquadah_ore.png"
+hash = "2d148a23ed5c80aeea4bfc1f8a6d46cba36812c6a74ee4e41668d29f50fab63c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism_extras/end_naquadah_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism_extras/naquadah_ore.png"
+hash = "08ac0e37dc4adcfb0dee8ce54b4320b766a4e9ffa2774cfd17f96ad84694ebf3"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mekanism_extras/naquadah_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mysticalagriculture/inferium_ore.png"
+hash = "936f61a2a06ce99361e6ff4018d7cf5a3dc132079557a4aa2889dce33bd6d191"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mysticalagriculture/inferium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mysticalagriculture/prosperity_ore.png"
+hash = "d770d94a5dd8aa7f1593db89999fb8a7417818e97294fb29ff1be44126a1b9df"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mysticalagriculture/prosperity_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mysticalagriculture/soulium_ore.png"
+hash = "5cbc8541c83e953726ddb9d4222554fa6a3f43dd8498415e60bc8b9a2a21cafe"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/mysticalagriculture/soulium_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/neovitae/dungeon_ore.png"
+hash = "958e4ea72dc0eed04bb50166da600a4fb98594ef451cfb635fe6a6d01af46e05"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/neovitae/dungeon_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/deepslate_uraninite_ore.png"
+hash = "4375175d0f21fb20733dc271db45f2597c5e3f2fbaf5a91ac26f21ae1d0540dc"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/deepslate_uraninite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/deepslate_uraninite_ore_dense.png"
+hash = "aa81874758eb5e3951e66939606afd17a83311d63a470316c64e8cb4dc550587"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/deepslate_uraninite_ore_dense.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/deepslate_uraninite_ore_poor.png"
+hash = "197c336b5b802831b904e542e6b3a8101b5522f121155c2b29089d495bcbe6f1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/deepslate_uraninite_ore_poor.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/uraninite_ore.png"
+hash = "51b154445eed04e3e04181dd3618592510908e76e51da5051267cbc75f1243fd"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/uraninite_ore.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/uraninite_ore_dense.png"
+hash = "aa81874758eb5e3951e66939606afd17a83311d63a470316c64e8cb4dc550587"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/uraninite_ore_dense.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/uraninite_ore_poor.png"
+hash = "197c336b5b802831b904e542e6b3a8101b5522f121155c2b29089d495bcbe6f1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/block/emissive_ores/powah/uraninite_ore_poor.png.mcmeta"
+hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
 
 [[files]]
 file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/logo/packlogo_large.png"

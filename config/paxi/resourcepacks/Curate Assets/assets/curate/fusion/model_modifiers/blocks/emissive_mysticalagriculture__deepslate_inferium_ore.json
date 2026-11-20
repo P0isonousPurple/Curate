@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "mysticalagriculture:deepslate_inferium_ore"
+  ],
+  "append": [
+    "curate:block/emissive_ores/mysticalagriculture/deepslate_inferium_ore"
+  ],
+  "show_breaking_overlay": false
+}
