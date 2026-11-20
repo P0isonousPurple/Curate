@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "concept.md"
+hash = "860d4d0f42d28a8061b901dedc539184ccf51dcc618b480d29fe93baa1bd8cf1"
+
+[[files]]
 file = "config/Mekanism-Extras/general.toml"
 hash = "f44e81fbc432790d3e14c68735fe423eb24ac0288b1f28fd6bdbe3dc65f799d3"
 
@@ -103,10 +107,6 @@ hash = "0f61ac30bfc78653a30d715f793e30a6a43d6715106706487efd0aea5d43a84c"
 [[files]]
 file = "config/NoChatReports/NCR-ServerPreferences.json"
 hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
-
-[[files]]
-file = "config/NoChatReports/README.md"
-hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
 
 [[files]]
 file = "config/actuallyadditions-client.toml"
@@ -1626,7 +1626,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "f2de6022f7bfe03bc53d448e88f828a1821e0405aaf8cf47e2e305d5eed3e347"
+hash = "41cfb1b08e4f662c7f98e16b187f7a9f142b78799a8e385cf4fd5ee9e7cd7b9e"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2290,7 +2290,7 @@ hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "2de949f4fe7f8a695ad9ef6ab9489b8aca22068f86c0cb98db6ee748e30622eb"
+hash = "80077bd52c9266cd52f7fcbd13869bdb9ff6e929ab81fd8ec90a355259e1adbb"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -4074,6 +4074,11 @@ metafile = true
 [[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "22c8ee8cf4a728f6f5892e9cc569e4b6fb689ca7af219ed5b56d8b6376730d39"
+metafile = true
+
+[[files]]
+file = "mods/irisshaders.pw.toml"
+hash = "bc0ed43619af3b5e453ccb36412d72aef8d066594946a927155d2fbd440e4b40"
 metafile = true
 
 [[files]]

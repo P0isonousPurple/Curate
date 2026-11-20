@@ -147,6 +147,11 @@ Add-Content mods/kubejs-studio.pw.toml "`n[option]`noptional = true`ndefault = f
 # vanilla shows on world creation because mod dimensions/worldgen count as experimental (same as ATM10).
 & $packwiz -y curseforge add 'yeetus experimentus'
 
+# Iris Shaders: shader support on top of Sodium. Client-only. Iris builds are tied to one Sodium
+# version (Iris 1.8.14-beta.1 needs Sodium 0.8.13), so update the two together.
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/irisshaders'
+(Get-Content mods/irisshaders.pw.toml) -replace '^side = "both"', 'side = "client"' | Set-Content mods/irisshaders.pw.toml
+
 # CurseForge export (2026-11-20): every Modrinth entry whose jar CurseForge hosts byte-identical was
 # switched to its CurseForge file (166 mods), keeping side/pin/[option]. The Modrinth slugs above stay
 # as the way to add them; to redo the switch, build a client (build-dist.cmd -Side client) and run:

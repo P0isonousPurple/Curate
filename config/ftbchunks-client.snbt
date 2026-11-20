@@ -138,28 +138,28 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:fox": true
 			"minecraft:pig": true
-			"minecraft:wolf": true
-			"ars_nouveau:starbuncle": true
-			"minecraft:frog": true
-			"sushigocrafting:shrimp": true
-			"ars_nouveau:whirlisprig": true
-			"productivebees:ashy_mining_bee": true
-			"minecraft:sheep": true
-			"supplementaries:red_merchant": true
-			"productivebees:yellow_black_carpenter_bee": true
 			"minecraft:cow": true
-			"minecraft:glow_squid": true
-			"minecraft:squid": true
-			"minecraft:bat": true
-			"minecraft:chicken": true
-			"minecraft:armadillo": true
-			"sushigocrafting:tuna": true
-			"minecraft:cod": false
 			"ars_nouveau:drygmy": true
 			"minecraft:dolphin": true
+			"supplementaries:red_merchant": true
+			"minecraft:chicken": true
+			"minecraft:fox": true
+			"ars_nouveau:starbuncle": true
+			"productivebees:ashy_mining_bee": true
+			"sushigocrafting:shrimp": true
+			"ars_nouveau:whirlisprig": true
+			"minecraft:squid": true
+			"minecraft:wolf": true
+			"minecraft:sheep": true
+			"minecraft:bat": true
+			"minecraft:armadillo": true
+			"minecraft:frog": true
+			"minecraft:glow_squid": true
+			"minecraft:cod": false
+			"productivebees:yellow_black_carpenter_bee": true
 			"minecraft:axolotl": true
+			"sushigocrafting:tuna": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
