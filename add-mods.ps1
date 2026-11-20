@@ -78,6 +78,7 @@ $modrinth = @(
 # via Sanguine Neural Networks instead), Thermal series + KubeJS Thermal / Thermal Extra /
 # Thermaloot, The Outer End, Just Enough Botania, Neko's Enchanted Books (Forge-only jar),
 # Anvil Never Too Expensive (mixin crash on 1.21.1; Apothic Enchanting already removes the cap).
+# Snow Side Texture (Paxi resource pack): removed, unsupported by the current Fusion version and only cosmetic.
 $curseforge = @(
     'ftb-library-forge','ftb-teams-forge','ftb-quests-forge','ftb-chunks-forge',
     'ftb-ultimine-forge','ftb-backups-2','ftb-filter-system','ftb-xmod-compat','ato','alltheleaks','all-the-tweaks',
@@ -116,7 +117,6 @@ if (-not $SkipInteractive) {
 # so use the 1.21.4 build and pin it.
 & $packwiz -y modrinth add --project-id cryonicconfig --version-id Ti9cpWRD
 & $packwiz pin cryonicconfig
-& $packwiz -y @paxi curseforge add 'https://www.curseforge.com/minecraft/texture-packs/snow-side-texture'
 # Note: CurseForge dependency resolution doesn't see Modrinth entries, so it can add
 # duplicates (seen: AE2 as applied-energistics-2.pw.toml, Fusion inside config/paxi).
 # Check with:  grep -h '^filename' -r mods config | sort | uniq -d
@@ -165,3 +165,10 @@ Add-Content mods/kubejs-studio.pw.toml "`n[option]`noptional = true`ndefault = f
 # Parts, Entity Culling. CurseForge hosts the same files but excludes them from its API, so
 # packwiz-installer cannot download them from there (tools/cf_excluded.json).
 # Re-running this script re-adds those 166 from Modrinth; run cf_switch.py again afterwards.
+
+# Complementary Reimagined: shader pack for Iris, pre-installed but not selected (no config/iris.properties
+# is shipped, see .packwizignore). packwiz cf add writes shader metadata to the pack root, so move it.
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/shaders/complementary-reimagined'
+New-Item -ItemType Directory -Force shaderpacks | Out-Null
+Move-Item -Force complementary-reimagined.pw.toml shaderpacks/
+(Get-Content shaderpacks/complementary-reimagined.pw.toml) -replace '^side = "both"', 'side = "client"' | Set-Content shaderpacks/complementary-reimagined.pw.toml

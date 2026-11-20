@@ -2403,11 +2403,6 @@ hash = "ffe7f2f7a084be6ad924c1572014473e118b0a7e5c95881cf2d1004fb40f3e43"
 metafile = true
 
 [[files]]
-file = "config/paxi/resourcepacks/snow-side-texture.pw.toml"
-hash = "7050aee4cf26494e1711bb392c9ab8f24585324ead0b4e26df3f2cbd482bd47d"
-metafile = true
-
-[[files]]
 file = "config/pingwheel.json"
 hash = "6878009a9f7ca2309feb78f6884556493b6752232f7f87e12901dbb6946ab5ea"
 
@@ -4629,4 +4624,9 @@ metafile = true
 [[files]]
 file = "mods/zerocore.pw.toml"
 hash = "4443ae18fffb797645b015dd36ec02564bc3940da9a88afcb78e5c5c12ad32cc"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "b07466d4ede9dfa64e539242042ed6a0aeff094a4acb1901c1605b15a57c147a"
 metafile = true
