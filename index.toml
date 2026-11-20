@@ -1518,7 +1518,7 @@ hash = "8e15b8fdd11e054e25d49c37ce6a448807a7e6e34f9c3b46dc4d222aa0aca44b"
 
 [[files]]
 file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
-hash = "a7be1af1b2e7ca1c5c625ad8589a55df9a502cb13df1b9c27956e5f6e86f4ae8"
+hash = "ecab698ef9465589b298da499789b403fa5a0d8b776facfd3f1931d7eaf17b17"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
@@ -1626,7 +1626,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "41cfb1b08e4f662c7f98e16b187f7a9f142b78799a8e385cf4fd5ee9e7cd7b9e"
+hash = "7ddedd976669adc866115b55bada460d89c34b40dbcfbfca669b24a2a6ee3419"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2290,7 +2290,7 @@ hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "80077bd52c9266cd52f7fcbd13869bdb9ff6e929ab81fd8ec90a355259e1adbb"
+hash = "d30ccddc3623b414a2456c0458c8c73430c7ff265dee42c2b96e07a897c6438c"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -4310,7 +4310,7 @@ hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
 
 [[files]]
 file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/logo/packlogo_large.png"
-hash = "739b56c2e2ee8ba1345d53146d58ea2f1dfb7e1b5c0cdbc88df1885aa7e3bf5d"
+hash = "a1d81717db365522fd41d80791e96f23b39d200a466cdc985b334eaa476e5775"
 
 [[files]]
 file = "config/paxi/resourcepacks/Curate Assets/assets/minecraft/textures/gui/sprites/widget/button.png"

@@ -18,3 +18,28 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: avaritia:infinity_ingot
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'avaritia:recipe/infinity_ingot',
+      {
+        "type": "avaritia:shaped_table",
+        "key": {
+          "C": {"item":"avaritia:crystal_matrix_ingot"},
+          "I": {"item": "kubejs:curatio_6"},
+          "J": {"item": "kubejs:curatio_7"},
+          "N": {"item":"avaritia:neutron_ingot"},
+          "X": {"item":"avaritia:infinity_catalyst"}
+        },
+        "pattern": [
+          "NNNNNNNNN",
+          "NCXXJXXCN",
+          "NXIIXIIXN",
+          "NCXXJXXCN",
+          "NNNNNNNNN"
+        ],
+        "result": {"count":1,"id":"avaritia:infinity_ingot"},
+        "tier": 4
+      }
+    )
+})
