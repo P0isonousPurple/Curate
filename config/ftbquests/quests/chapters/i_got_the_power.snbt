@@ -1,0 +1,1234 @@
+{
+	autofocus_id: "64C286AD1685E1FE"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "i_got_the_power"
+	group: "23013BA5E6C5B0E0"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:textures/quests/chapters/sub/i_got_the_power_small.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4E5A780958006BF3"
+	images: [
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "3ED06836CA23489F"
+			image: "kubejs:textures/quests/chapters/sub/i_got_the_power.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "54610DD4A5AE324B"
+			image: "kubejs:textures/quests/chapters/sub/i_got_the_power_text.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 30.0d
+			id: "353377F2C61CD852"
+			image: "kubejs:textures/quests/chapters/chapter_3_bg.png"
+			rotation: 0.0d
+			width: 38.0d
+			x: 12.0d
+			y: 4.5d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"44CEC88BAA1D96DD"
+				"10044F2AE35DE93F"
+				"56498EE9F77CF7F0"
+				"64033018ACA17619"
+				"64CEB1A22A3DB43A"
+				"58F3BCC88BE16524"
+				"2AC4333C10BBD961"
+				"68793F847BD3B4E3"
+				"2659E599CFB47E2D"
+				"75B15F8E7C732AC9"
+				"62A3208CFB466344"
+				"69E8F3CC7E123845"
+				"30B667B1F34AAE08"
+				"21BB2DF274324357"
+				"6B5069A2007A2C7C"
+				"709C83DD6C163548"
+				"32F2154557ED8D6B"
+				"121B8E4BBEB92A0D"
+				"52C5038A2BEB85DC"
+				"30F8075CED21FC47"
+				"547453FE96BC0048"
+				"47F47C44E3B03B3F"
+				"6AC29A0DB48B93B6"
+				"74D8459D66ADF147"
+				"15A4AE05923B8C63"
+				"620CC1C78152FD09"
+				"10736B6E63F5BF68"
+				"71243810CD668F3E"
+				"378C64248616E5F7"
+				"3E23A71BE83754F7"
+				"49118549119742EF"
+				"355BE3EE7A34FE8A"
+				"2BF085C6A2906D21"
+				"5B24F0A925039F77"
+				"216ECBEF29CA92AD"
+				"4ADA7DD2D78764A5"
+				"75152098D548F098"
+				"257AF9B5BBAA64FA"
+				"2F5CF2AE3009D56C"
+			]
+			hide_dependency_lines: true
+			id: "64C286AD1685E1FE"
+			rewards: [{
+				command: "/cura_tickets give {p} 50"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "78FC818EC1D3450C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "none"
+			size: 3.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["47C638A01237A634"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "mekanism:ultimate_energy_cube"
+			}
+			id: "44CEC88BAA1D96DD"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "699114E598C5C6C1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6F7895FBF8F788AE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["44CEC88BAA1D96DD"]
+			id: "10044F2AE35DE93F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "44BF08F70F9830AB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "5D44CCA85B5D4463"
+					item: { count: 1, id: "powah:energizing_orb" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "55A6B232AA0DD734"
+					item: { count: 1, id: "powah:energizing_rod_starter" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10044F2AE35DE93F"]
+			id: "56498EE9F77CF7F0"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1D9EDDE7624113FE"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 16L
+				id: "1E28A29536634A0F"
+				item: { count: 1, id: "powah:uraninite" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["56498EE9F77CF7F0"]
+			id: "64033018ACA17619"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "35EF1A7CF77C08F9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 36L
+				id: "6D01C15B183EF775"
+				item: { count: 1, id: "powah:reactor_starter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64033018ACA17619"]
+			id: "64CEB1A22A3DB43A"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3AB402BFE045AD76"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "1529AAA7F918CAB0"
+				item: { count: 1, id: "powah:dry_ice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64CEB1A22A3DB43A"]
+			id: "58F3BCC88BE16524"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "23A4F80C075E1ED6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "3D0A7295D0C13012"
+				item: { count: 1, id: "powah:crystal_blazing" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58F3BCC88BE16524"]
+			id: "2AC4333C10BBD961"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1D273D0065F59B98"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "16941C63A0B6368E"
+				item: { count: 1, id: "powah:crystal_niotic" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AC4333C10BBD961"]
+			id: "68793F847BD3B4E3"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3742E41393B62B21"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "7A2120C109439032"
+				item: { count: 1, id: "powah:crystal_spirited" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68793F847BD3B4E3"]
+			id: "2659E599CFB47E2D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "722305B5F061B9C3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 16L
+				id: "4929936BDD5053E4"
+				item: { count: 1, id: "powah:crystal_nitro" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2659E599CFB47E2D"]
+			id: "75B15F8E7C732AC9"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "62CCA99D8B2B00D8"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 36L
+				id: "6BD257F46FF5934D"
+				item: { count: 1, id: "powah:reactor_nitro" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44CEC88BAA1D96DD"]
+			id: "62A3208CFB466344"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "77D12C9EEDE20B05"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7E2CA8D331549622"
+				item: { count: 1, id: "createaddition:alternator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["62A3208CFB466344"]
+			id: "69E8F3CC7E123845"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1C8D3536FD3EF9F9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "34F92399B6F270DC"
+					item: { count: 1, id: "create_stats:industrial_alternator" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "58169B6EE3BA16ED"
+					item: { count: 1, id: "create_stats:capacitor_bank" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["62A3208CFB466344"]
+			id: "30B667B1F34AAE08"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "53CDF8912AE057CB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "78325EABB6A49114"
+					item: { count: 1, id: "create_new_age:generator_coil" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4BA1DFE9576CCA53"
+					item: { count: 1, id: "create_new_age:layered_magnet" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["30B667B1F34AAE08"]
+			id: "21BB2DF274324357"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "702C5F7BDDE21918"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "57083DDBED9717B8"
+					item: { count: 1, id: "create_new_age:reactor_rod" }
+					type: "item"
+				}
+				{
+					id: "46D2A630D2685E48"
+					item: { count: 1, id: "create_new_age:reactor_fuel_acceptor" }
+					type: "item"
+				}
+				{
+					id: "55AB5478693757CC"
+					item: { count: 1, id: "create_new_age:reactor_heat_vent" }
+					type: "item"
+				}
+				{
+					id: "5DE5C70AEEEFC32F"
+					item: { count: 1, id: "create_new_age:heater" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["21BB2DF274324357"]
+			id: "6B5069A2007A2C7C"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5B24CF7A32FE7386"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "2C0D7196929AB0C2"
+					item: { count: 1, id: "createnuclear:default_anti_radiation_helmet" }
+					type: "item"
+				}
+				{
+					id: "734B259C37BAA273"
+					item: { count: 1, id: "createnuclear:default_anti_radiation_chestplate" }
+					type: "item"
+				}
+				{
+					id: "32DD22B5C1D33887"
+					item: { count: 1, id: "createnuclear:default_anti_radiation_leggings" }
+					type: "item"
+				}
+				{
+					id: "2CF26AD62A88069E"
+					item: { count: 1, id: "createnuclear:default_anti_radiation_boots" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6B5069A2007A2C7C"]
+			id: "709C83DD6C163548"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5164794BE25ACE5F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "4B6B411614B73A9C"
+					item: { count: 1, id: "createnuclear:uranium_rod" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5E4446AEF2403304"
+					item: { count: 1, id: "createnuclear:graphite_rod" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["709C83DD6C163548"]
+			id: "32F2154557ED8D6B"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "50DE8AE5A333A621"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "360AFA5E7F062331"
+					item: { count: 1, id: "createnuclear:reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "2018A31E00ED84BB"
+					item: { count: 1, id: "createnuclear:reactor_output" }
+					type: "item"
+				}
+				{
+					id: "24F33BFC3E20C2DC"
+					item: { count: 1, id: "createnuclear:reactor_rod_input" }
+					type: "item"
+				}
+				{
+					id: "63D97E8C78B5DEFF"
+					item: { count: 1, id: "createnuclear:reactor_fluid_input" }
+					type: "item"
+				}
+				{
+					id: "2E875F1FAD1A5397"
+					item: { count: 1, id: "createnuclear:reactor_blueprint_item" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["44CEC88BAA1D96DD"]
+			id: "121B8E4BBEB92A0D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3A909FD01D92B586"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "6A911B8D0CE46865"
+					item: { count: 1, id: "bigreactors:basic_reactorcontroller" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5289C3735A2E7FE6"
+					item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }
+					type: "item"
+				}
+				{
+					id: "2140A7D169E19406"
+					item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }
+					type: "item"
+				}
+				{
+					id: "1842346B0A5B4214"
+					item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_passive" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["121B8E4BBEB92A0D"]
+			id: "52C5038A2BEB85DC"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3ACAE21D5C481D25"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4A825D30F26BC5C8"
+				item: { count: 1, id: "bigreactors:reinforced_reactorcontroller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["52C5038A2BEB85DC"]
+			id: "30F8075CED21FC47"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "43DDA200A285C477"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 2L
+				id: "16D9393BC0151F4D"
+				item: { count: 1, id: "bigreactors:reinforced_reactorfluidport_forge_active" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["30F8075CED21FC47"]
+			id: "547453FE96BC0048"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3011BCFA7DD1CD07"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "5BF54DDA11CA5B2A"
+					item: { count: 1, id: "bigreactors:reinforced_turbinecontroller" }
+					type: "item"
+				}
+				{
+					id: "2500CB65CF43CD67"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorbearing" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5A6EF02079513926"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorshaft" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "69E64135C551BFEC"
+					item: { count: 1, id: "bigreactors:reinforced_turbinerotorblade" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["547453FE96BC0048"]
+			id: "47F47C44E3B03B3F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "30DD39891858E57A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "28DE1924BE3CB150"
+				item: { count: 1, id: "alltheores:platinum_block" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["47F47C44E3B03B3F"]
+			id: "6AC29A0DB48B93B6"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "58C62BB09A3CD97F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "76CF9F597099EB6B"
+					item: { count: 1, id: "bigreactors:reprocessorcontroller" }
+					type: "item"
+				}
+				{
+					id: "125B6B994736918B"
+					item: { count: 1, id: "bigreactors:fluidizercontroller" }
+					type: "item"
+				}
+				{
+					id: "762A2C981483886A"
+					item: { count: 1, id: "bigreactors:blutonium_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6AC29A0DB48B93B6"]
+			id: "74D8459D66ADF147"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "490ED24A834455D0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "6884A9935E164958"
+				item: { count: 1, id: "bigreactors:ludicrite_block" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["74D8459D66ADF147"]
+			id: "15A4AE05923B8C63"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3164C097D8749FA4"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5F18734C359458EE"
+				item: { count: 1, id: "bigreactors:ridiculite_block" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["15A4AE05923B8C63"]
+			id: "620CC1C78152FD09"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3A8EC8FEC38F290F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "500C86D9F67D5DEF"
+				item: { count: 1, id: "bigreactors:inanite_block" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["620CC1C78152FD09"]
+			id: "10736B6E63F5BF68"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "572FF1201019A2ED"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "2E9BEF71196F9AE6"
+				item: { count: 1, id: "bigreactors:insanite_block" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"44CEC88BAA1D96DD"
+				"5A62B0E6A98D1A05"
+			]
+			id: "71243810CD668F3E"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "79DCB0B184C0D66F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "5A25E43335F1D2DA"
+					item: { count: 1, id: "mekanismgenerators:turbine_vent" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4EDA66E5C27B8018"
+					item: { count: 1, id: "mekanismgenerators:saturating_condenser" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["71243810CD668F3E"]
+			id: "378C64248616E5F7"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6733C60A41652CD6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4CEBCBA937F81025"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"57EAB5AAE45783F8"
+				"44CEC88BAA1D96DD"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "mekanismgenerators:fusion_fuel_bucket"
+			}
+			id: "3E23A71BE83754F7"
+			tasks: [
+				{
+					id: "5279AA8FCAD4E4F2"
+					item: { count: 1, id: "mekanism:upgrade_filter" }
+					type: "item"
+				}
+				{
+					id: "741927CA76046175"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"3E23A71BE83754F7"
+				"3AC5D88A58AE2562"
+			]
+			id: "49118549119742EF"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "09BC5345B070C4DB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4FD565C8F68122AA"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "1B866426369623B5"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_frame" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2FDF88F1130628D4"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_port" }
+					type: "item"
+				}
+				{
+					id: "724FEFD316645043"
+					item: { count: 1, id: "mekanismgenerators:laser_focus_matrix" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "5B6B4746D312F908"
+					item: { count: 1, id: "mekanism:laser" }
+					type: "item"
+				}
+				{
+					id: "64F828F88B4E0323"
+					item: { count: 1, id: "mekanism:laser_amplifier" }
+					type: "item"
+				}
+				{
+					id: "08B809E88841E637"
+					item: { count: 1, id: "mekanismgenerators:hohlraum" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"378C64248616E5F7"
+				"49118549119742EF"
+			]
+			id: "355BE3EE7A34FE8A"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "41967C7E4E76B56F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "710C51C13174D2FF"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"355BE3EE7A34FE8A"
+				"3F98B8EFA97E33FD"
+			]
+			icon: {
+				id: "mekanism_extras:naquadah_reactor_controller"
+			}
+			id: "2BF085C6A2906D21"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5D8A373A87331E9B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			x: 8.5d
+			y: 9.75d
+		}
+		{
+			dependencies: ["44CEC88BAA1D96DD"]
+			id: "5B24F0A925039F77"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "68BB8551807B1021"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2FFD008DBEE9C8B4"
+				item: { count: 1, id: "industrialforegoing:mycelial_furnace" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["5B24F0A925039F77"]
+			id: "216ECBEF29CA92AD"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "375D1E01CC44F40B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "1D9F10CDDF8F3D97"
+					item: { count: 1, id: "industrialforegoing:mycelial_furnace" }
+					type: "item"
+				}
+				{
+					id: "59FF2912604160B9"
+					item: { count: 1, id: "industrialforegoing:mycelial_slimey" }
+					type: "item"
+				}
+				{
+					id: "40C8A577AAA8AD3D"
+					item: { count: 1, id: "industrialforegoing:mycelial_culinary" }
+					type: "item"
+				}
+				{
+					id: "6D19FA8C6D28FF9D"
+					item: { count: 1, id: "industrialforegoing:mycelial_potion" }
+					type: "item"
+				}
+				{
+					id: "61658830C7A43DF9"
+					item: { count: 1, id: "industrialforegoing:mycelial_disenchantment" }
+					type: "item"
+				}
+				{
+					id: "701040312F8F8C0E"
+					item: { count: 1, id: "industrialforegoing:mycelial_ender" }
+					type: "item"
+				}
+				{
+					id: "73C4B2AB277336A1"
+					item: { count: 1, id: "industrialforegoing:mycelial_explosive" }
+					type: "item"
+				}
+				{
+					id: "68E4D54423D6D9EA"
+					item: { count: 1, id: "industrialforegoing:mycelial_frosty" }
+					type: "item"
+				}
+				{
+					id: "4CED155EAD1D246A"
+					item: { count: 1, id: "industrialforegoing:mycelial_halitosis" }
+					type: "item"
+				}
+				{
+					id: "4E376424E3B4CBC3"
+					item: { count: 1, id: "industrialforegoing:mycelial_magma" }
+					type: "item"
+				}
+				{
+					id: "70ADDB2AA8D5ED06"
+					item: { count: 1, id: "industrialforegoing:mycelial_pink" }
+					type: "item"
+				}
+				{
+					id: "73F97E7D06FCF8EC"
+					item: { count: 1, id: "industrialforegoing:mycelial_death" }
+					type: "item"
+				}
+				{
+					id: "4AE34ACA7F3D80B7"
+					item: { count: 1, id: "industrialforegoing:mycelial_rocket" }
+					type: "item"
+				}
+				{
+					id: "521EA4C628E664B4"
+					item: { count: 1, id: "industrialforegoing:mycelial_crimed" }
+					type: "item"
+				}
+				{
+					id: "35EF1E5A0495A836"
+					item: { count: 1, id: "industrialforegoing:mycelial_meatallurgic" }
+					type: "item"
+				}
+				{
+					id: "56339AFD7E835658"
+					item: { count: 1, id: "industrialforegoing:mycelial_netherstar" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["216ECBEF29CA92AD"]
+			id: "4ADA7DD2D78764A5"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "715DD04BA5EB28A2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "50D30592FA3179C1"
+				item: { count: 1, id: "industrialforegoing:mycelial_reactor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["44CEC88BAA1D96DD"]
+			id: "75152098D548F098"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "60493242F36F3D89"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "6911C99509970F92"
+				item: { count: 1, id: "ifeu:dragon_generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["75152098D548F098"]
+			id: "257AF9B5BBAA64FA"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "43B7159F31ABD516"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3EA6F532B760BF31"
+				item: { count: 1, id: "ifeu:dragon_star_generator" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"75B15F8E7C732AC9"
+				"32F2154557ED8D6B"
+				"10736B6E63F5BF68"
+				"355BE3EE7A34FE8A"
+				"4ADA7DD2D78764A5"
+				"257AF9B5BBAA64FA"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "mekanism:creative_energy_cube"
+			}
+			id: "2F5CF2AE3009D56C"
+			rewards: [{
+				command: "/cura_tickets give {p} 10"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4A61A51E36436BB1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "gear"
+			size: 2.5d
+			x: 24.0d
+			y: 6.0d
+		}
+	]
+}

@@ -1,0 +1,3359 @@
+{
+	chapter.21B7E88CE1F7A07D.title: "&#9159CFI GOT THE POWER!"
+	chapter.220E527758F2FD17.subtitle: ["Attuned resources, Vision Potions and Loot Vision"]
+	chapter.220E527758F2FD17.title: "&dSecond Sight"
+	chapter.226ECB577C857FE9.title: "Welcome to Curate!"
+	chapter.284EB6597ED0CEB3.title: "&#59CF59The Basics"
+	chapter.3C5A825DEF137EC9.title: "&#59CFAAIts some kind of Magic"
+	chapter.3E82D7527A6F5237.title: "Apothic Spawners"
+	chapter.4153ECD2328C14F3.title: "&#59CFAAI like Trains"
+	chapter.47B384DBF3F07A68.title: "&#CF59CDLate Game"
+	chapter.4997AE6AECD6C036.title: "&#59CFAAAdvanced Creations"
+	chapter.4A4DF91A047E0FA4.title: "&#5975CFBless thy, Mechanism"
+	chapter.4E5A780958006BF3.title: "&#5975CFI GOT THE POWER!"
+	chapter.51A7A8E96307C4FE.title: "&#5975CFMekanism: Extras"
+	chapter.52E05A75BF40A2A6.subtitle: ["Spend Curator Tickets on permanent upgrades"]
+	chapter.52E05A75BF40A2A6.title: "Shop"
+	chapter.556322747D9AAB18.title: "Apotheosis"
+	chapter.5ADBE86127844F87.title: "Chapters"
+	chapter.5C0E6BF28E25BEC9.title: "Curation"
+	chapter.652671061B98137F.title: "World Tiers"
+	chapter.68709020DA41BC71.title: "Apothic Enchanting"
+	chapter.6D09629FBD3432FC.title: "&#59CFAATime to Create"
+	chapter.6DEEE68BD341D5CC.title: "&#CF596ETime to get Creative!"
+	chapter.710D03DBCF38E97F.title: "&#59CFAAThe Scheme"
+	chapter_group.23013BA5E6C5B0E0.title: "Sub-Chapters"
+	chapter_group.2DA9585AC0B539FA.title: "Magic"
+	chapter_group.36CD1EDB94236324.title: "Gear"
+	chapter_group.4B191CFE529E812A.title: "Tech"
+	chapter_group.4D34B61DC47164A1.title: "Food n' Drinks"
+	chapter_group.628F462AF99B056F.title: "Resource Generation"
+	chapter_group.69BEC0FAB3DFC753.title: "Chapters"
+	chapter_group.7910488FCBDA034B.title: "Progression"
+	chapter_group.7CA0D4E67F788839.title: "Curation"
+	file.0000000000000001.title: "CuraDex v1.0"
+	image.010065ADAE007A5D.title: "Building"
+	image.01D82DA9E409CB77.title: "Building"
+	image.03D525C6EC2A0747.title: "&8I like Trains &7(locked)"
+	image.0E47DDACAD93FA62.title: "&dApothic Enchanting&r"
+	image.107D9DDCE3ADE9E2.title: "&#59cf59The Beginning"
+	image.10964F8759906B53.title: "&8I GOT THE POWER! &7(locked)"
+	image.199A89EBC07B8A7F.title: "&#5975CFMekanism: Extras"
+	image.1B3CC97554C2173C.title: "Exploration"
+	image.1CA1F6E2B13EDF36.title: "&8Mekanism: Extras &7(locked)"
+	image.1DDA3AA66DBB6911.title: "  CuraDex v0.1"
+	image.205316471C6A8934.title: "&8Chapter 2: Time to Create &7(locked)"
+	image.25DAC08AA58E0D9C.title: "&#59CFAATime to Create"
+	image.2D7E6CEB01F7EA8A.title: "&8Apothic: Enchanting &7(locked)"
+	image.3401B7A5CE387052.title: "Exploration"
+	image.3B031CC30132F6CC.title: "&#59CFAAAdvanced Creations"
+	image.3D01AC0F1B534B87.title: "&#59CFAATime to Create"
+	image.3D2EB69C72500C61.title: "&8The Scheme &7(locked)"
+	image.41E138913CF17E60.title: "&8Advanced Creations &7(locked)"
+	image.41FCA730BA7F62B7.title: "&#5975CFI GOT THE POWER! &7(click to open)"
+	image.43D109EE0F1B4B8E.title: "> run welcome"
+	image.478655A71FB61319.title: "&#5975CFBless thy, Mechanism"
+	image.4D5393F41F793DA4.title: "Multiplayer"
+	image.4FF6F1AB0CB9AC79.title: "&8Chapter 3: Bless thy, Mechanism &7(locked)"
+	image.506B5A830EA5D119.title: "&#9159CFI GOT THE POWER!"
+	image.524AB562D1476A86.title: "&#5975CFChapter 3&r Bless thy, Mechanism &7(click to open)"
+	image.54610DD4A5AE324B.title: "&#5975CFI GOT THE POWER!"
+	image.5B2CB66BF003DADC.title: "&#59CFAAI like Trains"
+	image.5E427089E971742F.title: "&#59CFAAThe Scheme"
+	image.5FE6DDE530DF9435.title: "&#59CFAAThe Scheme &7(click to open)"
+	image.60DD0A12E47783ED.title: "&dApothic Enchanting &7(click to open)"
+	image.67AAD1F845407F86.title: "&#59CFAAI like Trains &7(click to open)"
+	image.6C92B17A2E5A5CFA.title: "Multiplayer"
+	image.71D1CEACB16B623C.title: "&#5975CFMekanism: Extras &7(click to open)"
+	image.71EC70BAF7D8AFD3.title: "&#59CFAAAdvanced Creations &7(click to open)"
+	image.79444F261E391FF9.title: "&#59CFAAChapter 2&r Time to Create &7(click to open)"
+	quest.0336A99F8F4185C1.quest_desc: [
+		"Dissolves ores in &eSulfuric Acid&r: &71 Ore block &7→&r &71000 mB Dirty Slurry&r."
+		""
+		"Slurries are chemicals, so move them with Pressurized Tubes. Each tube line only carries one chemical at a time, so keep separate lines apart."
+	]
+	quest.0336A99F8F4185C1.title: "Chemical Dissolution Chamber"
+	quest.03DF6B2BBF0B1D4F.quest_desc: ["&eAutocannons&r fire small cartridges very fast. Build one from a breech and barrels, and feed it from an ammo container or belts."]
+	quest.03DF6B2BBF0B1D4F.quest_subtitle: "rapid fire"
+	quest.03DF6B2BBF0B1D4F.title: "Autocannon"
+	quest.04FD70223DBE4944.quest_desc: [
+		"&eOvercharged Diamonds&r (10,000 FE each) plus the Advanced Energiser give you the &eReinforced Energiser&r, the fastest one."
+		""
+		"Overcharged metals are used all over New Age: wires, magnets and motors."
+	]
+	quest.04FD70223DBE4944.quest_subtitle: "the top tier"
+	quest.04FD70223DBE4944.title: "Reinforced Energiser"
+	quest.0643EE60FE6EB4C0.quest_desc: ["Great helpers when you get used to them!"]
+	quest.0643EE60FE6EB4C0.quest_subtitle: "my favourite"
+	quest.0643EE60FE6EB4C0.title: "Building Gadget(s)"
+	quest.090D1886878078D2.quest_desc: [
+		"FTB Essentials adds some cool commands to move around more quickly!"
+		""
+		"&l/sethome&r - set your home location"
+		"&l/home&r - teleport to your home location"
+		"&l/back&r - takes you back to the location you've been before teleporting to your home"
+	]
+	quest.090E8EA8D2FBB0CF.quest_desc: [
+		"Smith a Blaze Burner with an &eEnchanting Table&r and the template."
+		""
+		"Feed it Liquid Experience and set the enchanting level on its panel (up to 30). Put an item in its filter slot (template mode) and it puts that item's possible enchantments onto blank &eEnchanting Templates&r, which are pressed from Blocks of Experience."
+	]
+	quest.090E8EA8D2FBB0CF.quest_subtitle: "an enchanting table that doesn't sleep"
+	quest.090E8EA8D2FBB0CF.title: "Blaze Enchanter"
+	quest.097B57942121C5CB.quest_desc: [
+		"A hollow box (at least 3x3x3) of &eDynamic Tank&r blocks, with &eDynamic Valves&r to pipe in and out (faces can be Structural Glass). The bigger it is, the more it holds."
+		""
+		"Great as a water buffer for everything coming next."
+	]
+	quest.097B57942121C5CB.quest_subtitle: "a multiblock fluid tank"
+	quest.097B57942121C5CB.title: "Dynamic Tank"
+	quest.09ACEDCD1E4E89FA.quest_desc: [
+		"Create: Aquatic Ambitions adds &3Channeling&r as a fan type, using the &eConduit Cage&r."
+		""
+		"Start with &ePrismarine Alloy&r, then build the Cage. JEI's \"Conduit Channeling\" category shows its recipes, including some that are otherwise hard to get, like the Heart of the Sea and the Trident."
+	]
+	quest.09ACEDCD1E4E89FA.quest_subtitle: "the power of the sea"
+	quest.09ACEDCD1E4E89FA.title: "Conduit Channeling"
+	quest.0BB75EEFE7A38C73.title: "Iron Armor"
+	quest.0C24468FEB19A224.quest_desc: [
+		"The &eItem Vault&r is a multiblock chest. Place vaults next to each other and they merge into one big inventory."
+		""
+		"Funnels, chutes, Mechanical Arms and belts can all put items in and take them out. It's also the storage block the stock network in \"The Scheme\" is built around."
+	]
+	quest.0C24468FEB19A224.quest_subtitle: "chests are for amateurs"
+	quest.0C24468FEB19A224.title: "Item Vault"
+	quest.0C488A48FF696438.quest_subtitle: "sleepy time"
+	quest.0C488A48FF696438.title: "Bed"
+	quest.0E7A711AD640F214.quest_desc: [
+		"&eRope Pulley&r: lowers and raises a contraption hanging from it."
+		"&eElevator Pulley&r: a proper elevator with floors. Put &eRedstone Contacts&r on each floor and it stops at the one you call it to."
+	]
+	quest.0E7A711AD640F214.quest_subtitle: "going up"
+	quest.0E7A711AD640F214.title: "Pulleys"
+	quest.0EE9F5AC2AEE1087.quest_desc: [
+		"A &eCart Assembler&r on a rail turns a passing minecart into a moving contraption: drills, harvesters, storage, whatever you glue to it."
+		""
+		"Power the rail to assemble it, unpower it to take it apart."
+	]
+	quest.0EE9F5AC2AEE1087.quest_subtitle: "on rails"
+	quest.0EE9F5AC2AEE1087.title: "Minecart Contraptions"
+	quest.0F0427EB882851E8.quest_desc: [
+		"Create Big Cannons builds cannons from parts. The cheapest is the &eLog Cannon&r: a chamber and an end, on a &eCannon Mount&r."
+		""
+		"Load it from the back: a &ePowder Charge&r, then a &eSolid Shot&r. Assemble it with the mount, aim it with rotation, and fire with redstone."
+		""
+		"Log cannons break easily. Don't use too much powder."
+	]
+	quest.0F0427EB882851E8.quest_subtitle: "your first cannon"
+	quest.0F0427EB882851E8.title: "Log Cannon"
+	quest.0F80E967D256835C.quest_desc: ["Use Ore Hammers to get two Netherite Scrap per Debris"]
+	quest.0FF3890A845F6450.quest_desc: [
+		"Machines have an &eUpgrades&r tab (top-left of the GUI). Put up to 8 of each upgrade in:"
+		""
+		"&eSpeed Upgrade&r - faster, but much more power hungry"
+		"&eEnergy Upgrade&r - less power per operation and a bigger buffer"
+		""
+		"Other upgrades exist too: &eMuffling&r (quieter), &eFilter&r (for the Electric Pump), &eAnchor&r (chunk loading) and more."
+	]
+	quest.0FF3890A845F6450.title: "Upgrades"
+	quest.10044F2AE35DE93F.quest_desc: [
+		"&bPowah&r makes almost everything in an &eEnergizing Orb&r."
+		""
+		"Place the orb, then put &eEnergizing Rods&r within 4 blocks of it with a clear line of sight. Power the rods, drop the ingredients into the orb, and the rods beam energy into it until the craft is done."
+		""
+		"More rods and better rods craft faster. Start by making &eEnergized Steel&r (Iron + Gold) for the next tier of rods."
+	]
+	quest.10044F2AE35DE93F.quest_subtitle: "Powah"
+	quest.10044F2AE35DE93F.title: "Energize!"
+	quest.10736B6E63F5BF68.quest_desc: [
+		"Inanite + 2000 mB molten &cRossinite&r &7→&r &eReprocessor&r &7→&r &dInsanite&r."
+		""
+		"With a coil efficiency of &d13.7&r, an Insanite turbine makes several times what an iron one does from the same steam."
+	]
+	quest.10736B6E63F5BF68.quest_subtitle: "the best coil there is"
+	quest.10736B6E63F5BF68.title: "&dInsanite"
+	quest.10D660830853A692.quest_desc: ["Its pretty straight-forward!"]
+	quest.10D660830853A692.quest_subtitle: "press \"v\" to set it up"
+	quest.10D6D1A628D5D059.quest_desc: [
+		"Craft an &eEmpty Blaze Burner&r and right-click a &cBlaze&r with it to trap it inside. Blaze spawners in Nether Fortresses are the easiest place to find one."
+		""
+		"Place it under a Basin and feed it fuel to &6heat&r the Basin."
+		""
+		"&7&oA Blaze Cake makes it superheated, but you won't need that just yet.&r"
+	]
+	quest.10D6D1A628D5D059.quest_subtitle: "go catch a blaze"
+	quest.10D6D1A628D5D059.title: "Feel the Heat"
+	quest.118329CE00D86AEB.quest_desc: [
+		"Click &epay&r to spend &e5 Curator Tickets&r on one level of &aAttack Damage&r (+0.5 attack damage). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"Buy all 10 levels to unlock &aAttack Damage II&r."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.118329CE00D86AEB.quest_subtitle: "+0.5 attack damage per level"
+	quest.118329CE00D86AEB.title: "Attack Damage I"
+	quest.11DC6F3FCB57D5D8.quest_desc: [
+		"Steel is made by &6heated mixing&r: a &eMechanical Mixer&r above a &eBasin&r, with a lit &eBlaze Burner&r underneath."
+		""
+		"Toss in &lIron Dust&r and &l4 Coal&r. JEI has the exact recipe."
+		""
+		"&eTip:&r a Funnel feeding the Basin from the side and a Funnel or Belt taking the Steel out makes this fully automatic."
+		""
+		"Steel is your key to &#5975CFChapter 3&r!"
+	]
+	quest.11DC6F3FCB57D5D8.quest_subtitle: "the backbone of industry"
+	quest.11DC6F3FCB57D5D8.title: "&7Steel!"
+	quest.11E18D87E6FE8FD0.quest_desc: [
+		"&74&r Gamma Drives + an &dAntimatter Pellet&r + Lead Ingots. The drives' contents carry over."
+		""
+		"&633.6 quadrillion items, 33.5 million types&r"
+	]
+	quest.11E18D87E6FE8FD0.quest_subtitle: "33.6 quadrillion items, 33.5 million types"
+	quest.11E18D87E6FE8FD0.title: "QIO Drive: Black Hole"
+	quest.121B8E4BBEB92A0D.quest_desc: [
+		"&3Extreme Reactors&r builds reactors of any size from casing, fuel rods and control rods."
+		""
+		"In this pack &eYellorium is Uranium&r: use the same &aUranium Ingots&r you mine for Mekanism."
+		""
+		"&lThe build:&r a box of &eReactor Casing&r (glass on the faces is fine), with columns of &eFuel Rods&r inside, a &eControl Rod&r on top of each column, a &eController&r and an &eAccess Port&r for fuel in and Cyanite out. A &ePower Tap&r outputs FE."
+		""
+		"Use the controller's GUI to lower the control rods if it burns fuel faster than you need."
+	]
+	quest.121B8E4BBEB92A0D.quest_subtitle: "Extreme Reactors"
+	quest.121B8E4BBEB92A0D.title: "Uranium Reactor"
+	quest.12A7273CBB55FA70.quest_desc: [
+		"Combines gems of the same type and purity, with &eGem Dust&r and rarity materials, into a gem one purity higher. JEI shows the exact cost."
+		""
+		"Purities: &7Cracked&r, &7Chipped&r, &7Flawed&r, &fNormal&r, &bFlawless&r, &dPerfect&r. Higher World Tiers drop purer gems directly."
+	]
+	quest.12A7273CBB55FA70.quest_subtitle: "Purity is everything"
+	quest.12A7273CBB55FA70.title: "Gem Cutting Table"
+	quest.12BD9131D6A648A0.quest_desc: [
+		"Take your storage all the way to &dInfinite&r:"
+		"&7-&r Bin: 2.1 billion items"
+		"&7-&r Fluid Tank: 2.1 billion mB"
+		"&7-&r Chemical Tank: 34.4 trillion mB"
+	]
+	quest.12BD9131D6A648A0.title: "Bottomless"
+	quest.12F413B4EBCEAFAE.quest_desc: [
+		"Craft a &eConductor's Cap&r, then put it on an &eAndesite Casing&r to build a &eConductor&r. (See the \"Constructing a Conductor\" Ponder.)"
+		""
+		"Conductors can sit at the controls and drive like any other driver, and they do a few things the others can't:"
+		"&7-&r They &epress buttons&r and &etoggle levers&r that a player looks at, as long as that player's cap colour matches theirs."
+		"&7-&r A &eToolbox&r works normally when they carry one."
+	]
+	quest.12F413B4EBCEAFAE.quest_subtitle: "a little helper in a cap"
+	quest.12F413B4EBCEAFAE.title: "Your Conductor"
+	quest.132B280C9F1EAAE0.quest_desc: [
+		"Put a &ePortable Storage Interface&r on the train and another one at the station, facing each other with up to &e2 blocks&r between them. When the train stops, the station side can push and pull items through the pair. Fluids work the same way with the &ePortable Fluid Interface&r."
+		""
+		"Pair it with the &eCargo Idle&r wait condition so the train leaves when loading is done."
+		""
+		"&7&oLater, The Scheme puts packages and postboxes on rails, so a train can deliver your orders.&r"
+	]
+	quest.132B280C9F1EAAE0.quest_subtitle: "trains that carry your stuff"
+	quest.132B280C9F1EAAE0.title: "Freight Line"
+	quest.138FB1A7E8D1F62A.quest_desc: [
+		"Click &epay&r to spend &e20 Curator Tickets&r on one level of &aMax Health&r (+1 heart). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"This is the last Max Health tier."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.138FB1A7E8D1F62A.quest_subtitle: "+1 heart per level"
+	quest.138FB1A7E8D1F62A.title: "Max Health III"
+	quest.14106C729CF0CF92.quest_desc: [
+		"Many Mekanism processes need &9Water&r, and lots of it."
+		""
+		"Place an &eElectric Pump&r on top of water and power it. A wide &6infinite water source&r (a pool of at least 2x2 sources) works well. Pull the water out of the pump's top with &eMechanical Pipes&r."
+		""
+		"&7&oCreate's Mechanical Pump on an infinite source works too.&r"
+	]
+	quest.14106C729CF0CF92.title: "Water Supply"
+	quest.14C902DD3EAA315A.quest_desc: [
+		"&eSteel Casing&r is the base of almost every Mekanism machine: Steel, Glass and an Osmium Ingot."
+		""
+		"You'll need a lot of these. Keep a stack of Steel handy!"
+	]
+	quest.14C902DD3EAA315A.quest_subtitle: "the frame of every machine"
+	quest.14C902DD3EAA315A.title: "Steel Casing"
+	quest.15556DD8BC096161.quest_desc: ["Counts the chapters you have unlocked so far. The bar fills as you open new ones."]
+	quest.15556DD8BC096161.quest_subtitle: "How many chapters you can open"
+	quest.15556DD8BC096161.title: "Chapters Unlocked"
+	quest.15A4AE05923B8C63.quest_desc: ["Ludicrite + molten &dMagentite&r &7→&r &eReprocessor&r &7→&r &aRidiculite&r. Coil efficiency 7.5. JEI shows the exact amounts."]
+	quest.15A4AE05923B8C63.title: "Ridiculite"
+	quest.15B72A8400A1E913.quest_desc: [
+		"Claim and load chunks to protect your builds. You can also force-load your chunks with this by holding the shift key and clicking on a claimed chunk."
+		""
+		"&oYou can find this menu by opening your inventory and clicking on the Claim Manager button in the top left&r"
+	]
+	quest.163DF68BB577B9D6.quest_desc: [
+		"Shows your progress through this chapter: the bar counts its completed quests."
+		""
+		"&7Locked&r until the chapter itself unlocks; completes when every quest in it is done."
+	]
+	quest.163DF68BB577B9D6.quest_subtitle: "Main chapter"
+	quest.163DF68BB577B9D6.title: "&#59CF59Chapter 1: The Basics"
+	quest.16AD71C3C8CE8A1B.quest_desc: [
+		"Upgrade a placed Absolute Factory with the &cSupreme Tier Installer&r, or craft it from one: the Absolute Factory with the tier's alloys, circuits and &c2 Netherite Ingots&r."
+		""
+		"&613 processes&r at once."
+	]
+	quest.16AD71C3C8CE8A1B.quest_subtitle: "13 processes"
+	quest.16AD71C3C8CE8A1B.title: "&cSupreme Factory"
+	quest.172429F7E2B31260.quest_desc: [
+		"Really helpful when you are on the move!"
+		""
+		"Does not set/update your spawnpoint!"
+	]
+	quest.172429F7E2B31260.title: "Sleepover!"
+	quest.173CBB55FA703C41.quest_desc: [
+		"Infuse a &6Copper Ingot&r with &cRedstone&r to make &eInfused Alloy&r."
+		""
+		"Alloys follow the same ladder as circuits: &cInfused &7→&r &bReinforced&r (+ Diamond) &7→&r &dAtomic&r (+ Refined Obsidian)."
+	]
+	quest.173CBB55FA703C41.title: "Infused Alloy"
+	quest.17EEB83DAB623A04.title: "Iron Tools"
+	quest.1838A6425E7B1E04.quest_desc: [
+		"&eContraption Controls&r: turn the tools on a moving contraption (drills, saws, harvesters) on or off, with a filter for which ones."
+		""
+		"&ePortable Storage Interface&r: when a contraption stops next to a stationary PSI, the two exchange items, so you can unload a moving miner automatically."
+	]
+	quest.1838A6425E7B1E04.quest_subtitle: "contraptions that work"
+	quest.1838A6425E7B1E04.title: "Controls  Storage"
+	quest.186AFAE264DDB774.quest_desc: ["The full Reforging Table (Simple Reforging Table + Arcane Sands + Netherite) can reroll gear of every rarity."]
+	quest.186AFAE264DDB774.quest_subtitle: "Reroll anything"
+	quest.186AFAE264DDB774.title: "Reforging Table"
+	quest.187C638A01237A63.quest_desc: [
+		"Equip a full set of &#808080Common&r (or better) affix gear: helmet, chestplate, leggings, boots and a weapon in your hand."
+		""
+		"Unlocking a tier doesn't switch to it. Open &eCtrl+T&r and activate Frontier yourself. You can step back down any time."
+		""
+		"From Frontier on, &cApothic Invaders&r spawn: named elite mobs with affixes and a nasty bag of tricks."
+		""
+		"Loot: mostly &#33FF33Uncommon&r, more &#5555FFRare&r, the first &#BB00BBEpic&r drops. Gems up to &fNormal&r purity."
+	]
+	quest.187C638A01237A63.quest_subtitle: "Venture forth into the dangerous world"
+	quest.187C638A01237A63.title: "&eWorld Tier: Frontier"
+	quest.19259B717605063C.quest_desc: [
+		"A &eDisplay Link&r reads information from the block it's attached to (stock levels, speed, stress, fluid amounts, train arrivals...) and writes it to a sign, Lectern or &eDisplay Board&r."
+		""
+		"Display Boards grow with rotation and can show several lines."
+	]
+	quest.19259B717605063C.quest_subtitle: "show me the numbers"
+	quest.19259B717605063C.title: "Display Link"
+	quest.1937BE415966A834.quest_desc: [
+		"The &ePurification Chamber&r uses &cOxygen&r to turn &71 Ore block &7→&r &73 Clumps&r."
+		""
+		"Pipe Oxygen from your Electrolytic Separator into it with &ePressurized Tubes&r."
+		""
+		"&lThe 3x chain:&r"
+		"Ore &7→&r &ePurification Chamber&r &7→&r Clumps &7→&r &eCrusher&r &7→&r Dirty Dust &7→&r &eEnrichment Chamber&r &7→&r Dust &7→&r &eSmelter&r &7→&r Ingot"
+		""
+		"Each machine passes its output into the next one. Set up the side configs and auto-eject so it runs on its own."
+		""
+		"&7&oIn a pinch, Flint in the chamber's small extra slot gives a little Oxygen. Fine for testing, not for a factory.&r"
+		""
+		"&7&oStuck? Hover over the &ePurification Chamber&7&o and hold &e[W]&7&o to &dPonder&7&o the &f3x&7&o ore line, built step by step.&r"
+	]
+	quest.1937BE415966A834.quest_subtitle: "Purification Chamber"
+	quest.1937BE415966A834.title: "&b3x&r Ore Tripling"
+	quest.1944C8C8778D99A2.quest_desc: [
+		"Time to sell. Hold a &eTable Cloth&r, use it on your Stock Keeper to choose what it sells, then place the cloth on a table. Set the price on the cloth. The price can be &eany item&r, including coins."
+		""
+		"Customers click the cloth to get a &eShopping List&r and hand it to the keeper. The goods are packaged and sent out, and the payment lands in the Stock Ticker."
+		""
+		"&7If a shop is priced in &eNumismatics coins&7, buyers can pay straight from their bank account with a &eBank Card&7 in their offhand.&r"
+	]
+	quest.1944C8C8778D99A2.quest_subtitle: "price tags on a tablecloth"
+	quest.1944C8C8778D99A2.title: "Open for Business"
+	quest.194F9545ADBA52CE.quest_desc: [
+		"Two Crushing Wheels spinning towards each other turn ores into &eCrushed Ores&r, with a chance for extras."
+		""
+		"Wash or smelt them for far more ingots than mining alone. They need a lot of stress, so bring some power!"
+	]
+	quest.194F9545ADBA52CE.quest_subtitle: "crush it"
+	quest.194F9545ADBA52CE.title: "Ore Doubling"
+	quest.1A46845C75010532.quest_desc: [
+		"&eSequenced Gearshift&r: runs a programmed list of steps (\"turn 90°\", \"move 5 blocks\", \"wait\") every time it gets a redstone pulse. Very handy for doors and elevators."
+		""
+		"&eRotational Speed Controller&r: sets the output speed of a large cogwheel to any RPM you pick."
+	]
+	quest.1A46845C75010532.quest_subtitle: "exact rotation"
+	quest.1A46845C75010532.title: "Fine Control"
+	quest.1A47D246CFD55902.quest_desc: [
+		"Mekanism machines have &6sides&r. Each face of a machine can be an input, an output, or nothing."
+		""
+		"Open any machine and look at the tabs on its edge: the &eSide Configuration&r tab lets you choose what goes in or out of each face (colors match the slots). The &eAuto-Eject&r toggle makes the machine push its output into the pipe or inventory on its output face."
+		""
+		"The &eConfigurator&r does the same in-world. Sneak and scroll (or use Mekanism's mode-switch key) to change its mode:"
+		"&7- Configurate:&r right-click a face to cycle its setting"
+		"&7- Empty:&r dump a machine's tanks"
+		"&7- Rotate:&r turn a block"
+		"&7- Wrench:&r sneak-right-click to pick a machine up, contents and all"
+		""
+		"&7&oIf a machine just won't take or give something, it's almost always the side config.&r"
+	]
+	quest.1A47D246CFD55902.quest_subtitle: "your most important tool"
+	quest.1A47D246CFD55902.title: "The Configurator"
+	quest.1A845F6450B0C42E.quest_desc: [
+		"A tiered Gateway: craft its pearl (see JEI), and open it while World Tier &eSummit&r is active. It won't open in any other tier."
+		""
+		"Survive every wave for a pile of loot rolled at that tier."
+	]
+	quest.1A845F6450B0C42E.quest_subtitle: "Reach the Summit"
+	quest.1A845F6450B0C42E.title: "Gateway of the Thundering Summit"
+	quest.1B69B51BA56B58E5.quest_desc: [
+		"&lThis item is a BLESSING!&r"
+		""
+		"Craft it when starting with Mekanism or Extreme Reactors when you are not that experienced in one of these to save yourself some sweet time!"
+	]
+	quest.1B7C4CCF36BD0DA7.quest_desc: [
+		"Breaks affix gear down into its &erarity material&r. Every rarity has its own material, and each new World Tier makes the next one common."
+		""
+		"Don't throw affix gear you won't wear away: salvage it."
+	]
+	quest.1B7C4CCF36BD0DA7.quest_subtitle: "Gear in, materials out"
+	quest.1B7C4CCF36BD0DA7.title: "Salvaging Table"
+	quest.1CD6AD0AE05D1B99.quest_desc: ["Reach wave 100 of the &cEndless Gateway of Apothic Invaders&r to earn a &6Sigil of Supremacy&r. It overcharges every affix on an item at once."]
+	quest.1CD6AD0AE05D1B99.quest_subtitle: "The final word"
+	quest.1CD6AD0AE05D1B99.title: "&6Supremacy!"
+	quest.1CF3C8696633E752.quest_desc: [
+		"Create: Stats  Power has much better instruments."
+		""
+		"&eKinetic Multimeter&r: right-click any kinetic block to read its speed, stress and role."
+		"&eStats Display Mk III&r: a live panel that plots readings over time. Panels placed side by side join into a bigger screen."
+	]
+	quest.1CF3C8696633E752.quest_subtitle: "instrument panels"
+	quest.1CF3C8696633E752.title: "Stats  Power"
+	quest.1D07DEC2F6BC725D.quest_desc: [
+		"The &d5x&r tier and nuclear fuel both need &eSulfuric Acid&r."
+		""
+		"&eSulfur Dust&r comes from Sulfur Ore (generates in the Overworld and Nether)."
+		""
+		"&71.&r Sulfur Dust &7→&r &eChemical Oxidizer&r &7→&r &eSulfur Dioxide&r"
+		"&72.&r Sulfur Dioxide + Oxygen &7→&r &eChemical Infuser&r &7→&r &eSulfur Trioxide&r"
+		"&73.&r Water &7→&r &eRotary Condensentrator&r &7→&r &eWater Vapor&r"
+		"&74.&r Sulfur Trioxide + Water Vapor &7→&r &eChemical Infuser&r &7→&r &eSulfuric Acid&r"
+		""
+		"The Rotary Condensentrator turns gases into liquids and back. Flip it with the button in its GUI so it turns liquid Water into gas."
+		""
+		"You need two Chemical Infusers for this (steps 2 and 4)."
+	]
+	quest.1D07DEC2F6BC725D.quest_subtitle: "a four-step brew"
+	quest.1D07DEC2F6BC725D.title: "Sulfuric Acid"
+	quest.1D316EAE94063929.quest_desc: [
+		"Radiance Dust &7→&r &eEnrichment Chamber&r &7→&r &eEnriched Radiance&r"
+		""
+		"Like Enriched Redstone, it goes straight into the Metallurgic Infuser's &6infuse slot&r."
+		""
+		"Always enrich first: Radiance Dust is worth &610 mB&r of Radiance, Enriched Radiance &680 mB&r."
+	]
+	quest.1D316EAE94063929.quest_subtitle: "80 mB of Radiance each"
+	quest.1D316EAE94063929.title: "Enriched Radiance"
+	quest.1D3207F83C8FD7D4.quest_desc: [
+		"&eClockwork Bearing&r: turns its contraption to show the time. Add a second layer for a minute hand."
+		"&eMechanical Roller&r: paves a path (or fills it in) under a moving contraption, which is great for roads and tunnels."
+	]
+	quest.1D3207F83C8FD7D4.quest_subtitle: "the fancy stuff"
+	quest.1D3207F83C8FD7D4.title: "Clockwork  Rollers"
+	quest.1D7B7F808F09F57C.quest_desc: [
+		"Nuclear stuff is &cradioactive&r. Radiation builds up in your body and does damage over time. It also lingers in the area."
+		""
+		"&eHazmat Suit&r - wear all 4 pieces near anything nuclear."
+		"&eGeiger Counter&r - shows how radioactive your surroundings are. (A &eDosimeter&r shows what you've absorbed.)"
+		"&eRadioactive Waste Barrel&r - stores &aNuclear Waste&r safely; it slowly decays inside."
+		""
+		"&cNever break a pipe, tank or machine that holds radioactive chemicals!&r They leak radiation into the area. Drain them first, or pick machines up with the Configurator's wrench mode."
+	]
+	quest.1D7B7F808F09F57C.quest_subtitle: "read this before building a reactor"
+	quest.1D7B7F808F09F57C.title: "&cRadiation Safety"
+	quest.1D9C304F3EB97488.quest_desc: ["Counts the sub-chapters you have finished (every quest in them done)."]
+	quest.1D9C304F3EB97488.quest_subtitle: "How many sub-chapters you have finished"
+	quest.1D9C304F3EB97488.title: "Sub-Chapters Completed"
+	quest.1DA1DB93B1BFBE4B.quest_desc: [
+		"&eSafety Clutch&r: watches its branch and disconnects it before the network overstresses. You set the trip level."
+		"&eSmart Gearshift&r: shifts a shaft to preset RPMs based on an analog redstone signal (0–15)."
+	]
+	quest.1DA1DB93B1BFBE4B.quest_subtitle: "never overstress again"
+	quest.1DA1DB93B1BFBE4B.title: "Safety First"
+	quest.1DB1F978EC88FC25.quest_desc: [
+		"&eRose Quartz&r is crafted from Quartz and Redstone."
+		""
+		"Polish it with &eSand Paper&r: hold the quartz in your offhand and use the Sand Paper."
+	]
+	quest.1DB1F978EC88FC25.quest_subtitle: "shiny"
+	quest.1DBC809F28D10253.quest_desc: [
+		"Uranium Hexafluoride + Naquadah Hexafluoride &7→&r &eChemical Infuser&r &7→&r &2Fluorinated Naquadah Uranium Fuel&r"
+		""
+		"The next step needs it as a &6liquid&r: run it through a &eRotary Condensentrator&r first."
+	]
+	quest.1DBC809F28D10253.quest_subtitle: "a chemical: click the checkmark"
+	quest.1DBC809F28D10253.title: "Fluorinated Naquadah Uranium Fuel"
+	quest.1DC56E729A206190.quest_desc: [
+		"Open the FTB Teams GUI and create a team to progress and play together with your Friends!"
+		""
+		"&oYou can find it when opening your inventory and clicking on the \"My Teams\" button in the top left&r"
+	]
+	quest.1E0DBCBF5BEEBEB3.quest_desc: [
+		"The &eVent Block&r looks like solid Industrial Iron, but Conductors can crawl through it."
+		""
+		"Stonecut it from an Industrial Iron Block and hide maintenance tunnels inside your walls."
+	]
+	quest.1E0DBCBF5BEEBEB3.title: "Crawlspaces"
+	quest.1E1E3AD8F65AB001.quest_desc: [
+		"Steam 'n' Rails comes with a lot of train decoration: &eLocometal&r panels, boilers and smokeboxes, &esmokestacks&r, buffers, headstocks and couplers."
+		""
+		"Most of them have variants: hold one and press &eALT&r to cycle through them. Smokestacks puff while the train moves; use a dye on one to colour the smoke, or soul sand for soul smoke."
+		""
+		"&eBells  Whistles&r adds a working &eHeadlight&r."
+	]
+	quest.1E1E3AD8F65AB001.quest_subtitle: "a train should look like a train"
+	quest.1E1E3AD8F65AB001.title: "Looking the Part"
+	quest.1E2F1BAAC22E81D8.quest_subtitle: "Jetpack go brrrrrrrr"
+	quest.1E2F1BAAC22E81D8.title: "Iron Jetpacks"
+	quest.1E7FB9C046C86763.title: "Locate a Bastion"
+	quest.1F00BCA0042DB923.quest_desc: [
+		"The cheapest power source there is: hold right-click to turn it."
+		""
+		"Handy for testing a machine before you build a proper power source. It makes you hungry, though!"
+	]
+	quest.1F00BCA0042DB923.quest_subtitle: "elbow grease"
+	quest.203D69FDDA5DD93B.quest_desc: [
+		"Welcome to &#5975CFMekanism&r! Almost every machine in this chapter is built from &bOsmium&r, &7Steel&r and &cRedstone&r."
+		""
+		"Osmium Ore generates underground in the Overworld. Mine it and smelt it into ingots."
+		""
+		"&eTip:&r keep the &6ore blocks&r you find from now on (mine them with &dSilk Touch&r). Mekanism's ore processing gives you far more ingots from an ore block than from raw ore. You'll see why soon!"
+	]
+	quest.203D69FDDA5DD93B.quest_subtitle: "the metal behind Mekanism"
+	quest.203D69FDDA5DD93B.title: "&bOsmium"
+	quest.20A07C71BA4A1AAB.quest_desc: ["A &eHypertube Accelerator&r speeds up whatever passes through it. Right-click it to switch to &eBrake&r mode instead."]
+	quest.20A07C71BA4A1AAB.title: "Express Lane"
+	quest.20E6BC3BCF873BE9.quest_desc: [
+		"&eQIO&r is Mekanism's wireless storage system."
+		""
+		"Put &eQIO Drives&r into a &eQIO Drive Array&r, give it a &6frequency&r, and access everything from a &eQIO Dashboard&r on the same frequency. &eQIO Importers&r and &eExporters&r move items in and out of machines."
+		""
+		"&7&oAE2 is in the pack too; use whichever you like.&r"
+	]
+	quest.20E6BC3BCF873BE9.quest_subtitle: "quantum item storage"
+	quest.20E6BC3BCF873BE9.title: "QIO"
+	quest.20ED702C025CB5F8.quest_desc: ["Washes &eDirty Slurry&r with &9Water&r into &eClean Slurry&r. Needs a steady water supply."]
+	quest.20ED702C025CB5F8.title: "Chemical Washer"
+	quest.21079360DFB4BB50.quest_desc: [
+		"Time to make &7Steel&r the Mekanism way, no Blaze Burner needed!"
+		""
+		"Steel needs &8Carbon&r. Put &8Coal&r or &8Charcoal&r into the infuser's &eleft&r slot. Each one adds &610 Carbon&r to the machine's buffer."
+		""
+		"Then put &fIron Ingots&r into the &emiddle&r slot:"
+		"&fIron Ingot&r + 10 Carbon &7→&r &eEnriched Iron&r"
+		""
+		"&eTip:&r run Coal through an &eEnrichment Chamber&r first. One &eEnriched Carbon&r is worth &680 Carbon&r instead of 10, so your coal goes 8 times as far."
+	]
+	quest.21079360DFB4BB50.quest_subtitle: "iron, meet carbon"
+	quest.21079360DFB4BB50.title: "Enriched Iron"
+	quest.213B9776607C5E74.quest_desc: [
+		"The &eElectrolytic Separator&r splits liquids into two gases using power:"
+		"&9Water&r &7→&r &fHydrogen&r (left) + &cOxygen&r (right)"
+		""
+		"Gases are &6chemicals&r: they don't go in item or fluid pipes. Move them with &ePressurized Tubes&r and store them in &eChemical Tanks&r."
+		""
+		"&cThe separator stops when either output is full!&r Burn the Hydrogen in a &eGas-Burning Generator&r, or set that side to &eDump&r with the button in its GUI."
+		""
+		"&7&oThe Electrolytic Core in the recipe needs Osmium, Iron and Gold dust from your Crusher.&r"
+	]
+	quest.213B9776607C5E74.quest_subtitle: "water in, gases out"
+	quest.213B9776607C5E74.title: "Electrolytic Separator"
+	quest.216ECBEF29CA92AD.quest_desc: [
+		"Collect one of every &eMycelial Generator&r."
+		""
+		"Some need a real farm to keep running: the &5Netherstar&r one burns Nether Stars, the &cDeath&r and &cMeatallurgic&r ones need mob farms, the &eRocket&r one burns fireworks. Read each one's tooltip and JEI page for its fuel."
+	]
+	quest.216ECBEF29CA92AD.quest_subtitle: "all 16"
+	quest.216ECBEF29CA92AD.title: "The Full Set"
+	quest.21BB2DF274324357.quest_desc: [
+		"New Age's reactor makes &cheat&r, not power:"
+		"&71.&r &eReactor Rods&r are where the reaction happens."
+		"&72.&r The &eReactor Fuel Acceptor&r takes &aNuclear Fuel&r (made from Thorium)."
+		"&73.&r The &eReactor Heat Vent&r pushes the heat into &eHeat Pipes&r."
+		""
+		"Pipe the heat into &eHeaters&r under a Create boiler. A Heater works like a Blaze Burner, and more heat means a bigger boiler and more steam engines."
+		""
+		"&cCareful:&r the reactor gives off radiation unless it's fully enclosed in Reactor Casing/Glass, and it melts down if nothing uses its heat. Check the ponder scenes before you build it."
+	]
+	quest.21BB2DF274324357.quest_subtitle: "heat for the boiler"
+	quest.21BB2DF274324357.title: "Thorium Fission"
+	quest.21D6AD2BAB7A36A3.quest_desc: [
+		"The &eDigital Miner&r mines a huge area for you without a single hole on the surface."
+		""
+		"In Curate its recipe needs &aRadiance Alloy&r instead of Atomic Alloy, which is why it lives in this chapter."
+		""
+		"Set a radius and height range, add &6filters&r for what to mine (e.g. the tag &e#c:ores&r) and put a chest or transporter on its back to collect items. It is &6Silk Touch&r by default, which is exactly what your ore processing wants!"
+		""
+		"It needs plenty of power. Speed and Energy upgrades help."
+	]
+	quest.21D6AD2BAB7A36A3.title: "Digital Miner"
+	quest.21FC6ED595EC7C36.quest_desc: [
+		"Everything &6Create&r has beyond the basics: fluids, superheating, exotic fans, logistics, wireless, contraptions, schematics and the Engineer's Kit."
+		"Plus the addons: &3Stuff  Additions&r, &dEnchantment Industry&r, &cBig Cannons&r, &bNew Age&r, &bCrafts  Additions&r, &bStats  Power&r, &bDragons Plus&r, &3Aquatic Ambitions&r, Copycats+ and Create Deco."
+	]
+	quest.21FC6ED595EC7C36.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.21FC6ED595EC7C36.title: "&#59CFAAAdvanced Creations"
+	quest.22121C5CB413B977.quest_desc: [
+		"Upgrades a mob spawner (right-click it with the rune). Each World Tier unlocks a stronger rune; this one is built from the Ascent material."
+		""
+		"Check JEI for the exact recipe."
+	]
+	quest.22121C5CB413B977.quest_subtitle: "Ascent spawner upgrade"
+	quest.22121C5CB413B977.title: "Wayfarer's Spawner Upgrade Rune"
+	quest.234385C4CEB7DB98.quest_desc: [
+		"Shining Alloy + 200 mB Spectrum &7→&r &eMetallurgic Infuser&r &7→&r &dSpectrum Alloy&r"
+		""
+		"4 Enriched Spectrum per alloy. Every Spectrum Alloy contains one of each alloy below it, all the way down to an Atomic Alloy."
+	]
+	quest.234385C4CEB7DB98.quest_subtitle: "Infinite tier alloy"
+	quest.234385C4CEB7DB98.title: "&dSpectrum Alloy"
+	quest.23C9A4EB5BE38BCB.quest_desc: [
+		"Click &epay&r to spend &e20 Curator Tickets&r on one level of &aAttack Damage&r (+0.5 attack damage). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"This is the last Attack Damage tier."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.23C9A4EB5BE38BCB.quest_subtitle: "+0.5 attack damage per level"
+	quest.23C9A4EB5BE38BCB.title: "Attack Damage III"
+	quest.243600A908757705.quest_desc: [
+		"This chapter will guide you through your first hours with Curate."
+		""
+		"You will also learn some basics that will aid you through this. Like the Ore Hammer"
+	]
+	quest.243600A908757705.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.243600A908757705.title: "&#59CF59Chapter 1&r The Beginning"
+	quest.249818216ABB2B5B.quest_desc: [
+		"Vision potions are not brewed from ordinary ingredients. Every one of them needs an &dattuned&r resource: the plain item, &dinfused&r in an &dApothic Enchanting Table&r."
+		""
+		"Place the item in the table. If the table's stats are high enough, the infusion shows up as an option instead of normal enchantments."
+		""
+		"Every attunement needs &aQuanta 40&r or more, and an &bEterna&r that depends on how rare the resource is: &b30 / 45 / 60 / 80 / 100&r. The Eterna requirement is also the &elevel cost&r, so a 30 Eterna infusion takes 30 levels."
+		""
+		"Start with an &6Attuned Gold Ingot&r (Eterna 30). The &dApothic: Enchanting&r chapter and JEI's infusion category show which shelves get you there."
+	]
+	quest.249818216ABB2B5B.quest_subtitle: "teaching gold to see"
+	quest.249818216ABB2B5B.title: "&dAttunement"
+	quest.249D384B43344472.quest_desc: [
+		"Enriched Thermonuclear + 1 mB &dAntimatter&r &7→&r &eAntiprotonic Nucleosynthesizer&r &7→&r &9Enriched Shining&r"
+		""
+		"Only 1 mB of Antimatter each, but every operation takes &62000 ticks&r (100 seconds). Build several Nucleosynthesizers and run them side by side."
+		""
+		"Each Enriched Shining is worth &640 mB&r of Shining."
+	]
+	quest.249D384B43344472.quest_subtitle: "40 mB of Shining each"
+	quest.249D384B43344472.title: "Enriched Shining"
+	quest.24B8C35B6FABEB5E.quest_desc: ["Ore Hammers can be used to duplicate ores in the early stages. This can also be used for Ancient Debris"]
+	quest.24B8C35B6FABEB5E.title: "Early Ore Duplication"
+	quest.24CA2FF1FC714173.quest_desc: [
+		"Radiance Alloys and Absolute Control Circuits around Planks, with &a2 Emeralds&r."
+		""
+		"Right-click a placed &5Ultimate&r factory, Energy Cube, Fluid Tank, Chemical Tank or Bin to upgrade it to &aAbsolute&r in place. Its contents stay inside."
+		""
+		"Each installer only works on the tier directly below it."
+	]
+	quest.24CA2FF1FC714173.title: "&aAbsolute Tier Installer"
+	quest.24D6021BD7CCA040.quest_desc: [
+		"Shows your progress through this chapter: the bar counts its completed quests."
+		""
+		"&7Locked&r until the chapter itself unlocks; completes when every quest in it is done."
+	]
+	quest.24D6021BD7CCA040.quest_subtitle: "Main chapter"
+	quest.24D6021BD7CCA040.title: "&#59CFAAChapter 2: Time to Create"
+	quest.2529B386AFAE264D.quest_desc: [
+		"&eReinforced Alloy&r: infuse an Infused Alloy with &bDiamond&r (Diamonds, Diamond Dust or Enriched Diamond in the infuser's left slot)."
+		""
+		"&eElite Control Circuit&r: an Advanced circuit between two Reinforced Alloys."
+	]
+	quest.2529B386AFAE264D.title: "Elite Components"
+	quest.255C82720E7B2826.quest_desc: [
+		"A &eSalepoint&r sells items, fluids or energy in bulk straight into a &econtraption&r parked next to it."
+		""
+		"Pay-per-load train stations are now a business model."
+	]
+	quest.255C82720E7B2826.quest_subtitle: "bulk sales ftw!"
+	quest.255C82720E7B2826.title: "Wholesale"
+	quest.257AF9B5BBAA64FA.quest_desc: [
+		"Its big brother, the &5Dragon Star Generator&r, makes up to &a40k FE/t&r."
+		""
+		"Not in the same league as the reactors, but a solid, safe generator once you have an End setup."
+	]
+	quest.257AF9B5BBAA64FA.title: "Dragon Star Generator"
+	quest.260065025F67B80B.quest_desc: [
+		"Shows your progress through this chapter: the bar counts its completed quests."
+		""
+		"&7Locked&r until the chapter itself unlocks; completes when every quest in it is done."
+	]
+	quest.260065025F67B80B.quest_subtitle: "Main chapter"
+	quest.260065025F67B80B.title: "&#5975CFChapter 3: Bless thy, Mechanism"
+	quest.2607C5E74656DE92.quest_desc: [
+		"Upgrades a mob spawner (right-click it with the rune). Each World Tier unlocks a stronger rune; this one is built from the Summit material."
+		""
+		"Check JEI for the exact recipe."
+	]
+	quest.2607C5E74656DE92.quest_subtitle: "Summit spawner upgrade"
+	quest.2607C5E74656DE92.title: "Mountaineer's Spawner Upgrade Rune"
+	quest.2659E599CFB47E2D.quest_desc: [
+		"The top tier needs a &5Nether Star&r:"
+		"Nether Star + 2 Redstone Blocks + Blazing Crystal Block &7→&r &eEnergizing Orb&r (20M FE) &7→&r 16 &cNitro Crystals&r"
+		""
+		"20M FE is a lot for one craft. Use a full ring of your best Energizing Rods."
+	]
+	quest.2659E599CFB47E2D.title: "Nitro Crystals"
+	quest.26668D0CA9B71047.quest_desc: ["The &eBrass Depositor&r is the upgraded Depositor, for setups that need more than a simple coin slot."]
+	quest.26668D0CA9B71047.quest_subtitle: "premium tier"
+	quest.26668D0CA9B71047.title: "Toll Booth"
+	quest.26AD8071C9C65F01.quest_desc: ["A really cool mod that lets you shoot photos in-game to put them inside an album or to frame them!"]
+	quest.270A0916114C46FB.title: "Cover me in Bling!"
+	quest.2842480E9BE650F7.quest_desc: ["The &eBanking Guide&r is what you need to teach a blaze the banking trade."]
+	quest.2842480E9BE650F7.quest_subtitle: "banking for blazes"
+	quest.2842480E9BE650F7.title: "Read the Fine Print"
+	quest.2857E81ED6F45072.quest_desc: [
+		"Use a &eBank Terminal&r to open your account. Deposit coins and they turn into a balance; withdraw whenever you need coins in hand."
+		""
+		"Everything below can pay from, or pay into, that account."
+	]
+	quest.2857E81ED6F45072.quest_subtitle: "your money, safe from creepers"
+	quest.2857E81ED6F45072.title: "Open an Account"
+	quest.289AF7AD31B8966D.quest_desc: [
+		"&lWelcome, Curator!&r"
+		"The Collective has chosen you to expand our collection!"
+		""
+		"Your goal is to collect as many different resources from this planet as possible."
+		""
+		"What you are holding in your hands right now is the &2CuraDex&r, your helpful companion!"
+		""
+		"The higher-ups have authorized us to give you access to the newest technology to aid you on this Mission: &5The CuraShop&r!"
+		""
+		"As you progress, you will be rewarded with &eCurator Tickets&r. These tickets can be used to purchase &apermanent Upgrades&r. Visit the Shop"
+		"tab to find out more and improve your stats"
+		""
+		"&oHappy collecting!&r"
+	]
+	quest.289AF7AD31B8966D.quest_subtitle: "This is the beginning of something beautiful :,)"
+	quest.28BDF874DBB8849C.quest_desc: [
+		"The &eTrain Coupler&r couples and decouples trains &lwithout disassembling them&r."
+		""
+		"Select the track, then place the coupler nearby. Scroll with a wrench to set the gap between the two pads; click with a wrench to switch between coupling, decoupling or both. A &eredstone&r pulse couples or decouples a train that is lined up on the pads, and a Station helps line it up."
+	]
+	quest.28BDF874DBB8849C.quest_subtitle: "add and drop cars at a station"
+	quest.28BDF874DBB8849C.title: "Couple Up"
+	quest.29134FAB6BF29665.quest_desc: [
+		"Lead Block + 1 mB &dAntimatter&r &7→&r &eAntiprotonic Nucleosynthesizer&r &7→&r &eNaquadah Reactor Casing&r"
+		""
+		"Each one takes &63000 ticks&r (2.5 minutes). Start early and run several Nucleosynthesizers."
+	]
+	quest.29134FAB6BF29665.title: "Naquadah Reactor Casing"
+	quest.292D5D8992194097.title: "&dApothic: Enchanting"
+	quest.29610AE0EED8F1E7.quest_desc: [
+		"Place it above a Depot or a Belt and it presses the items underneath."
+		""
+		"Your first goal: &eIron Sheets&r!"
+	]
+	quest.29610AE0EED8F1E7.quest_subtitle: "flatten everything"
+	quest.2977901C142707C0.quest_desc: [
+		"Craft a &eBasic Control Circuit&r between two &eInfused Alloys&r, or infuse a Basic circuit with more Redstone."
+		""
+		"Advanced circuits unlock the &b3x&r tier and lots of utility blocks."
+	]
+	quest.2977901C142707C0.title: "Advanced Control Circuits"
+	quest.297F10916AC3F3D4.quest_desc: [
+		"Bring it all together: one network with &eat least 3 stations&r, &esignals&r between them, and trains running on &eschedules&r."
+		""
+		"Click the checkmark once your network runs on its own."
+	]
+	quest.297F10916AC3F3D4.quest_subtitle: "a real railway network"
+	quest.297F10916AC3F3D4.title: "&6Grand Central"
+	quest.2A2AC92CBAD3ADCD.quest_desc: [
+		"Steam 'n' Rails has a few special tracks:"
+		""
+		"&7-&r &eMonorail&r: a single rail that needs the &eMonorail Bogey&r."
+		"&7-&r &ePhantom Track&r: invisible unless you hold one, and works with &lall&r bogey types."
+		"&7-&r &eTieless Track&r: rails without sleepers, for bridges and floors."
+		"&7-&r &eEnder Track&r: an End-themed variant."
+		""
+		"Make any one of them."
+	]
+	quest.2A2AC92CBAD3ADCD.title: "Exotic Rails"
+	quest.2A2C83ED45E8BEEF.quest_desc: ["Smith the Brass Jetpack with a &eNetherite Ingot&r and a &eFluid Tank&r. It holds much more fuel and water and is armour as well."]
+	quest.2A2C83ED45E8BEEF.quest_subtitle: "the real deal"
+	quest.2A2C83ED45E8BEEF.title: "Netherite Jetpack"
+	quest.2A353729F32A3604.quest_desc: [
+		"Salvage &#808080Common&r gear in the Salvaging Table to get &eMysterious Scrap Metal&r."
+		""
+		"Common gear is everywhere in Haven and Frontier, so this is the material you'll have the most of early on."
+	]
+	quest.2A353729F32A3604.quest_subtitle: "Common material"
+	quest.2A353729F32A3604.title: "&#808080Mysterious Scrap Metal"
+	quest.2A9ACBE92DB251FB.quest_desc: [
+		"&eFlamethrower&r: sets things on fire, and smelts items you drop in front of it."
+		"&ePortable Drill&r: a fuel-powered mining tool."
+		"&eGrappling Whisk&r: pull yourself (or mobs) around."
+	]
+	quest.2A9ACBE92DB251FB.quest_subtitle: "fun with fuel"
+	quest.2A9ACBE92DB251FB.title: "Gadgets"
+	quest.2AC4333C10BBD961.quest_desc: ["Energize a &bDiamond&r (300k FE) into a &bNiotic Crystal&r for the Niotic tier (Reactor: 25k FE/t)."]
+	quest.2AC4333C10BBD961.title: "Niotic Crystals"
+	quest.2AEB83814199C166.quest_desc: [
+		"Shows your progress through this chapter: the bar counts its completed quests."
+		""
+		"&7Locked&r until the chapter itself unlocks; completes when every quest in it is done."
+	]
+	quest.2AEB83814199C166.quest_subtitle: "Main chapter"
+	quest.2AEB83814199C166.title: "&#9159CFChapter 4"
+	quest.2AF7E8D877C9267D.quest_desc: [
+		"A &eRedstone Requester&r stores a fixed order and an address. Every redstone pulse sends that order out of the network."
+		""
+		"Put one behind a button for \"refill my toolbox\", or on a timer to keep a machine fed."
+	]
+	quest.2AF7E8D877C9267D.quest_subtitle: "one-click orders"
+	quest.2AF7E8D877C9267D.title: "Push the Button"
+	quest.2B6D7105DF785C12.quest_desc: [
+		"Welcome to &6The Scheme&r: moving goods around automatically, running shops, and getting paid for it."
+		""
+		"Create's logistics all run on &ecardboard packages&r. Make &ePulp&r by mixing pulpable plant material (sticks, saplings, grass, ...) with water in a &eMechanical Mixer&r, then press it into &eCardboard&r."
+		""
+		"The top branch is &bCreate's package logistics&r, the bottom branch is &eNumismatics&r: coins, bank accounts and vendors."
+	]
+	quest.2B6D7105DF785C12.quest_subtitle: "everything ships in a box"
+	quest.2B6D7105DF785C12.title: "&6Cardboard Economy"
+	quest.2BD6B4AB7A8E3AE9.quest_desc: [
+		"Enriched Shining + &dAntimatter&r &7→&r &eOsmium Compressor&r &7→&r &dEnriched Spectrum&r"
+		""
+		"Back to the Osmium Compressor, this time with Antimatter piped in. It uses 1 mB every tick while it works, so keep the SPS running."
+		""
+		"Each Enriched Spectrum is worth &650 mB&r of Spectrum."
+	]
+	quest.2BD6B4AB7A8E3AE9.quest_subtitle: "50 mB of Spectrum each"
+	quest.2BD6B4AB7A8E3AE9.title: "Enriched Spectrum"
+	quest.2BF085C6A2906D21.quest_desc: [
+		"The step after fusion is the &2Naquadah Reactor&r from &dMekanism: Extras&r: &a39.2M FE/t&r air-cooled, and a second source of Polonium when it's water-cooled."
+		""
+		"It's built and explained in the &#5975CFMekanism: Extras&r chapter. This quest completes by itself once you finish the Naquadah Reactor quest there."
+	]
+	quest.2BF085C6A2906D21.quest_subtitle: "completes in Mekanism: Extras"
+	quest.2BF085C6A2906D21.title: "&2Naquadah Reactor"
+	quest.2C06407D787F26A2.quest_desc: [
+		"Upgrades a mob spawner (right-click it with the rune). Each World Tier unlocks a stronger rune; this one is built from the Pinnacle material."
+		""
+		"Check JEI for the exact recipe."
+	]
+	quest.2C06407D787F26A2.quest_subtitle: "Pinnacle spawner upgrade"
+	quest.2C06407D787F26A2.title: "Thundering Spawner Upgrade Rune"
+	quest.2C1EBD4B327114F9.title: "Welcome to the Stone Age!"
+	quest.2C2CE7ED4B63D227.quest_desc: [
+		"Thermonuclear Alloys and Supreme Control Circuits around Planks, with &c2 Netherite Ingots&r."
+		""
+		"Upgrades &aAbsolute&r machines and storage to &cSupreme&r."
+	]
+	quest.2C2CE7ED4B63D227.title: "&cSupreme Tier Installer"
+	quest.2C61275C9E6B6CF8.quest_desc: [
+		"&eShafts&r and &eCogwheels&r carry rotation from one block to the next."
+		""
+		"Two cogwheels placed next to each other mesh and spin in opposite directions."
+	]
+	quest.2C61275C9E6B6CF8.quest_subtitle: "shafts and cogs"
+	quest.2C61275C9E6B6CF8.title: "Getting Things Turning"
+	quest.2C9A1A2D98FA8FB6.quest_desc: [
+		"A &eRedstone Link&r sends or receives a redstone signal across distance. Put two items in its frequency slots; links with the same pair talk to each other."
+		""
+		"Right-click with an empty hand to switch between sender and receiver."
+	]
+	quest.2C9A1A2D98FA8FB6.quest_subtitle: "no more redstone dust"
+	quest.2C9A1A2D98FA8FB6.title: "Wireless Redstone"
+	quest.2CAB2A2333893FAF.quest_desc: [
+		"Mekanism doesn't end at Ultimate."
+		""
+		"This chapter takes you through the four tiers of &dMekanism: Extras&r (&aAbsolute&r, &cSupreme&r, &9Cosmic&r, &dInfinite&r) with every recipe chain spelled out, plus the bigger storage, factories, QIO drives and the &2Naquadah Reactor&r."
+	]
+	quest.2CAB2A2333893FAF.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.2CAB2A2333893FAF.title: "&#5975CFMekanism: Extras"
+	quest.2CC1F3DE45C2840F.quest_desc: [
+		"Bind a &eBank Card&r to your account at a Bank Terminal."
+		""
+		"With the card in your &eoffhand&r you pay from your account at Vendors, Depositors and coin-priced &eCreate shops&r, without carrying a single coin."
+	]
+	quest.2CC1F3DE45C2840F.quest_subtitle: "contactless"
+	quest.2CC1F3DE45C2840F.title: "Plastic Money"
+	quest.2CCF36BD0DA712A7.quest_desc: [
+		"Infuse an &bOsmium Ingot&r with &cRedstone&r to make a &eBasic Control Circuit&r."
+		""
+		"Circuits come in four tiers: &7Basic &7→&r &cAdvanced &7→&r &bElite &7→&r &dUltimate&r. Each tier is the previous circuit plus two alloys of its own tier."
+	]
+	quest.2CCF36BD0DA712A7.title: "Basic Control Circuits"
+	quest.2D0DFEF88DFE7C94.quest_desc: [
+		"A &eStock Link&r on a Packager connects that Packager's inventory to a logistics network (it works like a wireless frequency)."
+		""
+		"Link every vault and chest that should be part of your stock. Every block on the same network can see, and request from, all of it."
+	]
+	quest.2D0DFEF88DFE7C94.quest_subtitle: "one big inventory"
+	quest.2D0DFEF88DFE7C94.title: "Stock Network"
+	quest.2D17CCE971372B7C.quest_desc: [
+		"The &eMetallurgic Infuser&r infuses an item with an &6infuse type&r. It's how you make nearly every Mekanism component."
+		""
+		"Put the infuse material into the &eleft&r slot. It's stored inside the machine:"
+		"&7- &cRedstone&r  &7- &8Coal/Charcoal&r (Carbon)  &7- &bDiamond&r  &7- &5Refined Obsidian Dust&r, and more"
+		""
+		"Put the item to infuse into the &emiddle&r slot, and give it power. JEI lists every recipe."
+		""
+		"&eTip:&r this machine is also how Mekanism makes its own &7Steel&r. Follow the quests below it to set up your steel production."
+	]
+	quest.2D17CCE971372B7C.quest_subtitle: "the first real machine"
+	quest.2D17CCE971372B7C.title: "Metallurgic Infuser"
+	quest.2D1E45825792F48D.quest_desc: [
+		"You built your first train in Chapter 2. This chapter is about building a &lrailway&r: signals, timetables, couplers, better-looking trains and the &eSteam 'n' Rails&r extras."
+		""
+		"Every bogey starts as &eTrain Casing&r: apply a &eSturdy Sheet&r to &eBrass Casing&r. Sturdy Sheets come from Powdered Obsidian through Sequenced Assembly (check JEI)."
+		""
+		"&lPicking a bogey:&r hold Train Casing and press &eALT&r to open the bogey menu. Steam 'n' Rails adds dozens of styles, including wide and narrow gauge. &eBlocks  Bogies&r adds a second &eBogie Customization&r menu for valve gear and axle counts."
+	]
+	quest.2D1E45825792F48D.quest_subtitle: "build more than one train"
+	quest.2D1E45825792F48D.title: "&6Rolling Stock"
+	quest.2D243E934C08A031.quest_desc: [
+		"Thermonuclear Alloy + 160 mB Shining &7→&r &eMetallurgic Infuser&r &7→&r &9Shining Alloy&r"
+		""
+		"4 Enriched Shining per alloy."
+	]
+	quest.2D243E934C08A031.quest_subtitle: "Cosmic tier alloy"
+	quest.2D243E934C08A031.title: "&9Shining Alloy"
+	quest.2DE288F12FCB9940.quest_desc: ["Same trick as before: right-click a Stripped Log with a Brass Ingot."]
+	quest.2DE288F12FCB9940.quest_subtitle: "brass + stripped log"
+	quest.2E0C77A1722E5A9B.quest_desc: [
+		"Place a &ePackager&r against any inventory. A redstone pulse packs the inventory's contents into a &ePackage&r; packages that are fed back into a Packager get unpacked into the inventory."
+		""
+		"Packages carry an &eaddress&r. Put a sign on the Packager (or name it) to stamp every package it makes with that address. Logistics blocks read the address to decide where a package goes."
+	]
+	quest.2E0C77A1722E5A9B.quest_subtitle: "pack, ship, unpack"
+	quest.2E0C77A1722E5A9B.title: "Box It Up"
+	quest.2E170EC451A20390.quest_desc: [
+		"Shining Alloys and Cosmic Control Circuits around Planks, with &52 Refined Obsidian Ingots&r."
+		""
+		"Upgrades &cSupreme&r machines and storage to &9Cosmic&r."
+	]
+	quest.2E170EC451A20390.title: "&9Cosmic Tier Installer"
+	quest.2E72B5ABA59A5DCF.quest_desc: [
+		"Two ways to make it:"
+		"&7-&r &eCrafting:&r an Ultimate Control Circuit between two Radiance Alloys"
+		"&7-&r &eMetallurgic Infuser:&r Ultimate Control Circuit + 240 mB Radiance (3 Enriched Radiance)"
+		""
+		"The infuser route saves you two Atomic Alloys. Every tier has the same two options, so compare the costs as you go."
+	]
+	quest.2E72B5ABA59A5DCF.title: "&aAbsolute Control Circuit"
+	quest.2EE1A9CF4D190C9D.quest_desc: [
+		"&eChain Conveyors&r run between large cogwheels and carry packages across your base."
+		""
+		"A &eFrogport&r sits on a chain conveyor and gets its own address. It snatches packages addressed to it off the chain and throws outgoing packages onto it."
+	]
+	quest.2EE1A9CF4D190C9D.quest_subtitle: "ribbit"
+	quest.2EE1A9CF4D190C9D.title: "Frog Delivery"
+	quest.2F5CF2AE3009D56C.quest_desc: [
+		"You've built the biggest generator of every mod in the pack:"
+		"&7-&r a &bNitro Reactor&r"
+		"&7-&r a &cCreate Nuclear&r reactor"
+		"&7-&r &dInsanite&r coils"
+		"&7-&r a &6Water-Cooled Fusion&r reactor"
+		"&7-&r a &dMycelial Reactor&r"
+		"&7-&r a &5Dragon Star Generator&r"
+		""
+		"Power is no longer the problem."
+	]
+	quest.2F5CF2AE3009D56C.quest_subtitle: "every branch, end to end"
+	quest.2F5CF2AE3009D56C.title: "&e&lUNLIMITED POWER"
+	quest.2FD64A64977901C1.quest_desc: [
+		"Salvage &#BB00BBEpic&r gear in the Salvaging Table to get &eArcane Sands&r."
+		""
+		"Summit makes Epic the main drop. Arcane Sands unlock the full Reforging Table and the Mountaineer's rune."
+	]
+	quest.2FD64A64977901C1.quest_subtitle: "Epic material"
+	quest.2FD64A64977901C1.title: "&#BB00BBArcane Sands"
+	quest.30603537B51637F1.quest_desc: [
+		"Infuse the &eEnriched Iron&r with Carbon a second time:"
+		"&eEnriched Iron&r + 10 Carbon &7→&r &7Steel Dust&r"
+		""
+		"&lThe full chain:&r"
+		"Iron Ingot &7→&r &eMetallurgic Infuser&r (+ Carbon) &7→&r Enriched Iron &7→&r &eMetallurgic Infuser&r (+ Carbon) &7→&r Steel Dust &7→&r &eSmelter&r &7→&r Steel Ingot"
+		""
+		"That's &620 Carbon&r per Steel Ingot: two Coal, or a quarter of an Enriched Carbon."
+	]
+	quest.30603537B51637F1.quest_subtitle: "second helping of carbon"
+	quest.30603537B51637F1.title: "Steel Dust"
+	quest.3089D8E433986A5B.quest_desc: [
+		"A Press above a Basin &6compacts&r items instead of pressing them one by one."
+		""
+		"The Basin is also where all of your mixing will happen later."
+	]
+	quest.3089D8E433986A5B.quest_subtitle: "the heart of the factory"
+	quest.30AB211DE1E2C8F7.quest_desc: [
+		"Extras factories go past the Ultimate Factory's 9 slots:"
+		"&aAbsolute&r 11  &cSupreme&r 13  &9Cosmic&r 15  &dInfinite&r 17"
+		""
+		"Upgrade a placed Ultimate Factory with the &aAbsolute Tier Installer&r, or craft it from one: the Ultimate Factory with the tier's alloys, circuits and &a2 Emeralds&r."
+		""
+		"&7&oOnly the 9 standard factory types (Smelting, Enriching, Crushing, Compressing, Combining, Purifying, Injecting, Infusing, Sawing) can be made in Curate. The other types need addons that aren't in the pack.&r"
+	]
+	quest.30AB211DE1E2C8F7.quest_subtitle: "11 processes"
+	quest.30AB211DE1E2C8F7.title: "&aAbsolute Factory"
+	quest.30B667B1F34AAE08.quest_desc: [
+		"&eGenerator Coils&r make electricity when they spin and are surrounded by &eMagnets&r. Stronger magnets turn more of the SU into FE."
+		""
+		"Magnets from weakest to strongest: Magnetite Block, Redstone Magnet, Layered Magnet, Fluxuated Magnetite, Netherite Magnet."
+		""
+		"Coils get better the more stress they're fed, so they're the converter to use behind a big reactor."
+	]
+	quest.30B667B1F34AAE08.quest_subtitle: "Create: New Age"
+	quest.30B667B1F34AAE08.title: "Coils  Magnets"
+	quest.30DD0FBD61375A2A.quest_desc: ["&7&oThis chapter is still being written.&r"]
+	quest.30DD0FBD61375A2A.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.30DD0FBD61375A2A.title: "&#9159CFChapter 4&r I GOT THE POWER!"
+	quest.30EBB409EBE3ECA2.quest_desc: [
+		"Some recipes need a &bSuperheated&r Basin, and coal isn't hot enough for that."
+		""
+		"Compact an &eEgg&r, &eSugar&r and &eCinder Flour&r into a Blaze Cake Base, then fill it with &e250 mB Lava&r using a Spout."
+		""
+		"Feed the &eBlaze Cake&r to a Blaze Burner and it burns blue for a while. A Deployer or Mechanical Arm can keep it fed."
+	]
+	quest.30EBB409EBE3ECA2.quest_subtitle: "blue flames"
+	quest.30EBB409EBE3ECA2.title: "Superheated"
+	quest.30F8075CED21FC47.quest_desc: [
+		"A &epassive&r reactor turns heat straight into FE, and does it badly."
+		""
+		"An &eactive&r reactor has no Power Tap. It uses &eCoolant Ports&r instead: pump &bWater&r in and it boils it into &fSteam&r, which a &eTurbine&r turns into much more power."
+		""
+		"Set one port to input and one to output in their GUIs."
+	]
+	quest.30F8075CED21FC47.quest_subtitle: "steam, not power"
+	quest.30F8075CED21FC47.title: "Go Active"
+	quest.31731F7A2AD9FD0E.quest_desc: [
+		"A &eToolbox&r holds 8 types of items. Press the toolbox key (default &eLeft Alt&r) near one to swap items from it into your hotbar. Wear one or place it in your base."
+		""
+		"Any color works."
+	]
+	quest.31731F7A2AD9FD0E.quest_subtitle: "pockets on a block"
+	quest.31731F7A2AD9FD0E.title: "Toolbox"
+	quest.31732B951B3A8303.quest_desc: [
+		"&aAbsolute&r 1,048,576 items  &cSupreme&r 8.4M  &9Cosmic&r 134M  &dInfinite&r 2.1 billion"
+		""
+		"Still one item type per bin. Upgrade with Tier Installers like any Mekanism bin."
+	]
+	quest.31732B951B3A8303.title: "Absolute Bin"
+	quest.3233414A0375AE86.quest_desc: ["Hold \"C\" (default) to zoom in!"]
+	quest.324941C30F76C908.quest_desc: [
+		"The second tier (&bEterna 45&r) covers gold and most of the tech metals: aluminum, lead, nickel, osmium, silver, uranium and friends."
+		""
+		"Brew &6Gold Vision&r from &6Attuned Raw Gold&r."
+	]
+	quest.324941C30F76C908.quest_subtitle: "tier 2: Eterna 45"
+	quest.324941C30F76C908.title: "&6All That Glitters"
+	quest.329F32A3604CEC4A.quest_desc: [
+		"The first tier of Mekanism &6ore processing&r!"
+		""
+		"&eEnrichment Chamber&r: &71 Ore block &7→&r &72 Dusts&r. Smelt the dusts into ingots."
+		""
+		"&cImportant:&r Mekanism likes &6ore blocks&r, not raw ore. 1 ore block gives 2 dusts, but 3 Raw Ore only give 4 dusts. Mine ores with &dSilk Touch&r from now on. Every higher tier gives even more for an ore block."
+		""
+		"&lYour chain so far:&r"
+		"Ore &7→&r Enrichment Chamber &7→&r Dust &7→&r Smelter &7→&r Ingot"
+		""
+		"&7&oThe Enrichment Chamber also makes Diamonds into Enriched Diamond, Redstone into Enriched Redstone, and turns Sulfur into Gunpowder.&r"
+		""
+		"&7&oStuck? Hover over the &eEnrichment Chamber&7&o and hold &e[W]&7&o to &dPonder&7&o the &f2x&7&o ore line.&r"
+	]
+	quest.329F32A3604CEC4A.quest_subtitle: "Enrichment Chamber"
+	quest.329F32A3604CEC4A.title: "&a2x&r Ore Doubling"
+	quest.32F2154557ED8D6B.quest_desc: [
+		"The &eReactor Controller&r does all the work, but it needs a &eReactor Blueprint&r: right-click to fill it with your pattern of uranium and graphite rods, then put it in the controller."
+		""
+		"&7-&r &eRod Input:&r feed it the rods."
+		"&7-&r &eFluid Input:&r &bWater&r or &bLiquid Nitrogen&r, in large amounts, to keep it from overheating."
+		"&7-&r &eReactor Output:&r attach a shaft to take out the rotation."
+		""
+		"A 9×9 reactor at full heat gives about &a8M SU&r: that's ~180k FE/t through Alternators or ~240k through New Age coils."
+		""
+		"Start small (5×5) and watch the temperature. Ponder and the blueprint's wiki link show the full build."
+	]
+	quest.32F2154557ED8D6B.quest_subtitle: "a lot of SU, carefully"
+	quest.32F2154557ED8D6B.title: "&cCreate Nuclear"
+	quest.33106540FBD2F4C3.quest_desc: [
+		"Naquadah Ingot + &eHydrofluoric Acid&r &7→&r &eChemical Dissolution Chamber&r &7→&r 100 mB &2Naquadah Hexafluoride&r"
+		""
+		"The same machine and acid as Uranium Hexafluoride. Click the checkmark once it's flowing."
+	]
+	quest.33106540FBD2F4C3.quest_subtitle: "a chemical: click the checkmark"
+	quest.33106540FBD2F4C3.title: "Naquadah Hexafluoride"
+	quest.3315AC5453E9E7D9.quest_desc: [
+		"Adds a socket to an item, so it can hold one more gem (JEI shows how). Gem-Fused Slate (deepslate + Gem Dust) is the base for all the sigils."
+		""
+		"&7Sigil of Withdrawal&r takes the gems back out, &7Sigil of Unnaming&r strips the affix name."
+	]
+	quest.3315AC5453E9E7D9.quest_subtitle: "Room for one more"
+	quest.3315AC5453E9E7D9.title: "Sigil of Socketing"
+	quest.33176469AA6EF630.quest_desc: [
+		"Drills and Saws break the blocks in front of them, even while they move as part of a contraption."
+		""
+		"Saws on a Mechanical Bearing make a great tree farm!"
+	]
+	quest.33176469AA6EF630.title: "Tunnel Bore"
+	quest.3371364FC51D1A5E.quest_desc: [
+		"Moves items between any inputs and outputs in its range."
+		""
+		"Right-click blocks with the arm in hand to select its targets before you place it."
+	]
+	quest.3371364FC51D1A5E.quest_subtitle: "pick and place"
+	quest.337BBBEA0821D076.quest_desc: [
+		"&bFluorite&r generates as an ore underground. Put your Enrichment Chamber to work on it: one ore block gives 6 Fluorite."
+		""
+		"Fluorite + Sulfuric Acid &7→&r &eChemical Dissolution Chamber&r &7→&r &eHydrofluoric Acid&r"
+		""
+		"&7&oYou'll want a dedicated Dissolution Chamber for this, separate from your ore line.&r"
+	]
+	quest.337BBBEA0821D076.title: "Hydrofluoric Acid"
+	quest.33A47D246CFD5590.quest_desc: [
+		"Apotheosis replaces the usual difficulty curve with &eWorld Tiers&r. A higher tier makes monsters tougher, but every drop gets better: rarer affix gear, purer gems and stronger rewards."
+		""
+		"Press &eCtrl+T&r (&7Open World Tier Select&r) to see all five tiers, what unlocks each one and the detailed buffs, debuffs and drop chances."
+		""
+		"Haven unlocks as soon as you pick up your first &eaffix item&r (gear with a coloured name, from mobs and chests) and is active from the start."
+		""
+		"Loot here is mostly &#808080Common&r and &#33FF33Uncommon&r, with the odd &#5555FFRare&r. Gems drop &7Cracked&r to &7Flawed&r."
+	]
+	quest.33A47D246CFD5590.quest_subtitle: "The start of your journey"
+	quest.33A47D246CFD5590.title: "&aWorld Tier: Haven"
+	quest.33B08DFB7F6F0ADE.quest_desc: [
+		"Bearings, Pistons and Gantries move whole structures called &6Contraptions&r."
+		""
+		"Use &eSuper Glue&r to choose which blocks get moved along."
+	]
+	quest.33B08DFB7F6F0ADE.title: "Moving Parts"
+	quest.33DE31A21128B46E.quest_desc: [
+		"A &eCurrent Collector&r hangs under a train car, one block above the track, and slides its shoe across to the conductor rail. It moves FE between the rail and the car's &eCapacitor Banks&r."
+		""
+		"Capacitor Banks that touch pool into one battery. Collectors follow curves best &e2–3 blocks&r from a bogey. Goggles tell you what the shoe is touching."
+	]
+	quest.33DE31A21128B46E.title: "Shoe Gear"
+	quest.3409B1AA38309D3C.quest_desc: [
+		"Upgrade a placed Supreme Factory with the &9Cosmic Tier Installer&r, or craft it from one: the Supreme Factory with the tier's alloys, circuits and &52 Refined Obsidian Ingots&r."
+		""
+		"&615 processes&r at once."
+	]
+	quest.3409B1AA38309D3C.quest_subtitle: "15 processes"
+	quest.3409B1AA38309D3C.title: "&9Cosmic Factory"
+	quest.34406A7433CB845B.quest_desc: [
+		"An overview of the main chapters and the sub-chapters that branch off them."
+		""
+		"Each chapter shows its quest progress. Locked ones are greyed out until you reach them. The four counters at the top add it all up."
+	]
+	quest.34406A7433CB845B.quest_subtitle: "Where you stand"
+	quest.34406A7433CB845B.title: "&dChapters"
+	quest.34FC646E7C4FDD01.title: "Diamonds!"
+	quest.350C421B3724F3ED.quest_desc: [
+		"An &dInfinite Induction Cell&r holds 9.2 quintillion Joules, the largest number Minecraft can store in one value."
+		""
+		"Pair it with &dInfinite Induction Providers&r (536.9 GJ/t each) and your power problems are over."
+	]
+	quest.350C421B3724F3ED.title: "Practically Infinite"
+	quest.351D290E4BD7659F.quest_desc: [
+		"Uranium Oxide + Hydrofluoric Acid &7→&r &eChemical Infuser&r &7→&r &eUranium Hexafluoride&r"
+		""
+		"One more step to fuel!"
+	]
+	quest.351D290E4BD7659F.title: "Uranium Hexafluoride"
+	quest.35390B97089D4B97.quest_desc: [
+		"Better cannons are &ecast&r. A &eBasin Foundry Lid&r turns a heated Basin into a foundry that melts metal. Pour the molten metal into moulds set in &eCasting Sand&r."
+		""
+		"JEI's Create Big Cannons categories show each melting and casting step."
+	]
+	quest.35390B97089D4B97.quest_subtitle: "foundry work"
+	quest.35390B97089D4B97.title: "Cast Iron"
+	quest.355605E94D1A9D5D.quest_desc: [
+		"&eExtendo Grip&r: much more reach while it's in your off-hand."
+		"&ePotato Cannon&r: shoots almost any food (and some other items). Uses Backtank air."
+		"&eWand of Symmetry&r: mirrors every block you place across a plane or point."
+	]
+	quest.355605E94D1A9D5D.quest_subtitle: "an engineer's toolbelt"
+	quest.355605E94D1A9D5D.title: "Tools of the Trade"
+	quest.355BE3EE7A34FE8A.quest_desc: [
+		"An air-cooled fusion reactor makes its power from heat alone. Pump &bWater&r into it and it sends most of that heat out as &fSteam&r instead, which roughly &atriples&r the total output, if you have turbines to take it."
+		""
+		"&lPlasma temperature&r grows with the &einjection rate&r (set in the controller, even numbers only). At injection 98, water-cooled, the reactor and its turbines reach about &a64M FE/t&r. That much steam needs about two max-size turbines."
+		""
+		"Start at a low injection rate and raise it as your turbines and water supply keep up."
+		""
+		"Click the checkmark when your fusion reactor runs water-cooled."
+	]
+	quest.355BE3EE7A34FE8A.quest_subtitle: "about 3× the power"
+	quest.355BE3EE7A34FE8A.title: "Water-Cooled Fusion"
+	quest.356DE924C06407D7.quest_desc: [
+		"Burns &fHydrogen&r (and later better gases like &aEthene&r) for power."
+		""
+		"Feed it the spare Hydrogen from your separator and you get some of the separator's power back."
+	]
+	quest.356DE924C06407D7.title: "Gas-Burning Generator"
+	quest.35C1C1A7DB4B6953.quest_desc: [
+		"Brass Funnels can be filtered and set to move exact amounts."
+		""
+		"Brass Tunnels on a Belt can split items evenly between several belts."
+	]
+	quest.35C1C1A7DB4B6953.title: "Smarter Logistics"
+	quest.363C3C1B4335FA24.quest_desc: [
+		"Create: New Age makes its own circuit boards."
+		""
+		"&eBlank Circuit&r: compact Stone, Redstone, an Iron Ingot and Quartz in a &bSuperheated&r Basin (4 at a time)."
+		"&eCopper Circuit&r: deploy &eCopper Wire&r onto a Blank Circuit."
+	]
+	quest.363C3C1B4335FA24.quest_subtitle: "printed by hand, almost"
+	quest.363C3C1B4335FA24.title: "Circuitry"
+	quest.368C7492E2FC2A0A.quest_desc: ["The fuel for the Reforging Table."]
+	quest.368C7492E2FC2A0A.quest_subtitle: "Reforging fuel"
+	quest.368C7492E2FC2A0A.title: "Sigil of Rebirth"
+	quest.36D0FB8FC0993FAE.quest_desc: [
+		"Mekanism stops at &5Ultimate&r. &dMekanism: Extras&r adds four more tiers on top: &aAbsolute&r, &cSupreme&r, &9Cosmic&r and &dInfinite&r."
+		""
+		"Every tier is reached the same way:"
+		"&71.&r Make the tier's &6infusing material&r. It always ends as an &eEnriched&r item."
+		"&72.&r Infuse the previous tier's alloy with it in a &eMetallurgic Infuser&r to get the new &eAlloy&r."
+		"&73.&r Alloys + the previous circuit make the new &eControl Circuit&r, and both make the &eTier Installer&r."
+		""
+		"It starts with &eRadiance&r:"
+		"Glowstone Dust + &eUranium Oxide&r &7→&r &eOsmium Compressor&r &7→&r &eRadiance Dust&r"
+		""
+		"Pipe Uranium Oxide into the compressor's chemical input instead of feeding it Osmium. It uses 1 mB every tick while it works."
+	]
+	quest.36D0FB8FC0993FAE.quest_subtitle: "Absolute, Supreme, Cosmic, Infinite"
+	quest.36D0FB8FC0993FAE.title: "Beyond Ultimate"
+	quest.36E0BC37F4418A04.quest_desc: [
+		"&74&r Collapse Drives + an &dAntimatter Pellet&r + Lead Ingots. The drives' contents carry over."
+		""
+		"&665.5 trillion items, 2.1 million types&r"
+	]
+	quest.36E0BC37F4418A04.quest_subtitle: "65.5 trillion items, 2.1 million types"
+	quest.36E0BC37F4418A04.title: "QIO Drive: Gamma"
+	quest.378C64248616E5F7.quest_desc: [
+		"&lFission math:&r every &a1 mB/t&r of fuel burned makes &f20,000 mB/t&r of steam, and a turbine turns that into &a~80k FE/t&r."
+		""
+		"&7-&r Burn rate is limited by your reactor's fuel assemblies and how fast you can cool it."
+		"&7-&r Every mB burned also makes nuclear waste: plan your Plutonium and Polonium lines and your waste storage for that rate."
+		"&7-&r A max turbine takes the steam of roughly &a450 mB/t&r of fuel, &a~36M FE/t&r."
+		""
+		"Raise the burn rate slowly, watch the reactor's damage and heat, and keep a Logic Adapter wired to SCRAM it."
+		""
+		"Click the checkmark when you understand the numbers."
+	]
+	quest.378C64248616E5F7.title: "Burn-Rate Economics"
+	quest.38024657DD8FFC3C.quest_desc: [
+		"A &ePostbox&r is a Frogport for trains. Place it next to a train station: trains that stop there pick up and drop off packages addressed to other postboxes on their route."
+		""
+		"Long-distance deliveries now ride on your rail network."
+	]
+	quest.38024657DD8FFC3C.quest_subtitle: "any colour"
+	quest.38024657DD8FFC3C.title: "Mail by Rail"
+	quest.387B60FF6F74790A.quest_desc: [
+		"Find me in a Bastion!"
+		""
+		"&7&oUse the Explorer's Compass to locate a Bastion&r&r"
+	]
+	quest.38A9398BAA3E82A1.quest_desc: [
+		"&2Naquadah&r is a new ore from Mekanism: Extras:"
+		"&7-&r &eOverworld:&r tiny veins right above bedrock (Y -62 to -59)"
+		"&7-&r &eThe End:&r far more common, in End Stone low down (Y 10 to 30)"
+		""
+		"It runs through the same &a2x&r to &d5x&r ore processing as any Mekanism ore and smelts straight into ingots."
+	]
+	quest.38A9398BAA3E82A1.quest_subtitle: "a new ore, best found in the End"
+	quest.38A9398BAA3E82A1.title: "&2Naquadah"
+	quest.39934AC2121D82C3.quest_desc: [
+		"Mix &fCopper&r and &fZinc&r in a &6heated&r Basin to make Brass."
+		""
+		"Brass unlocks the smarter side of Create: filtered logistics, item handling and &eSequenced Assembly&r."
+	]
+	quest.39934AC2121D82C3.quest_subtitle: "copper + zinc, heated"
+	quest.39934AC2121D82C3.title: "&6The Brass Age"
+	quest.3A1C9DDBDC196DE5.quest_desc: [
+		"Use a &eMechanical Belt&r on two shafts to connect them. Belts move items and even mobs and players."
+		""
+		"A &eDepot&r holds a single item. Many machines can work on items sitting on a Depot or a Belt."
+	]
+	quest.3A1C9DDBDC196DE5.title: "Conveyor Basics"
+	quest.3A3747114A2BAA6E.quest_desc: ["An &eID Card&r identifies a player. Use it on your Numismatics blocks to add that player to the block's &etrust list&r, so they can manage it with you."]
+	quest.3A3747114A2BAA6E.quest_subtitle: "who's on the list"
+	quest.3A3747114A2BAA6E.title: "Trust Issues"
+	quest.3A46305C425A7DE1.quest_desc: ["A Deployer acts like a player: it uses, places or applies whatever item it holds."]
+	quest.3A46305C425A7DE1.quest_subtitle: "a robot hand"
+	quest.3A9F2B3003CCDB52.quest_subtitle: "locate structures using this"
+	quest.3AC5D88A58AE2562.quest_desc: [
+		"Nuclear Waste &7→&r &eSolar Neutron Activator&r &7→&r &ePolonium&r"
+		"Polonium + Fluorite Dust + Water &7→&r &ePressurized Reaction Chamber&r &7→&r &ePolonium Pellet&r"
+		""
+		"The Solar Neutron Activator needs &6sunlight&r: open sky, daytime, no rain."
+		""
+		"Polonium Pellets go into the MekaSuit, the Fusion Reactor and the SPS."
+	]
+	quest.3AC5D88A58AE2562.title: "Polonium"
+	quest.3B44D183CAA3AEA7.quest_desc: [
+		"A &ePackage Filter&r matches packages by address. Put it in a funnel, smart chute or anything else that takes a filter to split package streams by destination."
+		""
+		"&7Addresses support &e*&7 wildcards, so one filter can match a whole group of destinations.&r"
+	]
+	quest.3B44D183CAA3AEA7.quest_subtitle: "read the label"
+	quest.3B44D183CAA3AEA7.title: "Parcel Sorting"
+	quest.3B6ECA55A2A07EE4.quest_desc: ["The ultimate tool: mines anything, attacks, and with modules does vein mining, silk touch, fortune, teleportation and more. It's built from an &eAtomic Disassembler&r."]
+	quest.3B6ECA55A2A07EE4.title: "Meka-Tool"
+	quest.3C0A1C411C640CA6.quest_desc: [
+		"&7-&r &eCrafting:&r a Supreme Control Circuit between two Shining Alloys"
+		"&7-&r &eMetallurgic Infuser:&r Supreme Control Circuit + 1120 mB Shining (28 Enriched Shining)"
+	]
+	quest.3C0A1C411C640CA6.title: "&9Cosmic Control Circuit"
+	quest.3C1AA6996A6EACF4.quest_desc: [
+		"&eNixie Tubes&r show a redstone signal strength, or text from a name tag or a Display Link."
+		""
+		"The &eClipboard&r is a checklist you can carry around, and it can copy and paste machine settings (filters, speeds, modes) from one block to another."
+	]
+	quest.3C1AA6996A6EACF4.quest_subtitle: "pretty and practical"
+	quest.3C1AA6996A6EACF4.title: "Nixie  Clipboard"
+	quest.3C499E851FFB6E45.quest_desc: [
+		"4 Naquadah Dust + 10 mB &7Lead&r &7→&r &eMetallurgic Infuser&r &7→&r &eNaquadah Hohlraum&r"
+		""
+		"Fill it with &2Naquadah Uranium Fuel&r (it holds 100 mB) by putting it in a Chemical Tank's fill slot, just like the Fusion Reactor's Hohlraum with D-T Fuel."
+	]
+	quest.3C499E851FFB6E45.title: "Naquadah Hohlraum"
+	quest.3C57ACF6D6018949.quest_desc: [
+		"The &eMekaSuit&r is powered armor built from netherite armor, HDPE Sheets, Ultimate circuits, Polonium Pellets and Induction Cells."
+		""
+		"Install &6modules&r with the &eModification Station&r: jetpack, elytra, night vision, radiation shielding, auto-feeding, magnetic pickup and much more. Change module settings from the &eMekaSuit settings&r key."
+		""
+		"Keep it charged: it's useless without power."
+	]
+	quest.3C57ACF6D6018949.quest_subtitle: "the best armor in Mekanism"
+	quest.3C57ACF6D6018949.title: "&bMekaSuit"
+	quest.3D2E4804B63830FE.title: "Diamond Tools"
+	quest.3D3D4673B86D6967.quest_desc: [
+		"Mix &e250 mB Water&r, &e250 mB Milk&r and any &eLeaves&r in a &6heated&r Basin to get Tea, then let a Spout fill Glass Bottles with it."
+		""
+		"&eBuilder's Tea&r gives Haste and fills you up a little. Good to have on you while you build big."
+	]
+	quest.3D3D4673B86D6967.quest_subtitle: "a tea break, automated"
+	quest.3D3D4673B86D6967.title: "Builder's Tea"
+	quest.3DDCB218DE3AC263.quest_desc: [
+		"Water cooling is simple but limited. For a bigger reactor, cool it with &fSodium&r (from your brine separator) instead."
+		""
+		"Hot reactor &7→&r &cSuperheated Sodium&r &7→&r &eThermoelectric Boiler&r + Water &7→&r &fSteam&r &7→&r Turbine"
+		""
+		"The boiler is a multiblock of &eBoiler Casing&r and &eValves&r, split into a water section and a steam section by a layer of &ePressure Dispersers&r. Send the cooled sodium back into the reactor."
+		""
+		"&7&oWith Superheating Elements and power instead of sodium, the boiler also works on its own.&r"
+	]
+	quest.3DDCB218DE3AC263.quest_subtitle: "Thermoelectric Boiler"
+	quest.3DDCB218DE3AC263.title: "Sodium Cooling"
+	quest.3E23A71BE83754F7.quest_desc: [
+		"The &eFusion Reactor&r burns &eD-T Fuel&r: Deuterium + Tritium."
+		""
+		"&lDeuterium:&r an Electric Pump with a &eFilter Upgrade&r pumps &eHeavy Water&r out of water. Heavy Water &7→&r &eElectrolytic Separator&r &7→&r &eDeuterium&r + Oxygen."
+		""
+		"&lTritium:&r Brine &7→&r &eThermal Evaporation Plant&r &7→&r &dLithium&r. Lithium &7→&r &eSolar Neutron Activator&r &7→&r &eTritium&r."
+		""
+		"Deuterium + Tritium &7→&r &eChemical Infuser&r &7→&r &eD-T Fuel&r"
+		""
+		"Click the checkmark once you have some D-T Fuel."
+	]
+	quest.3E23A71BE83754F7.title: "D-T Fuel"
+	quest.3E67666BD4B59CB8.quest_desc: [
+		"Steel production by hand gets old fast. Time to automate it!"
+		""
+		"The &eBasic Infusing Factory&r is a Metallurgic Infuser that works on &63 items at once&r. Craft it from a Metallurgic Infuser, Basic Control Circuits, Infused Alloys and Iron Ingots, or upgrade an infuser you already placed with a &eTier Installer&r."
+		""
+		"&lA simple steel line:&r"
+		"&71.&r Pipe Iron Ingots into the factory's input side, and Coal (or Enriched Carbon) into the side that feeds its &6infuse slot&r. Check the &eSide Configuration&r tab for which color is which."
+		"&72.&r Enable &eAuto-Sort&r in the factory's GUI so the slots are shared out evenly."
+		"&73.&r Loop the &eEnriched Iron&r back into the factory, and send the &7Steel Dust&r to an &eEnergized Smelter&r."
+		""
+		"&eTip:&r two factories (one for each step) are simpler to pipe than one factory doing both."
+		""
+		"&7&oFactories go up to Ultimate tier, with up to 9 slots.&r"
+	]
+	quest.3E67666BD4B59CB8.quest_subtitle: "steel on autopilot"
+	quest.3E67666BD4B59CB8.title: "Infusing Factory"
+	quest.3EA1FB0D6C016154.quest_desc: [
+		"Fluorinated Naquadah Uranium Fuel (liquid) + &bOsmium&r (chemical) + Osmium Dust &7→&r &ePRC&r &7→&r &2Naquadah Uranium Fuel&r + an Osmium Shard"
+		""
+		"Osmium chemical: Osmium Dust or &eEnriched Osmium&r in a &eChemical Oxidizer&r. Enriched Osmium gives far more per item."
+		""
+		"This fuel fills the reactor's &eHohlraum&r for ignition. Once it's lit, the reactor burns the two &6Rich&r fuels instead."
+	]
+	quest.3EA1FB0D6C016154.quest_subtitle: "a chemical: click the checkmark"
+	quest.3EA1FB0D6C016154.title: "Naquadah Uranium Fuel"
+	quest.3F98B8EFA97E33FD.quest_desc: [
+		"Fusion's big brother."
+		"&7-&r &eController:&r Cosmic Control Circuits, glass, Naquadah Reactor Casing and an &aAbsolute Chemical Tank&r"
+		"&7-&r &ePorts:&r Casing around a Cosmic Control Circuit (makes 4)"
+		"&7-&r &eLogic Adapter&r (optional): Casing and Redstone, for redstone control"
+		""
+		"&lHow it's built:&r the same shape as the &eFusion Reactor&r, with Naquadah Reactor Casing as the frame and Naquadah Reactor Ports instead of Fusion ports. There is &6no glass&r option."
+		""
+		"&lRunning it:&r"
+		"&71.&r Put a filled &eNaquadah Hohlraum&r in the controller."
+		"&72.&r Fire a &eLaser&r (through a Laser Amplifier) into the &eLead-Coated Laser Focus Matrix&r to ignite it."
+		"&73.&r Feed &aRich Uranium Fuel&r and &2Rich Naquadah Fuel&r into the ports and set the injection rate."
+		""
+		"Air-cooled at full injection it makes about &639 million FE/t&r, twice a Fusion Reactor."
+	]
+	quest.3F98B8EFA97E33FD.quest_subtitle: "about 39M FE/t"
+	quest.3F98B8EFA97E33FD.title: "&2Naquadah Reactor"
+	quest.40F4006BCE42A66F.quest_desc: [
+		"Steam 'n' Rails adds &eWide&r and &eNarrow&r gauge track for every wood type it supports (recipes in JEI)."
+		""
+		"Each gauge needs its own bogeys: pick the &eWide Gauge&r or &eNarrow Gauge&r styles in the ALT bogey menu. Trains can't change gauge mid-route, so plan a line around one gauge."
+	]
+	quest.40F4006BCE42A66F.quest_subtitle: "wide and narrow"
+	quest.40F4006BCE42A66F.title: "All Gauges"
+	quest.4123595C0D26F852.quest_desc: [
+		"An &eAuthorized Card&r gives access to an account with a spending limit."
+		""
+		"Hand one to a Deployer or a friend: they can pay from the account, but can't empty it."
+	]
+	quest.4123595C0D26F852.quest_subtitle: "pocket money for machines"
+	quest.4123595C0D26F852.title: "Allowance"
+	quest.41967CC46A339024.quest_desc: [
+		"Set an item in the &ePrinter&r's filter slot and pipe in the right fluid, and it copies Written Books and &eEnchanted Books&r. It can also name items, copy train schedules and clipboards, and change package addresses."
+		""
+		"JEI lists every printing recipe."
+	]
+	quest.41967CC46A339024.quest_subtitle: "copy machine"
+	quest.41967CC46A339024.title: "Printer"
+	quest.43504B2D355CB763.quest_desc: ["Atomic Alloy, Diamond, Gold and Ender Pearls. This core powers Mekanism's long-distance tech: the &eDigital Miner&r, &eTeleporters&r, &eQIO&r storage and &eQuantum Entangloporters&r."]
+	quest.43504B2D355CB763.title: "Teleportation Core"
+	quest.43E36E8BD9E9EEAD.quest_desc: [
+		"Stats  Power has electric versions of Create's processing:"
+		""
+		"&eBulk Washer&r: every washing recipe in one block. Load it, close the door, press start."
+		"&eInduction Smelter&r: smelts and blasts at belt speed without fuel. Smelters next to each other merge into one machine."
+		"&eArc Furnace&r: alloys two inputs with an electric arc, at up to 1,152 FE/t. Power goes into the back only."
+		""
+		"Every one of them needs an FE supply."
+	]
+	quest.43E36E8BD9E9EEAD.quest_subtitle: "Create processing on FE"
+	quest.43E36E8BD9E9EEAD.title: "Electric Workshop"
+	quest.4401F6705C472997.quest_desc: ["Steel cannons are built in layers with the &eCannon Builder&r. They're stronger and take much bigger charges."]
+	quest.4401F6705C472997.quest_subtitle: "big bore"
+	quest.4401F6705C472997.title: "Built-Up Steel"
+	quest.44132A973FC7795B.quest_desc: [
+		"A stronger &eInduction Matrix&r for the Extras cells and providers."
+		""
+		"&eReinforced Induction Casing&r: Induction Casings, Steel Casing and an Energy Tablet (makes 4)."
+		"&eReinforced Induction Port&r: Reinforced Casing around an Elite Control Circuit (makes 2)."
+		""
+		"Build it like a normal Induction Matrix, but out of Reinforced Casing and Ports, and fill the inside with &6Extras Induction Cells and Providers only&r. Cells store the energy, Providers set how much can flow in and out per tick."
+		""
+		"Each cell is 4 cells of the tier below + 4 Energy Tablets + that tier's Energy Cube. Each provider is 4 providers of the tier below + 4 of that tier's circuits + its Energy Cube."
+		""
+		"&aAbsolute&r: cell 32.8 TJ, provider 1.05 GJ/t"
+	]
+	quest.44132A973FC7795B.quest_subtitle: "energy storage, Extras style"
+	quest.44132A973FC7795B.title: "Reinforced Induction Matrix"
+	quest.442FFC25FA2FE4EC.quest_desc: [
+		"Trains don't avoid each other on their own. A &eTrain Signal&r splits the track into &eblocks&r, and only one train may be inside a block at a time."
+		""
+		"Click the track with the signal, then place it beside the line. Wrench it to switch between an &eEntry Signal&r and a &eCross Signal&r (brass trim). A Cross Signal only lets a train in if it can also get out the other side, so use it in front of junctions and crossings."
+		""
+		"&7&oA line with two trains on it and no signals will end in a crash sooner or later.&r"
+	]
+	quest.442FFC25FA2FE4EC.quest_subtitle: "one train per block"
+	quest.442FFC25FA2FE4EC.title: "Signals 101"
+	quest.44C52AF96FD9754F.quest_desc: [
+		"Smelt the &7Steel Dust&r into &7Steel Ingots&r. A Furnace works, an &eEnergized Smelter&r is faster and needs no fuel."
+		""
+		"Mekanism eats Steel: every &eSteel Casing&r, every tank, every multiblock. A stack or two in storage never hurts."
+		""
+		"&7&oYour Create steel line still works too. Both make the same Steel.&r"
+	]
+	quest.44C52AF96FD9754F.quest_subtitle: "the backbone, Mekanism-style"
+	quest.44C52AF96FD9754F.title: "&7Mekanism Steel"
+	quest.44CEC88BAA1D96DD.quest_desc: [
+		"Small generators won't carry you through the late game. This chapter covers every way this pack has to make &lmassive&r amounts of power, one branch per mod. You don't need all of them: pick the one that fits your base, and come back for the rest."
+		""
+		"&lUnits:&r everything here is in &eFE/t&r. Mekanism shows &eJoules&r by default: &e1 FE = 2.5 J&r."
+		""
+		"&lRough peak output per build:&r"
+		"&7-&r &6Fusion&r, water-cooled + turbines: &a~64M&r (air-cooled 19.6M)"
+		"&7-&r &2Naquadah Reactor&r (Mekanism: Extras): &a39.2M&r"
+		"&7-&r &eFission&r + max Industrial Turbine: &a~36M&r per turbine"
+		"&7-&r &dMycelial Reactor&r: &a25M&r, but only with all 16 Mycelial Generators running"
+		"&7-&r &bPowah&r Nitro Reactor: &a500k&r each, stackable"
+		"&7-&r &cCreate Nuclear&r 9×9: &a~180–240k&r"
+		"&7-&r &3Extreme Reactors&r: &a~100k+&r per turbine, scales with turbine count"
+		"&7-&r &5Dragon Star Generator&r: &a40k&r"
+		""
+		"Click the checkmark to start."
+	]
+	quest.44CEC88BAA1D96DD.quest_subtitle: "a field guide to big power"
+	quest.44CEC88BAA1D96DD.title: "&6How Much Is Enough?"
+	quest.4501B9A6963B0F8E.quest_desc: [
+		"&74&r Black Hole Drives + an &dAntimatter Pellet&r + Lead Ingots. The drives' contents carry over."
+		""
+		"&69.2 quintillion items, 2.1 billion types&r"
+	]
+	quest.4501B9A6963B0F8E.quest_subtitle: "9.2 quintillion items, 2.1 billion types"
+	quest.4501B9A6963B0F8E.title: "QIO Drive: Singularity"
+	quest.453F07D49C876EDD.quest_desc: [
+		"Fission fuel takes a few steps. Step one is easy:"
+		""
+		"Uranium Ingot &7→&r &eEnrichment Chamber&r &7→&r 2 &eYellow Cake Uranium&r"
+	]
+	quest.453F07D49C876EDD.title: "Yellow Cake"
+	quest.45A0D07DAB415FD4.quest_desc: [
+		"&aAbsolute&r 131M mB  &cSupreme&r 4.19 billion  &9Cosmic&r 268 billion  &dInfinite&r 34.4 trillion mB"
+		""
+		"You'll also need one for the &2Naquadah Reactor&r's controller."
+	]
+	quest.45A0D07DAB415FD4.title: "Absolute Chemical Tank"
+	quest.45B890D8E7819999.quest_desc: [
+		"The &eChemical Injection Chamber&r uses &aHydrogen Chloride&r: &71 Ore block &7→&r &74 Shards&r."
+		""
+		"Shards then go through the whole 3x chain:"
+		""
+		"&lThe 4x chain:&r"
+		"Ore &7→&r &eInjection Chamber&r &7→&r Shards &7→&r &ePurification Chamber&r &7→&r Clumps &7→&r &eCrusher&r &7→&r Dirty Dust &7→&r &eEnrichment Chamber&r &7→&r Dust &7→&r &eSmelter&r &7→&r Ingot"
+		""
+		"&eTip:&r the later machines get 4 items for every ore, so they become the bottleneck. Upgrade them to &eFactories&r and add &eSpeed Upgrades&r."
+		""
+		"&7&oStuck? Hover over the &eChemical Injection Chamber&7&o and hold &e[W]&7&o to &dPonder&7&o the &f4x&7&o ore line, and how to scale it up with factories.&r"
+	]
+	quest.45B890D8E7819999.quest_subtitle: "Chemical Injection Chamber"
+	quest.45B890D8E7819999.title: "&e4x&r Ore Quadrupling"
+	quest.4601A6ABC6F0BED0.quest_desc: [
+		"The &ePressurized Reaction Chamber&r (PRC) combines an item, a fluid and a gas."
+		""
+		"&lHDPE (plastic):&r"
+		"&71.&r 2 Bio Fuel + Water + Hydrogen &7→&r PRC &7→&r &eSubstrate&r + &aEthene&r"
+		"&72.&r Ethene gas &7→&r &eRotary Condensentrator&r &7→&r liquid Ethene"
+		"&73.&r Substrate + liquid Ethene + Oxygen &7→&r PRC &7→&r &eHDPE Pellet&r"
+		""
+		"3 HDPE Pellets in an Enrichment Chamber make an &eHDPE Sheet&r. You'll need sheets for nuclear tech and the MekaSuit."
+		""
+		"&7&oEthene also burns in the Gas-Burning Generator for much more power than Hydrogen.&r"
+	]
+	quest.4601A6ABC6F0BED0.quest_subtitle: "Pressurized Reaction Chamber"
+	quest.4601A6ABC6F0BED0.title: "Plastics"
+	quest.4715F2F6A2937BE4.quest_desc: [
+		"A tiered Gateway: craft its pearl (see JEI), and open it while World Tier &eFrontier&r is active. It won't open in any other tier."
+		""
+		"Survive every wave for a pile of loot rolled at that tier."
+	]
+	quest.4715F2F6A2937BE4.quest_subtitle: "Leave the Frontier"
+	quest.4715F2F6A2937BE4.title: "Gateway of the First Frontier"
+	quest.472C88664C15FF67.quest_desc: [
+		"A &eBlaze Banker&r runs its own account, separate from any player."
+		""
+		"Use it as a shared team account, or as the till of a shop that several players run together."
+	]
+	quest.472C88664C15FF67.quest_subtitle: "a bank of your own"
+	quest.472C88664C15FF67.title: "Banking with Blazes"
+	quest.4763DD191AC44B70.quest_desc: [
+		"Create Trains carry you and your items across the world."
+		""
+		"&eSteam 'n' Rails&r adds more track types, couplers and other train parts."
+	]
+	quest.4763DD191AC44B70.quest_subtitle: "choo choo"
+	quest.4763DD191AC44B70.title: "All Aboard!"
+	quest.476A01287AFAA4EA.quest_desc: [
+		"&eSmart Chute&r: a chute with a filter that only lets matching items through."
+		"&eSmart Observer&r: sends a redstone signal when a belt, funnel or inventory has a matching item."
+		"&eThreshold Switch&r: reads how full an inventory or tank is and switches on above/below the levels you set."
+		""
+		"Together these keep a factory from flooding itself."
+	]
+	quest.476A01287AFAA4EA.quest_subtitle: "logic for item lines"
+	quest.476A01287AFAA4EA.title: "Smart Logistics"
+	quest.47AF9AC15FA2A564.quest_desc: [
+		"Crafts  Additions' &eRolling Mill&r rolls ingots into &erods&r and plates into &ewires&r, powered by rotation."
+		""
+		"Rods and wires are used for its electrical blocks: connectors, spools, motors and the Tesla Coil."
+	]
+	quest.47AF9AC15FA2A564.quest_subtitle: "rods and wires"
+	quest.47AF9AC15FA2A564.title: "Rolling Mill"
+	quest.47C638A01237A634.quest_desc: [
+		"Mekanism machines run on &cenergy&r (shown in Joules or FE). Pick a first generator:"
+		""
+		"&eHeat Generator&r - burns any furnace fuel. Surrounded by &6Lava&r source blocks it also makes power on its own, no fuel needed."
+		"&eSolar Generator&r - free power during the day, needs open sky."
+		"&eWind Generator&r - free power, the higher you place it the more it makes."
+		"&eBio-Generator&r - burns &aBio Fuel&r, which a Crusher makes from plants and crops."
+		""
+		"Build a few. Your power needs only go up from here."
+	]
+	quest.47C638A01237A634.quest_subtitle: "any generator will do"
+	quest.47C638A01237A634.title: "Let There Be Power"
+	quest.47F26A2E715F2F6A.quest_desc: [
+		"The &eJetpack&r flies on &fHydrogen&r. Fill it by placing it in a Chemical Tank's item slot, or in the separator's Hydrogen slot."
+		""
+		"Press the mode key to switch between Normal, Hover and Off."
+	]
+	quest.47F26A2E715F2F6A.title: "Jetpack!"
+	quest.47F47C44E3B03B3F.quest_desc: [
+		"The coil blocks decide how much energy each rotation makes. Coil efficiency, worst to best:"
+		"Iron 1 · Gold 2 · &bPlatinum 3&r · Ludicrite 5.2 · Ridiculite 7.5 · Inanite 9.8 · &dInsanite 13.7&r"
+		""
+		"Platinum is the best one you can mine. The rest are made from reactor waste, starting in the next quest."
+	]
+	quest.47F47C44E3B03B3F.title: "Better Coils"
+	quest.481CDF035DD7DE40.quest_desc: [
+		"The Ultimate Energy Cube with Energy Tablets, Radiance Alloys and &a2 Emeralds&r."
+		""
+		"&aAbsolute&r 1.02 GJ  &cSupreme&r 4.1 GJ  &9Cosmic&r 16.4 GJ  &dInfinite&r 65.5 GJ"
+		""
+		"Each tier's cube is also part of that tier's Induction Cell and Provider."
+	]
+	quest.481CDF035DD7DE40.title: "Absolute Energy Cube"
+	quest.49118549119742EF.quest_desc: [
+		"The &eFusion Reactor&r is Mekanism's most powerful generator."
+		""
+		"Its &eFusion Reactor Frames&r need &ePolonium Pellets&r, so finish &aPolonium&r in &#5975CFChapter 3&r first."
+		""
+		"It's a fixed-shape multiblock of &eFusion Reactor Frames&r (faces can be &eReactor Glass&r) with the &eController&r on top and &ePorts&r for fuel, water and steam. Check JEI's multiblock preview for the shape."
+		""
+		"&lIgniting it:&r"
+		"&71.&r Fill a &eHohlraum&r with D-T Fuel (put it in a Chemical Tank's item slot) and place it in the controller."
+		"&72.&r Charge a &eLaser Amplifier&r with &eLasers&r, aimed at a &eLaser Focus Matrix&r in the reactor wall."
+		"&73.&r Fire the amplifier with a redstone signal to ignite the plasma."
+		""
+		"Keep it fed with D-T Fuel. Like fission, it can boil water for a turbine."
+	]
+	quest.49118549119742EF.quest_subtitle: "a star in a box"
+	quest.49118549119742EF.title: "&6Fusion"
+	quest.491D8E997D8E1C2B.quest_desc: [
+		"Plain junctions only move for trains with a schedule. An &eAndesite Track Switch&r lets you set the points yourself."
+		""
+		"Click the junction track with it, then place it nearby. Flip it by hand or with &eredstone&r, and it shows which way the points are set. It also works as a Display Link source."
+	]
+	quest.491D8E997D8E1C2B.quest_subtitle: "junctions on command"
+	quest.491D8E997D8E1C2B.title: "Point Work"
+	quest.497C7F0F3678C1A8.quest_desc: [
+		"The &eSchematicannon&r builds a schematic block by block. It pulls blocks from inventories next to it and uses &eGunpowder&r as fuel."
+		""
+		"Its screen lists the blocks you're still missing."
+	]
+	quest.497C7F0F3678C1A8.quest_subtitle: "print a house"
+	quest.497C7F0F3678C1A8.title: "Schematicannon"
+	quest.4A19F05F4B06E423.quest_desc: [
+		"Radioactive Waste Barrels, crafted with &7Lead Blocks&r."
+		""
+		"&aAbsolute&r holds 2,048,000 mB and lets 4 mB decay every second. &dInfinite&r holds 131M mB and lets 256 mB decay every 5 ticks."
+	]
+	quest.4A19F05F4B06E423.title: "Absolute Waste Barrel"
+	quest.4A4C86777E400E7F.quest_desc: ["The &eChemical Oxidizer&r turns solid items into gases. You'll use it for &eSulfur Dioxide&r and later for &eUranium Oxide&r."]
+	quest.4A4C86777E400E7F.title: "Chemical Oxidizer"
+	quest.4A7A0587BE2CE6EC.quest_desc: [
+		"Every ore in the pack has its own vision potion: a &dVision Potion&r brewed with that ore's attuned raw material or gem."
+		""
+		"An active &7Ore Vision&r outlines that ore through walls in a &e5×5 chunk&r area, one 16-block layer above and below yours. You can have several running at once."
+		""
+		"The cheapest tier (&bEterna 30&r) covers the common ores: coal, iron, copper, redstone (from a &cBlock of Redstone&r), lapis, quartz, tin, zinc, salt, sulfur and more. Start with &7Iron Vision&r from &7Attuned Raw Iron&r."
+	]
+	quest.4A7A0587BE2CE6EC.quest_subtitle: "tier 1: Eterna 30"
+	quest.4A7A0587BE2CE6EC.title: "&7Iron Sights"
+	quest.4ACC4D5041857CCB.quest_desc: [
+		"Write a &eTrain Schedule&r: a list of stations to drive to, and conditions to wait for at each one (time, cargo idle, items, redstone, players)."
+		""
+		"Give it to the &edriver&r: right-click the mob or Blaze Burner sitting at the controls. The train starts its route right away, and you can take the schedule back by right-clicking again with an empty hand."
+		""
+		"&7&oA Display Link from a Station to a Display Board makes a departure board.&r"
+	]
+	quest.4ACC4D5041857CCB.quest_subtitle: "trains that drive themselves"
+	quest.4ACC4D5041857CCB.title: "Timetable"
+	quest.4ADA7DD2D78764A5.quest_desc: [
+		"The &dMycelial Reactor&r makes a flat &a25M FE/t&r."
+		""
+		"It only runs while &lall 16&r of your Mycelial Generator types are running at the same time. If any one of them runs out of fuel, the reactor stops."
+		""
+		"It's all or nothing, and it takes a lot of farms, but there's no danger and no waste. The &#5975CFIndustrial Foregoing&r chapter will cover it in more detail."
+	]
+	quest.4ADA7DD2D78764A5.quest_subtitle: "25M FE/t"
+	quest.4ADA7DD2D78764A5.title: "&dMycelial Reactor"
+	quest.4AFF316DDE3A714D.quest_desc: [
+		"The &eInduction Matrix&r is Mekanism's big energy storage &6multiblock&r."
+		""
+		"Build a hollow box (at least 3x3x3) out of &eInduction Casing&r. Faces can use &eStructural Glass&r, and you need at least one &eInduction Port&r in a wall. Fill the inside with &eInduction Cells&r (storage) and &eInduction Providers&r (how much it can output per tick)."
+		""
+		"Use the Configurator on a port to switch it between input and output."
+		""
+		"&7&oPorts need Elite Control Circuits, which come a bit later in this chapter. Hover over the controller items in JEI and press the multiblock button (Just Enough Mekanism Multiblocks) to see example builds.&r"
+	]
+	quest.4AFF316DDE3A714D.quest_subtitle: "a battery the size of a room"
+	quest.4AFF316DDE3A714D.title: "The Induction Matrix"
+	quest.4B45FBAF11B9537A.quest_desc: [
+		"With an Ionic Membrane Upgrade installed, the Advanced Electric Pump extracts:"
+		"&7-&r Uranium Hexafluoride &7→&r &aRich Uranium Fuel&r"
+		"&7-&r Naquadah Hexafluoride &7→&r &2Rich Naquadah Fuel&r"
+		""
+		"Turn the hexafluorides into liquids with a &eRotary Condensentrator&r, place them in the world (a bucket works) and pump them up."
+		""
+		"The reactor burns both Rich fuels together, the way the Fusion Reactor burns Deuterium and Tritium. Click the checkmark once you have both."
+	]
+	quest.4B45FBAF11B9537A.quest_subtitle: "the reactor's real fuel"
+	quest.4B45FBAF11B9537A.title: "Rich Fuels"
+	quest.4B49F5C75C5C9E52.quest_desc: [
+		"Handcrafted has TONS of deco blocks to spice up your base!"
+		""
+		"Just search for @handcrafted to see all the available decorations"
+	]
+	quest.4B92E76ADB354BD6.quest_desc: ["The &eTesla Coil&r, placed above a Depot or belt, charges items that pass under it with &eFE&r. It works with any FE item (batteries, Mekanism tools, jetpacks...) and has its own charging recipes, which JEI lists."]
+	quest.4B92E76ADB354BD6.quest_subtitle: "charging station"
+	quest.4B92E76ADB354BD6.title: "Tesla Coil"
+	quest.4BBCC9C65EB6A99C.quest_desc: [
+		"The &eEnergiser&r is a press for electricity. Put items on a Depot or belt under it and give it &eFE&r from any power source (New Age, Mekanism, Powah, ...)."
+		""
+		"Iron Ingots become &eOvercharged Iron&r. JEI lists every energising recipe and how much energy each one takes."
+		""
+		"Recipe: Andesite Casing + Lightning Rod."
+	]
+	quest.4BBCC9C65EB6A99C.quest_subtitle: "lightning in a box"
+	quest.4BBCC9C65EB6A99C.title: "Energised"
+	quest.4C10A4FE30CFFDDA.quest_desc: [
+		"Every Create machine needs &6rotational force&r."
+		""
+		"&eWater Wheels&r spin from flowing water. A &eWindmill Bearing&r spins any structure of &eSails&r you attach to it."
+		""
+		"Every source gives a certain &cStress Capacity (SU)&r and every machine uses up some of it. Overload the network and everything stops!"
+	]
+	quest.4C10A4FE30CFFDDA.quest_subtitle: "water or wind?"
+	quest.4C10A4FE30CFFDDA.title: "Free Energy"
+	quest.4C1C700F416F171F.quest_desc: ["Upgrade the set to &eNetherite&r. With all three pieces on, you're immune to fire and can walk on the bottom of lava lakes, as long as the tank has air."]
+	quest.4C1C700F416F171F.quest_subtitle: "swim in lava"
+	quest.4C1C700F416F171F.title: "Netherite Diving"
+	quest.4CD8FCB21EA51DC4.quest_desc: [
+		"Mechanical Crafters next to each other form a crafting grid. Some recipes are too big for a crafting table and need these."
+		""
+		"Use your Wrench on the arrows to connect crafters, and give them a little redstone pulse to start."
+	]
+	quest.4CD8FCB21EA51DC4.quest_subtitle: "bigger than 3x3"
+	quest.4CDE13833A95A33D.quest_desc: ["Everything past your first train: &esignals&r, &etimetables&r, switches and couplers, freight, Steam 'n' Rails gauges and &eConductors&r, train decoration, electrified track from Stats  Power, and Hypertubes."]
+	quest.4CDE13833A95A33D.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.4CDE13833A95A33D.title: "&#59CFAAI like Trains"
+	quest.4D1C3352306868F8.quest_desc: [
+		"A sub-chapter that branches off from Chapter 2: Time to Create. It unlocks with &eThe Brass Age&r there."
+		""
+		"The bar counts its completed quests."
+	]
+	quest.4D1C3352306868F8.quest_subtitle: "Sub-chapter of Chapter 2"
+	quest.4D1C3352306868F8.title: "&#59CFAAThe Scheme"
+	quest.4D915E66FBA2DD22.quest_desc: [
+		"You've finished the basics of &6Create&r. This chapter covers everything chapter 2 skipped, plus the addons that don't have a chapter of their own."
+		""
+		"Every row is its own branch. Do them in any order:"
+		"&7-&r &bFluids&r, &cSuperheating  Energising&r, &5Exotic Fans&r"
+		"&7-&r &eLogistics&r, &eWireless  Displays&r, &eKinetic Control&r"
+		"&7-&r &aContraptions&r, &aSchematics&r, the &aEngineer's Kit&r"
+		"&7-&r &3Rods  Wires&r, &3Stuff  Additions&r (jetpacks!)"
+		"&7-&r &dEnchantment Industry&r, &cBig Cannons&r and &fDecoration&r"
+		""
+		"Click the checkmark to start."
+	]
+	quest.4D915E66FBA2DD22.quest_subtitle: "Create, the rest of it"
+	quest.4D915E66FBA2DD22.title: "&6Beyond the Basics"
+	quest.4E385994EBAC94AF.quest_desc: [
+		"An Encased Fan blows items through whatever is in front of it:"
+		""
+		"&9Water&r = &eWashing&r"
+		"&cLava&r = &eBlasting&r"
+		"&6Fire&r = &eSmoking&r"
+		""
+		"Washing &eCrushed Ores&r gives you extra nuggets!"
+	]
+	quest.4E385994EBAC94AF.title: "Bulk Processing"
+	quest.4F863C791CBC2662.quest_desc: [
+		"Spectrum Alloys and Infinite Control Circuits around Planks, with a &aPlutonium Pellet&r and a &bPolonium Pellet&r."
+		""
+		"The top of the ladder: &dInfinite&r factories run 17 processes at once, and &dInfinite&r storage is practically bottomless."
+	]
+	quest.4F863C791CBC2662.title: "&dInfinite Tier Installer"
+	quest.4FC7EE958713B37D.quest_desc: [
+		"Put &eEngineer's Goggles&r on a conductor, then use a &eRemote Lens&r on it to bind it."
+		""
+		"Use the lens to look through that conductor's eyes from anywhere. Good for checking a far-away station or a stuck train."
+	]
+	quest.4FC7EE958713B37D.quest_subtitle: "see what the conductor sees"
+	quest.4FC7EE958713B37D.title: "Spy Glass"
+	quest.4FF1A844047CF591.quest_desc: [
+		"A &eSemaphore&r sits on a pole above a Train Signal and shows its state with a moving arm. The pole can be any material."
+		""
+		"On a Cross Signal with more than one way out, stack a &esecond&r semaphore on top: the bottom arm closes if &oany&r path is blocked, the top one only when &oall&r of them are."
+	]
+	quest.4FF1A844047CF591.quest_subtitle: "signals you can see from far away"
+	quest.4FF1A844047CF591.title: "Semaphores"
+	quest.4FFE796A146DCBD1.quest_desc: [
+		"The &eHandcar&r is a tiny, ready-made train bogey. It needs no Train Casing, so it's the cheapest way to get around on your rails."
+		""
+		"Use a &ewrench&r to pick it back up."
+	]
+	quest.4FFE796A146DCBD1.quest_subtitle: "no engine required"
+	quest.4FFE796A146DCBD1.title: "Pump Trolley"
+	quest.506715AADEF2996D.quest_desc: [
+		"&eHose Pulley&r: lowers a hose into a body of fluid and drains it, or fills it back up. A big enough lake (around 10,000 source blocks) counts as &aendless&r and is never used up."
+		""
+		"&eSmart Fluid Pipe&r: only lets the fluid in its filter slot through."
+		""
+		"&eFluid Valve&r: open or close a pipe line with rotation."
+	]
+	quest.506715AADEF2996D.quest_subtitle: "pumps were only the start"
+	quest.506715AADEF2996D.title: "Plumbing Pro"
+	quest.507B6C3D58BA42DB.quest_desc: [
+		"Uranium Hexafluoride &7→&r &eIsotopic Centrifuge&r &7→&r &aFissile Fuel&r"
+		""
+		"The centrifuge is two blocks tall."
+		""
+		"&lThe whole fuel chain:&r"
+		"Uranium &7→&r Yellow Cake &7→&r Uranium Oxide &7→&r + Hydrofluoric Acid &7→&r Uranium Hexafluoride &7→&r &aFissile Fuel&r"
+		""
+		"Build a buffer of fuel in a Chemical Tank before you start the reactor."
+	]
+	quest.507B6C3D58BA42DB.quest_subtitle: "Isotopic Centrifuge"
+	quest.507B6C3D58BA42DB.title: "Fissile Fuel"
+	quest.50C42ECA8E7548D4.quest_desc: [
+		"Right-click a placed machine with a &eTier Installer&r to turn it into a &eFactory&r: the same machine, but it works on several items at once."
+		""
+		"&7Basic:&r 3 slots  &7Advanced:&r 5  &7Elite:&r 7  &7Ultimate:&r 9"
+		""
+		"Install the next tier on top of an existing factory to upgrade it. You can also craft factories directly. Factories have a &6sorting&r button that spreads items evenly across slots."
+		""
+		"&7&oStuck? Hover over the &eEnrichment Chamber&7&o and hold &e[W]&7&o to &dPonder&7&o how to scale an ore line up with factories and upgrades.&r"
+	]
+	quest.50C42ECA8E7548D4.quest_subtitle: "one machine, many slots"
+	quest.50C42ECA8E7548D4.title: "Factories"
+	quest.5100514C30CBD9BF.quest_desc: ["&eNethersteel&r is the strongest cannon metal. A nethersteel cannon takes huge powder charges without bursting."]
+	quest.5100514C30CBD9BF.quest_subtitle: "the strongest cannon metal"
+	quest.5100514C30CBD9BF.title: "Nethersteel"
+	quest.5122192C767692EF.quest_desc: ["&aAbsolute&r 4,096,000 mB  &cSupreme&r 32.8M  &9Cosmic&r 262M  &dInfinite&r 2.1 billion mB"]
+	quest.5122192C767692EF.title: "Absolute Fluid Tank"
+	quest.519ED2C6E53BED06.quest_desc: ["Wear these to see the speed of a block and the stress capacity and usage of the whole network."]
+	quest.519ED2C6E53BED06.quest_subtitle: "now I see"
+	quest.52027F59582C756D.quest_desc: [
+		"Laser Focus Matrix + 40 mB Lead &7→&r &eMetallurgic Infuser&r &7→&r &eLead-Coated Laser Focus Matrix&r"
+		""
+		"It sits in the reactor wall and takes the ignition laser, like the Fusion Reactor's focus matrix."
+	]
+	quest.52027F59582C756D.title: "Lead-Coated Laser Focus Matrix"
+	quest.5244CD2E1D0C439D.quest_subtitle: "just craft the pickaxe and mine some cobble"
+	quest.5244CD2E1D0C439D.title: "First Tools!"
+	quest.52C5038A2BEB85DC.quest_desc: [
+		"The &eReinforced&r parts allow much bigger reactors. Bigger and taller cores are more efficient: each fuel rod heats its neighbours."
+		""
+		"Fill the gaps between fuel rods with a moderator. Graphite blocks, water and many metal blocks work: JEI shows how good each one is."
+	]
+	quest.52C5038A2BEB85DC.title: "Reinforced Reactor"
+	quest.53041B41738F69F3.quest_desc: [
+		"Click &epay&r to spend &e10 Curator Tickets&r on one level of &aAttack Damage&r (+0.5 attack damage). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"Buy all 10 levels to unlock &aAttack Damage III&r."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.53041B41738F69F3.quest_subtitle: "+0.5 attack damage per level"
+	quest.53041B41738F69F3.title: "Attack Damage II"
+	quest.533931120E9E8EB6.quest_desc: [
+		"The &eBlaze Upgrade Smithing Template&r turns a Blaze Burner into an enchanting machine. Look for it in &cNether&r loot chests (bastions, fortresses)."
+		""
+		"Like other templates, you can duplicate it with Blaze Rods and Netherrack."
+	]
+	quest.533931120E9E8EB6.quest_subtitle: "Nether loot"
+	quest.533931120E9E8EB6.title: "Blaze Upgrade"
+	quest.53428BDD50625FF1.quest_desc: [
+		"&7-&r &eCrafting:&r a Cosmic Control Circuit between two Spectrum Alloys"
+		"&7-&r &eMetallurgic Infuser:&r Cosmic Control Circuit + 1400 mB Spectrum (28 Enriched Spectrum)"
+	]
+	quest.53428BDD50625FF1.title: "&dInfinite Control Circuit"
+	quest.5383863CE0AECE95.quest_desc: [
+		"&eUniversal Cables&r carry power from generators to machines. Machines accept power from any side."
+		""
+		"An &eEnergy Cube&r stores power. By default it takes power on most faces and outputs from the front; change that with the Configurator or the cube's side config."
+		""
+		"Both come in better tiers later (Advanced, Elite, Ultimate) that carry and store much more. JEI shows the recipes."
+	]
+	quest.5383863CE0AECE95.title: "Wiring Up"
+	quest.5389E12926931D51.quest_desc: ["The base of the &2Naquadah Reactor&r's fuel. Keep some &eNaquadah Dust&r too: the reactor's Hohlraum is made from it."]
+	quest.5389E12926931D51.title: "Naquadah Ingot"
+	quest.53C4124C902DD3EA.quest_desc: ["Rerolls the affixes on a piece of gear for rarity materials and levels. It only handles the lower rarities; the full &eReforging Table&r comes at Summit."]
+	quest.53C4124C902DD3EA.quest_subtitle: "Roll again"
+	quest.53C4124C902DD3EA.title: "Simple Reforging Table"
+	quest.53CA003F15A13453.quest_desc: [
+		"&eCreate: Stats  Power&r runs FE along your railway."
+		""
+		"&ePower Track&r is train track with a centre conductor rail. Lay it like any track; it joins normal track. A station platform has to be &lall&r Power Track or none."
+		""
+		"A &eTrack Feeder&r ties one section of rail to your FE grid: click the Power Track where its cable should go, place the cabinet beside the line and wire its back. On the door you pick &eSupply&r, &eCollect&r or &eAuto&r, a rate, and a floor it won't drain below."
+	]
+	quest.53CA003F15A13453.quest_subtitle: "power on the rails"
+	quest.53CA003F15A13453.title: "Electrified"
+	quest.547453FE96BC0048.quest_desc: [
+		"A &eTurbine&r is a casing box with a &eRotor Bearing&r on one wall, a &eShaft&r running through it, &eBlades&r on the shaft, and a ring of &ecoil blocks&r around the shaft past the blades."
+		""
+		"&7-&r A reinforced turbine takes up to &a2000 mB/t&r of steam. Add blades until it can use all of it."
+		"&7-&r Keep it near &a1800 RPM&r (900 also works): set the steam flow and engage the coils from the GUI."
+		"&7-&r One reactor can run several turbines. That's how this branch scales: build more turbines."
+	]
+	quest.547453FE96BC0048.title: "Reinforced Turbine"
+	quest.54760E7FBC051C6C.quest_desc: [
+		"Your first processing machine. It grinds things like Wheat into Flour or Gravel into Flint."
+		""
+		"Throw items in from the top or feed them in with a Funnel."
+	]
+	quest.54760E7FBC051C6C.quest_subtitle: "grind it up"
+	quest.54A383863CE0AECE.quest_desc: [
+		"Equip a full set of &#33FF33Uncommon&r (or better) gear and slay an &cApothic Invader&r."
+		""
+		"Activate it with &eCtrl+T&r once it's unlocked."
+		""
+		"Loot: &#5555FFRare&r becomes the most common rarity and &#BB00BBEpic&r gear shows up regularly. Gems up to &bFlawless&r."
+	]
+	quest.54A383863CE0AECE.quest_subtitle: "Begin your ascent to power"
+	quest.54A383863CE0AECE.title: "&6World Tier: Ascent"
+	quest.54B9BD2C1B3399BA.quest_desc: [
+		"Mekanism: Extras adds four QIO drives above the Supermassive Drive. They need &6no alloys&r, only Antimatter Pellets, Lead and lots of drives:"
+		""
+		"&74&r Supermassive Drives + an &dAntimatter Pellet&r + Lead Ingots. The drives' contents carry over."
+		""
+		"&6512 billion items, 131,072 types&r"
+		""
+		"&7&oEach drive takes four of the one before it, so a Singularity Drive is 256 Supermassive Drives deep.&r"
+	]
+	quest.54B9BD2C1B3399BA.quest_subtitle: "512 billion items, 131,072 types"
+	quest.54B9BD2C1B3399BA.title: "QIO Drive: Collapse"
+	quest.54CE4BFA741ECF20.quest_desc: [
+		"Lead Dust &7→&r &eEnrichment Chamber&r &7→&r &eEnriched Lead&r"
+		""
+		"In the Metallurgic Infuser it counts as &680 mB&r of &7Lead&r, used to coat the reactor's ignition parts."
+	]
+	quest.54CE4BFA741ECF20.quest_subtitle: "80 mB of Lead each"
+	quest.54CE4BFA741ECF20.title: "Enriched Lead"
+	quest.5503D69FDDA5DD93.quest_desc: [
+		"Apotheosis' &eWorld Tiers&r: what unlocks each tier, and the materials, runes, stations and gateways each one opens up."
+		""
+		"This quest completes once the whole chapter is done."
+	]
+	quest.5503D69FDDA5DD93.quest_subtitle: "Harder world, better loot"
+	quest.5503D69FDDA5DD93.title: "&dWorld Tiers"
+	quest.55227EFFC82ED050.quest_desc: [
+		"Put it all together: a &eCreate shop&r stocked from your network and priced in &eNumismatics coins&r, bought from with a &eBank Card&r in the offhand."
+		""
+		"Set it up, test a purchase, then click the checkmark."
+	]
+	quest.55227EFFC82ED050.quest_subtitle: "the economy is yours"
+	quest.55227EFFC82ED050.title: "&6The Scheme"
+	quest.55B9C0236438F220.quest_desc: ["The &eExperience Lantern&r pulls in XP orbs and experience from nearby players and stores it as fluid. It also works on a moving contraption, which makes an XP-collecting mob grinder easy."]
+	quest.55B9C0236438F220.quest_subtitle: "catch every orb"
+	quest.55B9C0236438F220.title: "Experience Lantern"
+	quest.561751CACD3738B3.quest_desc: [
+		"&eSuper Glue&r: drag a box over blocks to glue them into one contraption."
+		"&eChassis&r: linear and radial chassis pull in the blocks next to them, and slime balls set which sides they grab."
+		"&eSticker&r: grabs or lets go of the block in front of it on a redstone signal, so contraptions can pick up and drop blocks."
+	]
+	quest.561751CACD3738B3.quest_subtitle: "bigger contraptions"
+	quest.561751CACD3738B3.title: "Stick Together"
+	quest.56498EE9F77CF7F0.quest_desc: [
+		"Powah reactors burn &aUraninite&r."
+		""
+		"&7-&r Mine &eUraninite Ore&r (poor, normal and dense variants) and energize it for 3, 5 or 10 Uraninite."
+		"&7-&r Or energize a &eUranium Ingot&r (30k FE) into 1 Uraninite, if you'd rather use the uranium you already mine."
+	]
+	quest.56498EE9F77CF7F0.quest_subtitle: "reactor fuel"
+	quest.56498EE9F77CF7F0.title: "Uraninite"
+	quest.57865965C6FD64A6.quest_desc: [
+		"The &eCrusher&r grinds things down: Ingots &7→&r Dust, Obsidian &7→&r Obsidian Dust, plants &7→&r &aBio Fuel&r."
+		""
+		"In the &b3x&r chain it turns &eClumps&r into &eDirty Dust&r. You'll need its dusts (Osmium, Iron, Gold) for the next machines too."
+	]
+	quest.57865965C6FD64A6.title: "Crusher"
+	quest.57DE8C051D4B7EF2.quest_desc: [
+		"Fluid Pipes only move fluids when a powered &eMechanical Pump&r pushes them."
+		""
+		"&eFluid Tanks&r can be stacked and placed side by side to build bigger tanks."
+	]
+	quest.57DE8C051D4B7EF2.title: "Going with the Flow"
+	quest.57EAB5AAE45783F8.quest_desc: [
+		"Build a &aFission Reactor&r! The smallest one is 3x3x4:"
+		""
+		"&7-&r Edges: &eFission Reactor Casing&r. Faces: casing, &eReactor Glass&r or &ePorts&r."
+		"&7-&r Inside: a column of &eFission Fuel Assemblies&r with a &eControl Rod Assembly&r as the top block."
+		"&7-&r &ePorts&r: use the Configurator to set each one to &6Input&r, &6Output Waste&r or &6Output Coolant&r."
+		""
+		"Feed it &aFissile Fuel&r and &9Water&r, send its &fSteam&r to your turbine and its &aNuclear Waste&r to a Radioactive Waste Barrel."
+		""
+		"&cSafety rules:&r"
+		"&7-&r Start with a &6burn rate of 0.1 mB/t&r and raise it slowly while watching the temperature."
+		"&7-&r Never let it run out of coolant, and never let the waste or steam back up."
+		"&7-&r Use the &eLogic Adapter&r to &cSCRAM&r (shut down) automatically on damage or excess waste."
+		"A reactor that takes too much damage &4melts down&r: a huge explosion and radiation everywhere."
+		""
+		"Building it unlocks &#9159CFChapter 4: I GOT THE POWER!&r"
+		""
+		"&7&oStuck? Hover over the &eFission Reactor Casing&7&o and hold &e[W]&7&o to &dPonder&7&o how to build, run and scale up the reactor.&r"
+	]
+	quest.57EAB5AAE45783F8.quest_subtitle: "your first reactor"
+	quest.57EAB5AAE45783F8.title: "&aGo Critical!"
+	quest.5828B679AD674C1D.quest_desc: [
+		"A sub-chapter that branches off from Chapter 3: Bless thy, Mechanism. It unlocks with &eLet There Be Power&r there."
+		""
+		"The bar counts its completed quests."
+	]
+	quest.5828B679AD674C1D.quest_subtitle: "Sub-chapter of Chapter 3"
+	quest.5828B679AD674C1D.title: "&#5975CFI GOT THE POWER!"
+	quest.582F44406884BA3D.quest_desc: [
+		"Blow an Encased Fan through &eSoul Fire&r (or a Soul Campfire) and it &5Haunts&r items instead of smelting them."
+		""
+		"Haunt a &eBell&r to get the &eHaunted Bell&r: ring it and it shows nearby spots where mobs can spawn."
+	]
+	quest.582F44406884BA3D.quest_subtitle: "spooky air"
+	quest.582F44406884BA3D.title: "Haunting"
+	quest.584DE83237CB3C59.quest_desc: [
+		"Tune a &eStock Ticker&r to your network by using it on a Stock Link."
+		""
+		"A ticker needs a &eStock Keeper&r: seat a mob (or place a Blaze Burner) right in front of it. Talk to the keeper to see everything in the network and place orders. Ordered items are packed by the linked Packagers and sent to the address you type in."
+	]
+	quest.584DE83237CB3C59.quest_subtitle: "your own shopkeeper"
+	quest.584DE83237CB3C59.title: "Stock Keeper"
+	quest.58A366A7291EBD12.quest_desc: [
+		"This is by far one of my favourite mods for personalizing your world!"
+		""
+		"It lets you upload custom images to be used in-game!"
+		""
+		"Have fun experimenting with it"
+	]
+	quest.58A366A7291EBD12.title: "Immersive Paintings"
+	quest.58F3BCC88BE16524.quest_desc: ["Energize a &6Blaze Rod&r (or 4 Blaze Powder) into a &6Blazing Crystal&r. It's the material for every Blazing-tier block, including the Blazing Reactor (10k FE/t)."]
+	quest.58F3BCC88BE16524.title: "Blazing Crystals"
+	quest.5954D24CF05D6C93.quest_desc: [
+		"Click &epay&r to spend &e20 Curator Tickets&r on one level of &aMining Speed&r (+4% mining speed). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"This is the last Mining Speed tier."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.5954D24CF05D6C93.quest_subtitle: "+4% mining speed per level"
+	quest.5954D24CF05D6C93.title: "Mining Speed III"
+	quest.5958AFF316DDE3A7.quest_desc: [
+		"Slay the &8Wither&r and equip a full set of &#5555FFRare&r (or better) gear."
+		""
+		"Activate it with &eCtrl+T&r once it's unlocked."
+		""
+		"Loot: &#BB00BBEpic&r is now the most common rarity and the first &#ED7014Mythic&r items drop. &dPerfect&r gems become possible."
+	]
+	quest.5958AFF316DDE3A7.quest_subtitle: "You've reached the top, but not the end"
+	quest.5958AFF316DDE3A7.title: "&cWorld Tier: Summit"
+	quest.5975FC047B01DECC.quest_desc: [
+		"A &eVendor&r sells an item for a set price, or, in buy mode, buys it from players."
+		""
+		"Stock it from below with a hopper or chute, collect the income at the vendor or straight into your account."
+	]
+	quest.5975FC047B01DECC.quest_subtitle: "buy low, sell high"
+	quest.5975FC047B01DECC.title: "Corner Shop"
+	quest.599C9528C498D8A7.quest_desc: [
+		"&eAtomic Alloy&r: infuse a Reinforced Alloy with &5Refined Obsidian&r (Refined Obsidian Dust in the left slot)."
+		""
+		"&eUltimate Control Circuit&r: an Elite circuit between two Atomic Alloys."
+		""
+		"These unlock the &d5x&r tier, nuclear processing and Mekanism's best gadgets."
+	]
+	quest.599C9528C498D8A7.title: "Ultimate Components"
+	quest.59ECF55235AA217A.quest_desc: [
+		"Blow a fan through a block of &eliquid dye&r (from the Fluid Hatch quest) and every item in the air stream gets dyed: wool, glass, concrete, terracotta, and so on."
+		""
+		"Get a bucket of any liquid dye."
+	]
+	quest.59ECF55235AA217A.quest_subtitle: "dye by the stack"
+	quest.59ECF55235AA217A.title: "Bulk Coloring"
+	quest.5A46674A7865965C.quest_desc: [
+		"Salvage &#5555FFRare&r gear in the Salvaging Table to get &eLuminous Crystal Shard&r."
+		""
+		"Ascent makes Rare the main drop. The shards go into the Wayfarer's rune."
+	]
+	quest.5A46674A7865965C.quest_subtitle: "Rare material"
+	quest.5A46674A7865965C.title: "&#5555FFLuminous Crystal Shard"
+	quest.5A5CD7878D40084E.quest_desc: [
+		"The &eSPS&r (Supercritical Phase Shifter) is a multiblock that turns &ePolonium&r into &dAntimatter&r, using an enormous amount of power."
+		""
+		"It's a 7x7x7 box of &eSPS Casing&r with &eSPS Ports&r for polonium in and antimatter out. Power goes in through a &eSupercharged Coil&r placed on a port. Look at JEI's multiblock preview for the exact shape."
+		""
+		"1000 mB of Antimatter in a &eChemical Crystallizer&r makes one &dAntimatter Pellet&r."
+	]
+	quest.5A5CD7878D40084E.quest_subtitle: "Supercritical Phase Shifter"
+	quest.5A5CD7878D40084E.title: "&dAntimatter"
+	quest.5A5F0355D144D641.quest_desc: [
+		"Create Goggles lets you combine &eGoggles&r with a helmet, so you don't have to pick between seeing stress values and wearing armour. JEI shows the recipe for each helmet type."
+		""
+		"Any goggle helmet counts."
+	]
+	quest.5A5F0355D144D641.quest_subtitle: "see stress in style"
+	quest.5A5F0355D144D641.title: "Goggle Armour"
+	quest.5A62B0E6A98D1A05.quest_desc: [
+		"A reactor makes &6heat&r, not power. Cooled with Water, it produces &fSteam&r, and the &eIndustrial Turbine&r turns steam into huge amounts of energy."
+		""
+		"&lHow it's built:&r a hollow box of &eTurbine Casing&r (or Structural Glass on the faces). Inside, in the middle:"
+		"&7-&r a column of &eTurbine Rotors&r from the floor up, each with up to 2 &eTurbine Blades&r (right-click to add them)"
+		"&7-&r a &eRotational Complex&r on top of the rotors"
+		"&7-&r a full layer of &ePressure Dispersers&r around the complex"
+		"&7-&r &eElectromagnetic Coils&r above, touching the complex"
+		"&7-&r &eTurbine Vents&r in the walls/roof above the disperser layer"
+		"&7-&r &eTurbine Valves&r in the lower walls: steam in, power out"
+		""
+		"This quest asks for the parts of a small 5x5 turbine. Look at JEI's multiblock preview for an exact layout. Bigger turbines handle more steam."
+		""
+		"&7&oSaturating Condensers in the vent area turn spent steam back into water.&r"
+	]
+	quest.5A62B0E6A98D1A05.quest_subtitle: "steam into power"
+	quest.5A62B0E6A98D1A05.title: "Industrial Turbine"
+	quest.5A7039EF72D9FA39.quest_desc: [
+		"Steel in hand, it's time for &#5975CFMekanism&r!"
+		""
+		"This chapter takes you from your first Metallurgic Infuser through every tier of Mekanism &6ore processing&r (&a2x&r, &b3x&r, &e4x&r, &d5x&r) and the chemistry behind it, all the way to your first &aFission Reactor&r, which unlocks &#9159CFChapter 4&r."
+		""
+		"After that: plutonium, polonium, antimatter and the MekaSuit. The Fusion Reactor waits in &#9159CFChapter 4&r."
+		""
+		"&7&oStuck? Every quest explains what to do. JEI shows every recipe, and multiblocks have a preview button in JEI (Just Enough Mekanism Multiblocks).&r"
+	]
+	quest.5A7039EF72D9FA39.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.5A7039EF72D9FA39.title: "&#5975CFChapter 3&r Bless thy, Mechanism"
+	quest.5ACC9EAC11EC3D5D.quest_desc: [
+		"A &eDepositor&r gives a redstone pulse when someone pays it the set price."
+		""
+		"Toll gates, paid doors, coin-operated farms: if redstone can do it, you can charge for it."
+	]
+	quest.5ACC9EAC11EC3D5D.quest_subtitle: "insert coin"
+	quest.5ACC9EAC11EC3D5D.title: "Pay to Play"
+	quest.5AE917F4274ECFB2.quest_desc: [
+		"Create Deco adds some cool factory-style building and decoration blocks to this pack!"
+		""
+		"Just search for @createdeco to explore all the available blocks"
+	]
+	quest.5B21606F2EC9CDCF.quest_desc: [
+		"&7-&r &eCrafting:&r an Absolute Control Circuit between two Thermonuclear Alloys"
+		"&7-&r &eMetallurgic Infuser:&r Absolute Control Circuit + 720 mB Thermonuclear (18 Enriched Thermonuclear)"
+		""
+		"From here on, crafting is the cheaper route: the infuser recipe burns three times as much Netherite."
+	]
+	quest.5B21606F2EC9CDCF.title: "&cSupreme Control Circuit"
+	quest.5B24F0A925039F77.quest_desc: [
+		"&eMycelial Generators&r from Industrial Foregoing each burn one kind of thing: the &eFurnace&r one burns fuel, others burn slime, food, potions, enchanted books, mobs, explosives, nether stars and more."
+		""
+		"One alone is a small generator. All 16 together unlock the &dMycelial Reactor&r."
+	]
+	quest.5B24F0A925039F77.quest_subtitle: "Industrial Foregoing"
+	quest.5B24F0A925039F77.title: "Mycelial Basics"
+	quest.5B58C4A8C9854214.quest_desc: ["Counts the sub-chapters you have unlocked so far. The bar fills as you open new ones."]
+	quest.5B58C4A8C9854214.quest_subtitle: "How many sub-chapters you can open"
+	quest.5B58C4A8C9854214.title: "Sub-Chapters Unlocked"
+	quest.5B659F7A5C18B2C0.quest_desc: [
+		"The &eChemical Crystallizer&r grows &eCrystals&r from Clean Slurry: 1000 mB (one ore block) makes &d5 Crystals&r."
+		""
+		"&lThe full 5x chain:&r"
+		"Ore &7→&r &eDissolution Chamber&r (+ Sulfuric Acid) &7→&r Dirty Slurry &7→&r &eWasher&r (+ Water) &7→&r Clean Slurry &7→&r &eCrystallizer&r &7→&r Crystals &7→&r &eInjection Chamber&r (+ HCl) &7→&r Shards &7→&r &ePurification Chamber&r (+ Oxygen) &7→&r Clumps &7→&r &eCrusher&r &7→&r Dirty Dust &7→&r &eEnrichment Chamber&r &7→&r Dust &7→&r &eSmelter&r &7→&r Ingot"
+		""
+		"That's 5 ingots per ore block. Congratulations, you have built the full Mekanism ore line!"
+		""
+		"&7&oEvery step can be a Factory. A Digital Miner feeding this setup is the classic Mekanism endgame base.&r"
+		""
+		"&7&oStuck? Hover over the &eChemical Crystallizer&7&o and hold &e[W]&7&o to &dPonder&7&o the full &f5x&7&o ore line.&r"
+	]
+	quest.5B659F7A5C18B2C0.quest_subtitle: "the full Mekanism ore line"
+	quest.5B659F7A5C18B2C0.title: "&d5x&r Ore Quintupling"
+	quest.5BC76D9D66EC8BD0.quest_desc: [
+		"Atomic Alloy + 40 mB Radiance &7→&r &eMetallurgic Infuser&r &7→&r &aRadiance Alloy&r"
+		""
+		"Half an Enriched Radiance per alloy. This is the &aAbsolute&r tier's alloy."
+		""
+		"&6Upgrading transmitters:&r right-click a Universal Cable, Mechanical Pipe, Pressurized Tube, Logistical Transporter or Thermodynamic Conductor with an Extras alloy to upgrade it one tier in place, just like Mekanism's own alloys."
+	]
+	quest.5BC76D9D66EC8BD0.quest_subtitle: "Absolute tier alloy"
+	quest.5BC76D9D66EC8BD0.title: "&aRadiance Alloy"
+	quest.5C201343C5C1E9C3.quest_desc: [
+		"A &eHypertube Splitter&r links up to three tubes. While travelling, steer with your movement keys to choose the way."
+		""
+		"Wrench it to force a route: &eContinue&r always takes the side tubes, &eCenter&r always the front one. A &eRedstone Detector Attachment&r can switch between the two."
+	]
+	quest.5C201343C5C1E9C3.title: "Pick a Branch"
+	quest.5C7C13332BA04B4A.quest_desc: [
+		"Click &epay&r to spend &e10 Curator Tickets&r on one level of &aMax Health&r (+1 heart). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"Buy all 10 levels to unlock &aMax Health III&r."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.5C7C13332BA04B4A.quest_subtitle: "+1 heart per level"
+	quest.5C7C13332BA04B4A.title: "Max Health II"
+	quest.5CEC4AF424F1FA2D.quest_desc: [
+		"Salvage &#33FF33Uncommon&r gear in the Salvaging Table to get &eTimeworn Fabric&r."
+		""
+		"Frontier makes Uncommon the main drop. Timeworn Fabric goes into the first spawner upgrade rune."
+	]
+	quest.5CEC4AF424F1FA2D.quest_subtitle: "Uncommon material"
+	quest.5CEC4AF424F1FA2D.title: "&#33FF33Timeworn Fabric"
+	quest.5CF7E03DB146939E.quest_desc: [
+		"Brew an &cAwkward Potion&r with an &6Attuned Gold Ingot&r to get a &dVision Potion&r."
+		""
+		"On its own it does nothing, just like the Awkward Potion. It's the base every other vision potion is brewed from."
+		""
+		"Splash and lingering versions and tipped arrows work like they do for vanilla potions."
+	]
+	quest.5CF7E03DB146939E.quest_subtitle: "the awkward stage"
+	quest.5CF7E03DB146939E.title: "&dVision Potion"
+	quest.5D302AB1EE41E383.quest_desc: [
+		"Enchanting in Curate works a bit different. You will learn more in the &dApotheosis: Enchanting&r chapter"
+		""
+		"&7&oThis will unlock the enchantment chapter of Apotheosis&r&r"
+	]
+	quest.5D310CA162C1C920.quest_desc: [
+		"A sub-chapter that branches off from Chapter 2: Time to Create. It unlocks with &eSequenced Assembly&r there."
+		""
+		"The bar counts its completed quests."
+	]
+	quest.5D310CA162C1C920.quest_subtitle: "Sub-chapter of Chapter 2"
+	quest.5D310CA162C1C920.title: "&#59CFAAAdvanced Creations"
+	quest.5D3E1DA747AAAA79.quest_desc: ["Mystical Agriculture's ores have vision potions too: &aInferium&r (Eterna 30, from an &aAttuned Inferium Gemstone&r) and &fProsperity&r (Eterna 45, from an &fAttuned Prosperity Gemstone&r)."]
+	quest.5D3E1DA747AAAA79.quest_subtitle: "mystical prospecting"
+	quest.5D3E1DA747AAAA79.title: "&aEssence Hunter"
+	quest.5D9C88A59AA729DE.quest_desc: [
+		"Click &epay&r to spend &e5 Curator Tickets&r on one level of &aMax Health&r (+1 heart). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"Buy all 10 levels to unlock &aMax Health II&r."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.5D9C88A59AA729DE.quest_subtitle: "+1 heart per level"
+	quest.5D9C88A59AA729DE.title: "Max Health I"
+	quest.5DE78213D0A5026F.quest_desc: [
+		"&cAttuned Redstone&r (Eterna 30) is the redstone of vision potions: brew it into any vision potion to raise its duration from &e3:00&r to &e8:00&r."
+		""
+		"Normal redstone does nothing here. Make a long &6Loot Vision&r to finish this one."
+	]
+	quest.5DE78213D0A5026F.quest_subtitle: "eight minutes of clarity"
+	quest.5DE78213D0A5026F.title: "&cStretching Time"
+	quest.5DEB7063DD5816D7.quest_desc: ["Search for \"Ping Location\" and change it to a Key/Mouse Button that suites you best! (my default button for this was \"Mouse 5\")"]
+	quest.5E51CB9F84E289C6.quest_desc: [
+		"Place a &eFactory Gauge&r on a Packager and tell it what to keep in stock and what it is made from. When the stock runs low, it requests the ingredients from the network and sends them to the machine that makes the product."
+		""
+		"Connect gauges to each other to chain recipes into whole production lines. Gauges on a &eMechanical Crafter&r grid can even lay out the crafting pattern for you."
+	]
+	quest.5E51CB9F84E289C6.quest_subtitle: "keep it in stock"
+	quest.5E51CB9F84E289C6.title: "Factory Floor"
+	quest.5EBA8758954528E0.quest_desc: [
+		"&eCreate Hypertube&r shoots you through glass tubes."
+		""
+		"Hold a tube and right-click a placed tube, then place the second one to connect them. A wrench changes how many segments a connection has."
+		""
+		"A &eHypertube Entrance&r needs at least &e16 RPM&r; the faster it spins, the faster you go. Wrench it to change its mode."
+	]
+	quest.5EBA8758954528E0.quest_subtitle: "for when a train is too slow to board"
+	quest.5EBA8758954528E0.title: "Tube Travel"
+	quest.5F48CA7D41161FBE.quest_desc: [
+		"Enriched Radiance + 120 mB Lava + 120 mB Molten Thermonuclear &7→&r &ePRC&r &7→&r &cEnriched Thermonuclear&r"
+		""
+		"A second, faster PRC step (60 ticks). Each Enriched Thermonuclear is worth &640 mB&r of Thermonuclear in the infuser."
+	]
+	quest.5F48CA7D41161FBE.quest_subtitle: "40 mB of Thermonuclear each"
+	quest.5F48CA7D41161FBE.title: "Enriched Thermonuclear"
+	quest.5F50C1EBDE4CE397.quest_desc: [
+		"Upgrade a placed Cosmic Factory with the &dInfinite Tier Installer&r, or craft it from one: the Cosmic Factory with the tier's alloys, circuits and a Plutonium and a Polonium Pellet."
+		""
+		"&617 processes&r at once."
+	]
+	quest.5F50C1EBDE4CE397.quest_subtitle: "17 processes"
+	quest.5F50C1EBDE4CE397.title: "&dInfinite Factory"
+	quest.5FAB419D9EF3F4D6.quest_desc: [
+		"Every transmitter gets four new tiers. Craft them as &68 of the previous tier around 1 alloy&r, or right-click a placed transmitter with the alloy to upgrade it."
+		""
+		"&aAbsolute&r Universal Cable moves 65.5M J/t. An &dInfinite&r one moves 33.6G J/t."
+	]
+	quest.5FAB419D9EF3F4D6.quest_subtitle: "cables, pipes, tubes, transporters, conductors"
+	quest.5FAB419D9EF3F4D6.title: "Absolute Logistics"
+	quest.607507EBC5B864D7.quest_desc: ["Harvesters collect and replant crops as a contraption moves past them. Ploughs till the ground in front of them."]
+	quest.607507EBC5B864D7.title: "Farming, Automated"
+	quest.609C7E77AB2A3DDF.quest_desc: [
+		"Create: Dragons Plus adds two more fan processing types:"
+		""
+		"&5Bulk Ending&r: blow through &eDragon's Breath&r (the fluid) or a &eDragon Head&r."
+		"&bBulk Freezing&r: blow through &ePowder Snow&r."
+		""
+		"Check JEI for what each one makes, then tick the box."
+	]
+	quest.609C7E77AB2A3DDF.quest_subtitle: "two new fan types"
+	quest.609C7E77AB2A3DDF.title: "Ending  Freezing"
+	quest.60D5DF476E597465.quest_desc: [""]
+	quest.60D5DF476E597465.quest_subtitle: "you know the drill"
+	quest.60D5DF476E597465.title: "Getting Wood"
+	quest.60E0386DC13C986B.quest_desc: ["type \":\" and see what you can find! (Spoilers: THERE IS A TON)"]
+	quest.60E0386DC13C986B.quest_subtitle: ":catjam: CATJAM IN MINECRAFT WOOOOOO :catjam:"
+	quest.614D5D17CCE97137.quest_desc: [
+		"Free the End (slay the &5Ender Dragon&r) and equip a full set of &#BB00BBEpic&r (or better) gear."
+		""
+		"The highest tier: almost everything that drops is &#BB00BBEpic&r or &#ED7014Mythic&r, and gems are mostly &bFlawless&r or &dPerfect&r. So are the monsters."
+	]
+	quest.614D5D17CCE97137.quest_subtitle: "Lose thyself in the mountain's stormy peaks"
+	quest.614D5D17CCE97137.title: "&5World Tier: Pinnacle"
+	quest.620CC1C78152FD09.quest_desc: ["Ridiculite + molten &cRossinite&r &7→&r &eReprocessor&r &7→&r &aInanite&r. Coil efficiency 9.8."]
+	quest.620CC1C78152FD09.title: "Inanite"
+	quest.62A0ABC31518CC01.quest_desc: [
+		"The &b4x&r tier needs &aHydrogen Chloride&r (HCl). Here's the chain:"
+		""
+		"&71.&r Water &7→&r &eThermal Evaporation Plant&r &7→&r &6Brine&r"
+		"&72.&r Brine &7→&r &eElectrolytic Separator&r &7→&r &fSodium&r + &aChlorine&r"
+		"&73.&r Water &7→&r &eElectrolytic Separator&r &7→&r &fHydrogen&r + Oxygen"
+		"&74.&r Hydrogen + Chlorine &7→&r &eChemical Infuser&r &7→&r &aHydrogen Chloride&r"
+		""
+		"Yes, that's a &6second&r Electrolytic Separator: one for water, one for brine. Store the Sodium in a Chemical Tank or dump it; you can use it later as a reactor coolant."
+		""
+		"&7&oShortcut for testing: Salt in a machine's chemical slot gives a tiny bit of HCl.&r"
+	]
+	quest.62A0ABC31518CC01.quest_subtitle: "Chemical Infuser"
+	quest.62A0ABC31518CC01.title: "Hydrogen Chloride"
+	quest.62A3208CFB466344.quest_desc: [
+		"Every Create power plant ends the same way: spin something that turns &6SU&r into &eFE&r."
+		""
+		"The &eAlternator&r (Crafts  Additions) makes &a360 FE/t&r at 256 RPM. It's the simple option for a waterwheel or steam engine you already have."
+	]
+	quest.62A3208CFB466344.quest_subtitle: "rotation into FE"
+	quest.62A3208CFB466344.title: "Alternating Current"
+	quest.632146676F1ED729.quest_desc: [
+		"No Power Track at a station? The &ePortable Power Interface&r charges a train's Capacitor Banks while it waits, or draws power back out of them."
+		""
+		"Put one on the train facing out and one at the station facing the track, up to 2 blocks apart. Only the station side needs a wire. Hold right-click on its side to pick a direction and speed."
+		""
+		"Use the &eTrain charge&r wait condition to leave once the train is charged."
+	]
+	quest.632146676F1ED729.title: "Charging Stop"
+	quest.632637259293F732.quest_desc: [
+		"&eCreate: Numismatics&r adds coins and bank accounts. Coins can't be crafted: they are earned by selling to other players and to the server."
+		""
+		"&lCoin values&r (in spurs):"
+		"&7-&r &eSpur&r: 1"
+		"&7-&r &eBevel&r: 8"
+		"&7-&r &eSprocket&r: 16"
+		"&7-&r &eCog&r: 64"
+		"&7-&r &eCrown&r: 512"
+		"&7-&r &eSun&r: 4096"
+		""
+		"Click the checkmark to continue."
+	]
+	quest.632637259293F732.quest_subtitle: "spurs, bevels and cogs"
+	quest.632637259293F732.title: "&eMoney Talks"
+	quest.63C94C76FD176022.quest_desc: [
+		"Cooled with &bWater&r, the Naquadah Reactor makes &ePolonium-Containing Steam&r instead of normal steam:"
+		""
+		"Polonium-Containing Steam &7→&r &eIndustrial Turbine&r &7→&r power + &ePolonium-Containing Solution&r"
+		"Solution &7→&r &eThermal Evaporation Plant&r &7→&r &bPolonium-208&r (10:1)"
+		"Polonium-208 &7→&r &eSolar Neutron Activator&r &7→&r &bPolonium&r (10:1)"
+		""
+		"A second source of Polonium for your SPS, without burning fissile fuel. Click the checkmark once Polonium-208 is flowing."
+	]
+	quest.63C94C76FD176022.quest_subtitle: "a second Polonium source"
+	quest.63C94C76FD176022.title: "Polonium-208"
+	quest.64033018ACA17619.quest_desc: [
+		"A Powah &eReactor&r is a multiblock of &e36 Reactor blocks&r of the same tier, 3×3 wide and 4 tall. Place them and the structure forms by itself."
+		""
+		"&lFuel:&r Uraninite."
+		"&lBoosters:&r &8Carbon&r (coal, charcoal) and &cRedstone&r. Without carbon the output drops by about a sixth, without redstone by about a third."
+		"&lCooling:&r a reactor heats up as it runs, and heat eats into its output. Feed it a coolant: Water works, the next quest has better options."
+		""
+		"Output per tier: Starter 250, Basic 1k, Hardened 2.5k, Blazing 10k, Niotic 25k, Spirited 100k, &bNitro 500k&r FE/t."
+	]
+	quest.64033018ACA17619.quest_subtitle: "250 FE/t to start"
+	quest.64033018ACA17619.title: "Reactor Online"
+	quest.6423A75BCEA2CC6F.quest_desc: ["Locometal comes in many colours. Load a &ePaint Brush&r with a dye and use it on Locometal blocks to repaint them in place, instead of crafting every colour."]
+	quest.6423A75BCEA2CC6F.title: "Fresh Paint"
+	quest.642707C024106C72.quest_desc: [
+		"Salvage &#ED7014Mythic&r gear in the Salvaging Table to get &eGodforged Pearl&r."
+		""
+		"Mythic gear first drops in Summit and is common in Pinnacle. The pearls unlock the Augmenting Table and the final spawner rune."
+	]
+	quest.642707C024106C72.quest_subtitle: "Mythic material"
+	quest.642707C024106C72.title: "&#ED7014Godforged Pearl"
+	quest.649F2E83D3D447E9.quest_desc: [
+		"Bind a &eConductor Whistle&r by using it on a conductor riding a train. Then use it on any track or station and the train comes to you."
+		""
+		"Using it on air dismisses the auto schedule again. You must own the train to bind or cancel it."
+		""
+		"&7&oDeployers can use whistles on stations too, so a button can call a train.&r"
+	]
+	quest.649F2E83D3D447E9.title: "Summon the Train"
+	quest.64C286AD1685E1FE.quest_desc: [
+		"Every way this pack has to make &lmassive&r amounts of power, one branch per mod:"
+		"&bPowah&r reactors, &cCreate&r's nuclear and New Age reactors, &3Extreme Reactors&r turbines, scaled-up &eMekanism&r fission and fusion, and Industrial Foregoing's &dMycelial Reactor&r."
+	]
+	quest.64C286AD1685E1FE.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.64C286AD1685E1FE.title: "&#5975CFI GOT THE POWER!"
+	quest.64CEB1A22A3DB43A.quest_desc: [
+		"Heat can cost a reactor most of its output, so cooling matters more than anything else."
+		""
+		"&7-&r Fluids go into the reactor's tank: &bWater&r is fine, colder fluids are better."
+		"&7-&r Solid coolants go into the coolant slot: &bSnowballs&r, &bIce&r, &bBlue Ice&r and the best one, &bDry Ice&r (2 Blue Ice, energized)."
+		""
+		"JEI lists every coolant and how cold it is."
+	]
+	quest.64CEB1A22A3DB43A.quest_subtitle: "heat is the enemy"
+	quest.64CEB1A22A3DB43A.title: "Keep It Cool"
+	quest.64D7DB18B5D95969.quest_desc: ["Counts the chapters you have finished (every quest in them done)."]
+	quest.64D7DB18B5D95969.quest_subtitle: "How many chapters you have finished"
+	quest.64D7DB18B5D95969.title: "Chapters Completed"
+	quest.64FF90BA6A94B889.quest_desc: [
+		"Create Stuff  Additions builds its gadgets around three engines, each made by Sequenced Assembly:"
+		""
+		"&eHeat Engine&r (andesite + zinc): andesite jetpack, exoskeleton, flamethrower, grappling whisk."
+		"&eHydraulic Engine&r (copper): copper exoskeleton."
+		"&eSteam Engine&r (brass + propeller): brass jetpack, exoskeleton, portable drill."
+	]
+	quest.64FF90BA6A94B889.quest_subtitle: "Stuff  Additions"
+	quest.64FF90BA6A94B889.title: "Engines"
+	quest.65453E9E7D97A353.quest_desc: [
+		"&eLogistical Transporters&r are Mekanism's item pipes. Items only enter them when something pushes them in: a machine with &eAuto-Eject&r on, or a &eLogistical Sorter&r pulling from a chest."
+		""
+		"Right-click a transporter with the Configurator to set a &6color&r. Colored items only go to matching destinations, which helps keep separate lines apart."
+		""
+		"&7&oAny item pipe from other mods (or Create funnels) works too. Mekanism machines don't care how items arrive.&r"
+	]
+	quest.65453E9E7D97A353.title: "Moving Items"
+	quest.656F13F1E5E22A62.quest_desc: [
+		"The last tier (&bEterna 100&r) is for &eVibranium&r and &5Unobtainium&r."
+		""
+		"Brew &5Unobtainium Vision&r from &5Attuned Raw Unobtainium&r. It costs 100 levels per attunement, so make it a long one."
+	]
+	quest.656F13F1E5E22A62.quest_subtitle: "tier 5: Eterna 100"
+	quest.656F13F1E5E22A62.title: "&5Seeing the Unobtainable"
+	quest.657A983B2216A594.quest_desc: ["Solid shot only knocks things over. &eHE Shells&r explode, but they need a &efuze&r: &eImpact&r, &eTimed&r, &eProximity&r and more. Put the fuze on the shell in a crafting grid or with a Deployer."]
+	quest.657A983B2216A594.quest_subtitle: "things that go boom"
+	quest.657A983B2216A594.title: "Shells  Fuzes"
+	quest.65DC3993737FE8CC.quest_desc: [
+		"The &eSpout&r sits above a Depot or belt and fills whatever passes under it: bottles, buckets, and a lot of Create recipes that need a fluid added to an item."
+		""
+		"The &eItem Drain&r does the opposite: items rolled across it (or dropped on it) are emptied into its tank, and the empty container moves on."
+		""
+		"Pipe a tank into the Spout, pipe the Drain out to a tank, and fluids can ride your belts like any other item."
+	]
+	quest.65DC3993737FE8CC.quest_subtitle: "fluids, meet items"
+	quest.65DC3993737FE8CC.title: "Fill  Drain"
+	quest.65F0897BE28E9EEF.quest_desc: [
+		"Create: Dragons Plus adds the &eFluid Hatch&r. Put it on a Fluid Tank and right-click it with a bucket (or any fluid container) to empty it into the tank. Sneak-right-click to fill your container from the tank instead."
+		""
+		"Dragons Plus also adds &eliquid dyes&r: mix a dye into Water in a Basin. You'll need them for &dBulk Coloring&r in the fan row."
+	]
+	quest.65F0897BE28E9EEF.quest_subtitle: "buckets, but faster"
+	quest.65F0897BE28E9EEF.title: "Hatch It"
+	quest.6616AA874001CF9F.quest_desc: ["The &eSchematic Table&r writes a schematic file onto an &eEmpty Schematic&r. Hold the result to see a preview you can move and rotate before printing."]
+	quest.6616AA874001CF9F.quest_subtitle: "upload"
+	quest.6616AA874001CF9F.title: "Schematic Table"
+	quest.6627AC4140DA1DC2.quest_desc: ["&cRuby&r, &9Sapphire&r and &aPeridot&r are all tier 3 (&bEterna 60&r). Attune one gem of each and brew all three."]
+	quest.6627AC4140DA1DC2.quest_subtitle: "red, blue and green"
+	quest.6627AC4140DA1DC2.title: "&cGem Hunter"
+	quest.669FDE689EA23586.quest_desc: ["Attune resources at an &dApothic Enchanting Table&r and brew them into potions that let you see &6loot&r and &7ores&r through walls."]
+	quest.669FDE689EA23586.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.669FDE689EA23586.title: "&dSecond Sight"
+	quest.66DE73F417A201AD.quest_desc: [
+		"A sub-chapter that branches off from Chapter 3: Bless thy, Mechanism. It unlocks with &eUltimate Components&r there."
+		""
+		"The bar counts its completed quests."
+	]
+	quest.66DE73F417A201AD.quest_subtitle: "Sub-chapter of Chapter 3"
+	quest.66DE73F417A201AD.title: "&#5975CFMekanism: Extras"
+	quest.6734B5EB2E5BE198.quest_desc: [
+		"The &eWeighted Ejector&r throws whatever is on it (items, mobs, &oyou&r) to a target block."
+		""
+		"Right-click the target with the Ejector in hand, then place it. Wrench it to change the stack size it waits for."
+	]
+	quest.6734B5EB2E5BE198.quest_subtitle: "yeet"
+	quest.6734B5EB2E5BE198.title: "Weighted Ejector"
+	quest.67923D07757FA325.quest_desc: [
+		"Create Deco adds &ecatwalks&r, &esheet metal&r, decals, bars, lamps and doors in every Create metal. Make your factory look like a factory."
+		""
+		"Craft any catwalk or sheet metal."
+	]
+	quest.67923D07757FA325.quest_subtitle: "industrial chic"
+	quest.67923D07757FA325.title: "Create Deco"
+	quest.6814A2BC786A6D2D.quest_desc: [
+		"A &eLarge Cogwheel&r meshed diagonally with a small one doubles (or halves) the speed."
+		""
+		"Faster machines work faster, but they also cost more stress. A &eGearbox&r sends rotation around corners."
+	]
+	quest.6814A2BC786A6D2D.title: "Change of Pace"
+	quest.686306F3C6C6992F.quest_desc: [
+		"You've built it all: fluids, fans, logistics, contraptions, jetpacks, enchanting machines and cannons."
+		""
+		"There isn't much left in Create that you haven't done."
+	]
+	quest.686306F3C6C6992F.quest_subtitle: "every branch, done"
+	quest.686306F3C6C6992F.title: "&6Master Engineer"
+	quest.68793F847BD3B4E3.quest_desc: ["Energize an &aEmerald&r (1M FE) into a &aSpirited Crystal&r for the Spirited tier (Reactor: 100k FE/t)."]
+	quest.68793F847BD3B4E3.title: "Spirited Crystals"
+	quest.68C8DFC1D552BB40.quest_desc: [
+		"A &eList Filter&r holds up to 18 items. An &eAttribute Filter&r matches by property: \"is smeltable\", \"has enchant\", \"is in tag\" and more."
+		""
+		"Put them in the filter slot of a funnel, chute, Deployer, Mechanical Arm or Threshold Switch."
+	]
+	quest.68C8DFC1D552BB40.quest_subtitle: "only the good stuff"
+	quest.68C8DFC1D552BB40.title: "Filters"
+	quest.68E0F9C270C32903.quest_desc: [
+		"The third tier (&bEterna 60&r) is for the valuable stuff: diamonds, platinum, iridium and the gems."
+		""
+		"&aEmerald Vision&r is the odd one out: plain emeralds already brew Loot Vision, so it uses an &aAttuned Block of Emerald&r instead."
+		""
+		"Brew &bDiamond Vision&r from an &bAttuned Diamond&r."
+	]
+	quest.68E0F9C270C32903.quest_subtitle: "tier 3: Eterna 60"
+	quest.68E0F9C270C32903.title: "&bDiamonds in the Rough"
+	quest.69E8F3CC7E123845.quest_desc: [
+		"&eStats  Power&r has its own generators and storage:"
+		""
+		"&7-&r &eIndustrial Alternator:&r the most FE from a single block, at the cost of more stress than power. Build it when space is short."
+		"&7-&r &eCapacitor Banks:&r touching banks merge into one big battery, and a merged bank holds more than its blocks would apart. One cable on any face reaches the whole bank."
+		""
+		"Its book and ponder scenes explain the rest of the grid: wires, breakers and connectors."
+	]
+	quest.69E8F3CC7E123845.quest_subtitle: "Stats  Power"
+	quest.69E8F3CC7E123845.title: "Industrial Wiring"
+	quest.6AC29A0DB48B93B6.quest_desc: [
+		"Reactors turn uranium into &3Cyanite&r. Don't throw it away."
+		""
+		"&7-&r The &eReprocessor&r combines waste ingots with a fluid to make the next metal: 2 Cyanite + Water &7→&r &9Blutonium&r."
+		"&7-&r The &eFluidizer&r melts ingots into the fluids the Reprocessor needs for the later steps."
+		""
+		"Both are multiblocks: JEI's multiblock preview shows how to build them. Blutonium is also a reactor fuel."
+	]
+	quest.6AC29A0DB48B93B6.quest_subtitle: "waste into metals"
+	quest.6AC29A0DB48B93B6.title: "Reprocessing"
+	quest.6B5069A2007A2C7C.quest_desc: [
+		"&cCreate Nuclear&r is the most dangerous reactor in the pack: radiation, irradiated mobs and a reactor that can &cexplode&r and damage the land around it."
+		""
+		"Make the full &eAnti-Radiation Suit&r before you go near one. You can dye it in any colour."
+	]
+	quest.6B5069A2007A2C7C.quest_subtitle: "dress for the job"
+	quest.6B5069A2007A2C7C.title: "Rad Suit"
+	quest.6B774868C7492E2F.quest_desc: [
+		"The &eThermal Evaporation Plant&r is a multiblock that boils &9Water&r down into &6Brine&r (and Brine into &dLithium&r, for much later)."
+		""
+		"It's a hollow tower with a &64x4 base&r, 3 to 18 blocks tall, open at the top. Walls are &eThermal Evaporation Blocks&r, with one &eController&r and &eValves&r in the walls. Pipe Water in through a valve and pull Brine out of another."
+		""
+		"It works faster the &6hotter&r it is: taller towers, hot biomes (desert, Nether), or a &eResistive Heater&r feeding heat in all help."
+		""
+		"&7&oThe controller's GUI shows its temperature. Use JEI's multiblock preview to see a layout.&r"
+		""
+		"&7&oStuck? Hover over the &eThermal Evaporation Controller&7&o and hold &e[W]&7&o to &dPonder&7&o how to build the plant, its bigger tiers and the large plant.&r"
+	]
+	quest.6B774868C7492E2F.quest_subtitle: "water into brine"
+	quest.6B774868C7492E2F.title: "Thermal Evaporation Plant"
+	quest.6BBF1650E6DF5D04.quest_desc: [
+		"Create: Enchantment Industry turns experience into a fluid."
+		""
+		"Right-click an &eItem Drain&r with a &eMechanical Grindstone&r to make a Grindstone Drain, then put another grindstone on top and power it. It grinds Experience Nuggets, Blocks of Experience and other XP items into &aLiquid Experience&r."
+	]
+	quest.6BBF1650E6DF5D04.quest_subtitle: "XP by the bucket"
+	quest.6BBF1650E6DF5D04.title: "Liquid Experience"
+	quest.6BC31518CC0185B8.quest_desc: ["Upgrades or rerolls a single affix on an item instead of the whole thing. Needs a Godforged Pearl and a Nether Star."]
+	quest.6BC31518CC0185B8.quest_subtitle: "Push one affix further"
+	quest.6BC31518CC0185B8.title: "Augmenting Table"
+	quest.6BE87D8C8DA07311.quest_desc: [
+		"Glass, Shining Alloys and an HDPE Sheet."
+		""
+		"Only fits the &eAdvanced Electric Pump&r. It lets the pump pull the reactor's Rich fuels out of liquid hexafluorides."
+	]
+	quest.6BE87D8C8DA07311.title: "Ionic Membrane Upgrade"
+	quest.6C50AFB6E9FB123D.quest_desc: [
+		"Funnels pull items out of inventories and push them into inventories, belts and depots."
+		""
+		"Combine them with &eChutes&r to move items up and down."
+	]
+	quest.6C50AFB6E9FB123D.title: "Funnel Vision"
+	quest.6CA3A70BA21DE27B.quest_desc: [
+		"Smith a Blaze Burner with an &eAnvil&r and the template."
+		""
+		"It merges enchantments like an anvil but with &ano repair cost&r. Its modes: &eApplication&r puts Enchanting Templates onto items, and &eExtract&r strips an enchantment off an item or book onto a blank template."
+	]
+	quest.6CA3A70BA21DE27B.quest_subtitle: "an anvil with no repair cost"
+	quest.6CA3A70BA21DE27B.title: "Blaze Forger"
+	quest.6CA8E7548D44529B.quest_desc: [
+		"A tiered Gateway: craft its pearl (see JEI), and open it while World Tier &ePinnacle&r is active. It won't open in any other tier."
+		""
+		"Survive every wave for a pile of loot rolled at that tier."
+	]
+	quest.6CA8E7548D44529B.quest_subtitle: "At the Pinnacle"
+	quest.6CA8E7548D44529B.title: "Gateway of the Apothic Pinnacle"
+	quest.6CC45A97CE2C702C.quest_desc: [
+		"The fourth tier (&bEterna 80&r) needs a serious enchanting setup."
+		""
+		"&4Ancient Debris Vision&r is brewed from &4Attuned Netherite Scrap&r. Mining blind for debris in the Nether is over."
+	]
+	quest.6CC45A97CE2C702C.quest_subtitle: "tier 4: Eterna 80"
+	quest.6CC45A97CE2C702C.title: "&4Debris Detector"
+	quest.6D25095C1C2671E8.quest_desc: [
+		"The &eLinked Controller&r binds its 6 buttons to Redstone Link frequencies. Hold it and press the keys to work your machines, or put it on a Lectern for a control desk."
+		""
+		"It works great for driving contraptions."
+	]
+	quest.6D25095C1C2671E8.quest_subtitle: "a gamepad for machines"
+	quest.6D25095C1C2671E8.title: "Remote Control"
+	quest.6DB152B2A4965B14.quest_desc: ["The &eBrass Jetpack&r burns fuel and water to make steam. It flies higher and faster and also lets you swim fast underwater."]
+	quest.6DB152B2A4965B14.quest_subtitle: "steam powered flight"
+	quest.6DB152B2A4965B14.title: "Brass Jetpack"
+	quest.6DBCA290A9EAB706.quest_desc: [
+		"&eRight-click&r a Create block to rotate it."
+		"&eShift + right-click&r to pick it up instantly."
+	]
+	quest.6DBCA290A9EAB706.quest_subtitle: "a curator's best friend"
+	quest.6DF216C33F8F3201.quest_desc: [
+		"Blaze Burners under a Fluid Tank filled with water turn it into a &eBoiler&r. Attach Steam Engines to the tank for a huge amount of stress capacity."
+		""
+		"Look at the tank with your Goggles to see how to size your boiler."
+	]
+	quest.6DF216C33F8F3201.title: "Full Steam Ahead"
+	quest.6E2047FEC33B0611.quest_subtitle: "one tape to measure it all!"
+	quest.6E82CBED8CF16B74.quest_desc: ["The &eSpeedometer&r and &eStressometer&r show a network's speed and how much of its stress capacity is used. A Display Link can read both."]
+	quest.6E82CBED8CF16B74.quest_subtitle: "know your network"
+	quest.6E82CBED8CF16B74.title: "Measure Everything"
+	quest.6F28D015A2AA0B9D.quest_desc: [
+		"Iron Sheets show up in almost every Create recipe from here on."
+		""
+		"Set up a little automatic press line now and you won't have to think about them again."
+	]
+	quest.6F28D015A2AA0B9D.quest_subtitle: "bread and butter"
+	quest.6F28D015A2AA0B9D.title: "Iron Sheets"
+	quest.6F334F6082AD2A63.quest_desc: [
+		"Yellow Cake &7→&r &eChemical Oxidizer&r &7→&r &eUranium Oxide&r (250 mB each)"
+		""
+		"Store it in a Chemical Tank or pipe it straight on. Click the checkmark when it's flowing."
+	]
+	quest.6F334F6082AD2A63.title: "Uranium Oxide"
+	quest.6F91FE1B97CDE77F.quest_desc: [
+		"Copycats+ adds dozens of &ecopycat&r shapes (slopes, beams, boards, layers, fences...). Right-click one with a block and it takes on that block's look."
+		""
+		"Any copycat counts."
+	]
+	quest.6F91FE1B97CDE77F.quest_subtitle: "any block, any shape"
+	quest.6F91FE1B97CDE77F.title: "Copycats"
+	quest.700A48608DC0C77F.quest_subtitle: "locate biomes using this"
+	quest.709C83DD6C163548.quest_desc: [
+		"A Create Nuclear reactor runs on two kinds of rods:"
+		"&7-&r &aUranium Rods&r make the heat."
+		"&7-&r &8Graphite Rods&r cool and moderate it."
+		""
+		"Their ratio and layout decide how hot the reactor runs. Hover over a rod to see its stats."
+	]
+	quest.709C83DD6C163548.title: "Fuel Rods"
+	quest.71243810CD668F3E.quest_desc: [
+		"You built your first &eIndustrial Turbine&r in chapter 3. Now make it big."
+		""
+		"&lHow much steam it can take:&r"
+		"min(rotor volume × &eDispersers&r × 1280, &eVents&r × 32,000) mB/t"
+		"&lHow much power that makes:&r"
+		"steam flow × 10/28 × min(blades, &eCoils&r × 4)"
+		""
+		"So a bigger turbine needs more vents, more dispersers, and enough coils for its blades. The largest turbine is 17×17×18."
+		""
+		"&eSaturating Condensers&r in the vent layer turn the used steam back into water. Pipe it back to the reactor and you never need a water source again."
+	]
+	quest.71243810CD668F3E.quest_subtitle: "scaling up chapter 3"
+	quest.71243810CD668F3E.title: "Big Turbine"
+	quest.713057C4528C839C.quest_desc: [
+		"Two Entangloporters on the same &6frequency&r share their contents: items, fluids, chemicals, energy and heat, anywhere, even across dimensions."
+		""
+		"Perfect for getting power or materials out of a remote base."
+	]
+	quest.713057C4528C839C.title: "Quantum Entangloporter"
+	quest.715966A8340FF389.quest_desc: [
+		"A tiered Gateway: craft its pearl (see JEI), and open it while World Tier &eAscent&r is active. It won't open in any other tier."
+		""
+		"Survive every wave for a pile of loot rolled at that tier."
+	]
+	quest.715966A8340FF389.quest_subtitle: "Finish your Ascent"
+	quest.715966A8340FF389.title: "Gateway of the Sunlit Ascent"
+	quest.716C86ADE423A084.quest_desc: [
+		"A sub-chapter that branches off from Chapter 2: Time to Create. It unlocks with &eAll Aboard!&r there."
+		""
+		"The bar counts its completed quests."
+	]
+	quest.716C86ADE423A084.quest_subtitle: "Sub-chapter of Chapter 2"
+	quest.716C86ADE423A084.title: "&#59CFAAI like Trains"
+	quest.71C1CD6AD0AE05D1.quest_desc: [
+		"&5Refined Obsidian&r is the key to Mekanism's top tier."
+		""
+		"Obsidian &7→&r &eCrusher&r &7→&r Obsidian Dust &7→&r &eMetallurgic Infuser&r (+ Diamond) &7→&r Refined Obsidian Dust &7→&r &eOsmium Compressor&r &7→&r Refined Obsidian Ingot"
+		""
+		"The &eOsmium Compressor&r uses &bOsmium Ingots&r as fuel: put them in its extra slot."
+	]
+	quest.71C1CD6AD0AE05D1.quest_subtitle: "Osmium Compressor"
+	quest.71C1CD6AD0AE05D1.title: "Refined Obsidian"
+	quest.736964FEDB10DA4B.quest_desc: ["Polished Rose Quartz on an Iron Sheet. Most brass machines need one of these."]
+	quest.7375D4D5516B6FE8.quest_desc: [
+		"The &cSupreme&r tier runs on &cThermonuclear&r, which starts in a &ePressurized Reaction Chamber&r:"
+		""
+		"Netherite Ingot + 500 mB Lava + 500 mB &6Superheated Sodium&r &7→&r &ePRC&r &7→&r 240 mB &cMolten Thermonuclear&r"
+		""
+		"Superheated Sodium comes out of a sodium-cooled Fission Reactor (&eSodium Cooling&r in chapter 3). Split some off before it reaches the Thermoelectric Boiler."
+		""
+		"Each reaction takes 900 ticks, so give the PRC Speed Upgrades."
+		""
+		"Molten Thermonuclear is a chemical, so click the checkmark once you have some."
+	]
+	quest.7375D4D5516B6FE8.quest_subtitle: "a chemical: click the checkmark"
+	quest.7375D4D5516B6FE8.title: "&cMolten Thermonuclear"
+	quest.7424F1FA2DA46674.quest_desc: [
+		"An electric furnace. Put it right after your Enrichment Chamber and let the chamber auto-eject its dust straight into it."
+		""
+		"Two machines side by side, with the right side config, is already a working ore doubler."
+	]
+	quest.7424F1FA2DA46674.title: "Energized Smelter"
+	quest.7431084D3E65C5AE.quest_desc: [
+		"Radiance Alloy + 120 mB Thermonuclear &7→&r &eMetallurgic Infuser&r &7→&r &cThermonuclear Alloy&r"
+		""
+		"3 Enriched Thermonuclear per alloy, which works out to about &61.5 Netherite Ingots&r per alloy. Time to automate Ancient Debris!"
+	]
+	quest.7431084D3E65C5AE.quest_subtitle: "Supreme tier alloy"
+	quest.7431084D3E65C5AE.title: "&cThermonuclear Alloy"
+	quest.7433AE9E00C434DB.quest_desc: [
+		"Your reactor's &aNuclear Waste&r is a resource!"
+		""
+		"Nuclear Waste &7→&r &eIsotopic Centrifuge&r &7→&r &ePlutonium&r"
+		"Plutonium + Fluorite Dust + Water &7→&r &ePressurized Reaction Chamber&r &7→&r &ePlutonium Pellet&r"
+		""
+		"The leftover &7Spent Nuclear Waste&r goes into a waste barrel."
+		""
+		"&7&oPlutonium pellets can be reprocessed into more Fissile Fuel, and they're needed for QIO drives and the SPS.&r"
+	]
+	quest.7433AE9E00C434DB.title: "Plutonium"
+	quest.74D8459D66ADF147.quest_desc: ["2 Blutonium + 1000 mB molten &3Cyanite&r &7→&r &eReprocessor&r &7→&r &aLudicrite&r. Coil efficiency 5.2."]
+	quest.74D8459D66ADF147.title: "Ludicrite"
+	quest.74E2FF0A7797591C.quest_desc: [
+		"Buckets, Thermonuclear Alloys, an Electric Pump and Osmium Blocks."
+		""
+		"On its own it's a faster Electric Pump. Its real job comes with the &eIonic Membrane Upgrade&r."
+	]
+	quest.74E2FF0A7797591C.title: "Advanced Electric Pump"
+	quest.750B48B560831948.quest_desc: [
+		"Glass, Thermonuclear Alloys and a Chest."
+		""
+		"The &eStack Upgrade&r makes a factory process &6several items per operation&r: every upgrade doubles it, up to &68 upgrades = 256x&r. The factory GUI shows it as \"Parallel: 256x\"."
+		""
+		"&7&oIt only fits Mekanism: Extras factories (Absolute and up), not normal Mekanism machines.&r"
+	]
+	quest.750B48B560831948.quest_subtitle: "up to 256x parallel"
+	quest.750B48B560831948.title: "Stack Upgrade"
+	quest.75152098D548F098.quest_desc: ["&eIndustrial Foregoing: Extended Utilities&r adds the &5Dragon Generator&r, a generator that burns dragon-themed fuels. JEI lists them and how much each one makes."]
+	quest.75152098D548F098.quest_subtitle: "IF: Extended Utilities"
+	quest.75152098D548F098.title: "Dragon Power"
+	quest.751E75FDD992E0E0.quest_desc: [
+		"Click &epay&r to spend &e5 Curator Tickets&r on one level of &aMining Speed&r (+4% mining speed). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"Buy all 10 levels to unlock &aMining Speed II&r."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.751E75FDD992E0E0.quest_subtitle: "+4% mining speed per level"
+	quest.751E75FDD992E0E0.title: "Mining Speed I"
+	quest.75691C516160E8DE.quest_desc: [
+		"Place a Mechanical Mixer above a Basin to mix ingredients together."
+		""
+		"Some recipes need &6heat&r. JEI shows the required heat level under the Basin."
+	]
+	quest.75691C516160E8DE.quest_subtitle: "whisk it"
+	quest.7582B0B9173BCED5.quest_desc: ["Uses Antimatter to transmute items: Coal into Diamonds, Tin into Iron, Obsidian into Crying Obsidian and more. JEI lists every recipe."]
+	quest.7582B0B9173BCED5.title: "Antiprotonic Nucleosynthesizer"
+	quest.75B15F8E7C732AC9.quest_desc: [
+		"36 &bNitro Reactor&r blocks make a reactor that produces up to &a500k FE/t&r."
+		""
+		"Every Powah reactor is independent and needs no special fuel chain, so you can simply build more of them. Keep each one fed with Uraninite, carbon, redstone and Dry Ice, and they'll run near full output."
+	]
+	quest.75B15F8E7C732AC9.quest_subtitle: "500k FE/t, and you can build more"
+	quest.75B15F8E7C732AC9.title: "&bNitro Reactor"
+	quest.75B9AF4B8788EFD5.quest_desc: ["You can brew a vision potion for every ore in the pack, and nothing hides loot from you any more."]
+	quest.75B9AF4B8788EFD5.quest_subtitle: "nothing stays hidden"
+	quest.75B9AF4B8788EFD5.title: "&dAll-Seeing"
+	quest.75C40380D60A0EBB.quest_desc: ["These can spawn randomly in your world but they are also not that expensive to build by yourself! Really useful to get around"]
+	quest.75C40380D60A0EBB.title: "Waystones"
+	quest.767306D373A320C4.quest_desc: [
+		"The &eBrass Track Switch&r does everything the andesite one does, and can also be &ethrown automatically&r for scheduled trains."
+		""
+		"Use a wrench on it to choose who may set it: &eManual  Scheduled Trains&r or &eManual Trains Only&r."
+	]
+	quest.767306D373A320C4.title: "Automatic Points"
+	quest.779DD66F61F0C1C0.quest_desc: [
+		"Click &epay&r to spend &e10 Curator Tickets&r on one level of &aMining Speed&r (+4% mining speed). The level is applied immediately."
+		""
+		"You can buy &610 levels&r here; the task shows your progress."
+		"Buy all 10 levels to unlock &aMining Speed III&r."
+		""
+		"Check your balance with &e/tickets&r. Upgrades survive death."
+	]
+	quest.779DD66F61F0C1C0.quest_subtitle: "+4% mining speed per level"
+	quest.779DD66F61F0C1C0.title: "Mining Speed II"
+	quest.781DFD4209DA7EBB.quest_desc: ["Mekanism eats &9osmium&r, and fission eats &auranium&r. Both are tier 2 (&bEterna 45&r): brew them from their attuned raw ores."]
+	quest.781DFD4209DA7EBB.quest_subtitle: "for the tech player"
+	quest.781DFD4209DA7EBB.title: "&9Prospector"
+	quest.7877A4F166BB9712.quest_desc: ["Upgrade the Basic Energiser with &eOvercharged Gold&r and Lightning Rods. It charges faster and can handle the bigger recipes."]
+	quest.7877A4F166BB9712.quest_subtitle: "faster charging"
+	quest.7877A4F166BB9712.title: "Advanced Energiser"
+	quest.78914EAF5C546A7C.quest_desc: [
+		"The gadgets run on &efuel&r and some also need &ewater&r. You can top them up by hand with coal or water, but the tanks do it for you."
+		""
+		"&eFueling Tank&r: recharges fuel in gadgets and armour you carry."
+		"&eFilling Tank&r: refills water."
+		""
+		"Medium and large versions hold more."
+	]
+	quest.78914EAF5C546A7C.quest_subtitle: "refuel station"
+	quest.78914EAF5C546A7C.title: "Tanks"
+	quest.78E3C07F1A012964.quest_desc: ["4 for the table, 10 for the portal!"]
+	quest.790D8E7819999E1C.quest_desc: ["The fuel for the Augmenting Table."]
+	quest.790D8E7819999E1C.quest_subtitle: "Augmenting fuel"
+	quest.790D8E7819999E1C.title: "Sigil of Enhancement"
+	quest.79CF0CF92197B579.quest_desc: [
+		"Upgrades a mob spawner (right-click it with the rune). Each World Tier unlocks a stronger rune; this one is built from the Frontier material."
+		""
+		"Check JEI for the exact recipe."
+	]
+	quest.79CF0CF92197B579.quest_subtitle: "Frontier spawner upgrade"
+	quest.79CF0CF92197B579.title: "Frontiersman's Spawner Upgrade Rune"
+	quest.7A2F11088D29B146.quest_desc: [
+		"Zinc Ore is found deep underground. Crushing it gives you even more."
+		""
+		"You will need plenty of it for Brass."
+	]
+	quest.7A2F11088D29B146.quest_subtitle: "deep down"
+	quest.7A2F11088D29B146.title: "Zinc"
+	quest.7A51B866F8AC8680.quest_desc: [
+		"Build a portal frame out of &eTeleporter Frames&r (2 wide, 3 tall inside) with a &eTeleporter&r block in it. Give two teleporters the same frequency to link them."
+		""
+		"Frames need &eRefined Glowstone&r, made like Refined Obsidian but from Glowstone. The &ePortable Teleporter&r does the same from your inventory."
+	]
+	quest.7A51B866F8AC8680.title: "Teleporter"
+	quest.7B3DA007F8D7D55A.quest_desc: [
+		"A powered do-it-all tool: pickaxe, shovel, axe, hoe and weapon in one. Sneak-scroll to change its mode, including vein mining."
+		""
+		"Charge it in an Energy Cube's item slot or on a &eChargepad&r."
+	]
+	quest.7B3DA007F8D7D55A.title: "Atomic Disassembler"
+	quest.7B3E7ED3287FA222.quest_desc: [
+		"Brew a &dVision Potion&r with an &aAttuned Emerald&r (Eterna 45) for &6Loot Vision&r."
+		""
+		"For 3 minutes, every container that still has loot in it is outlined through walls: &eLootr&r chests you haven't opened yet and any other chest, barrel or pot that still has its loot table."
+		""
+		"It reaches about &e4 chunks&r around you and &e64 blocks&r up and down, and refreshes every couple of seconds. Drink one before you walk into a structure and you won't miss a chest."
+	]
+	quest.7B3E7ED3287FA222.quest_subtitle: "X marks the spot"
+	quest.7B3E7ED3287FA222.title: "&6Loot Vision"
+	quest.7BA8F05CE52F7553.quest_desc: [
+		"Time to put that &eAndesite Alloy&r to use!"
+		""
+		"This chapter takes you through &6Create&r, from your first spinning cogwheel all the way to &7Steel&r, which you will need for the next chapter."
+		""
+		"&7&oStuck? Hover over any Create item and hold &e[W]&7&o to &dPonder&7&o it, an animated in-game tutorial!&r"
+	]
+	quest.7BA8F05CE52F7553.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.7BA8F05CE52F7553.title: "&#59CFAAChapter 2&r Time to Create"
+	quest.7BE52A54001E5A97.quest_desc: [
+		"The &eCopper Backtank&r stores compressed air from the shaft it sits on. With the &eDiving Helmet&r, that air lets you breathe underwater. &eDiving Boots&r let you walk along the bottom."
+		""
+		"The tank's air also powers the Extendo Grip and Potato Cannon."
+	]
+	quest.7BE52A54001E5A97.quest_subtitle: "breathe under water"
+	quest.7BE52A54001E5A97.title: "Diving Gear"
+	quest.7BE7B0B6C0455F2F.quest_desc: [
+		"Big orders get split over several packages. A &eRepackager&r collects the fragments and merges them back into complete packages."
+		""
+		"Use one in front of crafting setups, so every recipe arrives in one piece."
+	]
+	quest.7BE7B0B6C0455F2F.quest_subtitle: "put it back together"
+	quest.7BE7B0B6C0455F2F.title: "One Box Please"
+	quest.7C118589F2FB4405.quest_desc: [
+		"&eExoskeletons&r are chestplates that use fuel to make you stronger. The andesite one mines faster (Haste), the brass one also hits harder, and each tier is better than the last."
+		""
+		"Any exoskeleton counts."
+	]
+	quest.7C118589F2FB4405.quest_subtitle: "skip leg day"
+	quest.7C118589F2FB4405.title: "Exoskeleton"
+	quest.7C2F50210109F4B4.quest_desc: ["Your first &eJetpack&r. It runs on the Heat Engine, so it only needs fuel. Hold space in the air to fly, and toggle hover mode with its keybind."]
+	quest.7C2F50210109F4B4.quest_subtitle: "short hops"
+	quest.7C2F50210109F4B4.title: "Andesite Jetpack"
+	quest.7C37AD989E99DA5E.quest_desc: ["Use the &eSchematic and Quill&r to select an area and save it as a schematic file. The files go into your &eschematics&r folder, where you can also drop schematics downloaded from the internet."]
+	quest.7C37AD989E99DA5E.quest_subtitle: "copy that"
+	quest.7C37AD989E99DA5E.title: "Schematic and Quill"
+	quest.7C9E91F12B46E68F.quest_desc: [
+		"Mekanism's &aFission Reactor&r is your first reactor, and building it unlocks &#9159CFChapter 4&r!"
+		""
+		"You'll need &aUranium&r (fuel) and &7Lead&r (shielding and reactor parts). Both ores generate underground. Run them through your ore line."
+		""
+		"&7&oYellorium from Extreme Reactors counts as Uranium in this pack.&r"
+	]
+	quest.7C9E91F12B46E68F.quest_subtitle: "time to go nuclear"
+	quest.7C9E91F12B46E68F.title: "Uranium and Lead"
+	quest.7CD8190E22FE1474.quest_desc: [
+		"Some items need several steps done to the same item. JEI shows the whole sequence."
+		""
+		"For the &ePrecision Mechanism&r you start with a &eGolden Sheet&r and deploy Cogwheels, Large Cogwheels and Iron Nuggets onto it."
+		""
+		"A Belt with Deployers along it is the classic setup."
+	]
+	quest.7CD8190E22FE1474.quest_subtitle: "one step at a time"
+	quest.7CD8190E22FE1474.title: "Sequenced Assembly"
+	quest.7D3D1872C9CB36EE.quest_desc: [
+		"Small parts that make a train feel finished:"
+		""
+		"&7-&r &eTrain Steps&r, &eSlides&r and &eSliding Windows&r (Create Train Parts)"
+		"&7-&r &ePilots&r (cowcatchers), &eBogie Steps&r, &eGrab Rails&r and &eDoor Steps&r (Bells  Whistles)"
+		""
+		"Make any one of them."
+	]
+	quest.7D3D1872C9CB36EE.title: "Finishing Touches"
+	quest.7DA59595377C9466.quest_desc: ["Cast cannon parts come out &eunbored&r. The &eCannon Drill&r bores them into usable barrels and chambers."]
+	quest.7DA59595377C9466.quest_subtitle: "smooth barrels"
+	quest.7DA59595377C9466.title: "Bore It Out"
+	quest.7E5F3CFB64DD2E7D.quest_desc: [
+		"Lightning that hits a &eBlock of Experience&r can turn it into a &dBlock of Super Experience&r (a Lightning Rod helps). Press it into a &eSuper Enchanting Template&r."
+		""
+		"Feed a Blaze a &eCake o' Enchanting&r (a cake base filled with 1,000 mB of Liquid Experience) and it starts &dseething&r. While it's seething it goes past the level cap, gives treasure enchantments and merges enchantments that normally conflict."
+		""
+		"Keep a Lightning Rod nearby: super enchanting calls down lightning."
+		""
+		"&7&oPairs well with the Apothic Enchanting chapter.&r"
+	]
+	quest.7E5F3CFB64DD2E7D.quest_subtitle: "beyond the cap"
+	quest.7E5F3CFB64DD2E7D.title: "Super Enchanting"
+	quest.7EBBBC8A835D958C.quest_desc: [
+		"&eClutch&r: a redstone signal disconnects the shaft."
+		"&eGearshift&r: a redstone signal reverses the direction of rotation."
+		""
+		"The simplest way to control a contraption with redstone."
+	]
+	quest.7EBBBC8A835D958C.quest_subtitle: "on, off, reverse"
+	quest.7EBBBC8A835D958C.title: "Clutch  Gearshift"
+	quest.7F2D6530E7902DE7.quest_desc: ["Shops, packages and money: &bCreate's package logistics&r and stock keepers, and &eCreate: Numismatics&r coins, bank accounts, vendors and depositors."]
+	quest.7F2D6530E7902DE7.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
+	quest.7F2D6530E7902DE7.title: "&#59CFAAThe Scheme"
+	quest.7F5797412C260F27.quest_desc: [
+		"Right-click a &eStripped Log&r or &eStripped Wood&r with &eAndesite Alloy&r to make Andesite Casing."
+		""
+		"Most of the early Create machines are built around it."
+	]
+	quest.7F5797412C260F27.quest_subtitle: "alloy + stripped log"
+	quest.7F5797412C260F27.title: "Casing the Joint"
+	quest.7F98E4E028E416D3.quest_desc: [
+		"The &eBrass Drone&r follows you around and is steered with the &eDrone Controller&r (made from a Linked Controller)."
+		""
+		"Add modules to give it item storage, mining or the ability to carry mobs."
+	]
+	quest.7F98E4E028E416D3.quest_subtitle: "a brass buddy"
+	quest.7F98E4E028E416D3.title: "Drone"
+	quest.7FEB97E7EE138BA6.quest_desc: [
+		"A &eTrack Observer&r gives a redstone signal while a train passes over it (filter it to one train or cargo if you like)."
+		""
+		"A &eCrossing Gate&r (Create Train Parts) runs on &erotation&r: reverse the direction to swing the arm. Feed it through a &eGearshift&r driven by a Track Observer a few blocks up the line and the gates drop on their own when a train comes. Arm Extenders and Poles make it longer and taller."
+	]
+	quest.7FEB97E7EE138BA6.quest_subtitle: "level crossing"
+	quest.7FEB97E7EE138BA6.title: "Train Spotting"
+	quest.7FF0797B410D6A97.quest_desc: ["I prefer Building Gadgets but this is a good and cheap option!"]
+	quest.7FF0797B410D6A97.quest_subtitle: "the classic"
+	quest.7FF0797B410D6A97.title: "Construction Wands"
+	reward.00329DAE1B6D959E.title: "2 Curator Tickets"
+	reward.017BA38896754880.title: "2 Curator Tickets"
+	reward.02D711B2406A47CB.title: "1 Curator Ticket"
+	reward.02DF1FA361170B97.title: "1 Curator Ticket"
+	reward.0440A0E7C45FC031.title: "2 Curator Tickets"
+	reward.048A44C52ABFB1F3.title: "1 Curator Ticket"
+	reward.04F2B1E4C7386580.title: "3 Curator Tickets"
+	reward.0551BEF2782E9255.title: "2 Curator Tickets"
+	reward.0684E50764D56432.title: "1 Curator Ticket"
+	reward.072B9A4F37AC1C2C.title: "2 Curator Tickets"
+	reward.07441A243BBCE1DC.title: "1 Curator Ticket"
+	reward.078C9D9C8F3FA9CC.title: "2 Curator Tickets"
+	reward.09B0BFD3F1D76C74.title: "2 Curator Tickets"
+	reward.09BC5345B070C4DB.title: "3 Curator Tickets"
+	reward.0B076E1A29AB464B.title: "3 Curator Tickets"
+	reward.0B456856BA47ABB0.title: "1 Curator Ticket"
+	reward.0B9686BF3236DD43.title: "1 Curator Ticket"
+	reward.0E542026615D7B8C.title: "1 Curator Ticket"
+	reward.101AD4AEB8381419.title: "1 Curator Ticket"
+	reward.1104BFE247A7CD3C.title: "5 Curator Tickets"
+	reward.11065C59F5FD3475.title: "1 Curator Ticket"
+	reward.11A5D77809D5A79D.title: "1 Curator Ticket"
+	reward.11B74D4403F565DF.title: "1 Curator Ticket"
+	reward.11F64E426ACB54D4.title: "10 Curator Tickets"
+	reward.1238FDD6DBD0D16B.title: "1 Curator Ticket"
+	reward.1319A23003B16353.title: "1 Curator Ticket"
+	reward.13489D9EFE6F6FB7.title: "3 Curator Tickets"
+	reward.13785AADA90C70AC.title: "1 Curator Ticket"
+	reward.1421529FFEBB851A.title: "2 Curator Tickets"
+	reward.15F1C2E146866520.title: "1 Curator Ticket"
+	reward.173BCED57E23A71B.title: "1 Curator Ticket"
+	reward.184DA9925575AC39.title: "1 Curator Ticket"
+	reward.18EAD06CCF239CD7.title: "1 Curator Ticket"
+	reward.19510057E8614BCA.title: "2 Curator Tickets"
+	reward.19FBCFD62367F8C3.title: "1 Curator Ticket"
+	reward.1A4DBD5F65D7F17A.title: "1 Curator Ticket"
+	reward.1A87D98DB6DA1A97.title: "1 Curator Ticket"
+	reward.1AC263F433AE9E00.title: "1 Curator Ticket"
+	reward.1AC7F6AE02054BDD.title: "1 Curator Ticket"
+	reward.1B2A86C5AE897FB8.title: "2 Curator Tickets"
+	reward.1B35403574C9C9C4.title: "2 Curator Tickets"
+	reward.1C0AE9A87893032B.title: "2 Curator Tickets"
+	reward.1C8D3536FD3EF9F9.title: "1 Curator Ticket"
+	reward.1CB77D953DB141C2.title: "2 Curator Tickets"
+	reward.1CC5BA4563684343.title: "1 Curator Ticket"
+	reward.1D273D0065F59B98.title: "1 Curator Ticket"
+	reward.1D5DE07ED25478AC.title: "1 Curator Ticket"
+	reward.1D790BCAEFFD4D2D.title: "1 Curator Ticket"
+	reward.1D9EDDE7624113FE.title: "1 Curator Ticket"
+	reward.1DCD750E7BC87BE0.title: "1 Curator Ticket"
+	reward.1DD7CE6D5516DEE6.title: "1 Curator Ticket"
+	reward.1DEAE66101B58C02.title: "1 Curator Ticket"
+	reward.20482C1D31CEF534.title: "5 Curator Tickets"
+	reward.2054D185B57CBF14.title: "1 Curator Ticket"
+	reward.21165CEE4298AA07.title: "1 Curator Ticket"
+	reward.2169C2DE5CFE67FB.title: "1 Curator Ticket"
+	reward.219BD6A8BA924AA1.title: "2 Curator Tickets"
+	reward.22A4B04BFAAB5597.title: "1 Curator Ticket"
+	reward.23637BBBEA0821D0.title: "1 Curator Ticket"
+	reward.23A4F80C075E1ED6.title: "1 Curator Ticket"
+	reward.249214BB28BA4153.title: "1 Curator Ticket"
+	reward.2548BABA65F4A33D.title: "1 Curator Ticket"
+	reward.25A2A07EE446386F.title: "1 Curator Ticket"
+	reward.278E9BBDEAA215F2.title: "50 Curator Tickets"
+	reward.2820BC187566EA4D.title: "2 Curator Tickets"
+	reward.28222BF26E9970C1.title: "1 Curator Ticket"
+	reward.28C2C0CC86DD0472.title: "1 Curator Ticket"
+	reward.28DA16FDD11D77CB.title: "1 Curator Ticket"
+	reward.292C54172B37C533.title: "5 Curator Tickets"
+	reward.292F031201E126F6.title: "1 Curator Ticket"
+	reward.2972DE8A7E3A6376.title: "1 Curator Ticket"
+	reward.29FB07B6C3D58BA4.title: "1 Curator Ticket"
+	reward.2A443CF22540CA19.title: "1 Curator Ticket"
+	reward.2BB3CED374923D51.title: "1 Curator Ticket"
+	reward.2BE37196D3A8922B.title: "2 Curator Tickets"
+	reward.2C2C5D524AD5537C.title: "1 Curator Ticket"
+	reward.2C953F07D49C876E.title: "1 Curator Ticket"
+	reward.2CDEC227654E4CD9.title: "1 Curator Ticket"
+	reward.2D11E385E9C1C79E.title: "1 Curator Ticket"
+	reward.2D6457C76E038D94.title: "1 Curator Ticket"
+	reward.2E28D105CD979F58.title: "1 Curator Ticket"
+	reward.2E6378F4B5C5460C.title: "3 Curator Tickets"
+	reward.2E83774D689BB25F.title: "1 Curator Ticket"
+	reward.2EC109324DF081F3.title: "1 Curator Ticket"
+	reward.2EC721E5E1FDAF30.title: "1 Curator Ticket"
+	reward.3011BCFA7DD1CD07.title: "2 Curator Tickets"
+	reward.3013F08CAC345296.title: "1 Curator Ticket"
+	reward.30753FEC7E46ADC7.title: "1 Curator Ticket"
+	reward.30AD6BA936556EE6.title: "2 Curator Tickets"
+	reward.30B6F7900351F339.title: "1 Curator Ticket"
+	reward.30DD39891858E57A.title: "1 Curator Ticket"
+	reward.310AB72B4F12D68A.title: "1 Curator Ticket"
+	reward.3119742EF6C57ACF.title: "1 Curator Ticket"
+	reward.3164C097D8749FA4.title: "1 Curator Ticket"
+	reward.31942B3A4922E5CA.title: "1 Curator Ticket"
+	reward.31FC72771E9FEA5F.title: "3 Curator Tickets"
+	reward.3306218770A1F1DA.title: "10 Curator Tickets"
+	reward.3520DD649FE47A13.title: "2 Curator Tickets"
+	reward.3598C893C95931A6.title: "2 Curator Tickets"
+	reward.35EF1A7CF77C08F9.title: "2 Curator Tickets"
+	reward.36197E261D065429.title: "2 Curator Tickets"
+	reward.3631665BDF634224.title: "1 Curator Ticket"
+	reward.363BA8B9E42BBC44.title: "1 Curator Ticket"
+	reward.36617E8AD6156D64.title: "1 Curator Ticket"
+	reward.3742E41393B62B21.title: "1 Curator Ticket"
+	reward.375D1E01CC44F40B.title: "2 Curator Tickets"
+	reward.37AA09EA4A740D8A.title: "20 Curator Tickets"
+	reward.37CD30E826117763.title: "2 Curator Tickets"
+	reward.37DD1FE430E4A8CD.title: "1 Curator Ticket"
+	reward.37E35FE09C195ACF.title: "1 Curator Ticket"
+	reward.3857BFCFE4206714.title: "1 Curator Ticket"
+	reward.3887DC5E05A992EE.title: "1 Curator Ticket"
+	reward.39259FAC46ED5B09.title: "1 Curator Ticket"
+	reward.3957BBCEDF343B30.title: "1 Curator Ticket"
+	reward.39BBA7E13A5C365F.title: "2 Curator Tickets"
+	reward.39BE697E48158011.title: "1 Curator Ticket"
+	reward.3A05EFF7CE009E87.title: "5 Curator Tickets"
+	reward.3A090ECA015CD489.title: "1 Curator Ticket"
+	reward.3A3051F0FEB7CB0F.title: "1 Curator Ticket"
+	reward.3A8EC8FEC38F290F.title: "1 Curator Ticket"
+	reward.3A909FD01D92B586.title: "1 Curator Ticket"
+	reward.3AB402BFE045AD76.title: "1 Curator Ticket"
+	reward.3ACAE21D5C481D25.title: "1 Curator Ticket"
+	reward.3B485D4AD1F330E5.title: "1 Curator Ticket"
+	reward.3C6AB801F1502A05.title: "10 Curator Tickets"
+	reward.3CD9F5537798EF8E.title: "2 Curator Tickets"
+	reward.3D87875A71A95B18.title: "1 Curator Ticket"
+	reward.3DEADC7D1D2E1A2E.title: "2 Curator Tickets"
+	reward.3DF18FA1F65F7B0F.title: "1 Curator Ticket"
+	reward.3EA26577F7DF4210.title: "1 Curator Ticket"
+	reward.3F03DFBB8F92F2DD.title: "1 Curator Ticket"
+	reward.3F64A2915CEC788A.title: "1 Curator Ticket"
+	reward.4023A2984914358B.title: "2 Curator Tickets"
+	reward.40336A99F8F4185C.title: "10 Curator Tickets"
+	reward.403ADD77B60BFA62.title: "1 Curator Ticket"
+	reward.40C797C178F87E56.title: "1 Curator Ticket"
+	reward.40EAEBE79E445991.title: "2 Curator Tickets"
+	reward.40FC9E91F12B46E6.title: "1 Curator Ticket"
+	reward.41327A3C4BBA99F5.title: "1 Curator Ticket"
+	reward.416D2DDA94390824.title: "1 Curator Ticket"
+	reward.41967C7E4E76B56F.title: "3 Curator Tickets"
+	reward.41C83D251250D85F.title: "2 Curator Tickets"
+	reward.4215DC2F826688A0.title: "1 Curator Ticket"
+	reward.42E14606DDDBC308.title: "2 Curator Tickets"
+	reward.42FED2724C03A2BF.title: "1 Curator Ticket"
+	reward.4311B009086C1A57.title: "1 Curator Ticket"
+	reward.43B7159F31ABD516.title: "2 Curator Tickets"
+	reward.43D03DA61A396596.title: "3 Curator Tickets"
+	reward.43D67C233060619A.title: "1 Curator Ticket"
+	reward.43DDA200A285C477.title: "1 Curator Ticket"
+	reward.44206A40B03F65CC.title: "1 Curator Ticket"
+	reward.44BF08F70F9830AB.title: "1 Curator Ticket"
+	reward.44C48EC644295101.title: "2 Curator Tickets"
+	reward.44E128FA11C38C32.title: "1 Curator Ticket"
+	reward.459329A9A118FA0C.title: "1 Curator Ticket"
+	reward.467C38B5A11AE93D.title: "1 Curator Ticket"
+	reward.46A92FFE3A6E77A8.title: "1 Curator Ticket"
+	reward.46AD2BAB7A36A3FA.title: "2 Curator Tickets"
+	reward.46BC3BCF873BE9F1.title: "3 Curator Tickets"
+	reward.46D0B9A4FFF0EB2E.title: "1 Curator Ticket"
+	reward.473B3966B5797FE6.title: "1 Curator Ticket"
+	reward.485535607B409806.title: "1 Curator Ticket"
+	reward.487A79E8E679840B.title: "1 Curator Ticket"
+	reward.48A99BDB158A3E2D.title: "1 Curator Ticket"
+	reward.48AB659F7A5C18B2.title: "1 Curator Ticket"
+	reward.490ED24A834455D0.title: "1 Curator Ticket"
+	reward.49528C498D8A7EB3.title: "10 Curator Tickets"
+	reward.49598F2A21395D91.title: "2 Curator Tickets"
+	reward.4A16F841138619B7.title: "1 Curator Ticket"
+	reward.4A61A51E36436BB1.title: "10 Curator Tickets"
+	reward.4A78502EA237DAA6.title: "1 Curator Ticket"
+	reward.4AC34F12EEB6E147.title: "1 Curator Ticket"
+	reward.4AE1AFFD7EAB40EC.title: "3 Curator Tickets"
+	reward.4B29D8B9E544D29F.title: "1 Curator Ticket"
+	reward.4BBC6918C7CF717D.title: "1 Curator Ticket"
+	reward.4BE1CBD5D3986774.title: "1 Curator Ticket"
+	reward.4BF7480E1E644B2B.title: "1 Curator Ticket"
+	reward.4C02008FCEC4B0C9.title: "3 Curator Tickets"
+	reward.4C7C31BCB4343372.title: "1 Curator Ticket"
+	reward.4C98542143D9C304.title: "1 Curator Ticket"
+	reward.4D29F5BDC2FEAD7B.title: "2 Curator Tickets"
+	reward.4E258908111B830B.title: "3 Curator Tickets"
+	reward.4E60CB60A31D5F9A.title: "3 Curator Tickets"
+	reward.4EAF3A32415CB17B.title: "50 Curator Tickets"
+	reward.4EB0AE198EAECA54.title: "1 Curator Ticket"
+	reward.4EF1E4D386D1753C.title: "1 Curator Ticket"
+	reward.4F57E5C91C1008D5.title: "1 Curator Ticket"
+	reward.4FAB42C8E54D9AB9.title: "2 Curator Tickets"
+	reward.4FF963E95DF28C72.title: "1 Curator Ticket"
+	reward.504EC44687C9C519.title: "1 Curator Ticket"
+	reward.50DE8AE5A333A621.title: "3 Curator Tickets"
+	reward.50DE8C76094FD511.title: "1 Curator Ticket"
+	reward.5164794BE25ACE5F.title: "1 Curator Ticket"
+	reward.51A05A7EAB5AAE45.title: "1 Curator Ticket"
+	reward.524BBF63809D471B.title: "1 Curator Ticket"
+	reward.5382F0EE651F95B8.title: "1 Curator Ticket"
+	reward.53B166CAA533C6E6.title: "1 Curator Ticket"
+	reward.53CDF8912AE057CB.title: "1 Curator Ticket"
+	reward.53E46E23D9D142F7.title: "1 Curator Ticket"
+	reward.54312B0295C8788D.title: "1 Curator Ticket"
+	reward.54DEF94770BB35C8.title: "1 Curator Ticket"
+	reward.54ED63F3D1DA1E3B.title: "1 Curator Ticket"
+	reward.55B7A90BEEABC326.title: "1 Curator Ticket"
+	reward.565A4B5C919CD343.title: "1 Curator Ticket"
+	reward.5669837BD808CEDA.title: "2 Curator Tickets"
+	reward.56B87C6BDE5EF429.title: "1 Curator Ticket"
+	reward.56BE4D6996CFCE29.title: "1 Curator Ticket"
+	reward.572FF1201019A2ED.title: "3 Curator Tickets"
+	reward.58C62BB09A3CD97F.title: "1 Curator Ticket"
+	reward.593A56C88670F068.title: "3 Curator Tickets"
+	reward.595D597A0DC2291C.title: "1 Curator Ticket"
+	reward.59623EC232FD42D1.title: "1 Curator Ticket"
+	reward.59A93F5B6970F160.title: "3 Curator Tickets"
+	reward.59EFB2C2385E3563.title: "1 Curator Ticket"
+	reward.59F09516A4C5855B.title: "1 Curator Ticket"
+	reward.5A4B0FCDFECDA7F9.title: "5 Curator Tickets"
+	reward.5A4C86777E400E7F.title: "5 Curator Tickets"
+	reward.5AE2562BA5CD7878.title: "1 Curator Ticket"
+	reward.5AF060D52955173C.title: "10 Curator Tickets"
+	reward.5AFA4DD1C7D467C7.title: "2 Curator Tickets"
+	reward.5B24CF7A32FE7386.title: "1 Curator Ticket"
+	reward.5B7534130E5ACA22.title: "1 Curator Ticket"
+	reward.5BE2BA20522A7BFD.title: "1 Curator Ticket"
+	reward.5C1A61869C2914D8.title: "2 Curator Tickets"
+	reward.5D6B6744B95FBB08.title: "1 Curator Ticket"
+	reward.5D8A373A87331E9B.title: "2 Curator Tickets"
+	reward.5DA0E258B8D97BF1.title: "1 Curator Ticket"
+	reward.5DF5CDFC8C74A051.title: "1 Curator Ticket"
+	reward.5E10445619255489.title: "2 Curator Tickets"
+	reward.5F19CA5855DAF207.title: "1 Curator Ticket"
+	reward.5F74D3E45444C5C5.title: "1 Curator Ticket"
+	reward.600F6866DBFDE781.title: "1 Curator Ticket"
+	reward.60493242F36F3D89.title: "1 Curator Ticket"
+	reward.60AE5C2C5FF04559.title: "1 Curator Ticket"
+	reward.60BE0B4E25993DD1.title: "1 Curator Ticket"
+	reward.60E18536EB1BA0A7.title: "3 Curator Tickets"
+	reward.60EF6F63E438B85F.title: "1 Curator Ticket"
+	reward.61542AF4DC63632A.title: "5 Curator Tickets"
+	reward.61DFC2E7B2442D44.title: "1 Curator Ticket"
+	reward.623F5DEFA7EA1DFA.title: "1 Curator Ticket"
+	reward.625880A61F619A52.title: "1 Curator Ticket"
+	reward.62CCA99D8B2B00D8.title: "3 Curator Tickets"
+	reward.62E148AF1C519191.title: "1 Curator Ticket"
+	reward.62FED2724C03A2BF.title: "1 Curator Ticket"
+	reward.64064AD757EDF90F.title: "3 Curator Tickets"
+	reward.64702D711B2406A4.title: "2 Curator Tickets"
+	reward.656498EF95DDFD9A.title: "25 Curator Tickets"
+	reward.658D1135F4B56F2C.title: "1 Curator Ticket"
+	reward.659289AD7424E980.title: "2 Curator Tickets"
+	reward.661CA8B448E45470.title: "3 Curator Tickets"
+	reward.663BA3C01B6B1CFB.title: "3 Curator Tickets"
+	reward.6681AE9C659DCC6E.title: "1 Curator Ticket"
+	reward.67250BA7B743C7BD.title: "3 Curator Tickets"
+	reward.6733C60A41652CD6.title: "1 Curator Ticket"
+	reward.679FEF08B12F6AE1.title: "1 Curator Ticket"
+	reward.67B886BCD3CA069A.title: "3 Curator Tickets"
+	reward.684EA69AAD5F24AC.title: "5 Curator Tickets"
+	reward.68648A09D261934F.title: "1 Curator Ticket"
+	reward.689E392B3A6C37A5.title: "1 Curator Ticket"
+	reward.68BB8551807B1021.title: "1 Curator Ticket"
+	reward.696C76D2F2CB7F16.title: "1 Curator Ticket"
+	reward.699114E598C5C6C1.title: "1 Curator Ticket"
+	reward.69ED347DA018DFFA.title: "1 Curator Ticket"
+	reward.6A1E74B58D781857.title: "75 Curator Tickets"
+	reward.6A7D0B58A152AAB8.title: "1 Curator Ticket"
+	reward.6C3000B0F58A7AE8.title: "1 Curator Ticket"
+	reward.6C54E5017EA76EB3.title: "1 Curator Ticket"
+	reward.6C622953B899B979.title: "1 Curator Ticket"
+	reward.6C936F402816D403.title: "3 Curator Tickets"
+	reward.6DAC0E740FCE8333.title: "1 Curator Ticket"
+	reward.6DC7ACEE41E48702.title: "2 Curator Tickets"
+	reward.6DD627EEE6171275.title: "1 Curator Ticket"
+	reward.6DFA231017416197.title: "1 Curator Ticket"
+	reward.6E5D9A3007C331A3.title: "1 Curator Ticket"
+	reward.6E7795C4FA03392A.title: "1 Curator Ticket"
+	reward.6E83D904B4090D94.title: "1 Curator Ticket"
+	reward.6EDCDA9821441E08.title: "2 Curator Tickets"
+	reward.6F62088F12913BEA.title: "1 Curator Ticket"
+	reward.6F757DEF2EC6DD30.title: "2 Curator Tickets"
+	reward.6FC011499E0D707B.title: "1 Curator Ticket"
+	reward.702C5F7BDDE21918.title: "2 Curator Tickets"
+	reward.706C5A04B9760A4E.title: "1 Curator Ticket"
+	reward.7096144379D600F7.title: "2 Curator Tickets"
+	reward.70B7AD2104BC8D1A.title: "1 Curator Ticket"
+	reward.70DA39410D7100D4.title: "1 Curator Ticket"
+	reward.70DDB07E34E03B9A.title: "1 Curator Ticket"
+	reward.7109FF73DDB65C64.title: "1 Curator Ticket"
+	reward.713C9DF0EB6BE438.title: "1 Curator Ticket"
+	reward.715DD04BA5EB28A2.title: "3 Curator Tickets"
+	reward.71A2D95994B61060.title: "10 Curator Tickets"
+	reward.72069928843D1515.title: "1 Curator Ticket"
+	reward.722305B5F061B9C3.title: "1 Curator Ticket"
+	reward.72407051E18649CF.title: "1 Curator Ticket"
+	reward.72C9AF3B6124E457.title: "1 Curator Ticket"
+	reward.73C440C68A2D204C.title: "3 Curator Tickets"
+	reward.73C88AF221167947.title: "1 Curator Ticket"
+	reward.74F8759906B5381F.title: "1 Curator Ticket"
+	reward.759F2297549888A3.title: "3 Curator Tickets"
+	reward.760C9B756320DBE3.title: "1 Curator Ticket"
+	reward.761552A0D4B637D3.title: "1 Curator Ticket"
+	reward.76565D03FCDF8DDE.title: "3 Curator Tickets"
+	reward.7764B4B9CB97C1A0.title: "1 Curator Ticket"
+	reward.776899693A4AC407.title: "5 Curator Tickets"
+	reward.77D12C9EEDE20B05.title: "1 Curator Ticket"
+	reward.7826294DF48FCF8D.title: "3 Curator Tickets"
+	reward.789BAFED78A1B346.title: "1 Curator Ticket"
+	reward.78A0DA4C5852AFEA.title: "1 Curator Ticket"
+	reward.78FC818EC1D3450C.title: "50 Curator Tickets"
+	reward.79C00A1B7D20A640.title: "1 Curator Ticket"
+	reward.79C8EA7BB46763FD.title: "1 Curator Ticket"
+	reward.79DCB0B184C0D66F.title: "1 Curator Ticket"
+	reward.79FD76A257B12B45.title: "1 Curator Ticket"
+	reward.7B604337824EEAEF.title: "1 Curator Ticket"
+	reward.7B692842A04C5195.title: "2 Curator Tickets"
+	reward.7BB061F21F11ABE1.title: "1 Curator Ticket"
+	reward.7D33A072A4507C21.title: "2 Curator Tickets"
+	reward.7D8CF1AD4B7AECC4.title: "1 Curator Ticket"
+	reward.7DA007F8D7D55A83.title: "1 Curator Ticket"
+	reward.7EA370EC9D94E0A8.title: "1 Curator Ticket"
+	reward.7EAD83EC724DFE89.title: "2 Curator Tickets"
+	reward.7F05A5DB65DCDC46.title: "1 Curator Ticket"
+	reward.7F73BC8844263FC3.title: "25 Curator Tickets"
+	reward.7FBFF5EC1BA85BDB.title: "1 Curator Ticket"
+	reward.7FC9138F557019D0.title: "2 Curator Tickets"
+	reward.7FF695EEA73B3A69.title: "3 Curator Tickets"
+	task.0BCAE69FB11CF334.title: "Brass Ingots"
+	task.0C20C6DFB78199E5.title: "Map and Waypoints"
+	task.0CF2C8C2B1CC2D43.title: "Pay 10 Curator Tickets per level"
+	task.0DFFF4E483BE2CBF.title: "Any Stone Tool"
+	task.13CC252F95E01B51.title: "Potion of Unobtainium Vision"
+	task.14317A2E8D80D233.title: "Potion of Prosperity Vision"
+	task.15C730F13FA5C76C.title: "Zoooooooooooooom"
+	task.204B2D355CB76351.title: "Pick up an affix item"
+	task.20DA5FE077ED9908.title: "Simple Voice Chat"
+	task.218E8836BEF3E89D.title: "Pay 20 Curator Tickets per level"
+	task.21984D49B132FEFB.title: "Potion of Inferium Vision"
+	task.21B866F8AC868040.title: "Equip a full set of Common affix gear"
+	task.23941AD78416D03F.title: "Create (some) Deco!"
+	task.26E1EEACECD06ECD.title: "Quests completed"
+	task.295785EE1719B8F2.title: "Steel Ingots"
+	task.2ABB018969CBE6EB.title: "Any Bearing, Piston or Gantry"
+	task.2AE7F5ACA4BAD4C6.title: "Any Iron Tool"
+	task.2CBD3137211F804A.title: "Complete the Gateway of the Apothic Pinnacle"
+	task.2D743AFECC933CCF.title: "Complete the Gateway of the Sunlit Ascent"
+	task.305E89DF7BFC1D35.title: "Pay 5 Curator Tickets per level"
+	task.32B0ED3AC4FEF0D9.title: "Complete the Gateway of the Thundering Summit"
+	task.33C10419FA600207.title: "Quests completed"
+	task.351A88A5C1AC3AB0.title: "Potion of Ruby Vision"
+	task.351B9F6C549A1F91.title: "Pay 5 Curator Tickets per level"
+	task.3546D6F747F4FAD9.title: "Long Potion of Loot Vision"
+	task.35CCE6CA9233F1FD.title: "Quests completed"
+	task.3804913DF4E09C31.title: "Quests completed"
+	task.3A3828A013A8FC36.title: "Handcrafted (with love)"
+	task.3AB02A187337B23A.title: "Welcome to Curate"
+	task.3B29D8B9E544D29F.title: "Quests completed"
+	task.3C28AA7A15A14178.title: "Sub-Chapters unlocked"
+	task.3FE0492BD171DCCE.title: "Vision Potion"
+	task.44DDD1EB30C56A3A.title: "Quests completed"
+	task.485CDEC227654E4C.title: "Complete the Gateway of the First Frontier"
+	task.4943AB58D89D805A.title: "Potion of Ancient Debris Vision"
+	task.495BBDF6E1583459.title: "Pay 10 Curator Tickets per level"
+	task.4DB663FDAC4F9418.title: "Potion of Uranium Vision"
+	task.50D83D5916D6B422.title: "Potion of Gold Vision"
+	task.510BCB29736FC911.title: "Any Iron Armor Piece"
+	task.510CA4F6AA4BF3CF.title: "Chat Emotes"
+	task.523AB8D98BDF1EE5.title: "Claims and Chunkloaders"
+	task.52E50113DAC09BB7.title: "Potion of Osmium Vision"
+	task.53057C4528C839C8.title: "Equip Uncommon gear and slay an Invader"
+	task.532E527F7E0C23EB.title: "Take me Homeeee!"
+	task.536EC408C3FD2323.title: "Pay 20 Curator Tickets per level"
+	task.552BC6542EB91569.title: "Any Building Gadget"
+	task.55B159FFB7F3EB7F.title: "Any Log"
+	task.590537D228003C26.title: "Quests completed"
+	task.5A2493FCBD36E6AB.title: "Teams"
+	task.5B729F3B36945A4A.title: "Any Waystone"
+	task.5C664E902DD88680.title: "Any Construction Wand"
+	task.5C9D9C8F3FA9CC4D.title: "Sub-Chapters completed"
+	task.5D271BF0F5CC5D90.title: "Any Water Wheel or Windmill Bearing"
+	task.5DD546E08B85AAA1.title: "Pay 10 Curator Tickets per level"
+	task.5E2D320181E11FA4.title: "Ping!"
+	task.5F7E86B336392F41.title: "Pay 5 Curator Tickets per level"
+	task.628DAEADC3AC9BB2.title: "Potion of Iron Vision"
+	task.63B502C775579D0B.title: "Chapters unlocked"
+	task.6757F6AF5D4017B2.title: "Pay 20 Curator Tickets per level"
+	task.6AC6A3169D512C9C.title: "Potion of Peridot Vision"
+	task.6C24E82C6DBBAC73.title: "Iron Sheets"
+	task.6C47274846D3CAAF.title: "Quests completed"
+	task.6CB9CB2BEDB48460.title: "Any Sleeping Bag"
+	task.711F12BE90D46684.title: "Chapters completed"
+	task.7140ED702C025CB5.title: "Free the End and equip Epic gear"
+	task.72D07DEC2F6BC725.title: "Slay the Wither and equip Rare gear"
+	task.7434F4616C4454E3.title: "Visit: The Nether"
+	task.76F680E95E457AFE.title: "Zinc Ingots"
+	task.77C97CB11B38545F.title: "Potion of Loot Vision"
+	task.78350EF4C2EAEF7E.title: "Potion of Sapphire Vision"
+	task.7B5566777F72B7A1.title: "Quests completed"
+	task.7EF9A482351F7D15.title: "Potion of Diamond Vision"
+	task.7F7171539F54A30F.title: "Any Wooden Tool"
+}

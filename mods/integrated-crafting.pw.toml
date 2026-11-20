@@ -1,0 +1,13 @@
+name = " Integrated Crafting"
+filename = "integratedcrafting-1.21.1-neoforge-1.8.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qwpACdla/versions/XMjlR3Pf/integratedcrafting-1.21.1-neoforge-1.8.1.jar"
+hash-format = "sha512"
+hash = "18c0c7900bcb1969b0f093311e07fa068790d8dc0cec898d21f120e46c76f82633859e5e3dc42495939c73b3b4ddcd43dde559bbfaa32bdbee31bfb0dbed327f"
+
+[update]
+[update.modrinth]
+mod-id = "qwpACdla"
+version = "XMjlR3Pf"

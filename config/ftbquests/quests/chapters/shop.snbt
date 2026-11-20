@@ -1,0 +1,195 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shop"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:item/curator_ticket"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "52E05A75BF40A2A6"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "bhc:red_heart"
+			}
+			id: "5D9C88A59AA729DE"
+			tags: [
+				"tickets_5"
+				"shop_max_health_1"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5F7E86B336392F41"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D9C88A59AA729DE"]
+			icon: {
+				id: "bhc:yellow_heart"
+			}
+			id: "5C7C13332BA04B4A"
+			tags: [
+				"tickets_10"
+				"shop_max_health_2"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "495BBDF6E1583459"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C7C13332BA04B4A"]
+			icon: {
+				id: "bhc:green_heart"
+			}
+			id: "138FB1A7E8D1F62A"
+			tags: [
+				"tickets_20"
+				"shop_max_health_3"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "536EC408C3FD2323"
+				type: "custom"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "118329CE00D86AEB"
+			tags: [
+				"tickets_5"
+				"shop_attack_1"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "305E89DF7BFC1D35"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["118329CE00D86AEB"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "53041B41738F69F3"
+			tags: [
+				"tickets_10"
+				"shop_attack_2"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5DD546E08B85AAA1"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["53041B41738F69F3"]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "23C9A4EB5BE38BCB"
+			tags: [
+				"tickets_20"
+				"shop_attack_3"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "218E8836BEF3E89D"
+				type: "custom"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "751E75FDD992E0E0"
+			tags: [
+				"tickets_5"
+				"shop_mining_speed_1"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "351B9F6C549A1F91"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["751E75FDD992E0E0"]
+			icon: {
+				id: "minecraft:diamond_pickaxe"
+			}
+			id: "779DD66F61F0C1C0"
+			tags: [
+				"tickets_10"
+				"shop_mining_speed_2"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "0CF2C8C2B1CC2D43"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["779DD66F61F0C1C0"]
+			icon: {
+				id: "minecraft:netherite_pickaxe"
+			}
+			id: "5954D24CF05D6C93"
+			tags: [
+				"tickets_20"
+				"shop_mining_speed_3"
+			]
+			tasks: [{
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6757F6AF5D4017B2"
+				type: "custom"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+	]
+}

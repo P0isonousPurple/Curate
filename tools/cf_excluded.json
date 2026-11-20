@@ -1,0 +1,8 @@
+{
+  "_comment": "Mods whose CurseForge file is byte-identical to the Modrinth one, but whose author excluded it from the CurseForge API, so packwiz-installer can't download it there. They stay on Modrinth in mods/; build-dist.ps1 -CurseForge points them at these CurseForge files for the export only (the CurseForge app may download them). tools/cf_switch.py skips them.",
+  "mods/3dskinlayers.pw.toml":                   { "project": 521480,  "file": 9243656 },
+  "mods/corail-tombstone.pw.toml":               { "project": 243707,  "file": 8842741 },
+  "mods/create-let-the-adventure-begin.pw.toml": { "project": 1007872, "file": 9528944 },
+  "mods/create-train-parts.pw.toml":             { "project": 1294279, "file": 8482079 },
+  "mods/entityculling.pw.toml":                  { "project": 448233,  "file": 9100286 }
+}

@@ -1,0 +1,13 @@
+name = "AE2: Crafting Tree Refreshed"
+filename = "ae2ct-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8d2b789b492c6bbbe31c9c7bae34749fe52f2edc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8364430
+project-id = 1562644

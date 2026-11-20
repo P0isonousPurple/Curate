@@ -1,0 +1,13 @@
+name = "Simple Inventory Sorter"
+filename = "inventorysorter-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b8f2d6bcb8ae33442af9e49e6029844d608f05a3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9223292
+project-id = 1750091

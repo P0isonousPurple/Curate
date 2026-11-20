@@ -1,0 +1,708 @@
+{
+	autofocus_id: "4CDE13833A95A33D"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "i_like_trains"
+	group: "23013BA5E6C5B0E0"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:textures/quests/chapters/sub/i_like_trains_small.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4153ECD2328C14F3"
+	images: [
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "1229E8E2D4492D13"
+			image: "kubejs:textures/quests/chapters/sub/i_like_trains.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "5B2CB66BF003DADC"
+			image: "kubejs:textures/quests/chapters/sub/i_like_trains_text.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 34.0d
+			id: "1106C3380347E7FF"
+			image: "kubejs:textures/quests/chapters/chapter_2_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 24.0d
+			x: 6.0d
+			y: 6.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2D1E45825792F48D"
+				"442FFC25FA2FE4EC"
+				"4FF1A844047CF591"
+				"7FEB97E7EE138BA6"
+				"4ACC4D5041857CCB"
+				"491D8E997D8E1C2B"
+				"767306D373A320C4"
+				"28BDF874DBB8849C"
+				"132B280C9F1EAAE0"
+				"40F4006BCE42A66F"
+				"2A2AC92CBAD3ADCD"
+				"4FFE796A146DCBD1"
+				"12F413B4EBCEAFAE"
+				"649F2E83D3D447E9"
+				"1E0DBCBF5BEEBEB3"
+				"4FC7EE958713B37D"
+				"1E1E3AD8F65AB001"
+				"6423A75BCEA2CC6F"
+				"7D3D1872C9CB36EE"
+				"53CA003F15A13453"
+				"33DE31A21128B46E"
+				"632146676F1ED729"
+				"5EBA8758954528E0"
+				"20A07C71BA4A1AAB"
+				"5C201343C5C1E9C3"
+				"297F10916AC3F3D4"
+			]
+			hide_dependency_lines: true
+			id: "4CDE13833A95A33D"
+			rewards: [{
+				command: "/cura_tickets give {p} 25"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "656498EF95DDFD9A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "none"
+			size: 3.0d
+			x: -1.464285714285701d
+			y: -4.946428571428598d
+		}
+		{
+			dependencies: ["4763DD191AC44B70"]
+			hide_until_deps_complete: true
+			id: "2D1E45825792F48D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "54ED63F3D1DA1E3B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "7D830E23F775BD84"
+				item: { count: 1, id: "create:railway_casing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2D1E45825792F48D"]
+			id: "442FFC25FA2FE4EC"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3957BBCEDF343B30"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 2L
+				id: "2DDFE43DA69FC72C"
+				item: { count: 1, id: "create:track_signal" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["442FFC25FA2FE4EC"]
+			id: "4FF1A844047CF591"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5D6B6744B95FBB08"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "62D3AA2D3A34D1E3"
+				item: { count: 1, id: "railways:semaphore" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["442FFC25FA2FE4EC"]
+			id: "7FEB97E7EE138BA6"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "37DD1FE430E4A8CD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "36734DC9BD8573E6"
+					item: { count: 1, id: "create:track_observer" }
+					type: "item"
+				}
+				{
+					id: "1776B6E7FD344D88"
+					item: { count: 1, id: "create_train_parts:crossing" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["2D1E45825792F48D"]
+			id: "4ACC4D5041857CCB"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "15F1C2E146866520"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5666A258A916964E"
+				item: { count: 1, id: "create:schedule" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4ACC4D5041857CCB"]
+			id: "491D8E997D8E1C2B"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "459329A9A118FA0C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2A7E779941E98571"
+				item: { count: 1, id: "railways:track_switch_andesite" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["491D8E997D8E1C2B"]
+			id: "767306D373A320C4"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3D87875A71A95B18"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "59AF5148600949D2"
+				item: { count: 1, id: "railways:track_switch_brass" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4ACC4D5041857CCB"]
+			id: "28BDF874DBB8849C"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "68648A09D261934F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "261A4183750E27F1"
+				item: { count: 1, id: "railways:track_coupler" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4ACC4D5041857CCB"]
+			id: "132B280C9F1EAAE0"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "689E392B3A6C37A5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "5A7A918CDCFF7DC6"
+					item: { count: 1, id: "create:portable_storage_interface" }
+					type: "item"
+				}
+				{
+					id: "77A6112FB283D970"
+					item: { count: 1, id: "create:portable_fluid_interface" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2D1E45825792F48D"]
+			id: "40F4006BCE42A66F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "565A4B5C919CD343"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "355980D9BA00F0F4"
+					item: { components: { "ftbfiltersystem:filter": "or(item(railways:track_acacia_wide)item(railways:track_bamboo_wide)item(railways:track_birch_wide)item(railways:track_blackstone_wide)item(railways:track_cherry_wide)item(railways:track_create_andesite_wide)item(railways:track_crimson_wide)item(railways:track_dark_oak_wide)item(railways:track_ender_wide)item(railways:track_jungle_wide)item(railways:track_mangrove_wide)item(railways:track_oak_wide)item(railways:track_phantom_wide)item(railways:track_spruce_wide)item(railways:track_stripped_bamboo_wide)item(railways:track_tieless_wide)item(railways:track_twilightforest_canopy_wide)item(railways:track_twilightforest_darkwood_wide)item(railways:track_twilightforest_mangrove_wide)item(railways:track_twilightforest_minewood_wide)item(railways:track_twilightforest_sortingwood_wide)item(railways:track_twilightforest_timewood_wide)item(railways:track_twilightforest_transwood_wide)item(railways:track_twilightforest_twilight_oak_wide)item(railways:track_warped_wide))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5349CF77B34D6560"
+					item: { components: { "ftbfiltersystem:filter": "or(item(railways:track_acacia_narrow)item(railways:track_bamboo_narrow)item(railways:track_birch_narrow)item(railways:track_blackstone_narrow)item(railways:track_cherry_narrow)item(railways:track_create_andesite_narrow)item(railways:track_crimson_narrow)item(railways:track_dark_oak_narrow)item(railways:track_ender_narrow)item(railways:track_jungle_narrow)item(railways:track_mangrove_narrow)item(railways:track_oak_narrow)item(railways:track_phantom_narrow)item(railways:track_spruce_narrow)item(railways:track_stripped_bamboo_narrow)item(railways:track_tieless_narrow)item(railways:track_twilightforest_canopy_narrow)item(railways:track_twilightforest_darkwood_narrow)item(railways:track_twilightforest_mangrove_narrow)item(railways:track_twilightforest_minewood_narrow)item(railways:track_twilightforest_sortingwood_narrow)item(railways:track_twilightforest_timewood_narrow)item(railways:track_twilightforest_transwood_narrow)item(railways:track_twilightforest_twilight_oak_narrow)item(railways:track_warped_narrow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["40F4006BCE42A66F"]
+			id: "2A2AC92CBAD3ADCD"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6A7D0B58A152AAB8"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2B58DF460672E56E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(railways:track_monorail)item(railways:track_phantom)item(railways:track_tieless)item(railways:track_ender))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2D1E45825792F48D"]
+			id: "4FFE796A146DCBD1"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1AC7F6AE02054BDD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3214DA6E3A351DD2"
+				item: { count: 1, id: "railways:handcar" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2D1E45825792F48D"]
+			id: "12F413B4EBCEAFAE"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "524BBF63809D471B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "54D297462A33B5C9"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(railways:conductor_caps)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["12F413B4EBCEAFAE"]
+			id: "649F2E83D3D447E9"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2BB3CED374923D51"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "28532AA75222CE63"
+				item: { count: 1, id: "railways:conductor_whistle" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["12F413B4EBCEAFAE"]
+			id: "1E0DBCBF5BEEBEB3"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "39BE697E48158011"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "772E5CD8DD6AD383"
+				item: { count: 1, id: "railways:conductor_vent" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["12F413B4EBCEAFAE"]
+			id: "4FC7EE958713B37D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "249214BB28BA4153"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "1F7B51DA7B72FDAF"
+				item: { count: 1, id: "railways:remote_lens" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["2D1E45825792F48D"]
+			id: "1E1E3AD8F65AB001"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5F19CA5855DAF207"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "4F2609032D3D4F2D"
+					item: { components: { "ftbfiltersystem:filter": "or(item(railways:smokestack_caboosestyle)item(railways:smokestack_coalburner)item(railways:smokestack_diesel)item(railways:smokestack_long)item(railways:smokestack_oilburner)item(railways:smokestack_streamlined)item(railways:smokestack_woodburner))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5D661B3DCD9B7151"
+					item: { count: 1, id: "bellsandwhistles:headlight" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 15.25d
+		}
+		{
+			dependencies: ["1E1E3AD8F65AB001"]
+			id: "6423A75BCEA2CC6F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3EA26577F7DF4210"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5C1A50B173B84411"
+				item: { count: 1, id: "railways:paint_brush" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["1E1E3AD8F65AB001"]
+			id: "7D3D1872C9CB36EE"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "31942B3A4922E5CA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4BF2EE61880F83A1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(bellsandwhistles:andesite_bogie_steps)item(bellsandwhistles:andesite_door_step)item(bellsandwhistles:andesite_grab_rails)item(bellsandwhistles:andesite_pilot)item(bellsandwhistles:brass_bogie_steps)item(bellsandwhistles:brass_door_step)item(bellsandwhistles:brass_grab_rails)item(bellsandwhistles:brass_pilot)item(bellsandwhistles:copper_bogie_steps)item(bellsandwhistles:copper_door_step)item(bellsandwhistles:copper_grab_rails)item(bellsandwhistles:copper_pilot)item(bellsandwhistles:metal_pilot)item(bellsandwhistles:polished_andesite_pilot)item(bellsandwhistles:polished_asurine_pilot)item(bellsandwhistles:polished_calcite_pilot)item(bellsandwhistles:polished_crimsite_pilot)item(bellsandwhistles:polished_deepslate_pilot)item(bellsandwhistles:polished_diorite_pilot)item(bellsandwhistles:polished_dripstone_pilot)item(bellsandwhistles:polished_granite_pilot)item(bellsandwhistles:polished_limestone_pilot)item(bellsandwhistles:polished_ochrum_pilot)item(bellsandwhistles:polished_scorchia_pilot)item(bellsandwhistles:polished_scoria_pilot)item(bellsandwhistles:polished_tuff_pilot)item(bellsandwhistles:polished_veridium_pilot)item(create_train_parts:andesite_sliding_window)item(create_train_parts:brass_sliding_window)item(create_train_parts:copper_sliding_window)item(create_train_parts:glass_sliding_window)item(create_train_parts:train_slide_andesite)item(create_train_parts:train_slide_brass)item(create_train_parts:train_slide_copper)item(create_train_parts:train_slide_train)item(create_train_parts:train_sliding_window)item(create_train_parts:train_step_andesite)item(create_train_parts:train_step_brass)item(create_train_parts:train_step_copper)item(create_train_parts:train_step_train))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["2D1E45825792F48D"]
+			id: "53CA003F15A13453"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "625880A61F619A52"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "62856F13B6B63D8F"
+					item: { count: 1, id: "create_stats:power_track" }
+					type: "item"
+				}
+				{
+					id: "36F19A11592E04F5"
+					item: { count: 1, id: "create_stats:track_feeder" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 17.75d
+		}
+		{
+			dependencies: ["53CA003F15A13453"]
+			id: "33DE31A21128B46E"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "28222BF26E9970C1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "4F3464DDD8FD9AB1"
+					item: { count: 1, id: "create_stats:current_collector" }
+					type: "item"
+				}
+				{
+					id: "1BA63E8B75DF6EA2"
+					item: { count: 1, id: "create_stats:capacitor_bank" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 17.75d
+		}
+		{
+			dependencies: ["33DE31A21128B46E"]
+			id: "632146676F1ED729"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1B35403574C9C9C4"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 2L
+				id: "4E77567E4DC386AC"
+				item: { count: 1, id: "create_stats:portable_power_interface" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 17.75d
+		}
+		{
+			dependencies: ["2D1E45825792F48D"]
+			id: "5EBA8758954528E0"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "679FEF08B12F6AE1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "7B766CBEF4AFCFC0"
+					item: { count: 1, id: "create_hypertube:hypertube" }
+					type: "item"
+				}
+				{
+					id: "23298E323A75AD53"
+					item: { count: 1, id: "create_hypertube:hypertube_entrance" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5EBA8758954528E0"]
+			id: "20A07C71BA4A1AAB"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5DA0E258B8D97BF1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2B516A0CA93809A8"
+				item: { count: 1, id: "create_hypertube:hypertube_accelerator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["20A07C71BA4A1AAB"]
+			id: "5C201343C5C1E9C3"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6681AE9C659DCC6E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "37A36FCBAF026F92"
+				item: { count: 1, id: "create_hypertube:hypertube_junction" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"4FF1A844047CF591"
+				"767306D373A320C4"
+				"28BDF874DBB8849C"
+				"132B280C9F1EAAE0"
+				"649F2E83D3D447E9"
+			]
+			hide_dependency_lines: true
+			id: "297F10916AC3F3D4"
+			rewards: [{
+				command: "/cura_tickets give {p} 10"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "71A2D95994B61060"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "727452C6C7768611"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 9.0d
+		}
+	]
+}

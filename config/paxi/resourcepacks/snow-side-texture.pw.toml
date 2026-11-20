@@ -1,0 +1,13 @@
+name = "Snow Side Texture"
+filename = "Snow Side Texture v4.0.1.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "fa54117d918600b3015dad8c5b260a443297bc56"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8732815
+project-id = 1277991

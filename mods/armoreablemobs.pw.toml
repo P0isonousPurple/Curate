@@ -1,0 +1,13 @@
+name = "ArmoreableMobs"
+filename = "armoreablemobs-neoforge-1.21.1-3.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f87eb59aaf3870f8e96459cdf6b3c4d937d8a657"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7830564
+project-id = 281316

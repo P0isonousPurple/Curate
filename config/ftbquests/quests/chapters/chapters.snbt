@@ -1,0 +1,295 @@
+{
+	autofocus_id: "34406A7433CB845B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapters"
+	group: "7910488FCBDA034B"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:textures/quests/chapters/progression/chapters.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "5ADBE86127844F87"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/progression/chapters.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "34406A7433CB845B"
+			shape: "none"
+			size: 2.0d
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
+			id: "15556DD8BC096161"
+			shape: "circle"
+			size: 1.5d
+			tags: ["cura_chapters_unlocked_main"]
+			tasks: [{
+				id: "63B502C775579D0B"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/progression/chapters.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "64D7DB18B5D95969"
+			shape: "circle"
+			size: 1.5d
+			tags: ["cura_chapters_completed_main"]
+			tasks: [{
+				id: "711F12BE90D46684"
+				type: "custom"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			icon: {
+				id: "minecraft:tripwire_hook"
+			}
+			id: "5B58C4A8C9854214"
+			shape: "circle"
+			size: 1.5d
+			tags: ["cura_chapters_unlocked_sub"]
+			tasks: [{
+				id: "3C28AA7A15A14178"
+				type: "custom"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/progression/chapters.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1D9C304F3EB97488"
+			shape: "circle"
+			size: 1.5d
+			tags: ["cura_chapters_completed_sub"]
+			tasks: [{
+				id: "5C9D9C8F3FA9CC4D"
+				type: "custom"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:item/chapter_1"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "163DF68BB577B9D6"
+			shape: "gear"
+			size: 2.0d
+			tags: [
+				"cura_chapter_main"
+				"cura_chapter_target_284eb6597ed0ceb3"
+			]
+			tasks: [{
+				id: "26E1EEACECD06ECD"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7645452F94364BCE"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:item/chapter_2"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "24D6021BD7CCA040"
+			shape: "gear"
+			size: 2.0d
+			tags: [
+				"cura_chapter_main"
+				"cura_chapter_target_6d09629fbd3432fc"
+			]
+			tasks: [{
+				id: "3804913DF4E09C31"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39934AC2121D82C3"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/the_scheme_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4D1C3352306868F8"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_710d03dbcf38e97f"
+			]
+			tasks: [{
+				id: "590537D228003C26"
+				type: "custom"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7CD8190E22FE1474"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/advanced_creations_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5D310CA162C1C920"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_4997ae6aecd6c036"
+			]
+			tasks: [{
+				id: "33C10419FA600207"
+				type: "custom"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4763DD191AC44B70"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/i_like_trains_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "716C86ADE423A084"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_4153ecd2328c14f3"
+			]
+			tasks: [{
+				id: "6C47274846D3CAAF"
+				type: "custom"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["11DC6F3FCB57D5D8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:item/chapter_3"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "260065025F67B80B"
+			shape: "gear"
+			size: 2.0d
+			tags: [
+				"cura_chapter_main"
+				"cura_chapter_target_4a4df91a047e0fa4"
+			]
+			tasks: [{
+				id: "44DDD1EB30C56A3A"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["47C638A01237A634"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/i_got_the_power_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5828B679AD674C1D"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_4e5a780958006bf3"
+			]
+			tasks: [{
+				id: "3B29D8B9E544D29F"
+				type: "custom"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["599C9528C498D8A7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/mekanism_extras_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "66DE73F417A201AD"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_51a7a8e96307c4fe"
+			]
+			tasks: [{
+				id: "7B5566777F72B7A1"
+				type: "custom"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["57EAB5AAE45783F8"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:item/chapter_4"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2AEB83814199C166"
+			shape: "gear"
+			size: 2.0d
+			tags: [
+				"cura_chapter_main"
+				"cura_chapter_target_21b7e88ce1f7a07d"
+			]
+			tasks: [{
+				id: "35CCE6CA9233F1FD"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+	]
+}

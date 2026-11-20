@@ -1,0 +1,13 @@
+name = "Squat Grow"
+filename = "squatgrow-neoforge-21.1.4+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a1ff3e1383186b83609ab03e66ff8fc935cf2562"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8495735
+project-id = 515698

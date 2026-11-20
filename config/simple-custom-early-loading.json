@@ -1,0 +1,46 @@
+// NeoForge early loading screen (Simple Custom Early Loading).
+// Images live in config/simple-custom-early-loading/. Docs: https://github.com/lukaskabc/SimpleCustomEarlyLoading#configuration
+// Elements are drawn in order; later ones are drawn on top.
+{
+  "elements": [
+    {
+      // solid #3D6F43, same green as the Drippy loading screen
+      "image": "background.png",
+      "position": {
+        "position_anchor": "TOP_LEFT",
+        "position_unit": "PERCENTAGE",
+        "x": 0,
+        "y": 0,
+        "size_unit": "PERCENTAGE",
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      // pack logo, centered, half the window width (height follows the aspect ratio)
+      "image": "packlogo_large.png",
+      "position": {
+        "position_anchor": "CENTER",
+        "position_unit": "PERCENTAGE",
+        "x": 50,
+        "y": 38,
+        "size_unit": "PERCENTAGE",
+        "width": 50
+      }
+    }
+  ],
+  // NeoForge's own startup progress bars
+  "progress_bar": {
+    "bar_count": 3,
+    "position": {
+      "position_anchor": "TOP_CENTER",
+      "position_unit": "PERCENTAGE",
+      "x": 50,
+      "y": 62
+    }
+  },
+  "performance_bar": true,
+  "fox": true,
+  "log_messages": true,
+  "forge_version": true
+}

@@ -1,0 +1,17 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "its_some_kind_of_magic"
+	group: "69BEC0FAB3DFC753"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:item/chapter_2"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "3C5A825DEF137EC9"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [ ]
+}

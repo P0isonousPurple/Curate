@@ -1,0 +1,13 @@
+name = "Integrated Mekanism"
+filename = "integratedmekanism-1.21.1-neoforge-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NknNmkiU/versions/VzYpcG1Q/integratedmekanism-1.21.1-neoforge-1.2.0.jar"
+hash-format = "sha512"
+hash = "4e8eefb0021145e0e7ff5def14574a930d122f0b2f6f52bb30b1dab3d059ffa19cf9f2f92c32ae58ec9604307f04ec724db65e7ae5d8dec44fe2d36aaffcbd9e"
+
+[update]
+[update.modrinth]
+mod-id = "NknNmkiU"
+version = "VzYpcG1Q"

@@ -1,0 +1,13 @@
+name = "Multi Builder Tool"
+filename = "MultiBuilderTool-1.21.1-1.1.31.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ebbabb4344be0fb8266d263216b6cf6231031362"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9330890
+project-id = 827020

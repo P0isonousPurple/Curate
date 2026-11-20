@@ -1,0 +1,18 @@
+name = "KubeJS Studio"
+filename = "kubejsstudio-neoforge-1.21.1-1.3.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d10b4b645fbb7b260de8a898a36637b6a89daa20"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9011849
+project-id = 1597398
+
+[option]
+optional = true
+default = false
+description = "Dev tool: in-game KubeJS editor for recipes, tags, loot and items. Not needed to play."

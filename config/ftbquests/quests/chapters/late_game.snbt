@@ -1,0 +1,17 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "late_game"
+	group: "69BEC0FAB3DFC753"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:item/chapter_5"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "47B384DBF3F07A68"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [ ]
+}

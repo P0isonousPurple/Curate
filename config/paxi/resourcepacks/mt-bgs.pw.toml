@@ -1,0 +1,13 @@
+name = "Midnighttigger's Better Grass and Snow"
+filename = "Midnighttigger's Better Grass and Snow.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tO3CWuz1/versions/GFXmKptc/Midnighttigger%27s%20Better%20Grass%20and%20Snow.zip"
+hash-format = "sha512"
+hash = "16ae53811fe1c4d7a0099cf96459b9a858b39e6957a94664ade008a4ef64a3660edabbccd34fe4387209950770dd3308085ac0ea20ed91de5caf0788ef5ba60b"
+
+[update]
+[update.modrinth]
+mod-id = "tO3CWuz1"
+version = "GFXmKptc"

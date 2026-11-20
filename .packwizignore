@@ -1,0 +1,40 @@
+# Dev-only files: never shipped to players (gitignore syntax)
+concept.md
+add-mods.ps1
+*.log
+.git/
+.gitignore
+.gitattributes
+.vscode/
+.idea/
+.claude/
+
+# Dev instance: config/, defaultconfigs/, kubejs/ are junctioned into Prism,
+# so files packwiz-installer downloads or the game generates land here too.
+config/paxi/resourcepacks/*.zip
+kubejs/exported/
+kubejs/probe/
+*.bak
+# Runtime caches the game regenerates (Ars Nouveau's Lucene search index, Fzzy Config's search GUI prefs)
+config/ars_nouveau/search_index/
+config/fzzy_config/search.toml
+serve.cmd
+sync-version.ps1
+
+# ProbeJS output (dev autocomplete)
+.probe/
+kubejs/jsconfig.json
+kubejs/**/jsconfig.json
+
+# RAM benchmark (tools/bench/README.md): runner, analyzer and the KubeJS hooks it switches on
+tools/
+kubejs/startup_scripts/bench/
+kubejs/server_scripts/bench/
+kubejs/client_scripts/bench/
+
+# Local dev instance built by setup-dev.cmd (mod jars, saves, junctions back into the repo)
+build/
+setup-dev.ps1
+setup-dev.cmd
+build-dist.ps1
+build-dist.cmd

@@ -1,0 +1,1530 @@
+{
+	autofocus_id: "5A7039EF72D9FA39"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "care_for_some_power"
+	group: "69BEC0FAB3DFC753"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:item/chapter_3"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4A4DF91A047E0FA4"
+	images: [
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "28DEAF7F83DF2A33"
+			image: "kubejs:textures/quests/chapters/chapter_3_big.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "478655A71FB61319"
+			image: "kubejs:textures/quests/chapters/chapter_3_title.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 26.0d
+			id: "26386F21FBCB053D"
+			image: "kubejs:textures/quests/chapters/chapter_3_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 20.0d
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			click_action: "none:"
+			height: 26.0d
+			id: "7DDDC00F6866DBFD"
+			image: "kubejs:textures/quests/chapters/chapter_3_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 14.0d
+			x: 19.57d
+			y: 3.5d
+		}
+		{
+			click_action: "none:"
+			height: 26.0d
+			id: "7781A8EE055334F0"
+			image: "kubejs:textures/quests/chapters/chapter_3_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 13.0d
+			x: 31.15d
+			y: 3.5d
+		}
+		{
+			click_action: "none:"
+			color: 5862863
+			height: 1.0d
+			id: "5962E97C63CEA9CB"
+			image: "fancymenu:textures/contextmenu/scroll_up_arrow.png"
+			rotation: 90.0d
+			width: 1.0d
+			x: 29.404761904761898d
+			y: 6.011904761904752d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "10964F8759906B53"
+			image: "kubejs:textures/quests/chapters/sub/i_got_the_power.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 31.0d
+			y: 6.0d
+		}
+		{
+			click_action: "open_quest:4E5A780958006BF3"
+			dependency: "47C638A01237A634"
+			height: 2.5d
+			id: "41FCA730BA7F62B7"
+			image: "kubejs:textures/quests/chapters/sub/i_got_the_power.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 31.0d
+			y: 6.0d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "1CA1F6E2B13EDF36"
+			image: "kubejs:textures/quests/chapters/sub/mekanism_extras.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 23.0d
+			y: -4.5d
+		}
+		{
+			click_action: "open_quest:51A7A8E96307C4FE"
+			dependency: "599C9528C498D8A7"
+			height: 2.5d
+			id: "71D1CEACB16B623C"
+			image: "kubejs:textures/quests/chapters/sub/mekanism_extras.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 23.0d
+			y: -4.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"203D69FDDA5DD93B"
+				"1A47D246CFD55902"
+				"47C638A01237A634"
+				"5383863CE0AECE95"
+				"4AFF316DDE3A714D"
+				"2D17CCE971372B7C"
+				"2CCF36BD0DA712A7"
+				"173CBB55FA703C41"
+				"14C902DD3EAA315A"
+				"65453E9E7D97A353"
+				"329F32A3604CEC4A"
+				"7424F1FA2DA46674"
+				"57865965C6FD64A6"
+				"2977901C142707C0"
+				"14106C729CF0CF92"
+				"097B57942121C5CB"
+				"213B9776607C5E74"
+				"356DE924C06407D7"
+				"47F26A2E715F2F6A"
+				"1937BE415966A834"
+				"0FF3890A845F6450"
+				"50C42ECA8E7548D4"
+				"2529B386AFAE264D"
+				"6B774868C7492E2F"
+				"62A0ABC31518CC01"
+				"45B890D8E7819999"
+				"71C1CD6AD0AE05D1"
+				"599C9528C498D8A7"
+				"7B3DA007F8D7D55A"
+				"43504B2D355CB763"
+				"7A51B866F8AC8680"
+				"20E6BC3BCF873BE9"
+				"713057C4528C839C"
+				"4A4C86777E400E7F"
+				"1D07DEC2F6BC725D"
+				"0336A99F8F4185C1"
+				"20ED702C025CB5F8"
+				"5B659F7A5C18B2C0"
+				"4601A6ABC6F0BED0"
+				"7C9E91F12B46E68F"
+				"1D7B7F808F09F57C"
+				"453F07D49C876EDD"
+				"6F334F6082AD2A63"
+				"337BBBEA0821D076"
+				"351D290E4BD7659F"
+				"507B6C3D58BA42DB"
+				"5A62B0E6A98D1A05"
+				"57EAB5AAE45783F8"
+				"3DDCB218DE3AC263"
+				"7433AE9E00C434DB"
+				"3AC5D88A58AE2562"
+				"5A5CD7878D40084E"
+				"7582B0B9173BCED5"
+				"3C57ACF6D6018949"
+				"3B6ECA55A2A07EE4"
+				"21079360DFB4BB50"
+				"30603537B51637F1"
+				"44C52AF96FD9754F"
+				"3E67666BD4B59CB8"
+			]
+			hide_dependency_lines: true
+			id: "5A7039EF72D9FA39"
+			rewards: [{
+				command: "/cura_tickets give {p} 50"
+				icon: {
+					components: {
+						"ftbquests:icon": "kubejs:item/curator_ticket"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4EAF3A32415CB17B"
+				type: "command"
+			}]
+			shape: "none"
+			size: 3.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["11DC6F3FCB57D5D8"]
+			hide_until_deps_complete: true
+			id: "203D69FDDA5DD93B"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "42FED2724C03A2BF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 16L
+				id: "3081484484664465"
+				item: { count: 1, id: "alltheores:osmium_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["203D69FDDA5DD93B"]
+			id: "1A47D246CFD55902"
+			tasks: [{
+				id: "5A090ECA015CD489"
+				item: { count: 1, id: "mekanism:configurator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["203D69FDDA5DD93B"]
+			id: "47C638A01237A634"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "54DEF94770BB35C8"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5B061F21F11ABE1A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mekanismgenerators:heat_generator)item(mekanismgenerators:solar_generator)item(mekanismgenerators:wind_generator)item(mekanismgenerators:bio_generator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["47C638A01237A634"]
+			id: "5383863CE0AECE95"
+			tasks: [
+				{
+					count: 16L
+					id: "012AB3EB4C7EEB7A"
+					item: { count: 1, id: "mekanism:basic_universal_cable" }
+					type: "item"
+				}
+				{
+					id: "7A4DD1C7D467C7C8"
+					item: { count: 1, id: "mekanism:basic_energy_cube" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5383863CE0AECE95"]
+			id: "4AFF316DDE3A714D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2CDEC227654E4CD9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 20L
+					id: "298F2A21395D916D"
+					item: { count: 1, id: "mekanism:induction_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "343AFECC933CCF85"
+					item: { count: 1, id: "mekanism:induction_port" }
+					type: "item"
+				}
+				{
+					id: "10DD649FE47A1392"
+					item: { count: 1, id: "mekanism:basic_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "50ED3AC4FEF0D947"
+					item: { count: 1, id: "mekanism:basic_induction_provider" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["203D69FDDA5DD93B"]
+			id: "2D17CCE971372B7C"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "02D711B2406A47CB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "63137211F804AAF0"
+				item: { count: 1, id: "mekanism:metallurgic_infuser" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2D17CCE971372B7C"]
+			id: "2CCF36BD0DA712A7"
+			tasks: [{
+				count: 4L
+				id: "30D52955173C3045"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2D17CCE971372B7C"]
+			id: "173CBB55FA703C41"
+			tasks: [{
+				count: 8L
+				id: "07836999B23A4406"
+				item: { count: 1, id: "mekanism:alloy_infused" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2D17CCE971372B7C"]
+			id: "21079360DFB4BB50"
+			tasks: [{
+				count: 8L
+				id: "27C8FF0559F0A954"
+				item: { count: 1, id: "mekanism:enriched_iron" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21079360DFB4BB50"]
+			id: "30603537B51637F1"
+			tasks: [{
+				count: 8L
+				id: "40CD7D50F2606E6D"
+				item: { count: 1, id: "alltheores:steel_dust" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["30603537B51637F1"]
+			id: "44C52AF96FD9754F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "595D597A0DC2291C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 32L
+				id: "3DABA1E7AF3879CD"
+				item: { count: 1, id: "alltheores:steel_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["44C52AF96FD9754F"]
+			id: "3E67666BD4B59CB8"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7D33A072A4507C21"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "2A10FE649095C446"
+				item: { count: 1, id: "mekanism:basic_infusing_factory" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2D17CCE971372B7C"]
+			id: "14C902DD3EAA315A"
+			tasks: [{
+				count: 4L
+				id: "57433CB845B25556"
+				item: { count: 1, id: "mekanism:steel_casing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2CCF36BD0DA712A7"]
+			id: "65453E9E7D97A353"
+			tasks: [
+				{
+					count: 16L
+					id: "6D8BC0961614D7DB"
+					item: { count: 1, id: "mekanism:basic_logistical_transporter" }
+					type: "item"
+				}
+				{
+					id: "08B5D95969B58C4A"
+					item: { count: 1, id: "mekanism:logistical_sorter" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"14C902DD3EAA315A"
+				"2CCF36BD0DA712A7"
+			]
+			id: "329F32A3604CEC4A"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4C98542143D9C304"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "73EB97488163DF68"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["329F32A3604CEC4A"]
+			id: "7424F1FA2DA46674"
+			tasks: [{
+				id: "5B577B9D654D6021"
+				item: { count: 1, id: "mekanism:energized_smelter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["329F32A3604CEC4A"]
+			id: "57865965C6FD64A6"
+			tasks: [{
+				id: "5D7CCA040CD1C335"
+				item: { count: 1, id: "mekanism:crusher" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["329F32A3604CEC4A"]
+			id: "2977901C142707C0"
+			tasks: [{
+				count: 4L
+				id: "1306868F8D310CA1"
+				item: { count: 1, id: "mekanism:advanced_control_circuit" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["173CBB55FA703C41"]
+			id: "14106C729CF0CF92"
+			tasks: [
+				{
+					id: "32C1C92016C86ADE"
+					item: { count: 1, id: "mekanism:electric_pump" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "223A084760065025"
+					item: { count: 1, id: "mekanism:basic_mechanical_pipe" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["14106C729CF0CF92"]
+			id: "097B57942121C5CB"
+			tasks: [
+				{
+					count: 20L
+					id: "767B80B828B679AD"
+					item: { count: 1, id: "mekanism:dynamic_tank" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "374C1D6DE73F417A"
+					item: { count: 1, id: "mekanism:dynamic_valve" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"57865965C6FD64A6"
+				"14106C729CF0CF92"
+			]
+			id: "213B9776607C5E74"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "101AD4AEB8381419"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4C1663B502C77557"
+				item: { count: 1, id: "mekanism:electrolytic_separator" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["213B9776607C5E74"]
+			id: "356DE924C06407D7"
+			tasks: [{
+				id: "4D0B11F12BE90D46"
+				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["356DE924C06407D7"]
+			id: "47F26A2E715F2F6A"
+			tasks: [{
+				id: "384AC28AA7A15A14"
+				item: { count: 1, id: "mekanism:jetpack" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"329F32A3604CEC4A"
+				"2977901C142707C0"
+				"213B9776607C5E74"
+			]
+			id: "1937BE415966A834"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "078C9D9C8F3FA9CC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2D76E1EEACECD06E"
+					item: { count: 1, id: "mekanism:purification_chamber" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6DB804913DF4E09C"
+					item: { count: 1, id: "mekanism:basic_pressurized_tube" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1937BE415966A834"]
+			id: "0FF3890A845F6450"
+			tasks: [
+				{
+					id: "1190537D228003C2"
+					item: { count: 1, id: "mekanism:upgrade_speed" }
+					type: "item"
+				}
+				{
+					id: "3B3C10419FA60020"
+					item: { count: 1, id: "mekanism:upgrade_energy" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0FF3890A845F6450"]
+			id: "50C42ECA8E7548D4"
+			tasks: [
+				{
+					id: "3C47274846D3CAAF"
+					item: { count: 1, id: "mekanism:basic_tier_installer" }
+					type: "item"
+				}
+				{
+					id: "64DDD1EB30C56A3A"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mekanism:basic_smelting_factory)item(mekanism:basic_enriching_factory)item(mekanism:basic_crushing_factory)item(mekanism:basic_compressing_factory)item(mekanism:basic_combining_factory)item(mekanism:basic_purifying_factory)item(mekanism:basic_injecting_factory)item(mekanism:basic_infusing_factory)item(mekanism:basic_sawing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1937BE415966A834"]
+			id: "2529B386AFAE264D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4B29D8B9E544D29F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "55566777F72B7A1B"
+					item: { count: 1, id: "mekanism:alloy_reinforced" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2CCE6CA9233F1FD3"
+					item: { count: 1, id: "mekanism:elite_control_circuit" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["213B9776607C5E74"]
+			id: "6B774868C7492E2F"
+			tasks: [
+				{
+					id: "4725DCB31E6908B3"
+					item: { count: 1, id: "mekanism:thermal_evaporation_controller" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4C9310F5F68E8FC0"
+					item: { count: 1, id: "mekanism:thermal_evaporation_valve" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "115FA588192FB0BF"
+					item: { count: 1, id: "mekanism:thermal_evaporation_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6B774868C7492E2F"]
+			icon: {
+				id: "mekanism:hydrogen_chloride_bucket"
+			}
+			id: "62A0ABC31518CC01"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "30B6F7900351F339"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "664C5A42FBF6EA6F"
+				item: { count: 1, id: "mekanism:chemical_infuser" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1937BE415966A834"
+				"2529B386AFAE264D"
+				"62A0ABC31518CC01"
+			]
+			id: "45B890D8E7819999"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5E10445619255489"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "119BAE0ACB19BB9A"
+				item: { count: 1, id: "mekanism:chemical_injection_chamber" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2529B386AFAE264D"]
+			id: "71C1CD6AD0AE05D1"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "41327A3C4BBA99F5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "2A9D197EDFD8767A"
+					item: { count: 1, id: "mekanism:osmium_compressor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "457E46D43D750A94"
+					item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["71C1CD6AD0AE05D1"]
+			id: "599C9528C498D8A7"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7B604337824EEAEF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "2430D0E9C0AC40BD"
+					item: { count: 1, id: "mekanism:alloy_atomic" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4128C5C280DEA612"
+					item: { count: 1, id: "mekanism:ultimate_control_circuit" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["599C9528C498D8A7"]
+			id: "7B3DA007F8D7D55A"
+			tasks: [{
+				id: "2B5D4A7C3E688A7A"
+				item: { count: 1, id: "mekanism:atomic_disassembler" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["599C9528C498D8A7"]
+			id: "43504B2D355CB763"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "62E148AF1C519191"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 2L
+				id: "20B81962CCC063A1"
+				item: { count: 1, id: "mekanism:teleportation_core" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["43504B2D355CB763"]
+			id: "7A51B866F8AC8680"
+			tasks: [
+				{
+					id: "1C48D85AB57AB911"
+					item: { count: 1, id: "mekanism:teleporter" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "62EDE348AF2DB871"
+					item: { count: 1, id: "mekanism:teleporter_frame" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["43504B2D355CB763"]
+			id: "20E6BC3BCF873BE9"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "22A4B04BFAAB5597"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "184724C2F988E12F"
+					item: { count: 1, id: "mekanism:qio_drive_array" }
+					type: "item"
+				}
+				{
+					id: "559CF11E9B41F4D6"
+					item: { count: 1, id: "mekanism:qio_drive_base" }
+					type: "item"
+				}
+				{
+					id: "2EFB9097BFFA68F9"
+					item: { count: 1, id: "mekanism:qio_dashboard" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["43504B2D355CB763"]
+			id: "713057C4528C839C"
+			tasks: [{
+				id: "062B3BEDCC07BAA4"
+				item: { count: 1, id: "mekanism:quantum_entangloporter" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["62A0ABC31518CC01"]
+			id: "4A4C86777E400E7F"
+			tasks: [{
+				id: "13813A274692C624"
+				item: { count: 1, id: "mekanism:chemical_oxidizer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4A4C86777E400E7F"]
+			icon: {
+				id: "mekanism:sulfuric_acid_bucket"
+			}
+			id: "1D07DEC2F6BC725D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6E7795C4FA03392A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "0F58B826A204ACED"
+					item: { count: 1, id: "alltheores:sulfur" }
+					type: "item"
+				}
+				{
+					id: "5562CD978D29F9EC"
+					item: { count: 1, id: "mekanism:rotary_condensentrator" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"45B890D8E7819999"
+				"599C9528C498D8A7"
+				"1D07DEC2F6BC725D"
+			]
+			id: "0336A99F8F4185C1"
+			tasks: [{
+				id: "1D72E101AB0B2DD9"
+				item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0336A99F8F4185C1"]
+			id: "20ED702C025CB5F8"
+			tasks: [{
+				id: "7ED41F204CCC3D99"
+				item: { count: 1, id: "mekanism:chemical_washer" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["20ED702C025CB5F8"]
+			id: "5B659F7A5C18B2C0"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "76565D03FCDF8DDE"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "6D52C989C1D1976A"
+				item: { count: 1, id: "mekanism:chemical_crystallizer" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["213B9776607C5E74"]
+			id: "4601A6ABC6F0BED0"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4F57E5C91C1008D5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "7BF2FE095090C519"
+					item: { count: 1, id: "mekanism:pressurized_reaction_chamber" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "014840410885B2D2"
+					item: { count: 1, id: "mekanism:hdpe_pellet" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1D07DEC2F6BC725D"]
+			id: "7C9E91F12B46E68F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "72069928843D1515"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "5EC47DB4163D3243"
+					item: { count: 1, id: "alltheores:uranium_ingot" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "79DD3D37CBD496E8"
+					item: { count: 1, id: "alltheores:lead_ingot" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7C9E91F12B46E68F"]
+			id: "1D7B7F808F09F57C"
+			tasks: [
+				{
+					id: "13AFA96C7F326946"
+					item: { count: 1, id: "mekanism:hazmat_mask" }
+					type: "item"
+				}
+				{
+					id: "28C4CD8E7F269D97"
+					item: { count: 1, id: "mekanism:hazmat_gown" }
+					type: "item"
+				}
+				{
+					id: "35C3403FF0192930"
+					item: { count: 1, id: "mekanism:hazmat_pants" }
+					type: "item"
+				}
+				{
+					id: "26DED624B5E80F3C"
+					item: { count: 1, id: "mekanism:hazmat_boots" }
+					type: "item"
+				}
+				{
+					id: "2038256C37404146"
+					item: { count: 1, id: "mekanism:geiger_counter" }
+					type: "item"
+				}
+				{
+					id: "088733BCC592AC0A"
+					item: { count: 1, id: "mekanism:radioactive_waste_barrel" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7C9E91F12B46E68F"]
+			id: "453F07D49C876EDD"
+			tasks: [{
+				count: 16L
+				id: "5FB8A998C196268F"
+				item: { count: 1, id: "mekanism:yellow_cake_uranium" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["453F07D49C876EDD"]
+			icon: {
+				id: "mekanism:uranium_oxide_bucket"
+			}
+			id: "6F334F6082AD2A63"
+			tasks: [{
+				id: "7CEA866383BE955B"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5B659F7A5C18B2C0"]
+			icon: {
+				id: "mekanism:hydrofluoric_acid_bucket"
+			}
+			id: "337BBBEA0821D076"
+			tasks: [
+				{
+					count: 16L
+					id: "1CCF5D5FE69F3910"
+					item: { count: 1, id: "alltheores:fluorite" }
+					type: "item"
+				}
+				{
+					id: "422946189F78120C"
+					type: "checkmark"
+				}
+			]
+			x: 22.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6F334F6082AD2A63"
+				"337BBBEA0821D076"
+			]
+			icon: {
+				id: "mekanism:uranium_hexafluoride_bucket"
+			}
+			id: "351D290E4BD7659F"
+			tasks: [{
+				id: "43CDB8F63B52A838"
+				type: "checkmark"
+			}]
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["351D290E4BD7659F"]
+			icon: {
+				id: "mekanism:isotopic_centrifuge"
+			}
+			id: "507B6C3D58BA42DB"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3598C893C95931A6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3812C43F20AF727C"
+				item: { count: 1, id: "mekanism:isotopic_centrifuge" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["351D290E4BD7659F"]
+			id: "5A62B0E6A98D1A05"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "09B0BFD3F1D76C74"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 32L
+					id: "4596F0F676A3AF82"
+					item: { count: 1, id: "mekanismgenerators:turbine_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "184861E61178AB98"
+					item: { count: 1, id: "mekanismgenerators:turbine_rotor" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "32F465CD11D631A8"
+					item: { count: 1, id: "mekanismgenerators:turbine_blade" }
+					type: "item"
+				}
+				{
+					id: "1C857CF73F774CBE"
+					item: { count: 1, id: "mekanismgenerators:rotational_complex" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "180CDC445AB12AEA"
+					item: { count: 1, id: "mekanism:pressure_disperser" }
+					type: "item"
+				}
+				{
+					id: "7EB581A2121D2147"
+					item: { count: 1, id: "mekanismgenerators:electromagnetic_coil" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "59D3AF56F8A242E6"
+					item: { count: 1, id: "mekanismgenerators:turbine_vent" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7B661DEFF7E47BD3"
+					item: { count: 1, id: "mekanismgenerators:turbine_valve" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"507B6C3D58BA42DB"
+				"5A62B0E6A98D1A05"
+				"1D7B7F808F09F57C"
+			]
+			id: "57EAB5AAE45783F8"
+			rewards: [{
+				command: "/cura_tickets give {p} 5"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "20482C1D31CEF534"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2480EA67DDEF794F"
+					item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }
+					type: "item"
+				}
+				{
+					id: "14F24C0206FE24D2"
+					item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "12486926A0798F01"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_port" }
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "14058CEBC549ACF5"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mekanismgenerators:fission_reactor_casing)item(mekanismgenerators:reactor_glass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "2C6338449068B5A8"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_logic_adapter" }
+					type: "item"
+				}
+			]
+			x: 28.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["57EAB5AAE45783F8"]
+			id: "3DDCB218DE3AC263"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 24L
+					id: "3D141FF90B201513"
+					item: { count: 1, id: "mekanism:boiler_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7B869D28806D4E0E"
+					item: { count: 1, id: "mekanism:boiler_valve" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0B7CD4F9F442E862"
+					item: { count: 1, id: "mekanism:pressure_disperser" }
+					type: "item"
+				}
+			]
+			x: 28.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["57EAB5AAE45783F8"]
+			id: "7433AE9E00C434DB"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "11065C59F5FD3475"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "0E7333E6A279A626"
+				item: { count: 1, id: "mekanism:pellet_plutonium" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["57EAB5AAE45783F8"]
+			id: "3AC5D88A58AE2562"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "0B456856BA47ABB0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "01E379D6608DC90F"
+					item: { count: 1, id: "mekanism:solar_neutron_activator" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3F86E0616731136A"
+					item: { count: 1, id: "mekanism:pellet_polonium" }
+					type: "item"
+				}
+			]
+			x: 30.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3AC5D88A58AE2562"]
+			id: "5A5CD7878D40084E"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4E258908111B830B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1A549D0C0F100E1C"
+					item: { count: 1, id: "mekanism:supercharged_coil" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "70F03B72E6B86DA3"
+					item: { count: 1, id: "mekanism:sps_port" }
+					type: "item"
+				}
+				{
+					id: "086E996AFE2DBAE0"
+					item: { count: 1, id: "mekanism:pellet_antimatter" }
+					type: "item"
+				}
+			]
+			x: 30.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["5A5CD7878D40084E"]
+			id: "7582B0B9173BCED5"
+			tasks: [{
+				id: "4E0DFC7587DE2A92"
+				item: { count: 1, id: "mekanism:antiprotonic_nucleosynthesizer" }
+				type: "item"
+			}]
+			x: 32.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3AC5D88A58AE2562"]
+			id: "3C57ACF6D6018949"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "0551BEF2782E9255"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "4B92CDF7DCFD2E85"
+					item: { count: 1, id: "mekanism:mekasuit_helmet" }
+					type: "item"
+				}
+				{
+					id: "5B7BE6FE7587F069"
+					item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }
+					type: "item"
+				}
+				{
+					id: "556A4BE64F418AAD"
+					item: { count: 1, id: "mekanism:mekasuit_pants" }
+					type: "item"
+				}
+				{
+					id: "4AB6A6ECD72C4741"
+					item: { count: 1, id: "mekanism:mekasuit_boots" }
+					type: "item"
+				}
+				{
+					id: "38BCDCE8C5CBE7A7"
+					item: { count: 1, id: "mekanism:modification_station" }
+					type: "item"
+				}
+			]
+			x: 32.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3C57ACF6D6018949"]
+			id: "3B6ECA55A2A07EE4"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "048A44C52ABFB1F3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "36FDDBD02C99EC2A"
+				item: { count: 1, id: "mekanism:meka_tool" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: 9.5d
+		}
+	]
+}

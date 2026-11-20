@@ -1,0 +1,13 @@
+name = "Avaritia : Expand"
+filename = "avaritia_expand-0.3.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "014492349584d1e3f8bacccc73d89ba9d50a5d36"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7777282
+project-id = 1327524

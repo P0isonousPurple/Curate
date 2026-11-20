@@ -1,0 +1,13 @@
+name = "Masterful Machinery Upgraded"
+filename = "MasterfulMachinery-1.21.1-0.17.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8a5abc4ce9f50df88bbe4dbc497da883a8048d31"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9479474
+project-id = 1643402

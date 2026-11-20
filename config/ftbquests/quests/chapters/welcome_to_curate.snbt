@@ -1,0 +1,477 @@
+{
+	autofocus_id: "289AF7AD31B8966D"
+	default_hide_dependency_lines: false
+	default_quest_shape: "octagon"
+	filename: "welcome_to_curate"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "minecraft:textures/gui/sprites/hud/heart/full.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "226ECB577C857FE9"
+	images: [
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "1B3CC97554C2173C"
+			image: "supplementaries:item/antique_map"
+			rotation: 0.0d
+			text_shadow: 1b
+			text_v_align: "start"
+			width: 1.5d
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.3d
+			id: "010065ADAE007A5D"
+			image: "handcrafted:item/hammer"
+			rotation: 0.0d
+			text_shadow: 1b
+			text_v_align: "start"
+			width: 1.3d
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.3d
+			id: "6C92B17A2E5A5CFA"
+			image: "minecraft:textures/gui/sprites/icon/ping_5.png"
+			rotation: 0.0d
+			text_v_align: "start"
+			width: 1.3d
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			click_action: "none:"
+			color: 4194163
+			height: 3.2d
+			id: "25B7139EA7704864"
+			image: "cataclysm:textures/particle/circle.png"
+			rotation: 0.0d
+			width: 3.2d
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			color: 43520
+			height: 1.5d
+			id: "6BDD584206920976"
+			image: "fancymenu:textures/contextmenu/scroll_up_arrow.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			click_action: "none:"
+			color: 43520
+			height: 1.5d
+			id: "747B1752C7946C95"
+			image: "fancymenu:textures/contextmenu/scroll_up_arrow.png"
+			order: -1
+			rotation: 90.0d
+			width: 1.5d
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			color: 43520
+			height: 1.5d
+			id: "7F9C54CBCEE1BA4B"
+			image: "fancymenu:textures/contextmenu/scroll_down_arrow.png"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			click_action: "none:"
+			height: 18.0d
+			id: "1B14001846659E6A"
+			image: "hostilenetworks:textures/gui/sprites/dl_hud_bg.png"
+			order: -10
+			rotation: 0.0d
+			width: 18.0d
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.5d
+			id: "1DDA3AA66DBB6911"
+			image: "ars_nouveau:block/empty"
+			rotation: 0.0d
+			text_on_image: 1b
+			text_v_align: "start"
+			width: 4.0d
+			x: -6.0d
+			y: -6.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "4D5393F41F793DA4"
+			image: "handcrafted:block/shelf/overlay/none"
+			rotation: 0.0d
+			text_on_image: 1b
+			text_v_align: "start"
+			width: 2.0d
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "01D82DA9E409CB77"
+			image: "handcrafted:block/shelf/overlay/none"
+			rotation: 0.0d
+			text_on_image: 1b
+			text_v_align: "start"
+			width: 1.3d
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "3401B7A5CE387052"
+			image: "handcrafted:block/shelf/overlay/none"
+			rotation: 0.0d
+			text_on_image: 1b
+			text_v_align: "end"
+			width: 2.0d
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 2.5d
+			id: "43D109EE0F1B4B8E"
+			image: "ars_nouveau:block/empty"
+			rotation: 0.0d
+			text_on_image: 1b
+			text_v_align: "start"
+			width: 4.0d
+			x: -6.0d
+			y: -5.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:item/curator_terminal"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "289AF7AD31B8966D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "11A5D77809D5A79D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "circle"
+			size: 2.0d
+			tasks: [{
+				id: "3AB02A187337B23A"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "7FF0797B410D6A97"
+			tasks: [{
+				id: "5C664E902DD88680"
+				item: { components: { "ftbfiltersystem:filter": "or(item(constructionwand:stone_wand)item(constructionwand:iron_wand)item(constructionwand:diamond_wand)item(constructionwand:infinity_wand))", "minecraft:custom_name": "\"wands\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "0643EE60FE6EB4C0"
+			tasks: [{
+				id: "552BC6542EB91569"
+				item: { components: { "ftbfiltersystem:filter": "or(item(buildinggadgets2:gadget_building)item(buildinggadgets2:gadget_exchanging)item(buildinggadgets2:gadget_copy_paste)item(buildinggadgets2:gadget_cut_paste)item(buildinggadgets2:gadget_destruction))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			id: "6E2047FEC33B0611"
+			tasks: [{
+				id: "6DA63D441B4BB3CE"
+				item: { count: 1, id: "measurements:tape_measure" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "700A48608DC0C77F"
+			tasks: [{
+				id: "45EC20CCC41D2014"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			id: "3A9F2B3003CCDB52"
+			tasks: [{
+				id: "4CE2E6C6BC16CFE1"
+				item: { count: 1, id: "explorerscompass:explorerscompass" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			id: "1E2F1BAAC22E81D8"
+			tasks: [{
+				id: "7FFA5DB624703A09"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack)item(ironjetpacks:jetpack))", "minecraft:custom_name": "\"Any Jetpack\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/gui/sprites/icon/search.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 0.9d
+			id: "3233414A0375AE86"
+			tasks: [{
+				id: "15C730F13FA5C76C"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ftblibrary:icons/chat"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "60E0386DC13C986B"
+			tasks: [{
+				id: "510CA4F6AA4BF3CF"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "voicechat:icons/microphone"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "10D660830853A692"
+			tasks: [{
+				id: "20DA5FE077ED9908"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "exposure:camera"
+			}
+			id: "26AD8071C9C65F01"
+			tasks: [
+				{
+					id: "34EAAECF0C487414"
+					item: { count: 1, id: "exposure:camera" }
+					type: "item"
+				}
+				{
+					id: "153D8A66860DD6CC"
+					item: { count: 1, id: "exposure:album" }
+					type: "item"
+				}
+				{
+					id: "7868D8C4CFE0CCA4"
+					item: { count: 1, id: "exposure:lightroom" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "pingwheel:textures/arrow.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5DEB7063DD5816D7"
+			tasks: [{
+				id: "5E2D320181E11FA4"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			id: "172429F7E2B31260"
+			tasks: [{
+				id: "6CB9CB2BEDB48460"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(comforts:sleeping_bags))", "minecraft:custom_name": "\"sleeping bags\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			icon: {
+				id: "immersive_paintings:painting"
+			}
+			id: "58A366A7291EBD12"
+			tasks: [
+				{
+					id: "7080D4D201D3714E"
+					item: { count: 1, id: "immersive_paintings:painting" }
+					type: "item"
+				}
+				{
+					id: "611B8228CB9BF0C7"
+					item: { count: 1, id: "immersive_paintings:graffiti" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			icon: {
+				id: "supplementaries:globe"
+			}
+			id: "528079DE89057275"
+			tasks: [{
+				id: "0C20C6DFB78199E5"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbchunks:textures/waypoint_home.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "090D1886878078D2"
+			tasks: [{
+				id: "532E527F7E0C23EB"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			id: "75C40380D60A0EBB"
+			tasks: [{
+				id: "5B729F3B36945A4A"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(waystones:waystones))", "minecraft:custom_name": "\"waytones\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			icon: {
+				id: "handcrafted:hammer"
+			}
+			id: "4B49F5C75C5C9E52"
+			tasks: [{
+				id: "3A3828A013A8FC36"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "createdeco:iron_window_pane"
+			}
+			id: "5AE917F4274ECFB2"
+			tasks: [{
+				id: "23941AD78416D03F"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbteams:textures/teams.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1DC56E729A206190"
+			tasks: [{
+				id: "5A2493FCBD36E6AB"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbchunks:textures/minimap_info.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "15B72A8400A1E913"
+			tasks: [{
+				id: "523AB8D98BDF1EE5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			id: "1B69B51BA56B58E5"
+			tasks: [{
+				id: "422D6F3CAFA5DF70"
+				item: { count: 1, id: "mbtool:mbtool" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

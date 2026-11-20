@@ -1,0 +1,35 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apothic_enchanting"
+	group: "36CD1EDB94236324"
+	icon: {
+		id: "apothic_enchanting:apothic_enchanting_table"
+	}
+	id: "68709020DA41BC71"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["5D302AB1EE41E383"]
+		hide_until_deps_complete: true
+		icon: {
+			id: "apothic_enchanting:apothic_enchanting_table"
+		}
+		id: "292D5D8992194097"
+		rewards: [{
+			command: "/cura_tickets give {p} 2"
+			icon: {
+				id: "kubejs:curator_ticket"
+			}
+			id: "1CB77D953DB141C2"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}]
+		shape: "rsquare"
+		size: 1.25d
+		x: 0.0d
+		y: 0.0d
+	}]
+}

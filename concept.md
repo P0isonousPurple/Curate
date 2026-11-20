@@ -1,0 +1,197 @@
+# Project Cura Plan
+## Overview
+This Modpack should be a Tech heavy pack with some sprinkles of botania, mystical agriculture, and bees. (maybe blood magic?)
+Also, gear progression should be heavily focused on, boss mods are requrired for endgame content (find a way to automate them, maybe with custom HostileNeuralNetwork content)
+Allthemodium could be added as a late-game resource
+
+## Goals
+- Should be completionist oriented with clear goals and milestones
+- Mods should build on one another, ranked by how overpowered they are relative to the progression
+- Include both tech and magic milestones to ensure balanced progression
+- Encourage exploration and discovery through mod interactions
+- Provide a sense of achievement and reward for completing milestones (a shop system via the quest system is very cool when it provides permanent upgrades)
+- Avatia should be in here for advanced crafting and endgame content
+
+## QoL
+- Bridging Mod
+- Building Gadgets
+- Colorful Hearts
+- Construction Wand
+- Cyclic
+- Elevator Mod
+- Everlasting Abilities
+- FTB Backups 2
+- FTB Chunks
+- FTB Library
+- FTB Teams
+- FTB Quests
+- Quest Additions
+- FTB Ultimine
+- Fuel goes here
+- Fusion
+    - Block Transitions
+    - Connected Blocks
+    - Connected Glass
+    - Emissive Ores
+    - Stacking Items
+    - Connected Bricks
+    - Connected Rocks
+    - Better Grass and Snow
+    - Snowy Side Texture
+- Get it together, Drops
+- Repeatable Trial Vaults
+- Smithing Template Viewer
+- Dark Mode Everywhere
+- Armorable Mobs
+    - Requires Setup and CrafTweaker
+- CraftTweaker
+- AllTheOres
+- Iron Furnaces
+- Iron Jetpacks
+- Just Enough Items
+- Just Enough Botania
+- Xaeros Minimap
+- Xaeros World Map
+- Mouse Tweaks
+- Multibuilder Tool
+- Neko's Enhanced Books
+- No Chat Reports
+- No Trample
+- Not Enough Recipe Book
+- Ok Zoomer
+- Simple Inventory Sorter
+- Simple Tombstone
+- Squat Grow
+- Right Click Harvest
+- Neat
+- Natures Compass
+- ModernFix
+- Moog's Structure Lib
+    - MoogsNetherStructures
+    - MoogsEndStructures
+- Measurements
+- Lootr
+- LootJS
+- Lootintegrations
+- Lootintegrations_yungs
+- LongNBTKiller
+- KubeJS
+- KubeJS: Thermal
+- Jade
+- Jade: Addons
+- Inventory Essentials
+- Framed Blocks
+- Formations
+- Formations: Nether
+- Durability Tooltip
+- Dark Utilities
+- Seals
+- Seals Delight Compat
+- Emojiful
+- Better Advancements
+- Controlling
+- Enmchantment Descriptions
+- Supplementaries
+- Chat Heads
+- Handcrafted
+- Patchouli
+- Akashic Tome
+- Anvil Never Too Expensive
+- Accelerated Decay
+- Actually Additions
+- AE2 JEI Integration
+- AE2 Crafting Tree
+- AE2 Network Analyzer
+- AllTheLeaks
+- AllTheTweaks
+- Borderless Window
+- Cat Jammies
+- Crafting on a Stick
+- Ponder for KubeJS
+- Drippy Loading Screen
+- Explorers Compass
+- Factory Blocks
+- FastWorkbench
+- FastFurnace
+
+## Mods
+- Mekanism
+- Industrial Foregoing
+- Industrial Foregoing: Extra Upgrades
+- HostileNeuralNetworks
+- SanguineNeuralNetworks
+- Mob Grinding Utils
+- Applied Energistics 2
+- Sophisticated Storage
+- Sophisticated Core
+- Sophisticated Backpacks
+- Integrated Dynamics
+    - Crafting
+    - Mekanism
+    - Scripting
+    - Terminals
+    - Tunnels
+- Botania
+- Mystical Agriculture
+- Productive Bees
+- Functional Storage
+- Blood Magic
+- Allthemodium
+- Avaritia: Expand
+- Re-Avaritia 
+- Bosses of Mass Destruction
+- Cataclysm
+- Apotheosis
+    - Apothic Attributes
+    - Apothic Enchanting
+    - Apothic Spawners
+- Baublex Heart Canisters
+- Gateways to Eternity
+- MEGA Cells
+- Mekanism: Generators
+- Mekanism: Tools
+- MekanismExtras
+- MekE CTM-Fusion
+- More Thermal Evaporation
+- Extreme Reactors
+- Powah
+- Rechiseled
+- Rechiseled: Chipped
+- The outer End
+- The Twilight Forest
+- Thermal Expansion
+- Thermal Foundation
+- Thermal Innovation
+- Thermal Integration
+- Thermal Dynamics
+- Thermal Extra
+- Thermaloot
+- Trash Cans
+- ME Requester
+- Masterful Machinery
+- Cooking for Blockheads
+- Farmer's Delight
+- Sushi Go Crafting
+- AE2WTLib
+- AE Infinity Booster
+- Create
+    - Aquatic Ambitions
+    - Crafts & Additions
+    - Hypertube
+    - Bells & Whistles
+    - Copycats+
+    - Dragons Plus
+    - Enchantment Industry
+    - Slice and Dice
+    - Blocks & Bogies
+    - Let The Adventure Begin
+    - Confectionery
+    - Deco
+    - Stuff & Additions
+    - Stats & Power
+    - Big Cannons
+    - Goggles
+    - Steam 'n' Rails
+    - Train Parts
+    - New Age
+    - Numismatics

@@ -1,0 +1,13 @@
+name = "Seals"
+filename = "seals-1.21.0-3.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "705ee126c41574277f0551ffce6921a1769691f7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8438081
+project-id = 349206

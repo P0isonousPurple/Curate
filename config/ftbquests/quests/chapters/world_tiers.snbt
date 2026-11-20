@@ -1,0 +1,763 @@
+{
+	autofocus_id: "5503D69FDDA5DD93"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "world_tiers"
+	group: "7910488FCBDA034B"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:textures/quests/chapters/progression/world_tiers.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "652671061B98137F"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"33A47D246CFD5590"
+				"187C638A01237A63"
+				"54A383863CE0AECE"
+				"5958AFF316DDE3A7"
+				"614D5D17CCE97137"
+				"1B7C4CCF36BD0DA7"
+				"12A7273CBB55FA70"
+				"53C4124C902DD3EA"
+				"3315AC5453E9E7D9"
+				"2A353729F32A3604"
+				"5CEC4AF424F1FA2D"
+				"5A46674A7865965C"
+				"2FD64A64977901C1"
+				"642707C024106C72"
+				"79CF0CF92197B579"
+				"22121C5CB413B977"
+				"2607C5E74656DE92"
+				"2C06407D787F26A2"
+				"186AFAE264DDB774"
+				"368C7492E2FC2A0A"
+				"6BC31518CC0185B8"
+				"790D8E7819999E1C"
+				"4715F2F6A2937BE4"
+				"715966A8340FF389"
+				"1A845F6450B0C42E"
+				"6CA8E7548D44529B"
+				"1CD6AD0AE05D1B99"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/progression/world_tiers.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5503D69FDDA5DD93"
+			rewards: [{
+				command: "/cura_tickets give {p} 10"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "49528C498D8A7EB3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "none"
+			size: 2.0d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "33A47D246CFD5590"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7DA007F8D7D55A83"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "apotheosis:progression/haven"
+				criterion: ""
+				id: "204B2D355CB76351"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33A47D246CFD5590"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "187C638A01237A63"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "46AD2BAB7A36A3FA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "apotheosis:progression/frontier"
+				criterion: ""
+				id: "21B866F8AC868040"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["187C638A01237A63"]
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "54A383863CE0AECE"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "46BC3BCF873BE9F1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "apotheosis:progression/ascent"
+				criterion: ""
+				id: "53057C4528C839C8"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54A383863CE0AECE"]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "5958AFF316DDE3A7"
+			rewards: [{
+				command: "/cura_tickets give {p} 5"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A4C86777E400E7F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "apotheosis:progression/summit"
+				criterion: ""
+				id: "72D07DEC2F6BC725"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5958AFF316DDE3A7"]
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "614D5D17CCE97137"
+			rewards: [{
+				command: "/cura_tickets give {p} 10"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "40336A99F8F4185C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "apotheosis:progression/pinnacle"
+				criterion: ""
+				id: "7140ED702C025CB5"
+				type: "advancement"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33A47D246CFD5590"]
+			icon: {
+				id: "apotheosis:salvaging_table"
+			}
+			id: "1B7C4CCF36BD0DA7"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "48AB659F7A5C18B2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "409601A6ABC6F0BE"
+				item: { count: 1, id: "apotheosis:salvaging_table" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1B7C4CCF36BD0DA7"]
+			icon: {
+				id: "apotheosis:gem_cutting_table"
+			}
+			id: "12A7273CBB55FA70"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "40FC9E91F12B46E6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3F2D7B7F808F09F5"
+				item: { count: 1, id: "apotheosis:gem_cutting_table" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["12A7273CBB55FA70"]
+			icon: {
+				id: "apotheosis:simple_reforging_table"
+			}
+			id: "53C4124C902DD3EA"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2C953F07D49C876E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4DCF334F6082AD2A"
+				item: { count: 1, id: "apotheosis:simple_reforging_table" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["12A7273CBB55FA70"]
+			icon: {
+				id: "apotheosis:sigil_of_socketing"
+			}
+			id: "3315AC5453E9E7D9"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "23637BBBEA0821D0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "676651D290E4BD76"
+				item: { count: 1, id: "apotheosis:sigil_of_socketing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"33A47D246CFD5590"
+				"1B7C4CCF36BD0DA7"
+			]
+			icon: {
+				id: "apotheosis:mysterious_scrap_metal"
+			}
+			id: "2A353729F32A3604"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "29FB07B6C3D58BA4"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "52DBBA62B0E6A98D"
+				item: { count: 1, id: "apotheosis:mysterious_scrap_metal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["187C638A01237A63"]
+			icon: {
+				id: "apotheosis:timeworn_fabric"
+			}
+			id: "5CEC4AF424F1FA2D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "51A05A7EAB5AAE45"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7783F86DDCB218DE"
+				item: { count: 1, id: "apotheosis:timeworn_fabric" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["54A383863CE0AECE"]
+			icon: {
+				id: "apotheosis:luminous_crystal_shard"
+			}
+			id: "5A46674A7865965C"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1AC263F433AE9E00"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4434DB6AC5D88A58"
+				item: { count: 1, id: "apotheosis:luminous_crystal_shard" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5958AFF316DDE3A7"]
+			icon: {
+				id: "apotheosis:arcane_sands"
+			}
+			id: "2FD64A64977901C1"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5AE2562BA5CD7878"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7D40084EE582B0B9"
+				item: { count: 1, id: "apotheosis:arcane_sands" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["614D5D17CCE97137"]
+			icon: {
+				id: "apotheosis:godforged_pearl"
+			}
+			id: "642707C024106C72"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "173BCED57E23A71B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "6E83754F79911854"
+				item: { count: 1, id: "apotheosis:godforged_pearl" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5CEC4AF424F1FA2D"]
+			icon: {
+				id: "apotheosis:frontier_spawner_upgrade_rune"
+			}
+			id: "79CF0CF92197B579"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3119742EF6C57ACF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "76D60189497B6ECA"
+				item: { count: 1, id: "apotheosis:frontier_spawner_upgrade_rune" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5A46674A7865965C"]
+			icon: {
+				id: "apotheosis:ascent_spawner_upgrade_rune"
+			}
+			id: "22121C5CB413B977"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "25A2A07EE446386F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "721FBCB053DFDDDC"
+				item: { count: 1, id: "apotheosis:ascent_spawner_upgrade_rune" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2FD64A64977901C1"]
+			icon: {
+				id: "apotheosis:summit_spawner_upgrade_rune"
+			}
+			id: "2607C5E74656DE92"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "600F6866DBFDE781"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "38EE055334F03096"
+				item: { count: 1, id: "apotheosis:summit_spawner_upgrade_rune" }
+				type: "item"
+			}]
+			x: 13.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["642707C024106C72"]
+			icon: {
+				id: "apotheosis:pinnacle_spawner_upgrade_rune"
+			}
+			id: "2C06407D787F26A2"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "74F8759906B5381F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7CA730BA7F62B7D6"
+				item: { count: 1, id: "apotheosis:pinnacle_spawner_upgrade_rune" }
+				type: "item"
+			}]
+			x: 17.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2FD64A64977901C1"]
+			icon: {
+				id: "apotheosis:reforging_table"
+			}
+			id: "186AFAE264DDB774"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "69ED347DA018DFFA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "362E97C63CEA9CB8"
+				item: { count: 1, id: "apotheosis:reforging_table" }
+				type: "item"
+			}]
+			x: 10.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["186AFAE264DDB774"]
+			icon: {
+				id: "apotheosis:sigil_of_rebirth"
+			}
+			id: "368C7492E2FC2A0A"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "62FED2724C03A2BF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2081484484664465"
+				item: { count: 1, id: "apotheosis:sigil_of_rebirth" }
+				type: "item"
+			}]
+			x: 10.75d
+			y: 7.5d
+		}
+		{
+			dependencies: ["642707C024106C72"]
+			icon: {
+				id: "apotheosis:augmenting_table"
+			}
+			id: "6BC31518CC0185B8"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3A090ECA015CD489"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "34DEF94770BB35C8"
+				item: { count: 1, id: "apotheosis:augmenting_table" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6BC31518CC0185B8"]
+			icon: {
+				id: "apotheosis:sigil_of_enhancement"
+			}
+			id: "790D8E7819999E1C"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7BB061F21F11ABE1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3112AB3EB4C7EEB7"
+				item: { count: 1, id: "apotheosis:sigil_of_enhancement" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: 7.5d
+		}
+		{
+			dependencies: ["187C638A01237A63"]
+			icon: {
+				components: {
+					"gateways:gateway": "apotheosis:tiered/frontier"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "4715F2F6A2937BE4"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5AFA4DD1C7D467C7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "apotheosis:gateways/frontier"
+				criterion: ""
+				id: "485CDEC227654E4C"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["54A383863CE0AECE"]
+			icon: {
+				components: {
+					"gateways:gateway": "apotheosis:tiered/ascent"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "715966A8340FF389"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "49598F2A21395D91"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "apotheosis:gateways/ascent"
+				criterion: ""
+				id: "2D743AFECC933CCF"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5958AFF316DDE3A7"]
+			icon: {
+				components: {
+					"gateways:gateway": "apotheosis:tiered/summit"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "1A845F6450B0C42E"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3520DD649FE47A13"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "apotheosis:gateways/summit"
+				criterion: ""
+				id: "32B0ED3AC4FEF0D9"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["614D5D17CCE97137"]
+			icon: {
+				components: {
+					"gateways:gateway": "apotheosis:tiered/pinnacle"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6CA8E7548D44529B"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "64702D711B2406A4"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "apotheosis:gateways/pinnacle"
+				criterion: ""
+				id: "2CBD3137211F804A"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6CA8E7548D44529B"]
+			icon: {
+				id: "apotheosis:sigil_of_supremacy"
+			}
+			id: "1CD6AD0AE05D1B99"
+			rewards: [{
+				command: "/cura_tickets give {p} 10"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5AF060D52955173C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "5304507836999B23"
+				item: { count: 1, id: "apotheosis:sigil_of_supremacy" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 5.0d
+		}
+	]
+}

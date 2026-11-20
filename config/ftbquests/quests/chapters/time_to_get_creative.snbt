@@ -1,0 +1,17 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "time_to_get_creative"
+	group: "69BEC0FAB3DFC753"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:item/chapter_6"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "6DEEE68BD341D5CC"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [ ]
+}

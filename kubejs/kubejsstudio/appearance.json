@@ -1,0 +1,9 @@
+{
+  "item": {
+    "ftbquests:book": {
+      "key": "item.ftbquests.book",
+      "name": "CuraDex v0.1",
+      "texture": "kubejs:item/curator_terminal"
+    }
+  }
+}

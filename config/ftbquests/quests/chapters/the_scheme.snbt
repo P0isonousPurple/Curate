@@ -1,0 +1,597 @@
+{
+	autofocus_id: "7F2D6530E7902DE7"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_scheme"
+	group: "23013BA5E6C5B0E0"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:textures/quests/chapters/sub/the_scheme_small.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "710D03DBCF38E97F"
+	images: [
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "3E041C1B7DA4CC13"
+			image: "kubejs:textures/quests/chapters/sub/the_scheme.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "5E427089E971742F"
+			image: "kubejs:textures/quests/chapters/sub/the_scheme_text.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 20.0d
+			id: "5D8083ACE1CA7DD9"
+			image: "kubejs:textures/quests/chapters/chapter_2_bg.png"
+			rotation: 0.0d
+			width: 18.0d
+			x: 5.0d
+			y: 1.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"2B6D7105DF785C12"
+				"2E0C77A1722E5A9B"
+				"2EE1A9CF4D190C9D"
+				"3B44D183CAA3AEA7"
+				"38024657DD8FFC3C"
+				"2D0DFEF88DFE7C94"
+				"584DE83237CB3C59"
+				"1944C8C8778D99A2"
+				"2AF7E8D877C9267D"
+				"5E51CB9F84E289C6"
+				"7BE7B0B6C0455F2F"
+				"632637259293F732"
+				"2857E81ED6F45072"
+				"2CC1F3DE45C2840F"
+				"4123595C0D26F852"
+				"3A3747114A2BAA6E"
+				"5975FC047B01DECC"
+				"255C82720E7B2826"
+				"5ACC9EAC11EC3D5D"
+				"26668D0CA9B71047"
+				"2842480E9BE650F7"
+				"472C88664C15FF67"
+				"55227EFFC82ED050"
+			]
+			hide_dependency_lines: true
+			id: "7F2D6530E7902DE7"
+			rewards: [{
+				command: "/cura_tickets give {p} 25"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7F73BC8844263FC3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "none"
+			size: 3.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["39934AC2121D82C3"]
+			hide_until_deps_complete: true
+			id: "2B6D7105DF785C12"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "467C38B5A11AE93D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "22099D141E9206A7"
+				item: { count: 1, id: "create:cardboard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2B6D7105DF785C12"]
+			id: "2E0C77A1722E5A9B"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6E83D904B4090D94"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7614FD38A5638C61"
+				item: { count: 1, id: "create:packager" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2E0C77A1722E5A9B"]
+			id: "2EE1A9CF4D190C9D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "44206A40B03F65CC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "7A5410D09FB83363"
+					item: { count: 1, id: "create:chain_conveyor" }
+					type: "item"
+				}
+				{
+					id: "493609AF2929C321"
+					item: { count: 1, id: "create:package_frogport" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2EE1A9CF4D190C9D"]
+			id: "3B44D183CAA3AEA7"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "184DA9925575AC39"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5DE8AC959262A60C"
+				item: { count: 1, id: "create:package_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2E0C77A1722E5A9B"]
+			id: "38024657DD8FFC3C"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "696C76D2F2CB7F16"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "13A4BDE3A8613CA6"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(create:postboxes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2E0C77A1722E5A9B"]
+			id: "2D0DFEF88DFE7C94"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "59623EC232FD42D1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "79EE65BF6FF2C776"
+				item: { count: 1, id: "create:stock_link" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2D0DFEF88DFE7C94"]
+			id: "584DE83237CB3C59"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "485535607B409806"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7B4236CCC3122084"
+				item: { count: 1, id: "create:stock_ticker" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["584DE83237CB3C59"]
+			id: "1944C8C8778D99A2"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4FAB42C8E54D9AB9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "62E0550E5D06D42E"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(create:table_cloths)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2D0DFEF88DFE7C94"]
+			id: "2AF7E8D877C9267D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2169C2DE5CFE67FB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7E8B3FA976525B5C"
+				item: { count: 1, id: "create:redstone_requester" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2D0DFEF88DFE7C94"]
+			id: "5E51CB9F84E289C6"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1421529FFEBB851A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "564997883D0D85D4"
+				item: { count: 1, id: "create:factory_gauge" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5E51CB9F84E289C6"]
+			id: "7BE7B0B6C0455F2F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "37E35FE09C195ACF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4367B800072BF482"
+				item: { count: 1, id: "create:repackager" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2B6D7105DF785C12"]
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "632637259293F732"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "13785AADA90C70AC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "73404A21C8EC4847"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["632637259293F732"]
+			id: "2857E81ED6F45072"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4AC34F12EEB6E147"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "523F095114089611"
+				item: { count: 1, id: "numismatics:bank_terminal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2857E81ED6F45072"]
+			id: "2CC1F3DE45C2840F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2972DE8A7E3A6376"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "55558B95FE52E1DA"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(numismatics:cards)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2CC1F3DE45C2840F"]
+			id: "4123595C0D26F852"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "59EFB2C2385E3563"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "70257CB9D97E530B"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(numismatics:authorized_cards)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2857E81ED6F45072"]
+			id: "3A3747114A2BAA6E"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "403ADD77B60BFA62"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2FF2981E5DBB38FA"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(numismatics:id_cards)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["632637259293F732"]
+			id: "5975FC047B01DECC"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3857BFCFE4206714"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2A15919E7E20E05B"
+				item: { count: 1, id: "numismatics:vendor" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5975FC047B01DECC"]
+			id: "255C82720E7B2826"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2EC109324DF081F3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "201248E522A8D307"
+				item: { count: 1, id: "numismatics:salepoint" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["632637259293F732"]
+			id: "5ACC9EAC11EC3D5D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "21165CEE4298AA07"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "372E177BAD2B0862"
+				item: { count: 1, id: "numismatics:andesite_depositor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5ACC9EAC11EC3D5D"]
+			id: "26668D0CA9B71047"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3F64A2915CEC788A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5FF526B8A2669BA7"
+				item: { count: 1, id: "numismatics:brass_depositor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["632637259293F732"]
+			id: "2842480E9BE650F7"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "11B74D4403F565DF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2FF87820F9B5D8D7"
+				item: { count: 1, id: "numismatics:banking_guide" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2842480E9BE650F7"]
+			id: "472C88664C15FF67"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "41C83D251250D85F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "333C9546F000E330"
+				item: { count: 1, id: "numismatics:blaze_banker" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1944C8C8778D99A2"
+				"2CC1F3DE45C2840F"
+			]
+			icon: {
+				id: "numismatics:sun"
+			}
+			id: "55227EFFC82ED050"
+			rewards: [{
+				command: "/cura_tickets give {p} 5"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "292C54172B37C533"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "648B0E04AAE29201"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 3.5d
+		}
+	]
+}

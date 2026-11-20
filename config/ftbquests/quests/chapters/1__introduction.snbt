@@ -1,0 +1,1088 @@
+{
+	autofocus_id: "243600A908757705"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1__introduction"
+	group: "69BEC0FAB3DFC753"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:item/chapter_1"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "284EB6597ED0CEB3"
+	images: [
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 1.25d
+			id: "2D7E6CEB01F7EA8A"
+			image: "item:apothic_enchanting:apothic_enchanting_table"
+			order: 3
+			rotation: 0.0d
+			width: 1.25d
+			x: 14.0d
+			y: -5.0d
+		}
+		{
+			click_action: "open_quest:68709020DA41BC71"
+			dependency: "5D302AB1EE41E383"
+			height: 1.25d
+			id: "60DD0A12E47783ED"
+			image: ""
+			order: 4
+			rotation: 0.0d
+			width: 1.25d
+			x: 14.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "205316471C6A8934"
+			image: "kubejs:textures/quests/chapters/chapter_2_big.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.15d
+			id: "406699EE789758D7"
+			image: "apothic_enchanting:blocks/crystal_seashelf_3"
+			rotation: 0.0d
+			width: 1.15d
+			x: 13.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.15d
+			id: "0C10315E5328BBBB"
+			image: "apothic_enchanting:blocks/echoing_sculkshelf"
+			rotation: 0.0d
+			width: 1.15d
+			x: 14.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.15d
+			id: "77120059C439B9C9"
+			image: "apothic_enchanting:blocks/draconic_endshelf"
+			rotation: 0.0d
+			width: 1.15d
+			x: 15.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.15d
+			id: "329C42332D01EA30"
+			image: "apothic_enchanting:blocks/blazing_hellshelf"
+			rotation: 0.0d
+			width: 1.15d
+			x: 14.5d
+			y: -5.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.15d
+			id: "01FE73237F18C1AF"
+			image: "apothic_enchanting:blocks/treasure_shelf_side"
+			rotation: 0.0d
+			width: 1.15d
+			x: 13.5d
+			y: -5.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "0E47DDACAD93FA62"
+			image: "handcrafted:block/shelf/overlay/none"
+			order: 2
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 5.0d
+			x: 14.0d
+			y: -6.5d
+		}
+		{
+			click_action: "none:"
+			color: 5885785
+			height: 1.0d
+			id: "593F26E960CA888B"
+			image: "fancymenu:textures/contextmenu/scroll_up_arrow.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.0d
+			y: -3.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "0B4FBF3BC356C834"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.0d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "55E829C3F3A305A7"
+			image: "supplementaries:block/brittlestone/brittlestone_brick"
+			rotation: 0.0d
+			width: 0.59d
+			x: 17.5d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "733867F495A81C37"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.5d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "55501643EE67FFAF"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 19.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "081DB2390713FEB5"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 17.5d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "7997E92024AB4F35"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 17.5d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "304DCB860F937713"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 17.5d
+			y: -5.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "240DDE14688B9409"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 19.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "6319C6D243891CB6"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 19.0d
+			y: -5.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "42D2AB338AC6B39C"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.0d
+			y: -6.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "40C41BAFB7FCB6F4"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.5d
+			y: -6.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "081C3D30E5854C04"
+			image: "supplementaries:block/brittlestone/brittlestone_brick"
+			rotation: 0.0d
+			width: 0.59d
+			x: 19.0d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "670BF36AD0AD7E86"
+			image: "supplementaries:block/brittlestone/brittlestone_brick"
+			order: 10
+			rotation: 0.0d
+			width: 0.59d
+			x: 19.0d
+			y: -6.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "385305EDFB4D492C"
+			image: "supplementaries:block/brittlestone/brittlestone_brick"
+			rotation: 0.0d
+			width: 0.59d
+			x: 17.5d
+			y: -6.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "3351232DEE446045"
+			image: "minecraft:block/nether_portal"
+			order: -1
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.0d
+			y: -5.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "000F0F93C002F914"
+			image: "minecraft:block/nether_portal"
+			order: -1
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.5d
+			y: -5.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "45FDE8B522175F59"
+			image: "minecraft:block/nether_portal"
+			order: -1
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "5E318FB9A12FF548"
+			image: "minecraft:block/nether_portal"
+			order: -1
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "1C0D965A518F4C0B"
+			image: "minecraft:block/nether_portal"
+			order: -1
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.5d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.59d
+			id: "088B623283934B54"
+			image: "minecraft:block/nether_portal"
+			order: -1
+			rotation: 0.0d
+			width: 0.59d
+			x: 18.5d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "6E05BD1725025EF6"
+			image: "kubejs:textures/quests/chapters/chapter_1_big.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 15.0d
+			id: "480646FA34482A97"
+			image: "kubejs:textures/quests/chapters/chapter_1_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 13.0d
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			click_action: "none:"
+			height: 15.0d
+			id: "53766C3B02FD56CA"
+			image: "kubejs:textures/quests/chapters/chapter_1_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 13.0d
+			x: 14.15d
+			y: -1.0d
+		}
+		{
+			click_action: "none:"
+			height: 15.0d
+			id: "066FD1CC61874B5B"
+			image: "kubejs:textures/quests/chapters/chapter_1_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 8.0d
+			x: 23.15d
+			y: -1.0d
+		}
+		{
+			click_action: "none:"
+			color: 5885785
+			height: 1.0d
+			id: "070026F369E92178"
+			image: "fancymenu:textures/contextmenu/scroll_up_arrow.png"
+			rotation: 180.0d
+			width: 1.0d
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "107D9DDCE3ADE9E2"
+			image: "kubejs:textures/quests/chapters/chapter_1_title.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			click_action: "open_quest:6D09629FBD3432FC"
+			dependency: "7645452F94364BCE"
+			height: 2.5d
+			id: "79444F261E391FF9"
+			image: "kubejs:textures/quests/chapters/chapter_2_big.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "25DAC08AA58E0D9C"
+			image: "handcrafted:block/shelf/overlay/none"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 4.0d
+			x: 13.0d
+			y: 4.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "60D5DF476E597465"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "59F09516A4C5855B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 16L
+				id: "55B159FFB7F3EB7F"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1EE536E0682ED35C"]
+			id: "5244CD2E1D0C439D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "658D1135F4B56F2C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7F7171539F54A30F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:wooden_pickaxe)item(minecraft:wooden_shovel)item(minecraft:wooden_axe)item(minecraft:wooden_hoe)item(minecraft:wooden_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5244CD2E1D0C439D"]
+			id: "565AB472B3851473"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "60AE5C2C5FF04559"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 16L
+				id: "286A29568FB67E1E"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["565AB472B3851473"]
+			id: "2C1EBD4B327114F9"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "54312B0295C8788D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "0DFFF4E483BE2CBF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:stone_pickaxe)item(minecraft:stone_shovel)item(minecraft:stone_axe)item(minecraft:stone_hoe)item(minecraft:stone_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2C1EBD4B327114F9"]
+			id: "33CC630DFE801272"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3F03DFBB8F92F2DD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 24L
+				id: "4EFDFB7DC8EF412D"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["565AB472B3851473"]
+			id: "44415FA094CA927D"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "43D67C233060619A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3B291DF7F6D756EB"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2C1EBD4B327114F9"]
+			id: "0ACC475955A323E2"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "18EAD06CCF239CD7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 16L
+				id: "28F6D4C02EFA3C63"
+				item: { count: 1, id: "minecraft:coal" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["60D5DF476E597465"]
+			id: "1EE536E0682ED35C"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "363BA8B9E42BBC44"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "217EAEB4919F890A"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["33CC630DFE801272"]
+			id: "17EEB83DAB623A04"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2C2C5D524AD5537C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2AE7F5ACA4BAD4C6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_pickaxe)item(minecraft:iron_shovel)item(minecraft:iron_axe)item(minecraft:iron_hoe)item(minecraft:iron_sword))", "minecraft:custom_name": "\"Tool List\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["33CC630DFE801272"]
+			id: "0BB75EEFE7A38C73"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "79C00A1B7D20A640"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "510BCB29736FC911"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:iron_helmet)item(minecraft:iron_chestplate)item(minecraft:iron_leggings)item(minecraft:iron_boots))", "minecraft:custom_name": "\"armor\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			id: "0C488A48FF696438"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3631665BDF634224"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "0DBAD81B3E2DBA2C"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:beds)", "minecraft:custom_name": "\"beds\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["17EEB83DAB623A04"]
+			id: "34FC646E7C4FDD01"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "40EAEBE79E445991"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "28B331D136DD3488"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"34FC646E7C4FDD01"
+				"78E3C07F1A012964"
+			]
+			id: "5D302AB1EE41E383"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "706C5A04B9760A4E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "1EF1F48923148D8E"
+				item: { count: 1, id: "minecraft:enchanting_table" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["34FC646E7C4FDD01"]
+			id: "3D2E4804B63830FE"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "79FD76A257B12B45"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A5F97E274CE62DE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:diamond_shovel)item(minecraft:diamond_pickaxe)item(minecraft:diamond_axe)item(minecraft:diamond_hoe)item(minecraft:diamond_sword))", "minecraft:custom_name": "\"Any Diamond Tool\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["34FC646E7C4FDD01"]
+			id: "270A0916114C46FB"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "55B7A90BEEABC326"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "058009008FBBA35A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:diamond_helmet)item(minecraft:diamond_chestplate)item(minecraft:diamond_leggings)item(minecraft:diamond_boots))", "minecraft:custom_name": "\"Any Diamond Armor Piece\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3D2E4804B63830FE"]
+			id: "78E3C07F1A012964"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "60EF6F63E438B85F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 14L
+				id: "7C0094D07CAE8584"
+				item: { count: 1, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["78E3C07F1A012964"]
+			icon: {
+				components: {
+					"ftbquests:icon": "supplementaries:textures/map/decorations/nether_portal.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 0.8d
+			id: "0E8E25126A7AF1AA"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5669837BD808CEDA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "7434F4616C4454E3"
+				type: "dimension"
+			}]
+			x: 18.284693877551014d
+			y: -2.4862244897959087d
+		}
+		{
+			dependencies: ["0E8E25126A7AF1AA"]
+			id: "08D000FDD33B46EB"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7B692842A04C5195"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5F6F9B39CD993EC7"
+				item: { count: 1, id: "minecraft:ancient_debris" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["33CC630DFE801272"]
+			id: "24B8C35B6FABEB5E"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "292F031201E126F6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "0DF99D2910560B17"
+				item: { components: { "ftbfiltersystem:filter": "or(item(alltheores:copper_ore_hammer)item(alltheores:iron_ore_hammer)item(alltheores:bronze_ore_hammer)item(alltheores:invar_ore_hammer)item(alltheores:platinum_ore_hammer))", "minecraft:custom_name": "\"Any Ore Hammer\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["08D000FDD33B46EB"]
+			id: "0F80E967D256835C"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6F62088F12913BEA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 2L
+				id: "59E5D1B5A62145EC"
+				item: { count: 1, id: "minecraft:netherite_scrap" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0F80E967D256835C"]
+			id: "17872309FCF1087D"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7FC9138F557019D0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "71F6981CDBB6DE17"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"17872309FCF1087D"
+				"7601CDBA49E18EE1"
+				"387B60FF6F74790A"
+				"3D2E4804B63830FE"
+			]
+			id: "398B5F6F1D137648"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "73C440C68A2D204C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "14B993FC7409F20C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:netherite_shovel)item(minecraft:netherite_pickaxe)item(minecraft:netherite_axe)item(minecraft:netherite_hoe)item(minecraft:netherite_sword))", "minecraft:custom_name": "\"Any Netherite Tool\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"17872309FCF1087D"
+				"387B60FF6F74790A"
+				"7601CDBA49E18EE1"
+				"270A0916114C46FB"
+			]
+			id: "1E6366BDFACDDFF7"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2E6378F4B5C5460C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "61A977A20C78789A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:netherite_helmet)item(minecraft:netherite_chestplate)item(minecraft:netherite_leggings)item(minecraft:netherite_boots))", "minecraft:custom_name": "\"Any Netherite Armor Piece\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 1.5d
+		}
+		{
+			id: "7601CDBA49E18EE1"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3B485D4AD1F330E5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "72ECD658C7FFDF53"
+				item: { count: 1, id: "minecraft:smithing_table" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1E7FB9C046C86763"]
+			id: "387B60FF6F74790A"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4215DC2F826688A0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "30D3FB67EE946331"
+				item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0E8E25126A7AF1AA"]
+			id: "1E7FB9C046C86763"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "44C48EC644295101"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "12CF32679888E1D2"
+				structure: "#minecraft:bastion_remnant"
+				type: "structure"
+			}]
+			x: 20.5d
+			y: -2.5d
+		}
+		{
+			id: "0C2B4B7A6F9FE53B"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4C7C31BCB4343372"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 32L
+				id: "185AF63862690781"
+				item: { count: 1, id: "minecraft:andesite" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0C2B4B7A6F9FE53B"
+				"33CC630DFE801272"
+			]
+			id: "7645452F94364BCE"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4A16F841138619B7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 16L
+				id: "48EFEAC3EF5E991A"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"60D5DF476E597465"
+				"5244CD2E1D0C439D"
+				"565AB472B3851473"
+				"2C1EBD4B327114F9"
+				"33CC630DFE801272"
+				"44415FA094CA927D"
+				"0ACC475955A323E2"
+				"1EE536E0682ED35C"
+				"17EEB83DAB623A04"
+				"0BB75EEFE7A38C73"
+				"0C488A48FF696438"
+				"34FC646E7C4FDD01"
+				"5D302AB1EE41E383"
+				"3D2E4804B63830FE"
+				"270A0916114C46FB"
+				"78E3C07F1A012964"
+				"0E8E25126A7AF1AA"
+				"08D000FDD33B46EB"
+				"24B8C35B6FABEB5E"
+				"0F80E967D256835C"
+				"17872309FCF1087D"
+				"398B5F6F1D137648"
+				"1E6366BDFACDDFF7"
+				"7601CDBA49E18EE1"
+				"387B60FF6F74790A"
+				"1E7FB9C046C86763"
+				"0C2B4B7A6F9FE53B"
+				"7645452F94364BCE"
+			]
+			hide_dependency_lines: true
+			id: "243600A908757705"
+			rewards: [{
+				command: "/cura_tickets give {p} 10"
+				icon: {
+					components: {
+						"ftbquests:icon": "kubejs:item/curator_ticket"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "3C6AB801F1502A05"
+				type: "command"
+			}]
+			shape: "none"
+			size: 3.0d
+			x: 0.0d
+			y: -5.0d
+		}
+	]
+}
