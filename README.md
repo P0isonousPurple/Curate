@@ -62,6 +62,7 @@ Builds a playable Prism/MultiMC instance in `build/ProjectCura-Dev/`.
 |---|---|
 | `-LinkPrism` | Also link the build into Prism's instances folder so it shows up in the launcher (`-PrismInstancesDir` to override the location) |
 | `-NoGui` | Run the installer without its window. ⚠️ Installs **every** optional mod (ProbeJS, KubeJS Studio); run with the GUI to pick them |
+| `-Serve` | Set the instance's pre-launch command to update from `serve.cmd` (`http://localhost:8080/pack.toml`) on every launch. Close Prism first; it rewrites `instance.cfg` while open. Without it the instance only updates when `setup-dev` runs |
 | `-Clean` | Delete the build and rebuild it. Junctions are removed first, so the repo is never touched |
 | `-InstanceName <name>` | Folder name of the build and the Prism link (default `ProjectCura-Dev`) |
 | `-Java <path>` | Java executable for the installer |
@@ -109,7 +110,7 @@ What it does differently from the dev instance:
 
 #### `serve.cmd` — live dev server
 
-Syncs the version, then runs `packwiz serve` on `http://localhost:8080`. Use it with a Prism instance whose pre-launch command runs `packwiz-installer-bootstrap.jar` against `http://localhost:8080/pack.toml`, so mod changes are picked up on every launch. Keep the window open while testing.
+Syncs the version, then runs `packwiz serve` on `http://localhost:8080`. Use it with a Prism instance whose pre-launch command runs `packwiz-installer-bootstrap.jar` against `http://localhost:8080/pack.toml` (`setup-dev.cmd -Serve` sets this up), so mod changes are picked up on every launch. Keep the window open while testing.
 
 #### `sync-version.ps1` — version sync
 

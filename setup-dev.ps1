@@ -30,9 +30,15 @@
 .PARAMETER Clean
     Delete the build (removing the junctions first, so the repo is never touched) and rebuild.
 
+.PARAMETER Serve
+    Set the instance's pre-launch command to run packwiz-installer against
+    http://localhost:8080/pack.toml, so every launch picks up the changes `serve.cmd`
+    (packwiz serve) refreshes. Without it the instance only updates when this script runs.
+    Prism must be closed, since it rewrites instance.cfg while open.
+
 .EXAMPLE
     .\setup-dev.cmd
-    .\setup-dev.cmd -LinkPrism
+    .\setup-dev.cmd -LinkPrism -Serve
     .\setup-dev.cmd -Clean -NoGui
 #>
 [CmdletBinding()]
@@ -42,7 +48,8 @@ param(
     [switch]$LinkPrism,
     [string]$PrismInstancesDir = (Join-Path $env:APPDATA 'PrismLauncher\instances'),
     [string]$InstanceName = 'ProjectCura-Dev',
-    [switch]$Clean
+    [switch]$Clean,
+    [switch]$Serve
 )
 
 $ErrorActionPreference = 'Stop'
@@ -175,6 +182,28 @@ MinMemAlloc=512
 MaxMemAlloc=8192
 AutomaticJava=true
 "@ | Set-Content -LiteralPath $instanceCfg -Encoding ASCII
+}
+
+if ($Serve) {
+    Step 'Setting the pre-launch command (packwiz serve on localhost:8080)'
+    if (Get-Process prismlauncher -ErrorAction SilentlyContinue) {
+        Warn 'Prism is running and rewrites instance.cfg while open. Close Prism and run again, or the change may be lost.'
+    }
+    # Written without quotes: Prism's config parser strips them. The command runs in the game dir.
+    $cfgValues = [ordered]@{
+        OverrideCommands = 'true'
+        PreLaunchCommand = '$INST_JAVA -jar packwiz-installer-bootstrap.jar http://localhost:8080/pack.toml'
+    }
+    $lines = [Collections.Generic.List[string]](Get-Content -LiteralPath $instanceCfg)
+    foreach ($key in $cfgValues.Keys) {
+        $line = "$key=$($cfgValues[$key])"
+        $i = $lines.FindIndex({ param($l) $l -match "^$key=" })
+        if ($i -ge 0) { $lines[$i] = $line; continue }
+        $general = $lines.IndexOf('[General]')
+        if ($general -ge 0) { $lines.Insert($general + 1, $line) } else { $lines.Add($line) }
+    }
+    $lines | Set-Content -LiteralPath $instanceCfg -Encoding ASCII
+    Info 'Start serve.cmd before launching the instance.'
 }
 
 # ---------------------------------------------------------------- junctions
