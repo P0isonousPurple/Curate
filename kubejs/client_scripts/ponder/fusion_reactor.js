@@ -323,6 +323,11 @@
     scene.text(110, 'Pipe ' + c('water', 'Water') + ' into a port and take ' + c('steam', 'Steam') + ' out of an output port to your turbines: about ' + c('num', '3x') + ' the power.', [13, 3.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
+    // Multibuilder Tool (mbtool:mbtool) shortcut
+    scene.showControls(60, [11.5, 5.5, 4.5], 'down').rightClick().withItem('mbtool:mbtool')
+    scene.text(130, 'The ' + c('block', 'Multibuilder Tool') + ' can place the reactor and its frame for you. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go. The Hohlraum and the laser setup are still up to you.', [11.5, 5.5, 4.5])
+      .placeNearTarget().attachKeyFrame()
+    scene.idle(140)
     scene.markAsFinished()
   }
 

@@ -21,5 +21,18 @@
   "item.kubejs.ponder_fusion_reactor": "Fusion Reactor",
   "item.kubejs.ponder_boiler": "Thermoelectric Boiler",
   "item.kubejs.ponder_industrial_turbine": "Industrial Turbine",
-  "item.kubejs.ponder_sps": "Supercritical Phase Shifter"
+  "item.kubejs.ponder_sps": "Supercritical Phase Shifter",
+  "hostilenetworks.trivia.ender_golem": "A hulking construct of the End.\nIts core hums with void energy.\nIt does not tire.",
+  "hostilenetworks.trivia.ender_guardian": "A guardian bound to a forgotten vault.\nIts fist can crush stone.\nIt never leaves its post.",
+  "hostilenetworks.trivia.netherite_monstrosity": "A towering mass of netherite.\nIt is fuelled by lava.\nThe forge on its arm never cools.",
+  "hostilenetworks.trivia.ignis": "A burning knight from the depths.\nIts flames can be smothered,\nbut only for a moment.",
+  "hostilenetworks.trivia.the_harbinger": "A machine of the old war.\nIts armour is forged from witherite.\nIt is still waiting for orders.",
+  "hostilenetworks.trivia.the_leviathan": "The ruler of the abyss.\nIts claws command the tide.\nDo not wake it.",
+  "hostilenetworks.trivia.ancient_remnant": "A guardian of the buried desert.\nThe sands answer to its call.\nIts tomb is older than the dunes.",
+  "hostilenetworks.trivia.maledictus": "A cursed spirit bound to its sword.\nCursium gathers where it falls.",
+  "hostilenetworks.trivia.scylla": "A storm given a body.\nLightning follows every step.\nThe sea is its throne.",
+  "hostilenetworks.trivia.lich": "A sorcerer who refused to die.\nIts soul stars fall from the night sky.\nIt guards a tower of ancient anima.",
+  "hostilenetworks.trivia.void_blossom": "A flower that grew in the void.\nIts petals are sharp, its pollen worse.\nCrystal fruit hangs from its vines.",
+  "hostilenetworks.trivia.obsidilith": "A monolith that wakes when approached.\nIts heart is solid obsidian.\nThe End holds it in place.",
+  "hostilenetworks.trivia.gauntlet": "A floating fortress with a fist of fire.\nIts eye never closes.\nIt guards the Nether's heart."
 }

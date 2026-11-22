@@ -240,6 +240,11 @@
     scene.text(130, c('antimatter', '1 mB Antimatter') + ' takes ' + c('polonium', '1000 mB Polonium') + ' and ' + c('energy', '1 GJ (400M FE)') + '. ' + c('num', '1000 mB') + ' of Antimatter in a ' + c('block', 'Chemical Crystallizer') + ' makes one ' + c('antimatter', 'Antimatter Pellet') + '.', [5.5, 7.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(140)
+    // Multibuilder Tool (mbtool:mbtool) shortcut
+    scene.showControls(60, [5.5, 7.5, 2], 'down').rightClick().withItem('mbtool:mbtool')
+    scene.text(110, 'The ' + c('block', 'Multibuilder Tool') + ' can place the whole SPS shell for you. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [5.5, 7.5, 2])
+      .placeNearTarget().attachKeyFrame()
+    scene.idle(120)
     scene.markAsFinished()
   }
 

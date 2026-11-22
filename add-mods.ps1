@@ -154,6 +154,14 @@ Set-ClientSide shaderpacks/complementary-reimagined.pw.toml
 # kubejs/server_scripts/tags/blocks.js until upstream releases the fix.
 & $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/evolved-mekanism-extras'
 
+# Applied Mekanistics: AE2 add-on that stores Mekanism chemicals in ME networks (also activates MEGA Cells' chemical cells).
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/applied-mekanistics'
+
+# Mekanism:More Machine (mekmm): extra machines/factories. Evolved Mekanism Extras uses its factories as inputs for
+# 16 of its 25 hybrid factory types (64 factories were uncraftable without it). CF project 1275257 (not the
+# "Planting Performance Fork").
+& $packwiz -y curseforge add --addon-id 1275257
+
 & $packwiz refresh
 
 # Afterwards: check for CF/Modrinth duplicates with  grep -h '^filename' -r mods config | sort | uniq -d

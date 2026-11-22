@@ -1,5 +1,6 @@
 # Dev-only files: never shipped to players (gitignore syntax)
 README.md
+CHANGELOG.md
 add-mods.ps1
 *.log
 .git/

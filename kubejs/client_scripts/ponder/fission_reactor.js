@@ -382,6 +382,12 @@ Ponder.registry(event => {
       scene.text(80, 'Temperature or Critical Waste Level modes react earlier than Damage Critical.', [3.5, 3.5, 2])
         .placeNearTarget()
       scene.idle(90)
+      // Multibuilder Tool (mbtool:mbtool) shortcut
+      scene.showControls(60, [3.5, 3.5, 2], 'down').rightClick().withItem('mbtool:mbtool')
+      scene.text(120, 'Built one by hand? The Multibuilder Tool places a whole reactor in one go. Sneak + right-click it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [3.5, 3.5, 2])
+        .placeNearTarget()
+        .attachKeyFrame()
+      scene.idle(130)
       scene.markAsFinished()
     })
 
@@ -543,6 +549,12 @@ Ponder.registry(event => {
       scene.idle(90)
       scene.text(90, 'A Thermoelectric Boiler turns ' + c('hotSodium', 'Superheated Sodium') + ' and ' + c('water', 'Water') + ' into ' + c('steam', 'Steam') + ' for the turbine, and the cooled ' + c('sodium', 'Sodium') + ' goes back in. See the Sodium Cooling quest.', [2, 4.5, 5.5])
         .placeNearTarget()
+      scene.idle(100)
+      // Multibuilder Tool (mbtool:mbtool) shortcut
+      scene.showControls(60, [2, 4.5, 5.5], 'down').rightClick().withItem('mbtool:mbtool')
+      scene.text(90, 'The Multibuilder Tool can place a fission reactor for you too: pick one from its structure list.', [2, 4.5, 5.5])
+        .placeNearTarget()
+        .attachKeyFrame()
       scene.idle(100)
       scene.markAsFinished()
     })

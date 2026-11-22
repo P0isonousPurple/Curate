@@ -1,0 +1,29 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "bosses_of_mass_destruction"
+        }
+    ],
+    "entity": "bosses_of_mass_destruction:gauntlet",
+    "variants": [],
+    "name_color": "#C23B1F",
+    "display": {
+        "scale": 0.25
+    },
+    "sim_cost": 4096,
+    "input": {
+        "item": "hostilenetworks:prediction_matrix"
+    },
+    "base_drop": {
+        "id": "hostilenetworks:nether_prediction",
+        "count": 1
+    },
+    "trivia": "hostilenetworks.trivia.gauntlet",
+    "fabricator_drops": [
+        {
+            "id": "bosses_of_mass_destruction:blazing_eye",
+            "count": 1
+        }
+    ]
+}

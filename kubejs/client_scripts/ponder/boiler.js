@@ -299,6 +299,11 @@
       .attachKeyFrame()
     scene.idle(110)
 
+    // Multibuilder Tool (mbtool:mbtool) shortcut
+    scene.showControls(60, [2, 4.5, 4], 'down').rightClick().withItem('mbtool:mbtool')
+    scene.text(110, 'Built one by hand? The ' + c('block', 'Multibuilder Tool') + ' places a whole boiler in one go. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [2, 4.5, 4])
+      .placeNearTarget().attachKeyFrame()
+    scene.idle(120)
     scene.markAsFinished()
   }
 

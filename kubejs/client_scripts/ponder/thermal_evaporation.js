@@ -304,6 +304,11 @@
     scene.text(110, 'When the plant forms, the ' + c('block', 'Controller') + ' shows the temperature and mB/t. Not forming? Compare with JEI\'s multiblock preview.', centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
+    // Multibuilder Tool (mbtool:mbtool) shortcut
+    scene.showControls(60, centre(L.controller), 'down').rightClick().withItem('mbtool:mbtool')
+    scene.text(110, 'Built one by hand? The ' + c('block', 'Multibuilder Tool') + ' places a whole Evaporation Tower in one go. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', centre(L.controller))
+      .placeNearTarget().attachKeyFrame()
+    scene.idle(120)
     scene.markAsFinished()
   }
 
@@ -351,6 +356,11 @@
         .placeNearTarget().attachKeyFrame()
       scene.idle(i === 0 ? 120 : 90)
     }
+    // Multibuilder Tool (mbtool:mbtool) shortcut
+    scene.showControls(60, [3.5, 10, 2], 'down').rightClick().withItem('mbtool:mbtool')
+    scene.text(90, 'The ' + c('block', 'Multibuilder Tool') + ' has every tier of this plant too: pick the one you want from its structure list.', [3.5, 10, 2])
+      .placeNearTarget().attachKeyFrame()
+    scene.idle(100)
     scene.markAsFinished()
   }
 
@@ -421,6 +431,11 @@
     scene.text(90, 'Pipes, ' + c('num', 'Pull') + ' on the output and ' + c('heat', 'heat') + ' work just like on the small plant.', [10.5, 2.5, 6.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
+    // Multibuilder Tool (mbtool:mbtool) shortcut
+    scene.showControls(60, [6.5, 10, 2], 'down').rightClick().withItem('mbtool:mbtool')
+    scene.text(80, 'No need to copy the shape block by block: the ' + c('block', 'Multibuilder Tool') + ' has the large plant in every tier.', [6.5, 10, 2])
+      .placeNearTarget().attachKeyFrame()
+    scene.idle(90)
     scene.markAsFinished()
   }
 

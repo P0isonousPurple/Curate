@@ -378,6 +378,11 @@
       .attachKeyFrame()
     scene.idle(110)
 
+    // Multibuilder Tool (mbtool:mbtool) shortcut
+    scene.showControls(60, [6.5, 11, 2], 'down').rightClick().withItem('mbtool:mbtool')
+    scene.text(110, 'Built one by hand? The ' + c('block', 'Multibuilder Tool') + ' places a whole turbine in one go. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [6.5, 11, 2])
+      .placeNearTarget().attachKeyFrame()
+    scene.idle(120)
     scene.markAsFinished()
   }
 
@@ -471,6 +476,11 @@
     s.spin(0)
     scene.idle(40)
 
+    // Multibuilder Tool (mbtool:mbtool) shortcut
+    scene.showControls(60, [2, 6, 6.5], 'down').rightClick().withItem('mbtool:mbtool')
+    scene.text(90, 'Need a second turbine? The ' + c('block', 'Multibuilder Tool') + ' builds one from the blocks you load into it.', [2, 6, 6.5])
+      .placeNearTarget().attachKeyFrame()
+    scene.idle(100)
     scene.markAsFinished()
   }
 

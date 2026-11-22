@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "cataclysm"
+        }
+    ],
+    "entity": "cataclysm:the_leviathan",
+    "variants": [],
+    "name_color": "#2F8C9E",
+    "display": {
+        "scale": 0.1
+    },
+    "sim_cost": 4096,
+    "input": {
+        "item": "hostilenetworks:prediction_matrix"
+    },
+    "base_drop": {
+        "id": "hostilenetworks:overworld_prediction",
+        "count": 1
+    },
+    "trivia": "hostilenetworks.trivia.the_leviathan",
+    "fabricator_drops": [
+        {
+            "id": "cataclysm:tidal_claws",
+            "count": 1
+        },
+        {
+            "id": "cataclysm:abyssal_egg",
+            "count": 1
+        }
+    ]
+}

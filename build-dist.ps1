@@ -264,13 +264,20 @@ if ($CurseForge) {
         Info "dropped dev-only $rel"
     }
 
-    # Point the API-excluded mods at their CurseForge files. The files are byte-identical, so the
-    # Modrinth hash stays valid; only the download mode and update source change.
+    # Point the mods in tools/cf_excluded.json at their CurseForge files (API-excluded or not
+    # redistributable, so they can't be bundled). The export only writes project/file IDs into
+    # manifest.json, so the Modrinth hash left in the staging copy is never checked.
+    # Entries with "drop": true have no CurseForge file and are left out of the export.
     $excluded = Get-Content -LiteralPath (Join-Path $root 'tools\cf_excluded.json') -Raw | ConvertFrom-Json
     foreach ($p in $excluded.PSObject.Properties) {
         if ($p.Name.StartsWith('_')) { continue }
         $meta = Join-Path $stage $p.Name
         if (-not (Test-Path -LiteralPath $meta)) { Warn "cf_excluded.json: $($p.Name) not found, skipped"; continue }
+        if ($p.Value.drop) {
+            Remove-Item -LiteralPath $meta -Force
+            Warn "dropped $($p.Name) from the CurseForge export (no CurseForge file)"
+            continue
+        }
         $t = [IO.File]::ReadAllText($meta)
         if ($t -match '\[update\.curseforge\]') { continue }   # already CurseForge in the repo
         $t = $t -replace '(?m)^url = .*\r?\n', ''

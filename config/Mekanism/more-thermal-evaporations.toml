@@ -90,3 +90,67 @@
 	# Default: 6
 	# Range: 1 ~ 2147483646
 	LargeMultiplier = 6
+	#Maximum temperature capping the temperature multiplier for the Overclocked Thermal Evaporation Plant.
+	# Default: 96000.0
+	# Range: 3000.0 ~ 2.147483646E9
+	overclockedThermalEvaporationMultiplierTempCap = 96000.0
+	#Buildable Height (in blocks) for the Overclocked Thermal Evaporation Plant.
+	# Default: 18
+	# Range: 18 ~ 2147483646
+	overclockedThermalEvaporationHeight = 18
+	#Amount of fluid (mB) that each block of the Overclocked Thermal Evaporation Plant contributes to the input tank capacity. Max = volume * fluidPerTank
+	# Default: 128000
+	# Range: 1 ~ 29826161
+	overclockedThermalEvaporationInputTankCapacity = 128000
+	#Amount of output fluid (mB) that the Overclocked Thermal Evaporation Plant can store.
+	# Default: 20480000
+	# Range: 1 ~ 2147483646
+	overclockedThermalEvaporationOutputTankCapacity = 20480000
+	#Maximum temperature capping the temperature multiplier for the Quantum Thermal Evaporation Plant.
+	# Default: 192000.0
+	# Range: 3000.0 ~ 2.147483646E9
+	quantumThermalEvaporationMultiplierTempCap = 192000.0
+	#Buildable Height (in blocks) for the Quantum Thermal Evaporation Plant.
+	# Default: 18
+	# Range: 18 ~ 2147483646
+	quantumThermalEvaporationHeight = 18
+	#Amount of fluid (mB) that each block of the Quantum Thermal Evaporation Plant contributes to the input tank capacity. Max = volume * fluidPerTank
+	# Default: 256000
+	# Range: 1 ~ 29826161
+	quantumThermalEvaporationInputTankCapacity = 256000
+	#Amount of output fluid (mB) that the Quantum Thermal Evaporation Plant can store.
+	# Default: 40960000
+	# Range: 1 ~ 2147483646
+	quantumThermalEvaporationOutputTankCapacity = 40960000
+	#Maximum temperature capping the temperature multiplier for the Dense Thermal Evaporation Plant.
+	# Default: 384000.0
+	# Range: 3000.0 ~ 2.147483646E9
+	denseThermalEvaporationMultiplierTempCap = 384000.0
+	#Buildable Height (in blocks) for the Dense Thermal Evaporation Plant.
+	# Default: 18
+	# Range: 18 ~ 2147483646
+	denseThermalEvaporationHeight = 18
+	#Amount of fluid (mB) that each block of the Dense Thermal Evaporation Plant contributes to the input tank capacity. Max = volume * fluidPerTank
+	# Default: 512000
+	# Range: 1 ~ 29826161
+	denseThermalEvaporationInputTankCapacity = 512000
+	#Amount of output fluid (mB) that the Dense Thermal Evaporation Plant can store.
+	# Default: 81920000
+	# Range: 1 ~ 2147483646
+	denseThermalEvaporationOutputTankCapacity = 81920000
+	#Maximum temperature capping the temperature multiplier for the Multiversal Thermal Evaporation Plant.
+	# Default: 768000.0
+	# Range: 3000.0 ~ 2.147483646E9
+	multiversalThermalEvaporationMultiplierTempCap = 768000.0
+	#Buildable Height (in blocks) for the Multiversal Thermal Evaporation Plant.
+	# Default: 18
+	# Range: 18 ~ 2147483646
+	multiversalThermalEvaporationHeight = 18
+	#Amount of fluid (mB) that each block of the Multiversal Thermal Evaporation Plant contributes to the input tank capacity. Max = volume * fluidPerTank
+	# Default: 1024000
+	# Range: 1 ~ 29826161
+	multiversalThermalEvaporationInputTankCapacity = 1024000
+	#Amount of output fluid (mB) that the Multiversal Thermal Evaporation Plant can store.
+	# Default: 163840000
+	# Range: 1 ~ 2147483646
+	multiversalThermalEvaporationOutputTankCapacity = 163840000

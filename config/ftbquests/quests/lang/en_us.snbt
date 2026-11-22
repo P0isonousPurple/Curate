@@ -514,6 +514,7 @@
 	quest.1E1E3AD8F65AB001.title: "Looking the Part"
 	quest.1E2F1BAAC22E81D8.quest_subtitle: "Jetpack go brrrrrrrr"
 	quest.1E2F1BAAC22E81D8.title: "Iron Jetpacks"
+	quest.1E7FB9C046C86763.quest_desc: ["You can use the &lExplorer's Compass&r for this!"]
 	quest.1E7FB9C046C86763.title: "Locate a Bastion"
 	quest.1F00BCA0042DB923.quest_desc: [
 		"The cheapest power source there is: hold right-click to turn it."
@@ -1349,6 +1350,8 @@
 		""
 		"The boiler is a multiblock of &eBoiler Casing&r and &eValves&r, split into a water section and a steam section by a layer of &ePressure Dispersers&r. Send the cooled sodium back into the reactor."
 		""
+		"&7&oStuck? Hover over &eany boiler component&o&7 and hold &e[W]&7&o to &dPonder&7&o how to build the boiler.&r"
+		""
 		"&7&oWith Superheating Elements and power instead of sodium, the boiler also works on its own.&r"
 	]
 	quest.3DDCB218DE3AC263.quest_subtitle: "Thermoelectric Boiler"
@@ -1992,7 +1995,7 @@
 		"&7-&r Use the &eLogic Adapter&r to &cSCRAM&r (shut down) automatically on damage or excess waste."
 		"A reactor that takes too much damage &4melts down&r: a huge explosion and radiation everywhere."
 		""
-		"Building it unlocks &#9159CFChapter 4: I GOT THE POWER!&r"
+		"Building it unlocks the sub-chapter &#5975CFI GOT THE POWER!&r"
 		""
 		"&7&oStuck? Hover over the &eFission Reactor Casing&7&o and hold &e[W]&7&o to &dPonder&7&o how to build, run and scale up the reactor.&r"
 	]
@@ -2083,6 +2086,8 @@
 		"It's a 7x7x7 box of &eSPS Casing&r with &eSPS Ports&r for polonium in and antimatter out. Power goes in through a &eSupercharged Coil&r placed on a port. Look at JEI's multiblock preview for the exact shape."
 		""
 		"1000 mB of Antimatter in a &eChemical Crystallizer&r makes one &dAntimatter Pellet&r."
+		""
+		"&7&oStuck? Hover over &eany SPS component&o&7 and hold &e[W]&7&o to &dPonder&7&o how to build the SPS.&r"
 	]
 	quest.5A5CD7878D40084E.quest_subtitle: "Supercritical Phase Shifter"
 	quest.5A5CD7878D40084E.title: "&dAntimatter"
@@ -2105,6 +2110,8 @@
 		"&7-&r &eTurbine Valves&r in the lower walls: steam in, power out"
 		""
 		"This quest asks for the parts of a small 5x5 turbine. Look at JEI's multiblock preview for an exact layout. Bigger turbines handle more steam."
+		""
+		"&7&oStuck? Hover over &eany turbine component&7&o and hold &e[W]&7&o to &dPonder&7&o how to build the turbine.&r"
 		""
 		"&7&oSaturating Condensers in the vent area turn spent steam back into water.&r"
 	]

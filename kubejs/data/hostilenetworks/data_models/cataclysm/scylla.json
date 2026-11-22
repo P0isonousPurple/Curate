@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "cataclysm"
+        }
+    ],
+    "entity": "cataclysm:scylla",
+    "variants": [],
+    "name_color": "#2D4F9E",
+    "display": {
+        "scale": 0.3
+    },
+    "sim_cost": 8192,
+    "input": {
+        "item": "hostilenetworks:prediction_matrix"
+    },
+    "base_drop": {
+        "id": "hostilenetworks:end_prediction",
+        "count": 1
+    },
+    "trivia": "hostilenetworks.trivia.scylla",
+    "fabricator_drops": [
+        {
+            "id": "cataclysm:lacrima",
+            "count": 16
+        },
+        {
+            "id": "cataclysm:essence_of_the_storm",
+            "count": 4
+        }
+    ]
+}

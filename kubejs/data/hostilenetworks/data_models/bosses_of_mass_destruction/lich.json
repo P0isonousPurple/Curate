@@ -1,0 +1,33 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "bosses_of_mass_destruction"
+        }
+    ],
+    "entity": "bosses_of_mass_destruction:lich",
+    "variants": [],
+    "name_color": "#2FB6C9",
+    "display": {
+        "scale": 0.5
+    },
+    "sim_cost": 4096,
+    "input": {
+        "item": "hostilenetworks:prediction_matrix"
+    },
+    "base_drop": {
+        "id": "hostilenetworks:end_prediction",
+        "count": 1
+    },
+    "trivia": "hostilenetworks.trivia.lich",
+    "fabricator_drops": [
+        {
+            "id": "bosses_of_mass_destruction:ancient_anima",
+            "count": 2
+        },
+        {
+            "id": "minecraft:diamond",
+            "count": 6
+        }
+    ]
+}

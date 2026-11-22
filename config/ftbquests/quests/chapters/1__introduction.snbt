@@ -982,6 +982,9 @@
 				type: "command"
 			}]
 			tasks: [{
+				icon: {
+					id: "minecraft:piglin_head"
+				}
 				id: "12CF32679888E1D2"
 				structure: "#minecraft:bastion_remnant"
 				type: "structure"
