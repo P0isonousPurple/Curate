@@ -145,6 +145,15 @@ New-Item -ItemType Directory -Force shaderpacks | Out-Null
 Move-Item -Force complementary-reimagined.pw.toml shaderpacks/
 Set-ClientSide shaderpacks/complementary-reimagined.pw.toml
 
+# Evolved Mekanism (pulls in Iglee's Library): a second tier line above Ultimate (Overclocked..Creative),
+# next to Mekanism Extras (Absolute..Infinite). Both load together. Its nether/end/aether/undergarden copies of
+# Mekanism's ores are turned off in kubejs/data/evolvedmekanism/neoforge/biome_modifier/ (ATO already generates them).
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/evolved-mekanism'
+# Evolved Mekanism Extras: bridge that merges the two lines (Absolute Overclocked .. Infinite Multiversal factories,
+# each crafted from one Extras + one Evolved factory). 1.2.2 lacks the pickaxe tag on its factories; added in
+# kubejs/server_scripts/tags/blocks.js until upstream releases the fix.
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/evolved-mekanism-extras'
+
 & $packwiz refresh
 
 # Afterwards: check for CF/Modrinth duplicates with  grep -h '^filename' -r mods config | sort | uniq -d

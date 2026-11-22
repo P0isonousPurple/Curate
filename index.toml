@@ -5303,6 +5303,22 @@ file = "kubejs/data/create/neoforge/biome_modifier/zinc_ore.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "kubejs/data/evolvedmekanism/neoforge/biome_modifier/add_aether_features.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/neoforge/biome_modifier/add_end_features.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/neoforge/biome_modifier/add_nether_features.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/evolvedmekanism/neoforge/biome_modifier/add_undergarden_features.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
 file = "kubejs/data/mekanism/neoforge/biome_modifier/fluorite.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
@@ -5393,6 +5409,10 @@ hash = "a66dc8929eea01856a59c989db16b49a9caffcf3b25003cd42cd1706124f8d44"
 [[files]]
 file = "kubejs/server_scripts/starting_items.js"
 hash = "7080e670a717eb418fc17a070685e20d024a36c4483cfa3446ce1af92e776a02"
+
+[[files]]
+file = "kubejs/server_scripts/tags/blocks.js"
+hash = "a0222fb4785eb76003f2e349b2ae69eba426861cf759121c598f8531c781bfa8"
 
 [[files]]
 file = "kubejs/server_scripts/tags/items.js"
@@ -5842,6 +5862,16 @@ hash = "426238488c9ffd843f661f8bc74aa8e585fa6b4d342c43c4ba4cb8451298b725"
 metafile = true
 
 [[files]]
+file = "mods/evolved-mekanism-extras.pw.toml"
+hash = "b42b9bc3fdcc1f0036e0312c69972025a35e99b17fca8812517b58a27183447a"
+metafile = true
+
+[[files]]
+file = "mods/evolved-mekanism.pw.toml"
+hash = "42e0ccfdd2324390155c72c0dfc114a3656a727f589a861b105f0d4c7fb9a9eb"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "e206e53e79c196615bebfc9f5dfa943c11c1361e1c7dc4f8f952c86b95e0f0ca"
 metafile = true
@@ -6014,6 +6044,11 @@ metafile = true
 [[files]]
 file = "mods/hypertube.pw.toml"
 hash = "3e7678d56426a61b7f67a2f6e8e50dc1d5c3b27a6a82a772990b3eec3ca8e150"
+metafile = true
+
+[[files]]
+file = "mods/iglee-library.pw.toml"
+hash = "f0faf003008fa89253cdc43a85873ec62ef86057c3e6997c400ef748251bfdbf"
 metafile = true
 
 [[files]]
