@@ -125,6 +125,10 @@ file = "config/Mekanism/world.toml"
 hash = "f4b3c94ed1dd8b599c784495fa4c0e9a31481ab0571e3d325554825b2aece3a9"
 
 [[files]]
+file = "config/MekanismMoreMachine/startup.toml"
+hash = "3e02fb25242319b2f2cc00b9c6c67df98dc485f7f1876a5e279f2c8f69a99cd9"
+
+[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -1662,7 +1666,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "5bce722372f83dacb4bf2ff84f0c99bc55c5a2970aee716dae96140c127ffec3"
+hash = "b5a300d0b2c203751c86ebb4aad898fb0681388f1c4f36b72107257ae1ab904c"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2326,7 +2330,7 @@ hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "ee98da1612d154919f61dba1114fa59d1aaed11aed54dfe7178b38794fafa6bd"
+hash = "93890dc7bc1d2ed0eca7bc737c5f241eef6fd9d00b26ef64f7b32fd86589b142"
 
 [[files]]
 file = "config/patchouli-client.toml"
