@@ -9,6 +9,11 @@ RecipeViewerEvents.removeEntries('item', event => {
   event.remove('kubejs:ponder_boiler')
   event.remove('kubejs:ponder_industrial_turbine')
   event.remove('kubejs:ponder_sps')
+  event.remove('kubejs:ponder_data_center')
+  event.remove('kubejs:ponder_menril')
+  event.remove('kubejs:ponder_pressure_chamber')
+  event.remove('kubejs:ponder_id_storage')
+  event.remove('kubejs:ponder_curatio')
   for (let i = 1; i <= 6; i++) {
     event.remove(`kubejs:chapter_${i}`)
   }

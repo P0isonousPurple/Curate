@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.10
+- New ponder scene for the Hostile Neural Networks Data Center (press W on the Data Center or an IO Port)
+- New ponder scenes for menril processing, by hand and automated (press W on a Squeezer, Drying Basin, their mechanical versions or a Menril Log)
+- New ponder scene for the PneumaticCraft Pressure Chamber (press W on a Pressure Chamber Wall, Glass, Valve or Interface)
+- New ponder scene for a simple Integrated Dynamics storage network (press W on an Item Interface or Storage Terminal)
+- New ponder scenes for the Curatio I and II sequenced assembly line (press W on a Curatio I or II ingot, or its incomplete version)
+- The Multibuilder Tool can now build the Data Center shell and the PneumaticCraft Pressure Chamber (5x5x5)
+- Quest chapter backgrounds are now one seamless panel per chapter (no more gaps or darker overlap strips) and sit the same distance from the chapter header in every chapter
+
 ## 0.1.9
 - Server pack: Cooking for Blockheads, Factory Blocks, Sophisticated Core, Sophisticated Backpacks and No Chat Reports are downloaded from Modrinth the first time the server starts (CurseForge doesn't allow them in the server pack)
 - Added Applied Mekanistics: store Mekanism chemicals in ME networks (also enables MEGA Cells chemical cells)
@@ -13,6 +22,7 @@
 - Added PneumaticCraft: Repressurized: compressed-air tech with pressure chambers, plastic, pneumatic armor and programmable drones
 - Curatio Ingots I-VIII can now be made, each tier in a different mod (Create, PneumaticCraft, Mystical Agriculture, Neo Vitae, Mekanism, Avaritia)
 - New item: Infused Gold Ingot, an Attuned Gold Ingot infused again in the enchanting table
+- The Prism instance now uses the Curate logo as its icon
 
 ## 0.1.8
 - Added Iris Shaders

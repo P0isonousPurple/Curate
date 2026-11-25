@@ -437,12 +437,14 @@ if ($buildFolders -and $Side -in 'client', 'both') {
     @"
 InstanceType=OneSix
 name=$packName $packVersion
-iconKey=default
+iconKey=curate
 OverrideMemory=true
 MinMemAlloc=2048
 MaxMemAlloc=8192
 AutomaticJava=true
 "@ | Set-Content -LiteralPath (Join-Path $clientDir 'instance.cfg') -Encoding ASCII
+    # Instance icon: on zip import Prism installs <iconKey>.png from the instance root into its icons.
+    Copy-Item -LiteralPath (Join-Path $root 'tools\prism\curate.png') -Destination (Join-Path $clientDir 'curate.png')
 
     $n = Install-Pack $gameDir 'client'
     $line = "client  $n mods  $clientDir"
@@ -491,7 +493,8 @@ Write-Host "Built $packName $packVersion" -ForegroundColor Green
 $summary | ForEach-Object { Write-Host "  $_" }
 Write-Host @"
 
-Client: import the zip in Prism (Add Instance > Import), or copy the folder into Prism's instances folder.
+Client: import the zip in Prism (Add Instance > Import), or copy the folder into Prism's instances folder
+        (then also copy its curate.png into Prism's icons folder; only the zip import installs the icon).
 Server: accept the EULA (eula.txt, created on first start), then start it with run.bat / run.sh.
 CurseForge: upload the -curseforge.zip as a modpack file (game version $mcVersion); add the server zip
             as an additional file (server pack) on that release.

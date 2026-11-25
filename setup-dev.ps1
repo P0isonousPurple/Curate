@@ -176,13 +176,17 @@ if (-not (Test-Path -LiteralPath $instanceCfg)) {
     @"
 InstanceType=OneSix
 name=$InstanceName
-iconKey=default
+iconKey=curate
 OverrideMemory=true
 MinMemAlloc=512
 MaxMemAlloc=8192
 AutomaticJava=true
 "@ | Set-Content -LiteralPath $instanceCfg -Encoding ASCII
 }
+# Instance icon (iconKey=curate). Prism only reads it from the instance root on zip import; a linked
+# instance gets it from Prism's icons folder (copied there under -LinkPrism).
+$iconSrc = Join-Path $root 'tools\prism\curate.png'
+Copy-Item -LiteralPath $iconSrc -Destination (Join-Path $instanceDir 'curate.png') -Force
 
 if ($Serve) {
     Step 'Setting the pre-launch command (packwiz serve on localhost:8080)'
@@ -258,6 +262,10 @@ if ($LinkPrism) {
         New-Item -ItemType Junction -Path $prismLink -Target $instanceDir | Out-Null
         Info "$prismLink -> $instanceDir  (restart Prism if it is open)"
     }
+    $prismIcons = Join-Path (Split-Path $PrismInstancesDir -Parent) 'icons'
+    New-Item -ItemType Directory -Force -Path $prismIcons | Out-Null
+    Copy-Item -LiteralPath $iconSrc -Destination (Join-Path $prismIcons 'curate.png') -Force
+    Info "icon -> $prismIcons\curate.png"
 }
 
 # ---------------------------------------------------------------- done

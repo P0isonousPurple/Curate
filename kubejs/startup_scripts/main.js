@@ -20,7 +20,12 @@ const CURA_ICON_ITEMS = {
   ponder_fusion_reactor: 'common',
   ponder_boiler: 'common',
   ponder_industrial_turbine: 'common',
-  ponder_sps: 'common'
+  ponder_sps: 'common',
+  ponder_data_center: 'common',
+  ponder_menril: 'common',
+  ponder_pressure_chamber: 'common',
+  ponder_id_storage: 'common',
+  ponder_curatio: 'common'
 }
 
 StartupEvents.registry('item', event => {

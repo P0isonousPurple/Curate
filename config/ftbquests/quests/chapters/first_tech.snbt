@@ -46,36 +46,14 @@
 		}
 		{
 			click_action: "none:"
-			height: 20.0d
+			height: 20.4167d
 			id: "1CE954679A5A0AAE"
 			image: "kubejs:textures/quests/chapters/chapter_2_bg.png"
 			order: -1
 			rotation: 0.0d
-			width: 13.0d
-			x: 3.0d
-			y: 1.0d
-		}
-		{
-			click_action: "none:"
-			height: 20.0d
-			id: "01C7AB7CB6086D9F"
-			image: "kubejs:textures/quests/chapters/chapter_2_bg.png"
-			order: -1
-			rotation: 0.0d
-			width: 13.0d
-			x: 14.15d
-			y: 1.0d
-		}
-		{
-			click_action: "none:"
-			height: 20.0d
-			id: "36D591A170AC9CDF"
-			image: "kubejs:textures/quests/chapters/chapter_2_bg.png"
-			order: -1
-			rotation: 0.0d
-			width: 8.0d
-			x: 23.15d
-			y: 1.0d
+			width: 32.0833d
+			x: 11.1786d
+			y: 1.1786d
 		}
 		{
 			click_action: "none:"

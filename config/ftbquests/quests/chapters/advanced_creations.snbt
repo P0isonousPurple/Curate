@@ -34,14 +34,14 @@
 		}
 		{
 			click_action: "none:"
-			height: 33.0d
+			height: 32.625d
 			id: "2F3634EC60F1C79C"
 			image: "kubejs:textures/quests/chapters/chapter_2_bg.png"
 			order: -1
 			rotation: 0.0d
-			width: 30.0d
-			x: 5.0d
-			y: 9.0d
+			width: 29.75d
+			x: 4.6786d
+			y: 8.4107d
 		}
 	]
 	order_index: 2

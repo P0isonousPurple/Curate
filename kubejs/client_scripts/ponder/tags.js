@@ -105,6 +105,56 @@ Ponder.tags(event => {
       'mekanism:supercharged_coil'
     ]))
 
+  // data_center.js: Hostile Neural Networks Data Center (own 'hostilenetworks:' header)
+  event.createTag('hostilenetworks:cura_data_center', tag => tag
+    .title('Data Center')
+    .description('Building the Data Center shell, wiring its IO ports, and running Self Aware models.')
+    .icon('kubejs:ponder_data_center')
+    .addIconToItems()
+    .items([
+      'hostilenetworks:data_center',
+      'hostilenetworks:data_center_io_port'
+    ]))
+
+  // pressure_chamber.js: PneumaticCraft Pressure Chamber (own 'pneumaticcraft:' header)
+  event.createTag('pneumaticcraft:cura_pressure_chamber', tag => tag
+    .title('Pressure Chamber')
+    .description('Building the Pressure Chamber, its valve and interfaces, and feeding it compressed air.')
+    .icon('kubejs:ponder_pressure_chamber')
+    .addIconToItems()
+    .items([
+      'pneumaticcraft:pressure_chamber_wall',
+      'pneumaticcraft:pressure_chamber_glass',
+      'pneumaticcraft:pressure_chamber_valve',
+      'pneumaticcraft:reinforced_pressure_chamber_valve',
+      'pneumaticcraft:pressure_chamber_interface'
+    ]))
+
+  // id_storage.js: chests + Item Interfaces + Storage Terminal (joins the 'integrateddynamics:' header)
+  event.createTag('integrateddynamics:cura_storage', tag => tag
+    .title('Storage Network')
+    .description('A simple storage network: chests on Item Interfaces, Logic Cable and a Storage Terminal.')
+    .icon('kubejs:ponder_id_storage')
+    .addIconToItems()
+    .items([
+      'integratedtunnels:part_interface_item',
+      'integratedterminals:part_terminal_storage'
+    ]))
+
+  // menril.js: manual + automated menril processing (own 'integrateddynamics:' header)
+  event.createTag('integrateddynamics:cura_menril', tag => tag
+    .title('Menril Processing')
+    .description('Squeezing Menril Logs into resin and drying it into Crystallized Menril, by hand and automated.')
+    .icon('kubejs:ponder_menril')
+    .addIconToItems()
+    .items([
+      'integrateddynamics:squeezer',
+      'integrateddynamics:drying_basin',
+      'integrateddynamics:mechanical_squeezer',
+      'integrateddynamics:mechanical_drying_basin',
+      'integrateddynamics:menril_log'
+    ]))
+
   // thermal_evaporation.js: basics + MoreThermal tiers + large
   let evaporation = [
     'mekanism:thermal_evaporation_controller',
@@ -124,4 +174,17 @@ Ponder.tags(event => {
     .icon('kubejs:ponder_evaporation_plant')
     .addIconToItems()
     .items(evaporation))
+
+  // curatio_assembly.js: Curatio I + II on one sequenced assembly line (joins the 'create:' header)
+  event.createTag('create:cura_curatio', tag => tag
+    .title('Curatio Assembly')
+    .description('The sequenced assembly line for Curatio I, and retooling it for Curatio II.')
+    .icon('kubejs:ponder_curatio')
+    .addIconToItems()
+    .items([
+      'kubejs:curatio_1',
+      'kubejs:incomplete_curatio_1',
+      'kubejs:curatio_2',
+      'kubejs:incomplete_curatio_2'
+    ]))
 })
