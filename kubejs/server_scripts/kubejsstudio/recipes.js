@@ -10,4 +10,6 @@ ServerEvents.generateData('after_mods', event => {
 })
 ServerEvents.recipes(event => {
     event.remove({ id: 'alltheores:crafting/steel/alloy_blending_from_dust' })
+    event.shaped(Item.of('minecraft:chest', 4), ['###', '# #', '###'], { '#': '#minecraft:logs' }).id('kubejsstudio:chest_from_logs')
+    event.shaped(Item.of('minecraft:stick', 16), ['#', '#'], { '#': '#minecraft:logs' }).id('kubejsstudio:stick_from_logs')
 })

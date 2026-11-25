@@ -62,7 +62,7 @@ hash = "4dc97ca09785d884cba8011609c22fed651a3f1d2f3fa014d18839a41290e4c1"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "b0a06ee6f7da3b951c4a67a6a312d29232b3c522102a27e35e0f7602e761af1d"
+hash = "a94cfde506cd637f10a917c14761b088cc2aa632ef557379a16bcae459394c2a"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -122,11 +122,31 @@ hash = "d0e129bb5c552e991f673aa841236844b0e35fcebb38e253cffe37cf5974a66c"
 
 [[files]]
 file = "config/Mekanism/world.toml"
-hash = "f4b3c94ed1dd8b599c784495fa4c0e9a31481ab0571e3d325554825b2aece3a9"
+hash = "19ff2bcfdf8c6e17c1a81faac2e076fb1a08bc06abb381023a4fad26b5c0d6fa"
+
+[[files]]
+file = "config/MekanismMoreMachine/general.toml"
+hash = "9d3352965c887a222172ab18e0904dfc5660ce3234b55cdcee81128482ff6b48"
+
+[[files]]
+file = "config/MekanismMoreMachine/generators.toml"
+hash = "72b666f57d9c872517957d5a6f01bb604d342cdf0b41b8a8d5824eb9b30862ca"
+
+[[files]]
+file = "config/MekanismMoreMachine/machine-storage.toml"
+hash = "531349980f8323e4f0d2355ad0520020ca6564e2c2db1cd17ed4828f19a48ef9"
+
+[[files]]
+file = "config/MekanismMoreMachine/machine-usage.toml"
+hash = "c77cae0e8e86e5eb3a2f0accf0e64fbbebaf397eddff4aff3a782c1e06ef8b41"
 
 [[files]]
 file = "config/MekanismMoreMachine/startup.toml"
 hash = "3e02fb25242319b2f2cc00b9c6c67df98dc485f7f1876a5e279f2c8f69a99cd9"
+
+[[files]]
+file = "config/MekanismMoreMachine/tiers.toml"
+hash = "bfd6f49c91311f75a038ac4383c6a89cecd0345561abb19e7976eca909c6ca72"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1666,7 +1686,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "b5a300d0b2c203751c86ebb4aad898fb0681388f1c4f36b72107257ae1ab904c"
+hash = "6050a30da07cab38ea004e17424cabd5c3bc481ff63792091b8db22fce5d86b2"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2070,7 +2090,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "bb0516247f8078954a0fd09839d1c4272e26e49de54f426c03a8bb8593bb264a"
+hash = "ec494e481216af500285e9f998267f64dc475a105fc45033439150c376c9d958"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -2082,7 +2102,7 @@ hash = "3491d7fcbe8dafd281b5128ee79ff9a042505d353dbb6b777e8dfb4b00aac0cb"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "4c5d6a4e89aec62325e95d5c6e368166addc6b380c31125391a74c49514c6bcd"
+hash = "e49f736306e68d8385e2e7f0d35cd6cf7112a3d9c0c70d0882bbc1bf69c057b9"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -2098,11 +2118,15 @@ hash = "336ded1071dd3e92359ca259b6cac5d1d3555f166a244a3c4348ac88db18d298"
 
 [[files]]
 file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "9e11cd440e35a9491f4fee1a14bebaf7b8dacfdbbbd7721721d79f4f54ce20db"
+hash = "414ba24230b3f779c3bc2aab7a26ef230a067f655f2c82392b7c7e8c16ea169b"
 
 [[files]]
 file = "config/jei/world/local/PackTest/lookupHistory.json"
 hash = "9b90474e22e05ff53291348f734a424d1e22b8288a1b7310c35364a75054278b"
+
+[[files]]
+file = "config/jei/world/local/Survival Test/lookupHistory.json"
+hash = "40c6e5da805d7d8ce1447f48c4892ffdb03608ad0b0fe39ddd983d08596312d5"
 
 [[files]]
 file = "config/jei_mekanism_multiblocks-client.toml"
@@ -2130,7 +2154,7 @@ hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
 
 [[files]]
 file = "config/kubejsstudio.json"
-hash = "1f9c209d310bac05238eddd5c55e1112e83ae0736f0d768e6641b59407f60029"
+hash = "3cffffbbbf1d9cb436baa0f1070431f59374e2a7f3cc31f3b5907d143312068f"
 
 [[files]]
 file = "config/kubejsstudio/pending.json"
@@ -2330,7 +2354,7 @@ hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "93890dc7bc1d2ed0eca7bc737c5f241eef6fd9d00b26ef64f7b32fd86589b142"
+hash = "4f70e22fec50513045059274a08940dc765cce5294137764f7105fb052b3ac17"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -4824,7 +4848,7 @@ hash = "0c4ff42813d7b5fa209897be46dcb1c4f103003690cf476c9424fc67a7932998"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "5e556201f9f6f674a522edf835d6183dcd6b3918c4389cd04548f6ef77d7344b"
+hash = "86c39a23dfe3875cff85db1ba977db88df803169fdfe0947d1246a5c8f1d2c02"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/ponder_boiler.json"
@@ -5440,11 +5464,11 @@ hash = "386d7ace11ba8e9fc47095cbae05d76ac516c82c87a9b01a4dd10d38c136f427"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/kubejsstudio.js"
-hash = "f8bdf0c58cc8b1b4a3dc9049b8cc439c5639f9a53d94dda71d5785723f22313a"
+hash = "fcc322773634629f47df5b6592c1831ea80837f368ce133719a1e92190a5c725"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/recipes.js"
-hash = "53b86f0398a799d9516cd28fdd210f8fb535b0c789514c39a9d0cd92d2c6c4f0"
+hash = "2b7e87a0b50b92f25cd2a6c17ecf47fd2ae1ed818d17ddd3b72541b3c36b7aaa"
 
 [[files]]
 file = "kubejs/server_scripts/loot_vision.js"
@@ -5453,6 +5477,10 @@ hash = "59d29cd45f8d5a7458c4d316f3c24d46f4152cbf7866f6a459be11316a5c242c"
 [[files]]
 file = "kubejs/server_scripts/quests/chapter_progress.js"
 hash = "3c89025b5a3defdbcbfd38607374868037fb880a59ded253e82cdacd0630364e"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/curatio.js"
+hash = "e7b64a24ac6075d4f80bb5c18d18471b090c5ba209eab391e55f4c284d8d25c9"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mods/allthemodium.js"
@@ -5516,7 +5544,7 @@ hash = "0fefe03c1fc11dfccca4ca54bf6211c2c488a1f89eb8ebaeccbb99b4334982f0"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
-hash = "742a450fcaefb0ab8084f50fd00cb827e796192ad75f2066df871034e4fef3f3"
+hash = "ae60e63d059ef0abd7fad97cc5fbc44a0979d0348a81752440e011f9c4601220"
 
 [[files]]
 file = "kubejs/startup_scripts/vision_potions.js"
@@ -6354,7 +6382,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-extras.pw.toml"
-hash = "efbfbadc52ed321056cb43a7a70a521ed9657640e6132c63ed81741a4feb3f91"
+hash = "f2b4a561ca87f3b44146bc62d38dd1fd68ed9968d76f5dbd2ba6e3efd06953e4"
 metafile = true
 
 [[files]]
@@ -6520,6 +6548,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "5b30dafc9e96471978376ee010cec0ddf592377ac94192c9370cb37973e1e95f"
+metafile = true
+
+[[files]]
+file = "mods/pneumaticcraft-repressurized.pw.toml"
+hash = "91398d6341806e725e8d177880accf5348ad1792ffdff53dd7d58c355be4e2fb"
 metafile = true
 
 [[files]]

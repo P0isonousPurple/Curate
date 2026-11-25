@@ -38,10 +38,23 @@ StartupEvents.modifyCreativeTab('kubejs:tab', event => {
 // Curatio ingots: eight tiered crafting materials (normal items, visible in the creative
 // tab and JEI). Textures: kubejs/assets/kubejs/textures/item/curatio_<n>.png, downscaled
 // 1:10 from the 160x160 source art in textures/items/. Names are in assets/kubejs/lang.
+// Recipes: server_scripts/recipes/curatio.js.
 const CURATIO_INGOTS = 8
+// Tiers made by Create sequenced assembly need a transitional item (kubejs:incomplete_curatio_<n>).
+// They reuse the finished ingot's texture until they get their own art.
+const CURATIO_SEQUENCED = [1, 2]
 
 StartupEvents.registry('item', event => {
   for (let i = 1; i <= CURATIO_INGOTS; i++) {
     event.create(`curatio_${i}`)
   }
+  for (let i of CURATIO_SEQUENCED) {
+    event.create(`incomplete_curatio_${i}`, 'create:sequenced_assembly').texture(`kubejs:item/curatio_${i}`)
+  }
+  // Curatio II ingredient: Attuned Gold Ingot infused again in the Apothic enchanting table.
+  // Gold-ingot model + glint, like the attuned items (startup_scripts/vision_potions.js).
+  event.create('infused_gold_ingot')
+    .rarity('rare')
+    .component('minecraft:enchantment_glint_override', true)
+    .modelGenerator(m => m.parent('minecraft:item/gold_ingot'))
 })

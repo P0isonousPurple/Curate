@@ -153,6 +153,10 @@ Set-ClientSide shaderpacks/complementary-reimagined.pw.toml
 # each crafted from one Extras + one Evolved factory). 1.2.2 lacks the pickaxe tag on its factories; added in
 # kubejs/server_scripts/tags/blocks.js until upstream releases the fix.
 & $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/evolved-mekanism-extras'
+# Mekanism Extras pinned to 1.4.1: 1.4.2 renamed its mixin methods (mekanism_Extras$* -> mekextras$*), and the bridge
+# 1.2.2 still calls the old names (NoSuchMethodError crash when placing a bridge factory). Unpin once the bridge updates.
+& $packwiz -y curseforge add --addon-id 1026040 --file-id 8677677
+& $packwiz pin mekanism-extras
 
 # Applied Mekanistics: AE2 add-on that stores Mekanism chemicals in ME networks (also activates MEGA Cells' chemical cells).
 & $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/applied-mekanistics'
@@ -161,6 +165,10 @@ Set-ClientSide shaderpacks/complementary-reimagined.pw.toml
 # 16 of its 25 hybrid factory types (64 factories were uncraftable without it). CF project 1275257 (not the
 # "Planting Performance Fork").
 & $packwiz -y curseforge add --addon-id 1275257
+
+# PneumaticCraft: Repressurized: pressure-based tech line (compressors, pressure chambers, plastic, drones,
+# programmable controller). Content mod; quest research still pending (docs/quest-plan/plan.md).
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/pneumaticcraft-repressurized'
 
 & $packwiz refresh
 

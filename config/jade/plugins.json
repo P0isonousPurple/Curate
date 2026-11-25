@@ -141,6 +141,12 @@
     "framed_item_frame": true,
     "framed_block_generic": true
   },
+  "mm": {
+    "port_machine": true,
+    "port_priority": true,
+    "port_contents": true,
+    "controller_progress": true
+  },
   "jade_access": {
     "held_item": true,
     "sign": true,
@@ -151,6 +157,14 @@
   "tombstone": {
     "decorative_graves": true,
     "player_graves": true
+  },
+  "pneumaticcraft": {
+    "pneumatic": true,
+    "tube_module": true,
+    "entity": true,
+    "redstone": true,
+    "camo": true,
+    "semiblock": true
   },
   "apotheosis": {
     "adventure": true

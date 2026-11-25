@@ -17,7 +17,7 @@
   "filesExplorerW": 220,
   "filesConsoleH": 120,
   "recipesBrowserW": 200,
-  "previewH": 150,
+  "previewH": 216,
   "sideListW": 200,
   "pendingHeight": 120,
   "pickerW": 0,
@@ -45,8 +45,8 @@
   "pinnedFiles": [],
   "pinnedFolders": [],
   "favorites": [],
-  "recipesSelected": "avaritia:infinity_ingot",
-  "recipesSearch": "",
+  "recipesSelected": "kubejs:curatio/curatio_7",
+  "recipesSearch": "@kubejs",
   "tagsRegistry": "item",
   "tagsSelected": "c:nuggets/steel",
   "tagsSearch": "steel",
@@ -57,8 +57,15 @@
   "createRegistry": "item",
   "createSelected": "",
   "createSearch": "",
-  "filesOpen": [],
+  "filesOpen": [
+    "C:\\Users\\ottos\\AppData\\Roaming\\PrismLauncher\\instances\\ProjectCura-Dev\\minecraft\\logs\\latest.log"
+  ],
   "recentPicks": [
+    "item minecraft:stick",
+    "item #minecraft:logs",
+    "item minecraft:oak_slab",
+    "item minecraft:oak_log",
+    "item minecraft:chest",
     "item alltheores:steel_ingot",
     "item minecraft:diamond_axe",
     "item minecraft:redstone",
@@ -66,5 +73,5 @@
     "item alltheores:iron_dust",
     "item minecraft:iron_ingot"
   ],
-  "filesActive": -1
+  "filesActive": 0
 }

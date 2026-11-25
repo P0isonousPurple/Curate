@@ -7,6 +7,11 @@
 - Added Evolved Mekanism: five more machine tiers past Ultimate (Overclocked to Creative), the APT, Alloyer, Chemixer, molten metal processing and new tools
 - Added Mekanism: More Machine: more Mekanism machines and factories, and the matching Evolved Mekanism Extras factories can now be crafted
 - Added Evolved Mekanism Extras: combined factory tiers that merge Mekanism Extras and Evolved Mekanism (Absolute Overclocked to Infinite Multiversal)
+- Bronze, Brass, Constantan, Electrum and Invar can be made in the Mekanism Combiner
+- Enderium, Lumium and Signalum can be made in the Evolved Mekanism Alloyer
+- Added PneumaticCraft: Repressurized: compressed-air tech with pressure chambers, plastic, pneumatic armor and programmable drones
+- Curatio Ingots I-VIII can now be made, each tier in a different mod (Create, PneumaticCraft, Mystical Agriculture, Neo Vitae, Mekanism, Avaritia)
+- New item: Infused Gold Ingot, an Attuned Gold Ingot infused again in the enchanting table
 
 ## 0.1.8
 - Added Iris Shaders
