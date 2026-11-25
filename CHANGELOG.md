@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.1.9
+- Server pack: Cooking for Blockheads, Factory Blocks, Sophisticated Core, Sophisticated Backpacks and No Chat Reports are downloaded from Modrinth the first time the server starts (CurseForge doesn't allow them in the server pack)
 - Added Applied Mekanistics: store Mekanism chemicals in ME networks (also enables MEGA Cells chemical cells)
 - Added Hostile Neural Networks data models for L_Ender's Cataclysm bosses (Ender Golem, Ender Guardian, Netherite Monstrosity, Ignis, The Harbinger, The Leviathan, Ancient Remnant, Maledictus, Scylla) and Bosses of Mass Destruction bosses (Night Lich, Void Blossom, Obsidilith, Nether Gauntlet)
 - Allthemodium alloy ingots can now be crafted by combining one ingot of each of their two metals

@@ -24,6 +24,11 @@
     Also write <folder>.zip next to each folder. The client zip imports directly into Prism
     (Add Instance > Import).
 
+    The server zip leaves out the jars marked "serverDownload" in tools/cf_excluded.json (not
+    redistributable, CurseForge rejects server packs containing them). run.bat / run.sh download
+    them from Modrinth on first start (install-mods.ps1 / install-mods.sh + server-mods.txt).
+    The server folder itself keeps them.
+
 .PARAMETER NoServerLoader
     Skip installing NeoForge into the server folder (mods/config only).
 
@@ -239,13 +244,80 @@ function Set-ProdConfig($baseDir) {
     }
 }
 
-function New-Zip($dir) {
+function New-Zip($dir, [string[]]$Exclude = @()) {
     $zipPath = "$dir.zip"
     if (Test-Path -LiteralPath $zipPath) { Remove-Item -LiteralPath $zipPath -Force }
     Step "Zipping $(Split-Path $zipPath -Leaf)"
-    Add-Type -AssemblyName System.IO.Compression.FileSystem
-    [IO.Compression.ZipFile]::CreateFromDirectory($dir, $zipPath, [IO.Compression.CompressionLevel]::Optimal, $false)
+    Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
+    if (-not $Exclude.Count) {
+        [IO.Compression.ZipFile]::CreateFromDirectory($dir, $zipPath, [IO.Compression.CompressionLevel]::Optimal, $false)
+        return $zipPath
+    }
+    # Exclude: paths relative to $dir (forward or back slashes) that stay out of the zip.
+    $skip = @{}
+    foreach ($e in $Exclude) { $skip[$e.Replace('\', '/')] = $true }
+    $base = [IO.Path]::GetFullPath($dir).TrimEnd('\') + '\'
+    $za = [IO.Compression.ZipFile]::Open($zipPath, [IO.Compression.ZipArchiveMode]::Create)
+    try {
+        foreach ($f in Get-ChildItem -LiteralPath $dir -Recurse -File -Force) {
+            $rel = $f.FullName.Substring($base.Length).Replace('\', '/')
+            if ($skip.ContainsKey($rel)) { Info "left out of the zip: $rel"; continue }
+            [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($za, $f.FullName, $rel,
+                [IO.Compression.CompressionLevel]::Optimal)
+        }
+    } finally { $za.Dispose() }
     return $zipPath
+}
+
+# Server pack: mods marked "serverDownload" in tools/cf_excluded.json may not be redistributed
+# (CurseForge rejects server packs that contain them). The server folder keeps their jars, but the
+# zip leaves them out and ships tools/server/install-mods.* + server-mods.txt instead; run.bat /
+# run.sh call the script, which downloads them from Modrinth (sha512-checked) on first start.
+# Returns the jar paths (relative to $serverDir) to leave out of the zip.
+function Add-ServerDownloads($serverDir) {
+    $excluded = Get-Content -LiteralPath (Join-Path $root 'tools\cf_excluded.json') -Raw | ConvertFrom-Json
+    $lines = @('# file|url|sha512  (downloaded into mods/ by install-mods.ps1 / install-mods.sh)')
+    $leaveOut = @()
+    foreach ($p in $excluded.PSObject.Properties) {
+        if ($p.Name.StartsWith('_') -or -not $p.Value.serverDownload) { continue }
+        $t = [IO.File]::ReadAllText((Join-Path $root $p.Name))
+        $file = [regex]::Match($t, '(?m)^filename\s*=\s*"([^"]+)"').Groups[1].Value
+        $url = [regex]::Match($t, '(?m)^url\s*=\s*"([^"]+)"').Groups[1].Value
+        $fmt = [regex]::Match($t, '(?m)^hash-format\s*=\s*"([^"]+)"').Groups[1].Value
+        $hash = [regex]::Match($t, '(?m)^hash\s*=\s*"([^"]+)"').Groups[1].Value
+        if (-not $url -or $fmt -ne 'sha512') { throw "$($p.Name): serverDownload needs a direct url with a sha512 hash (Modrinth entry)" }
+        if (-not (Test-Path -LiteralPath (Join-Path $serverDir "mods\$file"))) { continue }   # not a server-side mod
+        $lines += "$file|$url|$hash"
+        $leaveOut += "mods/$file"
+    }
+    if (-not $leaveOut.Count) { return @() }
+
+    $lf = { param($path, $text) [IO.File]::WriteAllText($path, ($text -replace "`r`n", "`n")) }
+    & $lf (Join-Path $serverDir 'server-mods.txt') (($lines -join "`n") + "`n")
+    Copy-Item -LiteralPath (Join-Path $root 'tools\server\install-mods.ps1') -Destination $serverDir
+    & $lf (Join-Path $serverDir 'install-mods.sh') ([IO.File]::ReadAllText((Join-Path $root 'tools\server\install-mods.sh')))
+
+    $bat = Join-Path $serverDir 'run.bat'
+    if (Test-Path -LiteralPath $bat) {
+        $t = [IO.File]::ReadAllText($bat)
+        $hook = "@echo off`r`ncd /d `"%~dp0`"`r`npowershell -NoProfile -ExecutionPolicy Bypass -File install-mods.ps1`r`n" +
+            "if errorlevel 1 (echo Some mods could not be downloaded, see above. & pause & exit /b 1)`r`n"
+        $m = [regex]::Match($t, '^@echo off\r?\n')
+        if (-not $m.Success) { throw 'Could not hook install-mods.ps1 into run.bat' }
+        $t = $hook + $t.Substring($m.Length)
+        [IO.File]::WriteAllText($bat, $t)
+    }
+    $sh = Join-Path $serverDir 'run.sh'
+    if (Test-Path -LiteralPath $sh) {
+        $t = [IO.File]::ReadAllText($sh) -replace "`r`n", "`n"
+        $hook = "#!/usr/bin/env sh`ncd `"`$(dirname `"`$0`")`" || exit 1`n" +
+            "sh ./install-mods.sh || { echo `"Some mods could not be downloaded, see above.`"; exit 1; }`n"
+        if (-not $t.StartsWith("#!/usr/bin/env sh`n")) { throw 'Could not hook install-mods.sh into run.sh' }
+        $t = $hook + $t.Substring("#!/usr/bin/env sh`n".Length)
+        [IO.File]::WriteAllText($sh, $t)
+    }
+    Info "server zip downloads $($leaveOut.Count) mods on first start: $(($leaveOut | ForEach-Object { Split-Path $_ -Leaf }) -join ', ')"
+    return $leaveOut
 }
 
 $summary = @()
@@ -407,8 +479,9 @@ if ($buildFolders -and $Side -in 'server', 'both') {
         Info "user_jvm_args.txt: -Xmx$ServerRam"
     }
 
+    $leaveOut = @(Add-ServerDownloads $serverDir)
     $line = "server  $n mods  $serverDir"
-    if ($Zip) { $line += "`n        zip    $(New-Zip $serverDir)" }
+    if ($Zip) { $line += "`n        zip    $(New-Zip $serverDir -Exclude $leaveOut)  (without $($leaveOut.Count) jars, downloaded on first start)" }
     $summary += $line
 }
 

@@ -39,6 +39,11 @@ setup-dev.ps1
 setup-dev.cmd
 build-dist.ps1
 build-dist.cmd
+build-cf.cmd
+concept.md
+
+# Per-world JEI data from dev worlds (bookmarks, lookup history)
+config/jei/world/
 
 # Iris writes its settings (incl. the selected shader pack) here; config/ is junctioned in the dev
 # instance, so keep it out of the pack: shaders ship installed but unselected.

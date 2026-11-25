@@ -1,14 +1,14 @@
 {
-  "_comment": "Mods that stay on Modrinth in mods/ but must be CurseForge files in the CurseForge export. Either the author excluded them from the CurseForge API (packwiz-installer can't download them there), or their authors don't allow redistribution, so CurseForge rejects them when bundled in overrides/. build-dist.ps1 -CurseForge points them at these CurseForge files for the export only (the CurseForge app may download them). Same version as the Modrinth file, but not always byte-identical (cooking-for-blockheads and factory-blocks differ). tools/cf_switch.py skips them. \"drop\": true leaves a mod out of the CurseForge export entirely (no CurseForge file exists).",
+  "_comment": "Mods that stay on Modrinth in mods/ but must be CurseForge files in the CurseForge export. Either the author excluded them from the CurseForge API (packwiz-installer can't download them there), or their authors don't allow redistribution, so CurseForge rejects them when bundled in overrides/. build-dist.ps1 -CurseForge points them at these CurseForge files for the export only (the CurseForge app may download them). Same version as the Modrinth file, but not always byte-identical (cooking-for-blockheads and factory-blocks differ). tools/cf_switch.py skips them. \"drop\": true leaves a mod out of the CurseForge export entirely (no CurseForge file exists). \"serverDownload\": true leaves the jar out of the server zip (CurseForge rejects it there too); the server downloads it from Modrinth on first start instead (tools/server/install-mods.*, list written to server-mods.txt).",
   "mods/3dskinlayers.pw.toml":                   { "project": 521480,  "file": 9243656 },
   "mods/corail-tombstone.pw.toml":               { "project": 243707,  "file": 8842741 },
   "mods/create-let-the-adventure-begin.pw.toml": { "project": 1007872, "file": 9528944 },
   "mods/create-train-parts.pw.toml":             { "project": 1294279, "file": 8482079 },
   "mods/entityculling.pw.toml":                  { "project": 448233,  "file": 9100286 },
-  "mods/cooking-for-blockheads.pw.toml":         { "project": 231484,  "file": 8404453 },
-  "mods/factory-blocks.pw.toml":                 { "project": 640001,  "file": 6266334 },
-  "mods/sophisticated-backpacks.pw.toml":        { "project": 422301,  "file": 9524812 },
-  "mods/sophisticated-core.pw.toml":             { "project": 618298,  "file": 9555037 },
+  "mods/cooking-for-blockheads.pw.toml":         { "project": 231484,  "file": 8404453, "serverDownload": true },
+  "mods/factory-blocks.pw.toml":                 { "project": 640001,  "file": 6266334, "serverDownload": true },
+  "mods/sophisticated-backpacks.pw.toml":        { "project": 422301,  "file": 9524812, "serverDownload": true },
+  "mods/sophisticated-core.pw.toml":             { "project": 618298,  "file": 9555037, "serverDownload": true },
   "mods/sophisticated-storage.pw.toml":          { "project": 619320,  "file": 9555026 },
-  "mods/no-chat-reports.pw.toml":                { "drop": true }
+  "mods/no-chat-reports.pw.toml":                { "drop": true, "serverDownload": true }
 }
