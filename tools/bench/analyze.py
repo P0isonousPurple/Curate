@@ -44,6 +44,21 @@ METRICS = [
 KEY_METRICS = ["avgFps", "low1Fps", "msptAvg", "msptP99", "gcPauseTotalMs", "allocStallMs"]
 TOLERANCE = 0.05
 
+# Per-scene (per-waypoint) metrics: (key, label, unit, higher_is_better, floor). The heatmap shades a
+# cell by how far it is from the best heap/GC in that scene, relative to max(|best|, floor), so a
+# best value of 0 (no GC pause, no slow frames) still gives a sensible scale.
+SCENE_METRICS = [
+    ("avgFps", "Average FPS", "fps", True, 1.0),
+    ("low1Fps", "1% low FPS", "fps", True, 1.0),
+    ("msptAvg", "Average MSPT", "ms", False, 1.0),
+    ("msptP99", "99th percentile MSPT", "ms", False, 2.0),
+    ("frameOver50", "Frames over 50 ms", "frames", False, 5),
+    ("gcPauseTotalMs", "GC pause time", "ms", False, 50),
+    ("allocStallMs", "ZGC allocation stalls", "ms", False, 10),
+]
+# Upper bounds of the heatmap steps (relative distance from the scene's best); beyond the last: step 6
+HEAT_STEPS = [0.02, 0.05, 0.10, 0.20, 0.35, 0.50]
+
 ISO_TIME = re.compile(r"^(.*T\d\d:\d\d:\d\d)(?:\.(\d+))?(.*)$")
 ISO_DURATION = re.compile(r"^(-)?PT(?:(\d+)H)?(?:(\d+)M)?(?:([\d.]+)S)?$")
 
@@ -111,14 +126,38 @@ def gc_metrics(events, start_ms, end_ms):
     }
 
 
+def load_scenes(res, base, events):
+    """One row per scene (waypoint) of a run, with GC numbers from the scene's time window."""
+    rows = []
+    for i, s in enumerate(res.get("scenes") or []):
+        c, sv = s.get("client") or {}, s.get("server") or {}
+        r = dict(base)
+        r.update({
+            "scene": s.get("name") or f"#{i + 1}", "sceneIndex": i,
+            "avgFps": c.get("avgFps"), "low1Fps": c.get("low1Fps"), "low01Fps": c.get("low01Fps"),
+            "p99FrameMs": c.get("p99FrameMs"), "maxFrameMs": c.get("maxFrameMs"),
+            "frameOver50": c.get("over50ms"), "frames": c.get("frames"),
+            "msptAvg": sv.get("avg"), "msptP99": sv.get("p99"), "msptMax": sv.get("max"),
+            "ticksOver50": sv.get("over50ms"), "tps": sv.get("tps"),
+        })
+        if events is not None and s.get("start") and s.get("end"):
+            g = gc_metrics(events, s["start"], s["end"])
+            for k in ("gcCount", "gcPauseTotalMs", "gcPauseMaxMs", "allocStallMs"):
+                r[k] = g[k]
+        rows.append(r)
+    return rows
+
+
 def load_run(run_dir, jfr_tool):
+    """Returns (run row, scene rows)."""
     meta = json.loads((run_dir / "meta.json").read_text(encoding="utf-8"))
     row = {"label": meta["label"], "gc": meta["gc"], "heapGb": meta["heapGb"],
            "repeat": meta["repeat"], "status": meta["status"], "note": ""}
     result_file = run_dir / "result.json"
     if meta["status"] != "ok" or not result_file.exists():
         row["status"] = meta["status"] if meta["status"] != "ok" else "no result"
-        return row
+        row["gcArgs"] = meta.get("gcArgs", "")
+        return row, []
     res = json.loads(result_file.read_text(encoding="utf-8"))
     marks, client, server = res["marks"], res.get("client", {}), res.get("server", {})
     jvm = meta.get("jvmStartMs") or 0
@@ -135,17 +174,21 @@ def load_run(run_dir, jfr_tool):
     if res.get("waypointFallback"):
         row["note"] = "no waypoints in the world, measured at spawn"
     jfr_file = run_dir / "run.jfr"
-    if jfr_file.exists():
+    events = None
+    if jfr_file.exists() and jfr_file.stat().st_size > 0:
         try:
             events = read_jfr(jfr_tool, jfr_file)
             row.update(gc_metrics(events, marks["measureStart"], marks["measureEnd"]))
             load = gc_metrics(events, 0, marks["measureStart"])
             row["loadGcPauseTotalMs"] = load["gcPauseTotalMs"]
         except Exception as ex:  # keep the rest of the run
+            events = None
             row["note"] = (row["note"] + "; " if row["note"] else "") + f"JFR unreadable: {ex}"
     else:
         row["note"] = (row["note"] + "; " if row["note"] else "") + "no JFR recording"
-    return row
+    row["gcArgs"] = meta.get("gcArgs", "")  # last, so it's the last CSV column
+    base = {k: row[k] for k in ("label", "gc", "heapGb", "repeat")}
+    return row, load_scenes(res, base, events)
 
 
 def mean_of(rows, key):
@@ -162,6 +205,21 @@ def aggregate(rows):
     for (gc, gb), runs in sorted(configs.items()):
         c = {"gc": gc, "heapGb": gb, "runs": len(runs)}
         for key, *_ in METRICS:
+            m = mean_of(runs, key)
+            c[key] = round(m, 2) if m is not None else None
+        out.append(c)
+    return out
+
+
+def aggregate_scenes(scene_rows):
+    """Mean per heap size x GC x scene."""
+    groups = {}
+    for r in scene_rows:
+        groups.setdefault((r["gc"], r["heapGb"], r["sceneIndex"], r["scene"]), []).append(r)
+    out = []
+    for (gc, gb, idx, name), runs in sorted(groups.items()):
+        c = {"gc": gc, "heapGb": gb, "sceneIndex": idx, "scene": name, "runs": len(runs)}
+        for key, *_ in SCENE_METRICS:
             m = mean_of(runs, key)
             c[key] = round(m, 2) if m is not None else None
         out.append(c)
@@ -246,7 +304,77 @@ def svg_chart(key, label, unit, higher, rows, configs, sizes):
             + "".join(parts) + "</figure>")
 
 
-def write_report(out_dir, sweep, rows, configs, recs):
+def heat_step(rel):
+    for i, bound in enumerate(HEAT_STEPS):
+        if rel <= bound:
+            return i
+    return len(HEAT_STEPS)
+
+
+def scene_heatmap(key, label, unit, higher, floor, sconfigs, scenes, cfg_keys):
+    """Rows: scenes in tour order. Columns: GC x heap. Cell shade: distance from the scene's best."""
+    head = '<th scope="col">Scene</th>' + "".join(f'<th scope="col">{gc}<br>{gb} GB</th>' for gc, gb in cfg_keys)
+    body = []
+    for idx, name in scenes:
+        vals = {(c["gc"], c["heapGb"]): c.get(key) for c in sconfigs if c["sceneIndex"] == idx}
+        present = [v for v in vals.values() if v is not None]
+        best = (max(present) if higher else min(present)) if present else None
+        cells = [f'<th scope="row">{html.escape(name)}</th>']
+        for ck in cfg_keys:
+            v = vals.get(ck)
+            if v is None:
+                cells.append('<td class="h-none">–</td>')
+                continue
+            diff = (best - v) if higher else (v - best)
+            rel = diff / max(abs(best), floor)
+            step = heat_step(rel)
+            tip = "best in this scene" if diff == 0 else f"{rel * 100:.0f}% worse than the best ({fmt(best, 2)} {unit})"
+            cls = f"h{step}" + (" best" if diff == 0 else "")
+            cells.append(f'<td class="{cls}" title="{html.escape(f"{name}, {ck[0]} {ck[1]} GB: {fmt(v, 2)} {unit} ({tip})")}">{fmt(v, 1)}</td>')
+        body.append("<tr>" + "".join(cells) + "</tr>")
+    arrow = "higher is better" if higher else "lower is better"
+    legend = "".join(f'<span><i class="h{i}"></i>{lab}</span>' for i, lab in enumerate(
+        ["≤ 2%", "≤ 5%", "≤ 10%", "≤ 20%", "≤ 35%", "≤ 50%", "> 50%"]))
+    return (f'<p class="muted">{html.escape(label)} ({unit}, {arrow}). Shade: how far a configuration is from the best one '
+            f'in the same scene. <b>Bold</b> = best. Hover a cell for the exact value.</p>'
+            f'<p class="heat-legend">{legend}</p>'
+            f'<div class="scroll"><table class="heat"><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>')
+
+
+def scene_section(scene_rows, sconfigs, sizes):
+    if not sconfigs:
+        return ('<h2>Per scene</h2><p class="muted">No per-scene data: these runs were recorded before the bench '
+                'scripts tracked scenes. Run the sweep again to get it.</p>')
+    scenes = sorted({(c["sceneIndex"], c["scene"]) for c in sconfigs})
+    cfg_keys = sorted({(c["gc"], c["heapGb"]) for c in sconfigs})
+    options, panels = [], []
+    for n, (key, label, unit, higher, floor) in enumerate(SCENE_METRICS):
+        if all(c.get(key) is None for c in sconfigs):
+            continue
+        options.append(f'<option value="{key}">{html.escape(label)}</option>')
+        charts = "".join(
+            svg_chart(key, name, unit, higher,
+                      [r for r in scene_rows if r["sceneIndex"] == idx],
+                      [c for c in sconfigs if c["sceneIndex"] == idx], sizes)
+            for idx, name in scenes)
+        hidden = "" if not panels else " hidden"
+        panels.append(f'<div class="scene-panel" data-metric="{key}"{hidden}>'
+                      f'{scene_heatmap(key, label, unit, higher, floor, sconfigs, scenes, cfg_keys)}'
+                      f'<h3>{html.escape(label)} by heap size, one chart per scene</h3>'
+                      f'<p class="legend"><span><i style="background:var(--s1)"></i>G1</span>'
+                      f'<span><i style="background:var(--s2)"></i>ZGC (generational)</span></p>'
+                      f'<div class="charts">{charts}</div></div>')
+    return (f'<h2>Per scene</h2>'
+            f'<p class="muted">Each waypoint of the tour is a scene. Frames, server ticks and GC events are counted for the '
+            f'scene they happened in. The first seconds of a scene include loading it after the teleport.</p>'
+            f'<p class="controls"><label for="scene-metric">Metric</label> <select id="scene-metric">{"".join(options)}</select></p>'
+            + "".join(panels) +
+            '<script>(function(){var s=document.getElementById("scene-metric");if(!s)return;'
+            's.addEventListener("change",function(){document.querySelectorAll(".scene-panel").forEach(function(p){'
+            'p.hidden=p.getAttribute("data-metric")!==s.value;});});})();</script>')
+
+
+def write_report(out_dir, sweep, rows, configs, recs, scene_rows=(), sconfigs=()):
     sizes = sorted({r["heapGb"] for r in rows})
     ok = [r for r in rows if r["status"] == "ok"]
     rec_lines = []
@@ -257,7 +385,27 @@ def write_report(out_dir, sweep, rows, configs, recs):
                              f"MSPT {fmt(c['msptAvg'], 2)} ms, GC pauses {fmt(c['gcPauseTotalMs'], 0)} ms)</li>")
         else:
             rec_lines.append(f"<li><b>{gc}:</b> no heap size was close to the best on every key metric</li>")
+    if not ok:
+        rec_lines.append("<li>No run finished with status <b>ok</b>, so there is nothing to compare. "
+                         "Check the per-run status below and the logs in <code>runs/&lt;label&gt;/</code>.</li>")
     charts = "".join(svg_chart(k, lbl, u, hb, ok, configs, sizes) for k, lbl, u, hb, _ in METRICS)
+    ok_labels = {r["label"] for r in ok}
+    # GC flags per configuration (runs recorded before 2026-11-26 don't store them)
+    cfg_args = {}
+    for r in rows:
+        if r.get("gcArgs"):
+            cfg_args.setdefault((r["gc"], r["heapGb"]), r["gcArgs"])
+    if cfg_args:
+        args_rows = "".join(f"<tr><td>{html.escape(gc)}</td><td>{gb}</td><td><code>{html.escape(a)}</code></td></tr>"
+                            for (gc, gb), a in sorted(cfg_args.items()))
+        args_html = ('<h2>GC flags per configuration</h2><div class="scroll"><table><thead><tr><th>GC</th>'
+                     f'<th>Heap GB</th><th>Flags</th></tr></thead><tbody>{args_rows}</tbody></table></div>')
+    else:
+        args_html = ""
+    gc_flags = str(sweep.get("gcFlags", "none"))
+    extra = str(sweep.get("extraJvmArgs") or "")
+    flags_text = f"GC flags {html.escape(gc_flags)}" + (f" + <code>{html.escape(extra)}</code>" if extra else "")
+    scenes_html = scene_section([r for r in scene_rows if r["label"] in ok_labels], list(sconfigs), sizes)
 
     def table(data, cols):
         head = "".join(f"<th>{html.escape(c[1])}</th>" for c in cols)
@@ -277,8 +425,10 @@ def write_report(out_dir, sweep, rows, configs, recs):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Curate RAM Benchmark</title>
 <style>
-:root {{ --bg:#fbfaf7; --fg:#1d1c1a; --muted:#6b6862; --line:#e4e1da; --card:#ffffff; --s1:#2f6fb3; --s2:#c4622d; }}
-@media (prefers-color-scheme: dark) {{ :root {{ --bg:#171716; --fg:#ecebe7; --muted:#9c998f; --line:#2e2d2a; --card:#201f1d; --s1:#6ea8e8; --s2:#e8935f; }} }}
+:root {{ --bg:#fbfaf7; --fg:#1d1c1a; --muted:#6b6862; --line:#e4e1da; --card:#ffffff; --s1:#2a78d6; --s2:#eb6834;
+  --h1:#cde2fb; --h2:#9ec5f4; --h3:#6da7ec; --h4:#3987e5; --h5:#256abf; --h6:#184f95; --hi-ink:#0b0b0b; --lo-ink:#ffffff; }}
+@media (prefers-color-scheme: dark) {{ :root {{ --bg:#171716; --fg:#ecebe7; --muted:#9c998f; --line:#2e2d2a; --card:#201f1d; --s1:#3987e5; --s2:#d95926;
+  --h1:#184f95; --h2:#256abf; --h3:#2a78d6; --h4:#5598e7; --h5:#86b6ef; --h6:#b7d3f6; --hi-ink:#f0efec; --lo-ink:#0b0b0b; }} }}
 body {{ margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }}
 main {{ max-width:1120px; margin:0 auto; padding:28px 16px 60px; }}
 h1 {{ font-size:26px; margin:0 0 4px; }} h2 {{ font-size:18px; margin:32px 0 10px; }}
@@ -296,10 +446,24 @@ table {{ border-collapse:collapse; font-size:13px; width:100%; }}
 th, td {{ padding:5px 8px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }}
 th:first-child, td:first-child {{ text-align:left; }}
 th {{ color:var(--muted); font-weight:600; }}
+h3 {{ font-size:15px; margin:18px 0 8px; }}
+.controls select {{ font:inherit; padding:3px 6px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }}
+table.heat td {{ text-align:center; min-width:52px; border:2px solid var(--bg); border-radius:4px; color:var(--hi-ink); }}
+table.heat th[scope=row] {{ color:var(--fg); }}
+table.heat th[scope=col] {{ text-align:center; }} table.heat th[scope=col]:first-child {{ text-align:left; }}
+table.heat td.best {{ font-weight:700; }}
+.h0 {{ background:transparent; }} .h1 {{ background:var(--h1); }} .h2 {{ background:var(--h2); }} .h3 {{ background:var(--h3); }}
+table.heat td.h4, table.heat td.h5, table.heat td.h6 {{ color:var(--lo-ink); }}
+.h4 {{ background:var(--h4); }} .h5 {{ background:var(--h5); }} .h6 {{ background:var(--h6); }}
+.h-none {{ color:var(--muted); }}
+.heat-legend {{ font-size:12px; color:var(--muted); }}
+.heat-legend span {{ display:inline-flex; align-items:center; gap:5px; margin-right:12px; }}
+.heat-legend i {{ width:14px; height:14px; border-radius:3px; display:inline-block; border:1px solid var(--line); }}
 </style></head><body><main>
 <h1>Curate RAM Benchmark</h1>
 <p class="muted">{html.escape(sweep.get('started', ''))} · {html.escape(str(sweep.get('cpu', '')))} · {sweep.get('totalRamGb', '?')} GB RAM ·
 world {html.escape(str(sweep.get('world', '')))} · {sweep.get('warmupSec')} s warmup + {sweep.get('measureSec')} s tour ·
+FPS cap {html.escape(str(sweep.get('maxFps', 'unlimited')))}, vsync {'on' if sweep.get('vsync') else 'off'} · shaders {html.escape(str(sweep.get('shaders', 'not recorded')))} · {flags_text} ·
 {len(ok)}/{len(rows)} runs ok</p>
 <div class="card"><b>Recommendation</b> <span class="muted">(smallest heap within {int(TOLERANCE * 100)}% of the best on avg FPS, 1% low FPS, MSPT avg/p99, total GC pause time and ZGC allocation stalls)</span>
 <ul>{''.join(rec_lines)}</ul></div>
@@ -307,7 +471,9 @@ world {html.escape(str(sweep.get('world', '')))} · {sweep.get('warmupSec')} s w
 <p class="legend"><span><i style="background:var(--s1)"></i>G1</span><span><i style="background:var(--s2)"></i>ZGC (generational)</span>
 <span class="muted">Big dots are means; small dots are single runs.</span></p>
 <div class="charts">{charts}</div>
+{scenes_html}
 <h2>Per configuration (means)</h2>{table(configs, cfg_cols)}
+{args_html}
 <h2>Per run</h2>{table(rows, run_cols)}
 </main></body></html>"""
     (out_dir / "report.html").write_text(page, encoding="utf-8")
@@ -338,15 +504,20 @@ def main():
     run_dirs = sorted(p for p in (out_dir / "runs").iterdir() if (p / "meta.json").exists())
     if not run_dirs:
         sys.exit(f"No runs in {out_dir / 'runs'}")
-    rows = []
+    rows, scene_rows = [], []
     for d in run_dirs:
         print(f"  {d.name}", flush=True)
-        rows.append(load_run(d, args.jfr))
+        row, scenes = load_run(d, args.jfr)
+        rows.append(row)
+        scene_rows.extend(scenes)
     configs = aggregate(rows)
     recs = recommend(configs)
+    sconfigs = aggregate_scenes(scene_rows)
     write_csv(out_dir / "summary.csv", rows)
     write_csv(out_dir / "configs.csv", configs)
-    write_report(out_dir, sweep, rows, configs, recs)
+    write_csv(out_dir / "scenes.csv", scene_rows)
+    write_csv(out_dir / "scene_configs.csv", sconfigs)
+    write_report(out_dir, sweep, rows, configs, recs, scene_rows, sconfigs)
     for gc, c in recs.items():
         print(f"Recommendation {gc}: {c['heapGb']} GB" if c else f"Recommendation {gc}: none")
     print(f"Wrote {out_dir / 'report.html'}")
