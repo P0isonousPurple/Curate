@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.projectcura.mekupgrades.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["UpgradeMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

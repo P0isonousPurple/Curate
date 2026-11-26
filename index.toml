@@ -58,7 +58,7 @@ hash = "4dc97ca09785d884cba8011609c22fed651a3f1d2f3fa014d18839a41290e4c1"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "2bb3376d85fec877ebf4b0df5a68cdb77dceab6d18ebd71c6eba525f74b765a0"
+hash = "b91d3bac83a3d951c5d97796dc79b2257de6fcfa5d0481bd2cd501747de23984"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -70,7 +70,7 @@ hash = "87c1277f6d6482fe60deea64e73b3de019c65c7b4b7d0ef08c79f0ab3db95173"
 
 [[files]]
 file = "config/Mekanism/general.toml"
-hash = "6a49a2810766c272012bf72aa298364b09a963d3d613515f3a591f3d103ed95d"
+hash = "62cf65cb1b1ce1cef2d0cd4db7cd26106a4ad0980ca86fb2ddcae6bbc8509fe4"
 
 [[files]]
 file = "config/Mekanism/generator-storage.toml"
@@ -1666,7 +1666,7 @@ hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
 
 [[files]]
 file = "config/fml.toml"
-hash = "23710bf5c5cc2268645b9213e4c8f96a0fda4c8069e88fb52b97d7aa11171208"
+hash = "02cd89e3ccc9465ab429a8cdc0fef57ceddf6b135de3439648d498ec028d0cc6"
 
 [[files]]
 file = "config/framedblocks-client.toml"
@@ -1682,7 +1682,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "e3f40163b96f4796415771e48d4be2277d78400cfeca006aaa14bc8b948b3a90"
+hash = "6fbba406272dc4d924c2644072416fa3d60bf3c3dbb5bd903b977e1a6aaafc4e"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -1794,7 +1794,7 @@ hash = "4ee7de2ed0230435c1331d601eaf02d75c18984fba73cac13fa0b2426ae37bd4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "79068fd511efcadf543d94d2c1734363a55ff4524f463d955beb4e66460db4f4"
+hash = "366951ab6bb12844608e3005efc90dce9bfe710c4fe50059f0cd3ed815b17cd8"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2330,7 +2330,7 @@ hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "3331ac9026d010ed024d771b37a0d7e3e9499a8092dc95716bf558e770b464d8"
+hash = "a0a99f2dec6051c41b1153ccc4e31b39839ee479124ec1df2fa56c0dad5b95ca"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -5380,7 +5380,7 @@ hash = "fff1508cbe41fe6452a1278480b381dc53cd5aebf46ca289e578e1b3b4053f6c"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/ore_processing.js"
-hash = "f9e238d92ef7d1ca9407ac40a3aa8461b8da4d397a1f56ca97702f856b46ca0c"
+hash = "63b83985df6e22a8ac9bcda37c3172e7719af24e2d636b8626c4097d140e2e7d"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/pressure_chamber.js"
@@ -6005,6 +6005,10 @@ metafile = true
 file = "mods/cupboard.pw.toml"
 hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
 metafile = true
+
+[[files]]
+file = "mods/cura-mek-upgrades-1.0.0.jar"
+hash = "b61c7663a25af6ac13487cc5441979df6c46b1d28518bce3eb14835427770bf1"
 
 [[files]]
 file = "mods/curios.pw.toml"

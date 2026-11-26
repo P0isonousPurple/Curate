@@ -5,7 +5,7 @@
 // The output chest [2,1,1] and the ore input (hopper facing north + chest on it, just south of each tier's
 // first machine) are placed with setBlocks; positions that hold a real machine are restoreBlocks'd before
 // that machine is shown. Numbers: Mekanism 10.7.19 recipes and BASE_TICKS_REQUIRED (Dissolution 100 t, all other
-// machines 200 t), maxUpgradeMultiplier 10 (8 speed upgrades = 10x). Wording follows the chapter 3 quests.
+// machines 200 t), maxUpgradeMultiplier 50 with the speed cap raised to 24 by tools/cura-mek-upgrades (24 speed upgrades = 50x). Wording follows the chapter 3 quests.
 ;(() => {
   // ---- Colour legend (text code, particle hex, outline)
   let SEC = '§'
@@ -355,7 +355,7 @@
 
         // 2 Speed Upgrades
         scene.showControls(80, [2.5, 2.2, 7.5], 'down').rightClick().withItem('mekanism:upgrade_speed').whileSneaking()
-        scene.text(80, c('machine', 'Sneak + right-click') + ' a machine with a ' + c('machine', 'Speed Upgrade') + '. 8 of them make it 10x faster, but it uses much more power.', [3, 1.5, 7.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, c('machine', 'Sneak + right-click') + ' a machine with a ' + c('machine', 'Speed Upgrade') + '. Up to 24 fit and a full set makes it 50x faster, but it uses much more power.', [3, 1.5, 7.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
 
         // 3 Factories

@@ -192,6 +192,6 @@
 		#The x component of this window's last position.
 		x = 91
 		#The y component of this window's last position.
-		y = 15
+		y = 17
 		#Determines whether this window is pinned, and should open automatically when the GUI is reopened.
 		pinned = false

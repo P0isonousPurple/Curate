@@ -148,10 +148,10 @@
 	quest.0F0427EB882851E8.title: "Log Cannon"
 	quest.0F80E967D256835C.quest_desc: ["Use Ore Hammers to get two Netherite Scrap per Debris"]
 	quest.0FF3890A845F6450.quest_desc: [
-		"Machines have an &eUpgrades&r tab (top-left of the GUI). Put up to 8 of each upgrade in:"
+		"Machines have an &eUpgrades&r tab (top-left of the GUI). Put upgrades in it:"
 		""
-		"&eSpeed Upgrade&r - faster, but much more power hungry"
-		"&eEnergy Upgrade&r - less power per operation and a bigger buffer"
+		"&eSpeed Upgrade&r (up to 24) - faster, but much more power hungry. A full set is 50x"
+		"&eEnergy Upgrade&r (up to 24) - less power per operation and a bigger buffer"
 		""
 		"Other upgrades exist too: &eMuffling&r (quieter), &eFilter&r (for the Electric Pump), &eAnchor&r (chunk loading) and more."
 	]

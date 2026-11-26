@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.1.10
+- Mekanism machines now take up to 24 Speed and 24 Energy Upgrades (was 8). Each upgrade does less, but a full set is now 50x instead of 10x
 - New ponder scene for the Hostile Neural Networks Data Center (press W on the Data Center or an IO Port)
 - New ponder scenes for menril processing, by hand and automated (press W on a Squeezer, Drying Basin, their mechanical versions or a Menril Log)
 - New ponder scene for the PneumaticCraft Pressure Chamber (press W on a Pressure Chamber Wall, Glass, Valve or Interface)

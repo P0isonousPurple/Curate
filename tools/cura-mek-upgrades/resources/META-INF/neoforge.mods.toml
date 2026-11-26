@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "cura_mek_upgrades"
+version = "1.0.0"
+displayName = "ProjectCura: Mekanism Upgrades"
+authors = "ProjectCura"
+description = '''Raises the Mekanism speed and energy upgrade cap from 8 to 24 per machine. The strength of a full set is set by maxUpgradeMultiplier in config/Mekanism/general.toml.'''
+
+[[mixins]]
+config = "cura_mek_upgrades.mixins.json"
+
+[[dependencies.cura_mek_upgrades]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.cura_mek_upgrades]]
+modId = "mekanism"
+type = "required"
+versionRange = "[10.7,)"
+ordering = "AFTER"
+side = "BOTH"
