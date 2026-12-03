@@ -52,6 +52,7 @@ Useful options:
 | `-GcFlags` | `recommended` | `recommended`: each run gets the GC flags `docs/dev/jvm-args.md` recommends for its GC and heap size (G1 up to 12 GB: client G1 with a 50 ms pause target; G1 above 12 GB: Aikar's flags with his >12 GB changes; ZGC: generational; all with `DisableExplicitGC`, `AlwaysPreTouch`, `PerfDisableSharedMem`). `none`: only the GC switch, like every sweep before 2026-11-26. The rule is `Get-GcArgs` in `run-bench.ps1` |
 | `-ExtraJvmArgs` | | added to every run, after the GC flags (so it can override them) |
 | `-Shaders` | `instance` | Iris shaders: `instance` = as in the dev config (currently on, Complementary Reimagined), `on` or `off` = override for the bench only. Shown in `sweep.json`, the report header and the dashboard; earlier sweeps are compared preferring the same setting. Shaders mostly change FPS, so FPS from sweeps with different settings isn't comparable |
+| `-RefreshMs` | `500` | dashboard redraw interval (100–5000). Measured cost of the dashboard process: ~4% of one core at 1000 ms, ~11% at 500, ~16% at 250 (about 1% of the 5800X's 16 threads). Below ~250 ms nothing gets fresher: the game's numbers only change every 2 s |
 | `-NoDashboard` | | one plain progress line every 30 s instead of the live dashboard (automatic when the output is redirected) |
 | `-StopPrism` | | stop a running Prism instead of refusing to start |
 | `-SetupOnly` | | only (re)build the bench instance |
@@ -65,7 +66,7 @@ Quick test first (one run, about 5 minutes):
 
 ## The live dashboard
 
-While the sweep runs, the console shows a dashboard that redraws every 5 s (`dashboard.ps1`):
+While the sweep runs, the console shows a dashboard that redraws every 500 ms (`-RefreshMs`, `dashboard.ps1`):
 
 - **Header and sweep bar:** flags, CPU, RAM, start time, estimated finish, runs done, time left. The
   estimate uses the average duration of the runs that already finished.
@@ -89,7 +90,7 @@ While the sweep runs, the console shows a dashboard that redraws every 5 s (`das
 A short window drops sections from the bottom of the priority list (events shrink first). At the end
 the console gets a table of all runs. Ctrl+C restores the console (cursor, colors).
 
-Where the numbers come from: the client bench script writes `local/curabench/status.json` every 5 s
+Where the numbers come from: the client bench script writes `local/curabench/status.json` every 2 s
 (running sums only, no sorting, so it doesn't disturb the measurement). Heap use comes from
 `jcmd <pid> GC.heap_info`, every 5 s before the tour and every 30 s during it, because each call
 starts a small JVM. Earlier sweeps come from their `configs.csv` / `scene_configs.csv`, preferring

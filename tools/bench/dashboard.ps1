@@ -1,8 +1,8 @@
 # Live console dashboard for run-bench.ps1 (dev-only, see README.md). Dot-sourced by the runner.
 #
-# The runner calls Initialize-BenchDashboard once, Start-DashRun / Update-Dashboard (every 1 s) /
+# The runner calls Initialize-BenchDashboard once, Start-DashRun / Update-Dashboard (every -RefreshMs) /
 # Set-DashPhase / Complete-DashRun per run, Add-BenchEvent for anything worth logging, and
-# Close-BenchDashboard at the end. The runner calls Update-Dashboard every second; each source has
+# Close-BenchDashboard at the end. The runner calls Update-Dashboard every -RefreshMs (500 ms); each source has
 # its own interval below, so a frame never waits for a slow one. Data sources:
 #   - local/curabench/status.json, written every 2 s by kubejs/client_scripts/bench/bench.js
 #     (phase, scene, FPS of the last 2 s, MSPT of the last 100 ticks, per-scene sums)
@@ -309,7 +309,7 @@ function Set-DashLogFiles($files) {
 }
 
 # Appends the lines written to the log files since the last poll to $c.LogLines, in the order they
-# were seen (polls are 1 s apart, so lines from two files written in the same second may interleave
+# were seen (polls are -RefreshMs apart, so lines from two files written in the same poll may interleave
 # loosely). Keeps the newest 50; the LOG section shows the last 5.
 function Update-DashLog($c) {
   foreach ($f in $c.LogFiles) {

@@ -45,6 +45,8 @@ param(
   [string]$ExtraJvmArgs = '',
   # Plain progress lines instead of the live dashboard (also automatic when output is redirected)
   [switch]$NoDashboard,
+  # Dashboard redraw interval. Each frame costs ~30-60 ms of one CPU core, taken from the measured game.
+  [ValidateRange(100, 5000)][int]$RefreshMs = 500,
   [int]$CooldownSec = 15,
   [switch]$StopPrism,
   [switch]$SetupOnly,
@@ -305,7 +307,7 @@ function Get-GameProcessCached {
   return $script:GameCache
 }
 
-# Waits up to $seconds, refreshing the dashboard every second. Returns early when $until returns true.
+# Waits up to $seconds, refreshing the dashboard every -RefreshMs. Returns early when $until returns true.
 function Wait-WithDashboard($seconds, [scriptblock]$until) {
   $end = (Get-Date).AddSeconds($seconds)
   while ((Get-Date) -lt $end) {
@@ -313,8 +315,8 @@ function Wait-WithDashboard($seconds, [scriptblock]$until) {
     $game = Get-GameProcessCached
     Update-Dashboard $game
     if ($until -and (& $until $game)) { return $true }
-    # Sleep for the rest of the second, so the work above doesn't stretch the interval
-    $ms = [int](1000 - ((Get-Date) - $tick).TotalMilliseconds)
+    # Sleep for the rest of the interval, so the work above doesn't stretch it
+    $ms = [int]($RefreshMs - ((Get-Date) - $tick).TotalMilliseconds)
     $ms = [int][math]::Min([double]$ms, ($end - (Get-Date)).TotalMilliseconds)
     if ($ms -gt 0) { Start-Sleep -Milliseconds $ms }
   }
