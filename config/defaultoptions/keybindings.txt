@@ -1,0 +1,5 @@
+key_key.voice_chat_group:key.keyboard.unknown
+key_crafting_on_a_stick.key.open_curios:key.keyboard.unknown
+key_key.curios.open.desc:key.keyboard.unknown
+key_key.neovitae.edit_hud:key.keyboard.unknown
+key_keybind.ironjetpacks.engine:key.keyboard.g
