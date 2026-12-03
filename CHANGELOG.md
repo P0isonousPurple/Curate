@@ -12,6 +12,7 @@
 - New ponder scene for a simple Integrated Dynamics storage network (press W on an Item Interface or Storage Terminal)
 - New ponder scenes for the Curatio I and II sequenced assembly line (press W on a Curatio I or II ingot, or its incomplete version)
 - The Multibuilder Tool can now build the Data Center shell and the PneumaticCraft Pressure Chamber (5x5x5)
+- New quest chapter 4, Get some ME Time: 38 quests through Applied Energistics 2, from finding a meteorite to autocrafting, wireless terminals, quantum bridges and Spatial IO. It unlocks with your first Fission Reactor in chapter 3, and the chapter 3 logo next to the reactor now opens it (I GOT THE POWER! moved one spot up)
 - Quest chapter backgrounds are now one seamless panel per chapter (no more gaps or darker overlap strips) and sit the same distance from the chapter header in every chapter
 
 ## 0.1.9

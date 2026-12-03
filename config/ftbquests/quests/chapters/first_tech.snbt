@@ -272,6 +272,8 @@
 					id: "ftbquests:custom_icon"
 				}
 				id: "37AA09EA4A740D8A"
+				permission_level: 2
+				silent: true
 				type: "command"
 			}]
 			shape: "none"

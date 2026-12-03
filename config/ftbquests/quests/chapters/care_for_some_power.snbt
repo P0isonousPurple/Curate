@@ -59,7 +59,7 @@
 			color: 3355443
 			height: 2.5d
 			id: "10964F8759906B53"
-			image: "kubejs:textures/quests/chapters/sub/i_got_the_power.png"
+			image: "kubejs:textures/quests/chapters/chapter_4_big.png"
 			order: 1
 			rotation: 0.0d
 			width: 2.5d
@@ -67,16 +67,40 @@
 			y: 6.0d
 		}
 		{
-			click_action: "open_quest:4E5A780958006BF3"
-			dependency: "47C638A01237A634"
+			click_action: "open_quest:21B7E88CE1F7A07D"
+			dependency: "57EAB5AAE45783F8"
 			height: 2.5d
 			id: "41FCA730BA7F62B7"
-			image: "kubejs:textures/quests/chapters/sub/i_got_the_power.png"
+			image: "kubejs:textures/quests/chapters/chapter_4_big.png"
 			order: 2
 			rotation: 0.0d
 			width: 2.5d
 			x: 31.0d
 			y: 6.0d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "2B7E4C19A5D3F081"
+			image: "kubejs:textures/quests/chapters/sub/i_got_the_power.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 31.0d
+			y: 2.5d
+		}
+		{
+			click_action: "open_quest:4E5A780958006BF3"
+			dependency: "47C638A01237A634"
+			height: 2.5d
+			id: "64C1D8E37B2A9F50"
+			image: "kubejs:textures/quests/chapters/sub/i_got_the_power.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 31.0d
+			y: 2.5d
 		}
 		{
 			click_action: "none:"
@@ -179,6 +203,8 @@
 					id: "ftbquests:custom_icon"
 				}
 				id: "4EAF3A32415CB17B"
+				permission_level: 2
+				silent: true
 				type: "command"
 			}]
 			shape: "none"

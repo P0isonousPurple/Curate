@@ -1058,6 +1058,8 @@
 					id: "ftbquests:custom_icon"
 				}
 				id: "3C6AB801F1502A05"
+				permission_level: 2
+				silent: true
 				type: "command"
 			}]
 			shape: "none"

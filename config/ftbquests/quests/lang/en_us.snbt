@@ -1,5 +1,5 @@
 {
-	chapter.21B7E88CE1F7A07D.title: "&#9159CFI GOT THE POWER!"
+	chapter.21B7E88CE1F7A07D.title: "&#9159CFGet some ME Time"
 	chapter.220E527758F2FD17.subtitle: ["Attuned resources, Vision Potions and Loot Vision"]
 	chapter.220E527758F2FD17.title: "&dSecond Sight"
 	chapter.226ECB577C857FE9.title: "Welcome to Curate!"
@@ -37,31 +37,33 @@
 	image.03D525C6EC2A0747.title: "&8I like Trains &7(locked)"
 	image.0E47DDACAD93FA62.title: "&dApothic Enchanting&r"
 	image.107D9DDCE3ADE9E2.title: "&#59cf59The Beginning"
-	image.10964F8759906B53.title: "&8I GOT THE POWER! &7(locked)"
+	image.10964F8759906B53.title: "&8Chapter 4: Get some ME Time &7(locked)"
 	image.199A89EBC07B8A7F.title: "&#5975CFMekanism: Extras"
 	image.1B3CC97554C2173C.title: "Exploration"
 	image.1CA1F6E2B13EDF36.title: "&8Mekanism: Extras &7(locked)"
 	image.1DDA3AA66DBB6911.title: "  CuraDex v0.1"
 	image.205316471C6A8934.title: "&8Chapter 2: Time to Create &7(locked)"
 	image.25DAC08AA58E0D9C.title: "&#59CFAATime to Create"
+	image.2B7E4C19A5D3F081.title: "&8I GOT THE POWER! &7(locked)"
 	image.2D7E6CEB01F7EA8A.title: "&8Apothic: Enchanting &7(locked)"
 	image.3401B7A5CE387052.title: "Exploration"
 	image.3B031CC30132F6CC.title: "&#59CFAAAdvanced Creations"
 	image.3D01AC0F1B534B87.title: "&#59CFAATime to Create"
 	image.3D2EB69C72500C61.title: "&8The Scheme &7(locked)"
 	image.41E138913CF17E60.title: "&8Advanced Creations &7(locked)"
-	image.41FCA730BA7F62B7.title: "&#5975CFI GOT THE POWER! &7(click to open)"
+	image.41FCA730BA7F62B7.title: "&#9159CFChapter 4&r Get some ME Time &7(click to open)"
 	image.43D109EE0F1B4B8E.title: "> run welcome"
 	image.478655A71FB61319.title: "&#5975CFBless thy, Mechanism"
 	image.4D5393F41F793DA4.title: "Multiplayer"
 	image.4FF6F1AB0CB9AC79.title: "&8Chapter 3: Bless thy, Mechanism &7(locked)"
-	image.506B5A830EA5D119.title: "&#9159CFI GOT THE POWER!"
+	image.506B5A830EA5D119.title: "&#9159CFGet some ME Time"
 	image.524AB562D1476A86.title: "&#5975CFChapter 3&r Bless thy, Mechanism &7(click to open)"
 	image.54610DD4A5AE324B.title: "&#5975CFI GOT THE POWER!"
 	image.5B2CB66BF003DADC.title: "&#59CFAAI like Trains"
 	image.5E427089E971742F.title: "&#59CFAAThe Scheme"
 	image.5FE6DDE530DF9435.title: "&#59CFAAThe Scheme &7(click to open)"
 	image.60DD0A12E47783ED.title: "&dApothic Enchanting &7(click to open)"
+	image.64C1D8E37B2A9F50.title: "&#5975CFI GOT THE POWER! &7(click to open)"
 	image.67AAD1F845407F86.title: "&#59CFAAI like Trains &7(click to open)"
 	image.6C92B17A2E5A5CFA.title: "Multiplayer"
 	image.71D1CEACB16B623C.title: "&#5975CFMekanism: Extras &7(click to open)"
@@ -172,6 +174,13 @@
 	]
 	quest.10736B6E63F5BF68.quest_subtitle: "the best coil there is"
 	quest.10736B6E63F5BF68.title: "&dInsanite"
+	quest.109DC0EC5C959DA1.quest_desc: [
+		"Grind &eCertus Quartz&r into dust in the Inscriber, then smelt the dust into &eSilicon&r."
+		""
+		"Pressed with the &fSilicon Press&r it becomes &ePrinted Silicon&r, the base of every processor."
+	]
+	quest.109DC0EC5C959DA1.quest_subtitle: "not sand"
+	quest.109DC0EC5C959DA1.title: "Silicon"
 	quest.10D660830853A692.quest_desc: ["Its pretty straight-forward!"]
 	quest.10D660830853A692.quest_subtitle: "press \"v\" to set it up"
 	quest.10D6D1A628D5D059.quest_desc: [
@@ -183,6 +192,20 @@
 	]
 	quest.10D6D1A628D5D059.quest_subtitle: "go catch a blaze"
 	quest.10D6D1A628D5D059.title: "Feel the Heat"
+	quest.11033B733D0DE5C6.quest_desc: [
+		"&eImport Bus&r pulls items from the block it faces into the network. &eExport Bus&r pushes the items you set out of the network."
+		""
+		"The classic first build: an Export Bus on top of a furnace feeding it ores, an Import Bus underneath taking out the ingots."
+	]
+	quest.11033B733D0DE5C6.quest_subtitle: "in and out"
+	quest.11033B733D0DE5C6.title: "Import and Export"
+	quest.110DF04B30FE87AF.quest_desc: [
+		"The &eAnnihilation Plane&r breaks the block in front of it and picks up items, straight into the network. Enchant it with Fortune for more drops."
+		""
+		"The &eFormation Plane&r does the opposite: it places blocks or drops items in front of it."
+	]
+	quest.110DF04B30FE87AF.quest_subtitle: "break and place"
+	quest.110DF04B30FE87AF.title: "Planes"
 	quest.118329CE00D86AEB.quest_desc: [
 		"Click &epay&r to spend &e5 Curator Tickets&r on one level of &aAttack Damage&r (+0.5 attack damage). The level is applied immediately."
 		""
@@ -254,6 +277,13 @@
 	]
 	quest.132B280C9F1EAAE0.quest_subtitle: "trains that carry your stuff"
 	quest.132B280C9F1EAAE0.title: "Freight Line"
+	quest.13554D2623FB952B.quest_desc: [
+		"Items in ME live inside &eStorage Cells&r. Each cell has a byte limit and holds at most &e63 different item types&r, so a few big stacks fit better than lots of odds and ends."
+		""
+		"&71k&r component: redstone, certus and a Logic Processor. Each bigger component (4k, 16k, 64k, 256k) is made from three of the size below with a Calculation Processor."
+	]
+	quest.13554D2623FB952B.quest_subtitle: "where items live"
+	quest.13554D2623FB952B.title: "Storage Cells"
 	quest.138FB1A7E8D1F62A.quest_desc: [
 		"Click &epay&r to spend &e20 Curator Tickets&r on one level of &aMax Health&r (+1 heart). The level is applied immediately."
 		""
@@ -337,6 +367,11 @@
 	]
 	quest.187C638A01237A63.quest_subtitle: "Venture forth into the dangerous world"
 	quest.187C638A01237A63.title: "&eWorld Tier: Frontier"
+	quest.191E93F97AD5B7A4.quest_desc: [
+		"Shows the patterns in every Pattern Provider on the network, so you can add, swap and fix them without walking to each one."
+	]
+	quest.191E93F97AD5B7A4.quest_subtitle: "all patterns in one place"
+	quest.191E93F97AD5B7A4.title: "Pattern Access Terminal"
 	quest.19259B717605063C.quest_desc: [
 		"A &eDisplay Link&r reads information from the block it's attached to (stock levels, speed, stress, fluid amounts, train arrivals...) and writes it to a sign, Lectern or &eDisplay Board&r."
 		""
@@ -376,6 +411,13 @@
 	]
 	quest.194F9545ADBA52CE.quest_subtitle: "crush it"
 	quest.194F9545ADBA52CE.title: "Ore Doubling"
+	quest.19F98931706D9CB1.quest_desc: [
+		"&eCapacity&r: more filter slots. &eSpeed&r: buses move more items each time. &eFuzzy&r: filters ignore damage and other item data. &eCrafting&r: an Export Bus, Interface or Level Emitter asks for a craft when the item runs out."
+		""
+		"The &eMemory Card&r copies settings: shift-right-click a part to save them, right-click another to paste."
+	]
+	quest.19F98931706D9CB1.quest_subtitle: "small upgrades, big effects"
+	quest.19F98931706D9CB1.title: "Upgrade Cards"
 	quest.1A46845C75010532.quest_desc: [
 		"&eSequenced Gearshift&r: runs a programmed list of steps (\"turn 90°\", \"move 5 blocks\", \"wait\") every time it gets a redstone pulse. Very handy for doors and elevators."
 		""
@@ -671,6 +713,13 @@
 	]
 	quest.24D6021BD7CCA040.quest_subtitle: "Main chapter"
 	quest.24D6021BD7CCA040.title: "&#59CFAAChapter 2: Time to Create"
+	quest.24E90562F0C0C0EA.quest_desc: [
+		"A pair of &eME P2P Tunnels&r carries 32 channels through a single channel."
+		""
+		"Right-click a tunnel with another item to change its type, e.g. a bucket for fluids or redstone dust for redstone. Link an input and its outputs with a &eMemory Card&r: shift-right-click the input, then right-click each output."
+	]
+	quest.24E90562F0C0C0EA.quest_subtitle: "one channel, many uses"
+	quest.24E90562F0C0C0EA.title: "P2P Tunnels"
 	quest.2529B386AFAE264D.quest_desc: [
 		"&eReinforced Alloy&r: infuse an Infused Alloy with &bDiamond&r (Diamonds, Diamond Dust or Enriched Diamond in the infuser's left slot)."
 		""
@@ -756,6 +805,13 @@
 	]
 	quest.29134FAB6BF29665.title: "Naquadah Reactor Casing"
 	quest.292D5D8992194097.title: "&dApothic: Enchanting"
+	quest.2937349CC086C376.quest_desc: [
+		"Dig into the crater. &eCertus Quartz Clusters&r grow on &dBudding Certus&r blocks, a lot like amethyst."
+		""
+		"A fully grown cluster drops 4 &eCertus Quartz Crystals&r. Breaking a bud that isn't finished only gives &eCertus Quartz Dust&r."
+	]
+	quest.2937349CC086C376.quest_subtitle: "the crystal of choice"
+	quest.2937349CC086C376.title: "Certus Quartz"
 	quest.29610AE0EED8F1E7.quest_desc: [
 		"Place it above a Depot or a Belt and it presses the items underneath."
 		""
@@ -977,6 +1033,13 @@
 	]
 	quest.2FD64A64977901C1.quest_subtitle: "Epic material"
 	quest.2FD64A64977901C1.title: "&#BB00BBArcane Sands"
+	quest.3041F50DF35CF7CC.quest_desc: [
+		"Place an &eME Wireless Access Point&r on the network and link a &eWireless Terminal&r to it by putting the terminal in the access point. Now you can open your storage from anywhere in range."
+		""
+		"The terminal needs a &eDense Energy Cell&r to craft and runs on stored power, so charge it in the Charger. &eWireless Boosters&r in the access point add range."
+	]
+	quest.3041F50DF35CF7CC.quest_subtitle: "storage in your pocket"
+	quest.3041F50DF35CF7CC.title: "Wireless"
 	quest.30603537B51637F1.quest_desc: [
 		"Infuse the &eEnriched Iron&r with Carbon a second time:"
 		"&eEnriched Iron&r + 10 Carbon &7→&r &7Steel Dust&r"
@@ -1013,9 +1076,17 @@
 	]
 	quest.30B667B1F34AAE08.quest_subtitle: "Create: New Age"
 	quest.30B667B1F34AAE08.title: "Coils  Magnets"
-	quest.30DD0FBD61375A2A.quest_desc: ["&7&oThis chapter is still being written.&r"]
+	quest.30DD0FBD61375A2A.quest_desc: [
+		"Your reactor is running, so there is finally enough power for &#9159CFApplied Energistics 2&r!"
+		""
+		"&eME&r (Matter Energy) turns items into data: one searchable network that stores everything, moves it where it needs to go and &acrafts on its own&r."
+		""
+		"This chapter goes from a crater in the ground to autocrafting, wireless access, quantum bridges and moving whole rooms with Spatial IO."
+		""
+		"&7&oStuck? You started with the &eAE2 Guide&7&o. It explains every block, with 3D previews of the builds.&r"
+	]
 	quest.30DD0FBD61375A2A.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
-	quest.30DD0FBD61375A2A.title: "&#9159CFChapter 4&r I GOT THE POWER!"
+	quest.30DD0FBD61375A2A.title: "&#9159CFChapter 4&r Get some ME Time"
 	quest.30EBB409EBE3ECA2.quest_desc: [
 		"Some recipes need a &bSuperheated&r Basin, and coal isn't hot enough for that."
 		""
@@ -1129,6 +1200,15 @@
 	]
 	quest.33A47D246CFD5590.quest_subtitle: "The start of your journey"
 	quest.33A47D246CFD5590.title: "&aWorld Tier: Haven"
+	quest.33A49C36ABB88F87.quest_desc: [
+		"Budding blocks grow new certus. There are four tiers: &aFlawless&r, &eFlawed&r, &6Chipped&r and &cDamaged&r. Each time a bud grows, the block may drop one tier, until it becomes a plain &eCertus Quartz Block&r."
+		""
+		"&cNever break a Flawless one.&r Even with Silk Touch it drops as Flawed, and Flawless blocks can't be crafted."
+		""
+		"To make or repair one, throw a &eCertus Quartz Block&r (or a worn budding block) into water with &eCharged Certus&r. Each throw moves it up one tier, up to Flawed."
+	]
+	quest.33A49C36ABB88F87.quest_subtitle: "grow your own"
+	quest.33A49C36ABB88F87.title: "Budding Certus"
 	quest.33B08DFB7F6F0ADE.quest_desc: [
 		"Bearings, Pistons and Gantries move whole structures called &6Contraptions&r."
 		""
@@ -1250,6 +1330,13 @@
 		"Click the checkmark when you understand the numbers."
 	]
 	quest.378C64248616E5F7.title: "Burn-Rate Economics"
+	quest.37C5BCD6709A8932.quest_desc: [
+		"Each face of the &eME Controller&r sends out &e32 channels&r. It needs &8Smooth Sky Stone&r: smelt the Sky Stone from your meteorite."
+		""
+		"Controller blocks can be stacked into one bigger controller (up to 7x7x7), but a network must never have two separate controller structures."
+	]
+	quest.37C5BCD6709A8932.quest_subtitle: "no more limits"
+	quest.37C5BCD6709A8932.title: "ME Controller"
 	quest.38024657DD8FFC3C.quest_desc: [
 		"A &ePostbox&r is a Frogport for trains. Place it next to a train station: trains that stop there pick up and drop off packages addressed to other postboxes on their route."
 		""
@@ -1289,6 +1376,13 @@
 	quest.3A3747114A2BAA6E.title: "Trust Issues"
 	quest.3A46305C425A7DE1.quest_desc: ["A Deployer acts like a player: it uses, places or applies whatever item it holds."]
 	quest.3A46305C425A7DE1.quest_subtitle: "a robot hand"
+	quest.3A7ABDB30603EA8A.quest_desc: [
+		"Throw &eCharged Certus&r, &cRedstone&r and &fNether Quartz&r into water together. They react into two &5Fluix Crystals&r."
+		""
+		"Fluix goes into almost everything in AE2: cables, cores, cards and pearls. Making it in bulk is worth automating early."
+	]
+	quest.3A7ABDB30603EA8A.quest_subtitle: "a splash of colour"
+	quest.3A7ABDB30603EA8A.title: "Fluix"
 	quest.3A9F2B3003CCDB52.quest_subtitle: "locate structures using this"
 	quest.3AC5D88A58AE2562.quest_desc: [
 		"Nuclear Waste &7→&r &eSolar Neutron Activator&r &7→&r &ePolonium&r"
@@ -1320,6 +1414,13 @@
 	]
 	quest.3C1AA6996A6EACF4.quest_subtitle: "pretty and practical"
 	quest.3C1AA6996A6EACF4.title: "Nixie  Clipboard"
+	quest.3C2604D4E4EBDB20.quest_desc: [
+		"Storage, logistics, autocrafting, wireless access, quantum links and Spatial IO: your network can do it all."
+		""
+		"From here on, every machine in the pack can be part of it."
+	]
+	quest.3C2604D4E4EBDB20.quest_subtitle: "the network runs itself"
+	quest.3C2604D4E4EBDB20.title: "Master of Matter"
 	quest.3C499E851FFB6E45.quest_desc: [
 		"4 Naquadah Dust + 10 mB &7Lead&r &7→&r &eMetallurgic Infuser&r &7→&r &eNaquadah Hohlraum&r"
 		""
@@ -1356,6 +1457,13 @@
 	]
 	quest.3DDCB218DE3AC263.quest_subtitle: "Thermoelectric Boiler"
 	quest.3DDCB218DE3AC263.title: "Sodium Cooling"
+	quest.3DE97ACAAA3FF0CE.quest_desc: [
+		"Break the &eMysterious Cube&r in the centre of the meteorite. It drops all four &eInscriber Presses&r: &fSilicon&r, &6Logic&r, &bCalculation&r and &aEngineering&r."
+		""
+		"Presses are never used up. To get a copy, put the press in the Inscriber's top slot and an &fIron Block&r in the middle."
+	]
+	quest.3DE97ACAAA3FF0CE.quest_subtitle: "four presses"
+	quest.3DE97ACAAA3FF0CE.title: "Mysterious Cube"
 	quest.3E23A71BE83754F7.quest_desc: [
 		"The &eFusion Reactor&r burns &eD-T Fuel&r: Deuterium + Tritium."
 		""
@@ -1470,6 +1578,13 @@
 	]
 	quest.442FFC25FA2FE4EC.quest_subtitle: "one train per block"
 	quest.442FFC25FA2FE4EC.title: "Signals 101"
+	quest.44512237C55A8FC8.quest_desc: [
+		"A &eStorage Bus&r on a chest, drawer or any other inventory makes its contents part of the network, just like a cell."
+		""
+		"Put one on a Functional Storage controller or a Sophisticated Storage chest to bring the storage you already have into ME. Give it a higher &epriority&r to make items go there first."
+	]
+	quest.44512237C55A8FC8.quest_subtitle: "join the network"
+	quest.44512237C55A8FC8.title: "Storage Bus"
 	quest.44C52AF96FD9754F.quest_desc: [
 		"Smelt the &7Steel Dust&r into &7Steel Ingots&r. A Furnace works, an &eEnergized Smelter&r is faster and needs no fuel."
 		""
@@ -1517,6 +1632,13 @@
 		"You'll also need one for the &2Naquadah Reactor&r's controller."
 	]
 	quest.45A0D07DAB415FD4.title: "Absolute Chemical Tank"
+	quest.45B713271A10745B.quest_desc: [
+		"Next to a budding block, a &eGrowth Accelerator&r makes buds grow much faster. Several around one budding block stack."
+		""
+		"Power it with an &eEnergy Acceptor&r, or put a &eCrank&r on its end if you're short on quartz."
+	]
+	quest.45B713271A10745B.quest_subtitle: "grow faster"
+	quest.45B713271A10745B.title: "Growth Accelerator"
 	quest.45B890D8E7819999.quest_desc: [
 		"The &eChemical Injection Chamber&r uses &aHydrogen Chloride&r: &71 Ore block &7→&r &74 Shards&r."
 		""
@@ -1531,6 +1653,15 @@
 	]
 	quest.45B890D8E7819999.quest_subtitle: "Chemical Injection Chamber"
 	quest.45B890D8E7819999.title: "&e4x&r Ore Quadrupling"
+	quest.45CDEC528B3E2575.quest_desc: [
+		"Processing patterns work with any machine. Put a Pattern Provider against a Mekanism Enrichment Chamber, a Create Mixer or a furnace, and make sure the results get back into the network (the machine pushes them into the provider, or an Import Bus pulls them)."
+		""
+		"Now the network can make steel, osmium, plastic and more as steps of bigger crafts."
+		""
+		"&eApplied Mekanistics&r is installed too: its chemical storage cells let ME store and move Mekanism chemicals."
+	]
+	quest.45CDEC528B3E2575.quest_subtitle: "machines on autopilot"
+	quest.45CDEC528B3E2575.title: "Processing Patterns"
 	quest.4601A6ABC6F0BED0.quest_desc: [
 		"The &ePressurized Reaction Chamber&r (PRC) combines an item, a fluid and a gas."
 		""
@@ -1747,6 +1878,13 @@
 	]
 	quest.4D1C3352306868F8.quest_subtitle: "Sub-chapter of Chapter 2"
 	quest.4D1C3352306868F8.title: "&#59CFAAThe Scheme"
+	quest.4D1D37BB10F71C6F.quest_desc: [
+		"Put &eCertus Quartz Crystals&r into the &eCharger&r to get &eCharged Certus Quartz&r."
+		""
+		"The Charger takes &cFE&r from any cable, or you can put a &eCrank&r on its top or bottom and turn it by hand."
+	]
+	quest.4D1D37BB10F71C6F.quest_subtitle: "it tingles"
+	quest.4D1D37BB10F71C6F.title: "Charged Certus"
 	quest.4D915E66FBA2DD22.quest_desc: [
 		"You've finished the basics of &6Create&r. This chapter covers everything chapter 2 skipped, plus the addons that don't have a chapter of their own."
 		""
@@ -1771,6 +1909,13 @@
 		"Washing &eCrushed Ores&r gives you extra nuggets!"
 	]
 	quest.4E385994EBAC94AF.title: "Bulk Processing"
+	quest.4EA834129BF9E208.quest_desc: [
+		"&eCo-Processing Units&r let a CPU work on several steps at once. The &eCrafting Monitor&r shows what it's working on."
+		""
+		"Build several CPUs to run several jobs at the same time."
+	]
+	quest.4EA834129BF9E208.quest_subtitle: "think faster"
+	quest.4EA834129BF9E208.title: "Bigger CPU"
 	quest.4F863C791CBC2662.quest_desc: [
 		"Spectrum Alloys and Infinite Control Circuits around Planks, with a &aPlutonium Pellet&r and a &bPolonium Pellet&r."
 		""
@@ -1798,6 +1943,13 @@
 	]
 	quest.4FFE796A146DCBD1.quest_subtitle: "no engine required"
 	quest.4FFE796A146DCBD1.title: "Pump Trolley"
+	quest.500E22E80E4E8B22.quest_desc: [
+		"&eQuartz Glass&r: quartz dust and glass. &eQuartz Fiber&r: glass and quartz dust, and with two Fluix it makes 4 &eFluix Glass Cable&r."
+		""
+		"Cables connect everything in a network. &eCovered&r cables (add wool) look tidier, &eSmart&r cables (add redstone and glowstone) show what flows through them. Dye them to keep two networks next to each other apart."
+	]
+	quest.500E22E80E4E8B22.quest_subtitle: "wiring up"
+	quest.500E22E80E4E8B22.title: "Glass and Cable"
 	quest.506715AADEF2996D.quest_desc: [
 		"&eHose Pulley&r: lowers a hose into a body of fluid and drains it, or fills it back up. A big enough lake (around 10,000 source blocks) counts as &aendless&r and is never used up."
 		""
@@ -1819,6 +1971,13 @@
 	]
 	quest.507B6C3D58BA42DB.quest_subtitle: "Isotopic Centrifuge"
 	quest.507B6C3D58BA42DB.title: "Fissile Fuel"
+	quest.5095C3CD426A5C3A.quest_desc: [
+		"Pipes and hoppers can push items into an &eME Interface&r to send them into the network."
+		""
+		"It can also keep up to 9 configured items stocked in its own slots, ready for machines to pull out."
+	]
+	quest.5095C3CD426A5C3A.quest_subtitle: "the front door"
+	quest.5095C3CD426A5C3A.title: "ME Interface"
 	quest.50C42ECA8E7548D4.quest_desc: [
 		"Right-click a placed machine with a &eTier Installer&r to turn it into a &eFactory&r: the same machine, but it works on several items at once."
 		""
@@ -1873,6 +2032,13 @@
 		"&7-&r &eMetallurgic Infuser:&r Cosmic Control Circuit + 1400 mB Spectrum (28 Enriched Spectrum)"
 	]
 	quest.53428BDD50625FF1.title: "&dInfinite Control Circuit"
+	quest.53486C7BE6379719.quest_desc: [
+		"A &e16³ Spatial Storage Cell&r holds a whole room."
+		""
+		"Spatial IO is also the only way to move a &aFlawless Budding Certus&r: no pickaxe can."
+	]
+	quest.53486C7BE6379719.quest_subtitle: "a room in a cell"
+	quest.53486C7BE6379719.title: "Pocket Dimension"
 	quest.5383863CE0AECE95.quest_desc: [
 		"&eUniversal Cables&r carry power from generators to machines. Machines accept power from any side."
 		""
@@ -1968,6 +2134,15 @@
 	]
 	quest.56498EE9F77CF7F0.quest_subtitle: "reactor fuel"
 	quest.56498EE9F77CF7F0.title: "Uraninite"
+	quest.567ADFD82CBA44D5.quest_desc: [
+		"AE2 starts with a &ameteorite&r. They leave big craters and are fairly common, so you may have walked past one already."
+		""
+		"If not, build a &eCharger&r (iron and copper, no certus needed), power it and charge a plain &eCompass&r in it. The &eMeteorite Compass&r points to the nearest &eMysterious Cube&r, which sits in the middle of every meteorite."
+		""
+		"While you are there, mine some &8Sky Stone&r: the ME Controller needs it later."
+	]
+	quest.567ADFD82CBA44D5.quest_subtitle: "find a meteorite"
+	quest.567ADFD82CBA44D5.title: "Fallen Star"
 	quest.57865965C6FD64A6.quest_desc: [
 		"The &eCrusher&r grinds things down: Ingots &7→&r Dust, Obsidian &7→&r Obsidian Dust, plants &7→&r &aBio Fuel&r."
 		""
@@ -1995,7 +2170,7 @@
 		"&7-&r Use the &eLogic Adapter&r to &cSCRAM&r (shut down) automatically on damage or excess waste."
 		"A reactor that takes too much damage &4melts down&r: a huge explosion and radiation everywhere."
 		""
-		"Building it unlocks the sub-chapter &#5975CFI GOT THE POWER!&r"
+		"Building it unlocks &#9159CFChapter 4: Get some ME Time&r."
 		""
 		"&7&oStuck? Hover over the &eFission Reactor Casing&7&o and hold &e[W]&7&o to &dPonder&7&o how to build, run and scale up the reactor.&r"
 	]
@@ -2032,6 +2207,13 @@
 	quest.58A366A7291EBD12.title: "Immersive Paintings"
 	quest.58F3BCC88BE16524.quest_desc: ["Energize a &6Blaze Rod&r (or 4 Blaze Powder) into a &6Blazing Crystal&r. It's the material for every Blazing-tier block, including the Blazing Reactor (10k FE/t)."]
 	quest.58F3BCC88BE16524.title: "Blazing Crystals"
+	quest.58FDDABFB3140162.quest_desc: [
+		"Surround a budding block with accelerators and keep harvesting."
+		""
+		"Later, &eAnnihilation Planes&r can do the harvesting for you: unfinished buds drop dust instead of crystals, so a &eStorage Bus&r filtered to &eCertus Quartz Crystal&r keeps only the fully grown ones. The AE2 guide's &eSimple Certus Farm&r page has the full build."
+	]
+	quest.58FDDABFB3140162.quest_subtitle: "never run out"
+	quest.58FDDABFB3140162.title: "Certus Farm"
 	quest.5954D24CF05D6C93.quest_desc: [
 		"Click &epay&r to spend &e20 Curator Tickets&r on one level of &aMining Speed&r (+4% mining speed). The level is applied immediately."
 		""
@@ -2122,7 +2304,7 @@
 		""
 		"This chapter takes you from your first Metallurgic Infuser through every tier of Mekanism &6ore processing&r (&a2x&r, &b3x&r, &e4x&r, &d5x&r) and the chemistry behind it, all the way to your first &aFission Reactor&r, which unlocks &#9159CFChapter 4&r."
 		""
-		"After that: plutonium, polonium, antimatter and the MekaSuit. The Fusion Reactor waits in &#9159CFChapter 4&r."
+		"After that: plutonium, polonium, antimatter and the MekaSuit. The Fusion Reactor waits in the &#5975CFI GOT THE POWER!&r sub-chapter, and &#9159CFApplied Energistics&r in Chapter 4."
 		""
 		"&7&oStuck? Every quest explains what to do. JEI shows every recipe, and multiblocks have a preview button in JEI (Just Enough Mekanism Multiblocks).&r"
 	]
@@ -2171,6 +2353,13 @@
 	]
 	quest.5B659F7A5C18B2C0.quest_subtitle: "the full Mekanism ore line"
 	quest.5B659F7A5C18B2C0.title: "&d5x&r Ore Quintupling"
+	quest.5B66250CA0CB8B2F.quest_desc: [
+		"The &eME Drive&r holds up to 10 storage cells."
+		""
+		"AE2 makes no power of its own. The &eEnergy Acceptor&r turns &cFE&r into AE energy for the whole network: hook it up to your Mekanism power."
+	]
+	quest.5B66250CA0CB8B2F.quest_subtitle: "ten slots of storage"
+	quest.5B66250CA0CB8B2F.title: "ME Drive"
 	quest.5BC76D9D66EC8BD0.quest_desc: [
 		"Atomic Alloy + 40 mB Radiance &7→&r &eMetallurgic Infuser&r &7→&r &aRadiance Alloy&r"
 		""
@@ -2186,6 +2375,11 @@
 		"Wrench it to force a route: &eContinue&r always takes the side tubes, &eCenter&r always the front one. A &eRedstone Detector Attachment&r can switch between the two."
 	]
 	quest.5C201343C5C1E9C3.title: "Pick a Branch"
+	quest.5C6A61E14863EAA6.quest_desc: [
+		"The &ePattern Provider&r holds up to 9 patterns. When a craft needs one of them, it pushes the ingredients into the block it faces."
+	]
+	quest.5C6A61E14863EAA6.quest_subtitle: "ingredients on demand"
+	quest.5C6A61E14863EAA6.title: "Pattern Provider"
 	quest.5C7C13332BA04B4A.quest_desc: [
 		"Click &epay&r to spend &e10 Curator Tickets&r on one level of &aMax Health&r (+1 heart). The level is applied immediately."
 		""
@@ -2196,6 +2390,15 @@
 	]
 	quest.5C7C13332BA04B4A.quest_subtitle: "+1 heart per level"
 	quest.5C7C13332BA04B4A.title: "Max Health II"
+	quest.5C85AE1D69B92946.quest_desc: [
+		"Connects two networks over any distance, even across dimensions. Each end is a &eQuantum Link Chamber&r surrounded by 8 &eQuantum Rings&r."
+		""
+		"The link needs one of a pair of &eQuantum Entangled Singularities&r:"
+		"&71.&r Put a &e64k Storage Component&r in a &eMatter Condenser&r, set it to singularities and feed it 256,000 items. Any junk works."
+		"&72.&r Blow up the &eSingularity&r next to &eEnder Dust&r or an Ender Pearl. The two singularities you get belong together."
+	]
+	quest.5C85AE1D69B92946.quest_subtitle: "spooky action"
+	quest.5C85AE1D69B92946.title: "Quantum Bridge"
 	quest.5CEC4AF424F1FA2D.quest_desc: [
 		"Salvage &#33FF33Uncommon&r gear in the Salvaging Table to get &eTimeworn Fabric&r."
 		""
@@ -2227,6 +2430,13 @@
 	quest.5D3E1DA747AAAA79.quest_desc: ["Mystical Agriculture's ores have vision potions too: &aInferium&r (Eterna 30, from an &aAttuned Inferium Gemstone&r) and &fProsperity&r (Eterna 45, from an &fAttuned Prosperity Gemstone&r)."]
 	quest.5D3E1DA747AAAA79.quest_subtitle: "mystical prospecting"
 	quest.5D3E1DA747AAAA79.title: "&aEssence Hunter"
+	quest.5D9023742ADB702B.quest_desc: [
+		"Most AE2 devices need a &achannel&r. Without a Controller, a network has only &e8&r. Add a 9th device and the whole network stops working."
+		""
+		"Normal cables carry 8 channels and &edense&r cables 32. &eSmart Cables&r show the channels running through them as coloured lines, which is the easiest way to see how they are routed."
+	]
+	quest.5D9023742ADB702B.quest_subtitle: "eight is the limit"
+	quest.5D9023742ADB702B.title: "Channels"
 	quest.5D9C88A59AA729DE.quest_desc: [
 		"Click &epay&r to spend &e5 Curator Tickets&r on one level of &aMax Health&r (+1 heart). The level is applied immediately."
 		""
@@ -2352,6 +2562,14 @@
 	]
 	quest.632637259293F732.quest_subtitle: "spurs, bevels and cogs"
 	quest.632637259293F732.title: "&eMoney Talks"
+	quest.6352A27F9815E7B2.quest_desc: [
+		"A &ePattern&r is a recipe the network can repeat. Write them in the &ePattern Encoding Terminal&r:"
+		""
+		"&7-&r &aCrafting&r mode: crafting table recipes."
+		"&7-&r &aProcessing&r mode: anything else, like smelting or Mekanism machines."
+	]
+	quest.6352A27F9815E7B2.quest_subtitle: "recipes on a chip"
+	quest.6352A27F9815E7B2.title: "Patterns"
 	quest.63C94C76FD176022.quest_desc: [
 		"Cooled with &bWater&r, the Naquadah Reactor makes &ePolonium-Containing Steam&r instead of normal steam:"
 		""
@@ -2459,6 +2677,13 @@
 	quest.6627AC4140DA1DC2.quest_desc: ["&cRuby&r, &9Sapphire&r and &aPeridot&r are all tier 3 (&bEterna 60&r). Attune one gem of each and brew all three."]
 	quest.6627AC4140DA1DC2.quest_subtitle: "red, blue and green"
 	quest.6627AC4140DA1DC2.title: "&cGem Hunter"
+	quest.66384FADB827156A.quest_desc: [
+		"Every autocraft needs a &eCrafting CPU&r to plan it: a solid box of &eCrafting Units&r with at least one &eCrafting Storage&r."
+		""
+		"The storage decides how big a job can be. Each CPU runs one job at a time."
+	]
+	quest.66384FADB827156A.quest_subtitle: "the planner"
+	quest.66384FADB827156A.title: "Crafting CPU"
 	quest.669FDE689EA23586.quest_desc: ["Attune resources at an &dApothic Enchanting Table&r and brew them into potions that let you see &6loot&r and &7ores&r through walls."]
 	quest.669FDE689EA23586.quest_subtitle: "You can claim this when you've completed 100% of this chapter"
 	quest.669FDE689EA23586.title: "&dSecond Sight"
@@ -2489,6 +2714,14 @@
 		"Faster machines work faster, but they also cost more stress. A &eGearbox&r sends rotation around corners."
 	]
 	quest.6814A2BC786A6D2D.title: "Change of Pace"
+	quest.683D5C5A644E2FAC.quest_desc: [
+		"The &eInscriber&r presses whatever is in its middle slot with the presses in its top and bottom slots."
+		""
+		"&7-&r With no press it grinds crystals into dust, e.g. &eCertus Quartz Dust&r."
+		"&7-&r Automation: items from the top or bottom go into those slots, items from the sides go into the middle, and results come out of the sides or back. Rotate it with a &eCertus Quartz Wrench&r."
+	]
+	quest.683D5C5A644E2FAC.quest_subtitle: "press here"
+	quest.683D5C5A644E2FAC.title: "The Inscriber"
 	quest.686306F3C6C6992F.quest_desc: [
 		"You've built it all: fluids, fans, logistics, contraptions, jetpacks, enchanting machines and cannons."
 		""
@@ -2514,6 +2747,13 @@
 	]
 	quest.68E0F9C270C32903.quest_subtitle: "tier 3: Eterna 60"
 	quest.68E0F9C270C32903.title: "&bDiamonds in the Rough"
+	quest.69359770F09E0CCA.quest_desc: [
+		"Gives a redstone signal when an item in the network is above (or below) the amount you set."
+		""
+		"Use it to switch a farm off when you have enough, or with a &eCrafting Card&r to craft more only when you run low."
+	]
+	quest.69359770F09E0CCA.quest_subtitle: "enough is enough"
+	quest.69359770F09E0CCA.title: "Level Emitter"
 	quest.69E8F3CC7E123845.quest_desc: [
 		"&eStats  Power&r has its own generators and storage:"
 		""
@@ -2576,6 +2816,17 @@
 		"Combine them with &eChutes&r to move items up and down."
 	]
 	quest.6C50AFB6E9FB123D.title: "Funnel Vision"
+	quest.6C69DDB58DDB965D.quest_desc: [
+		"Put it all together:"
+		""
+		"&71.&r Place the &eDrive&r and put your cells in."
+		"&72.&r Place the &eEnergy Acceptor&r next to it and run power in."
+		"&73.&r Put a cable on the Drive and the &eME Terminal&r on the cable."
+		""
+		"Everything you put into the terminal goes into the cells, and you can search all of it."
+	]
+	quest.6C69DDB58DDB965D.quest_subtitle: "searchable storage"
+	quest.6C69DDB58DDB965D.title: "Your First ME System"
 	quest.6CA3A70BA21DE27B.quest_desc: [
 		"Smith a Blaze Burner with an &eAnvil&r and the template."
 		""
@@ -2597,6 +2848,13 @@
 	]
 	quest.6CC45A97CE2C702C.quest_subtitle: "tier 4: Eterna 80"
 	quest.6CC45A97CE2C702C.title: "&4Debris Detector"
+	quest.6CD3A8CF95667B51.quest_desc: [
+		"Spatial IO swaps a cube of the world, with every block, machine and mob in it, into a &eSpatial Storage Cell&r, and can put it back somewhere else."
+		""
+		"&eSpatial Pylons&r outline the area along its edges. A redstone pulse on the &eSpatial IO Port&r with a cell inside does the swap. It uses a lot of AE energy, and more for bigger areas."
+	]
+	quest.6CD3A8CF95667B51.quest_subtitle: "cut and paste the world"
+	quest.6CD3A8CF95667B51.title: "Spatial IO"
 	quest.6D25095C1C2671E8.quest_desc: [
 		"The &eLinked Controller&r binds its 6 buttons to Redstone Link frequencies. Hold it and press the keys to work your machines, or put it on a Lectern for a control desk."
 		""
@@ -2607,6 +2865,23 @@
 	quest.6DB152B2A4965B14.quest_desc: ["The &eBrass Jetpack&r burns fuel and water to make steam. It flies higher and faster and also lets you swim fast underwater."]
 	quest.6DB152B2A4965B14.quest_subtitle: "steam powered flight"
 	quest.6DB152B2A4965B14.title: "Brass Jetpack"
+	quest.6DB21FAB2D7B9854.quest_desc: [
+		"A terminal with a crafting grid that takes ingredients straight from the network."
+		""
+		"JEI's &e+&r button fills the grid from storage, and shift-clicking the result crafts as many as it can."
+	]
+	quest.6DB21FAB2D7B9854.quest_subtitle: "craft from storage"
+	quest.6DB21FAB2D7B9854.title: "Crafting Terminal"
+	quest.6DBAC51F7DB44093.quest_desc: [
+		"Every processor takes two trips through the Inscriber:"
+		""
+		"&71.&r Print the circuit: &6Logic Press&r + Gold Ingot, &bCalculation Press&r + Certus Quartz, &aEngineering Press&r + Diamond."
+		"&72.&r Assemble it: printed circuit (top) + &cRedstone&r (middle) + &ePrinted Silicon&r (bottom)."
+		""
+		"You'll need hundreds of these. A row of Inscribers fed by your future ME network is the classic answer; the AE2 guide's &eProcessor Automation&r page shows one."
+	]
+	quest.6DBAC51F7DB44093.quest_subtitle: "three of a kind"
+	quest.6DBAC51F7DB44093.title: "Processor Lab"
 	quest.6DBCA290A9EAB706.quest_desc: [
 		"&eRight-click&r a Create block to rotate it."
 		"&eShift + right-click&r to pick it up instantly."
@@ -2876,6 +3151,17 @@
 	]
 	quest.7BE7B0B6C0455F2F.quest_subtitle: "put it back together"
 	quest.7BE7B0B6C0455F2F.title: "One Box Please"
+	quest.7C0C4216A798D0FB.quest_desc: [
+		"Time to let the network do the work."
+		""
+		"Open your terminal and find an item you have a pattern for (switch the view to show craftable items if you can't see it). Click it, choose an amount and press &aStart&r."
+		""
+		"The CPU works out every step, the providers send out the ingredients and the result lands in storage."
+		""
+		"Tick the box once your first autocraft has finished."
+	]
+	quest.7C0C4216A798D0FB.quest_subtitle: "your first autocraft"
+	quest.7C0C4216A798D0FB.title: "Order Up!"
 	quest.7C118589F2FB4405.quest_desc: [
 		"&eExoskeletons&r are chestplates that use fuel to make you stronger. The andesite one mines faster (Haste), the brass one also hits harder, and each tier is better than the last."
 		""
@@ -2965,6 +3251,11 @@
 	quest.7FF0797B410D6A97.quest_desc: ["I prefer Building Gadgets but this is a good and cheap option!"]
 	quest.7FF0797B410D6A97.quest_subtitle: "the classic"
 	quest.7FF0797B410D6A97.title: "Construction Wands"
+	quest.7FF92D822DC09EB6.quest_desc: [
+		"Place a &eMolecular Assembler&r next to a Pattern Provider with &acrafting&r patterns and it does the crafting. One provider can feed several assemblers around it."
+	]
+	quest.7FF92D822DC09EB6.quest_subtitle: "crafts by itself"
+	quest.7FF92D822DC09EB6.title: "Molecular Assembler"
 	reward.00329DAE1B6D959E.title: "2 Curator Tickets"
 	reward.017BA38896754880.title: "2 Curator Tickets"
 	reward.02D711B2406A47CB.title: "1 Curator Ticket"
@@ -2988,16 +3279,19 @@
 	reward.11065C59F5FD3475.title: "1 Curator Ticket"
 	reward.11A5D77809D5A79D.title: "1 Curator Ticket"
 	reward.11B74D4403F565DF.title: "1 Curator Ticket"
+	reward.11BE9A2E5AE90719.title: "2 Curator Tickets"
 	reward.11F64E426ACB54D4.title: "10 Curator Tickets"
 	reward.1238FDD6DBD0D16B.title: "1 Curator Ticket"
 	reward.1319A23003B16353.title: "1 Curator Ticket"
 	reward.13489D9EFE6F6FB7.title: "3 Curator Tickets"
 	reward.13785AADA90C70AC.title: "1 Curator Ticket"
 	reward.1421529FFEBB851A.title: "2 Curator Tickets"
+	reward.153A849498144900.title: "2 Curator Tickets"
 	reward.15F1C2E146866520.title: "1 Curator Ticket"
 	reward.173BCED57E23A71B.title: "1 Curator Ticket"
 	reward.184DA9925575AC39.title: "1 Curator Ticket"
 	reward.18EAD06CCF239CD7.title: "1 Curator Ticket"
+	reward.191F3ED189A3E0D1.title: "2 Curator Tickets"
 	reward.19510057E8614BCA.title: "2 Curator Tickets"
 	reward.19FBCFD62367F8C3.title: "1 Curator Ticket"
 	reward.1A4DBD5F65D7F17A.title: "1 Curator Ticket"
@@ -3010,6 +3304,7 @@
 	reward.1C8D3536FD3EF9F9.title: "1 Curator Ticket"
 	reward.1CB77D953DB141C2.title: "2 Curator Tickets"
 	reward.1CC5BA4563684343.title: "1 Curator Ticket"
+	reward.1CDD1A47455C0DC3.title: "3 Curator Tickets"
 	reward.1D273D0065F59B98.title: "1 Curator Ticket"
 	reward.1D5DE07ED25478AC.title: "1 Curator Ticket"
 	reward.1D790BCAEFFD4D2D.title: "1 Curator Ticket"
@@ -3029,6 +3324,7 @@
 	reward.2548BABA65F4A33D.title: "1 Curator Ticket"
 	reward.25A2A07EE446386F.title: "1 Curator Ticket"
 	reward.278E9BBDEAA215F2.title: "50 Curator Tickets"
+	reward.27BDAD055B466754.title: "50 Curator Tickets"
 	reward.2820BC187566EA4D.title: "2 Curator Tickets"
 	reward.28222BF26E9970C1.title: "1 Curator Ticket"
 	reward.28C2C0CC86DD0472.title: "1 Curator Ticket"
@@ -3038,6 +3334,7 @@
 	reward.2972DE8A7E3A6376.title: "1 Curator Ticket"
 	reward.29FB07B6C3D58BA4.title: "1 Curator Ticket"
 	reward.2A443CF22540CA19.title: "1 Curator Ticket"
+	reward.2B383CF1BC7EBC12.title: "2 Curator Tickets"
 	reward.2BB3CED374923D51.title: "1 Curator Ticket"
 	reward.2BE37196D3A8922B.title: "2 Curator Tickets"
 	reward.2C2C5D524AD5537C.title: "1 Curator Ticket"
@@ -3045,11 +3342,14 @@
 	reward.2CDEC227654E4CD9.title: "1 Curator Ticket"
 	reward.2D11E385E9C1C79E.title: "1 Curator Ticket"
 	reward.2D6457C76E038D94.title: "1 Curator Ticket"
+	reward.2DB1264A2FC750CF.title: "2 Curator Tickets"
 	reward.2E28D105CD979F58.title: "1 Curator Ticket"
 	reward.2E6378F4B5C5460C.title: "3 Curator Tickets"
 	reward.2E83774D689BB25F.title: "1 Curator Ticket"
 	reward.2EC109324DF081F3.title: "1 Curator Ticket"
 	reward.2EC721E5E1FDAF30.title: "1 Curator Ticket"
+	reward.2FAE748682834302.title: "1 Curator Ticket"
+	reward.2FC5C8818EA172E3.title: "2 Curator Tickets"
 	reward.3011BCFA7DD1CD07.title: "2 Curator Tickets"
 	reward.3013F08CAC345296.title: "1 Curator Ticket"
 	reward.30753FEC7E46ADC7.title: "1 Curator Ticket"
@@ -3058,9 +3358,12 @@
 	reward.30DD39891858E57A.title: "1 Curator Ticket"
 	reward.310AB72B4F12D68A.title: "1 Curator Ticket"
 	reward.3119742EF6C57ACF.title: "1 Curator Ticket"
+	reward.3134BD70F99E5E68.title: "2 Curator Tickets"
 	reward.3164C097D8749FA4.title: "1 Curator Ticket"
 	reward.31942B3A4922E5CA.title: "1 Curator Ticket"
 	reward.31FC72771E9FEA5F.title: "3 Curator Tickets"
+	reward.323109B3AB3EB0E9.title: "10 Curator Tickets"
+	reward.32CD3967E748E4D8.title: "1 Curator Ticket"
 	reward.3306218770A1F1DA.title: "10 Curator Tickets"
 	reward.3520DD649FE47A13.title: "2 Curator Tickets"
 	reward.3598C893C95931A6.title: "2 Curator Tickets"
@@ -3079,6 +3382,7 @@
 	reward.3887DC5E05A992EE.title: "1 Curator Ticket"
 	reward.39259FAC46ED5B09.title: "1 Curator Ticket"
 	reward.3957BBCEDF343B30.title: "1 Curator Ticket"
+	reward.397E992812017031.title: "2 Curator Tickets"
 	reward.39BBA7E13A5C365F.title: "2 Curator Tickets"
 	reward.39BE697E48158011.title: "1 Curator Ticket"
 	reward.3A05EFF7CE009E87.title: "5 Curator Tickets"
@@ -3089,6 +3393,8 @@
 	reward.3AB402BFE045AD76.title: "1 Curator Ticket"
 	reward.3ACAE21D5C481D25.title: "1 Curator Ticket"
 	reward.3B485D4AD1F330E5.title: "1 Curator Ticket"
+	reward.3BAD95600A6D9727.title: "1 Curator Ticket"
+	reward.3BF08D4669392ECE.title: "1 Curator Ticket"
 	reward.3C6AB801F1502A05.title: "10 Curator Tickets"
 	reward.3CD9F5537798EF8E.title: "2 Curator Tickets"
 	reward.3D87875A71A95B18.title: "1 Curator Ticket"
@@ -3097,9 +3403,12 @@
 	reward.3EA26577F7DF4210.title: "1 Curator Ticket"
 	reward.3F03DFBB8F92F2DD.title: "1 Curator Ticket"
 	reward.3F64A2915CEC788A.title: "1 Curator Ticket"
+	reward.3FAF0478C0C52B53.title: "2 Curator Tickets"
+	reward.3FFEBD4E911B5E79.title: "1 Curator Ticket"
 	reward.4023A2984914358B.title: "2 Curator Tickets"
 	reward.40336A99F8F4185C.title: "10 Curator Tickets"
 	reward.403ADD77B60BFA62.title: "1 Curator Ticket"
+	reward.4094444703961BD0.title: "1 Curator Ticket"
 	reward.40C797C178F87E56.title: "1 Curator Ticket"
 	reward.40EAEBE79E445991.title: "2 Curator Tickets"
 	reward.40FC9E91F12B46E6.title: "1 Curator Ticket"
@@ -3107,6 +3416,7 @@
 	reward.416D2DDA94390824.title: "1 Curator Ticket"
 	reward.41967C7E4E76B56F.title: "3 Curator Tickets"
 	reward.41C83D251250D85F.title: "2 Curator Tickets"
+	reward.41E9F0DFC23D6F2B.title: "3 Curator Tickets"
 	reward.4215DC2F826688A0.title: "1 Curator Ticket"
 	reward.42E14606DDDBC308.title: "2 Curator Tickets"
 	reward.42FED2724C03A2BF.title: "1 Curator Ticket"
@@ -3160,6 +3470,7 @@
 	reward.5164794BE25ACE5F.title: "1 Curator Ticket"
 	reward.51A05A7EAB5AAE45.title: "1 Curator Ticket"
 	reward.524BBF63809D471B.title: "1 Curator Ticket"
+	reward.531B5AC2DDA060D5.title: "2 Curator Tickets"
 	reward.5382F0EE651F95B8.title: "1 Curator Ticket"
 	reward.53B166CAA533C6E6.title: "1 Curator Ticket"
 	reward.53CDF8912AE057CB.title: "1 Curator Ticket"
@@ -3167,25 +3478,31 @@
 	reward.54312B0295C8788D.title: "1 Curator Ticket"
 	reward.54DEF94770BB35C8.title: "1 Curator Ticket"
 	reward.54ED63F3D1DA1E3B.title: "1 Curator Ticket"
+	reward.55B2C4F97ADE3395.title: "2 Curator Tickets"
 	reward.55B7A90BEEABC326.title: "1 Curator Ticket"
 	reward.565A4B5C919CD343.title: "1 Curator Ticket"
 	reward.5669837BD808CEDA.title: "2 Curator Tickets"
 	reward.56B87C6BDE5EF429.title: "1 Curator Ticket"
 	reward.56BE4D6996CFCE29.title: "1 Curator Ticket"
 	reward.572FF1201019A2ED.title: "3 Curator Tickets"
+	reward.581316305AF15C95.title: "2 Curator Tickets"
 	reward.58C62BB09A3CD97F.title: "1 Curator Ticket"
 	reward.593A56C88670F068.title: "3 Curator Tickets"
 	reward.595D597A0DC2291C.title: "1 Curator Ticket"
 	reward.59623EC232FD42D1.title: "1 Curator Ticket"
 	reward.59A93F5B6970F160.title: "3 Curator Tickets"
+	reward.59B72D422F5F5177.title: "1 Curator Ticket"
 	reward.59EFB2C2385E3563.title: "1 Curator Ticket"
 	reward.59F09516A4C5855B.title: "1 Curator Ticket"
+	reward.59F6A3184C73F366.title: "3 Curator Tickets"
+	reward.5A17EB2E45FA5783.title: "5 Curator Tickets"
 	reward.5A4B0FCDFECDA7F9.title: "5 Curator Tickets"
 	reward.5A4C86777E400E7F.title: "5 Curator Tickets"
 	reward.5AE2562BA5CD7878.title: "1 Curator Ticket"
 	reward.5AF060D52955173C.title: "10 Curator Tickets"
 	reward.5AFA4DD1C7D467C7.title: "2 Curator Tickets"
 	reward.5B24CF7A32FE7386.title: "1 Curator Ticket"
+	reward.5B49F8D4609C9A5C.title: "2 Curator Tickets"
 	reward.5B7534130E5ACA22.title: "1 Curator Ticket"
 	reward.5BE2BA20522A7BFD.title: "1 Curator Ticket"
 	reward.5C1A61869C2914D8.title: "2 Curator Tickets"
@@ -3196,6 +3513,7 @@
 	reward.5E10445619255489.title: "2 Curator Tickets"
 	reward.5F19CA5855DAF207.title: "1 Curator Ticket"
 	reward.5F74D3E45444C5C5.title: "1 Curator Ticket"
+	reward.60021212673EACE8.title: "2 Curator Tickets"
 	reward.600F6866DBFDE781.title: "1 Curator Ticket"
 	reward.60493242F36F3D89.title: "1 Curator Ticket"
 	reward.60AE5C2C5FF04559.title: "1 Curator Ticket"
@@ -3214,9 +3532,11 @@
 	reward.656498EF95DDFD9A.title: "25 Curator Tickets"
 	reward.658D1135F4B56F2C.title: "1 Curator Ticket"
 	reward.659289AD7424E980.title: "2 Curator Tickets"
+	reward.65C1209F32E90C38.title: "2 Curator Tickets"
 	reward.661CA8B448E45470.title: "3 Curator Tickets"
 	reward.663BA3C01B6B1CFB.title: "3 Curator Tickets"
 	reward.6681AE9C659DCC6E.title: "1 Curator Ticket"
+	reward.6687C520DB23DF3F.title: "1 Curator Ticket"
 	reward.67250BA7B743C7BD.title: "3 Curator Tickets"
 	reward.6733C60A41652CD6.title: "1 Curator Ticket"
 	reward.679FEF08B12F6AE1.title: "1 Curator Ticket"
@@ -3230,10 +3550,12 @@
 	reward.69ED347DA018DFFA.title: "1 Curator Ticket"
 	reward.6A1E74B58D781857.title: "75 Curator Tickets"
 	reward.6A7D0B58A152AAB8.title: "1 Curator Ticket"
+	reward.6AAA2B0BEC632845.title: "3 Curator Tickets"
 	reward.6C3000B0F58A7AE8.title: "1 Curator Ticket"
 	reward.6C54E5017EA76EB3.title: "1 Curator Ticket"
 	reward.6C622953B899B979.title: "1 Curator Ticket"
 	reward.6C936F402816D403.title: "3 Curator Tickets"
+	reward.6CD64721F2C490C9.title: "2 Curator Tickets"
 	reward.6DAC0E740FCE8333.title: "1 Curator Ticket"
 	reward.6DC7ACEE41E48702.title: "2 Curator Tickets"
 	reward.6DD627EEE6171275.title: "1 Curator Ticket"
@@ -3241,10 +3563,13 @@
 	reward.6E5D9A3007C331A3.title: "1 Curator Ticket"
 	reward.6E7795C4FA03392A.title: "1 Curator Ticket"
 	reward.6E83D904B4090D94.title: "1 Curator Ticket"
+	reward.6E8EDA90885F4A87.title: "2 Curator Tickets"
 	reward.6EDCDA9821441E08.title: "2 Curator Tickets"
 	reward.6F62088F12913BEA.title: "1 Curator Ticket"
 	reward.6F757DEF2EC6DD30.title: "2 Curator Tickets"
+	reward.6F7E6E8E6DFDCC5F.title: "1 Curator Ticket"
 	reward.6FC011499E0D707B.title: "1 Curator Ticket"
+	reward.702180305C2BE283.title: "1 Curator Ticket"
 	reward.702C5F7BDDE21918.title: "2 Curator Tickets"
 	reward.706C5A04B9760A4E.title: "1 Curator Ticket"
 	reward.7096144379D600F7.title: "2 Curator Tickets"
@@ -3259,10 +3584,13 @@
 	reward.722305B5F061B9C3.title: "1 Curator Ticket"
 	reward.72407051E18649CF.title: "1 Curator Ticket"
 	reward.72C9AF3B6124E457.title: "1 Curator Ticket"
+	reward.72F5C6F547ED19C4.title: "3 Curator Tickets"
 	reward.73C440C68A2D204C.title: "3 Curator Tickets"
 	reward.73C88AF221167947.title: "1 Curator Ticket"
+	reward.744880B41667C626.title: "2 Curator Tickets"
 	reward.74F8759906B5381F.title: "1 Curator Ticket"
 	reward.759F2297549888A3.title: "3 Curator Tickets"
+	reward.75C1D192A71BD908.title: "3 Curator Tickets"
 	reward.760C9B756320DBE3.title: "1 Curator Ticket"
 	reward.761552A0D4B637D3.title: "1 Curator Ticket"
 	reward.76565D03FCDF8DDE.title: "3 Curator Tickets"
@@ -3279,7 +3607,9 @@
 	reward.79FD76A257B12B45.title: "1 Curator Ticket"
 	reward.7B604337824EEAEF.title: "1 Curator Ticket"
 	reward.7B692842A04C5195.title: "2 Curator Tickets"
+	reward.7B6C96ECAB2EA353.title: "5 Curator Tickets"
 	reward.7BB061F21F11ABE1.title: "1 Curator Ticket"
+	reward.7C44BD8A2A993D60.title: "1 Curator Ticket"
 	reward.7D33A072A4507C21.title: "2 Curator Tickets"
 	reward.7D8CF1AD4B7AECC4.title: "1 Curator Ticket"
 	reward.7DA007F8D7D55A83.title: "1 Curator Ticket"
@@ -3323,6 +3653,7 @@
 	task.3C28AA7A15A14178.title: "Sub-Chapters unlocked"
 	task.3FE0492BD171DCCE.title: "Vision Potion"
 	task.44DDD1EB30C56A3A.title: "Quests completed"
+	task.4799815649CCFF37.title: "Ordered and finished an autocraft"
 	task.485CDEC227654E4C.title: "Complete the Gateway of the First Frontier"
 	task.4943AB58D89D805A.title: "Potion of Ancient Debris Vision"
 	task.495BBDF6E1583459.title: "Pay 10 Curator Tickets per level"
