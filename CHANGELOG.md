@@ -18,7 +18,6 @@
 - New multiblock machines (Masterful Machinery), each with its own quest row in the new chapter 4 sub-chapter Curator's Machines: the Alloy Kiln (all nine ATO alloys straight from ingots, on Create rotation and lava), the Arcane Infuser (automates every Apothic infusion, attuned resources and Infused Gold, paid in Fluid XP and Source), the Stellar Crucible (Nether Stars from Wither Skeleton Skulls, Soul Sand, Polonium and FE) and the Sanguine Press (Neo Vitae's Essentia Vitae from flesh and FE; built around two Blocks of Curatio V)
 - New block: Block of Tabula Aetherea (9 Tabula Aetherea)
 - The Multibuilder Tool can now build all four Curator's Machines (Alloy Kiln, Arcane Infuser, Stellar Crucible, Sanguine Press), controller and hatches included. The Arcane Infuser is built with plain Endshelves and a vanilla Enchanting Table
-- Quest chapter backgrounds are now one seamless panel per chapter (no more gaps or darker overlap strips) and sit the same distance from the chapter header in every chapter
 
 ## 0.1.9
 - Server pack: Cooking for Blockheads, Factory Blocks, Sophisticated Core, Sophisticated Backpacks and No Chat Reports are downloaded from Modrinth the first time the server starts (CurseForge doesn't allow them in the server pack)
