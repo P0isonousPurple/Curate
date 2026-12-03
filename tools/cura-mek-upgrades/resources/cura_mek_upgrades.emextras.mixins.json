@@ -1,0 +1,10 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.projectcura.mekupgrades.mixin.emextras",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["CombinedFactorySpeedMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

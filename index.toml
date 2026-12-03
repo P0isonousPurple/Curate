@@ -58,7 +58,7 @@ hash = "4dc97ca09785d884cba8011609c22fed651a3f1d2f3fa014d18839a41290e4c1"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "b91d3bac83a3d951c5d97796dc79b2257de6fcfa5d0481bd2cd501747de23984"
+hash = "fd59be4d7333dd072a3f83c75555d78b64175cbaf5aa9f5b0b92d156a9f6e680"
 
 [[files]]
 file = "config/Mekanism/common.toml"
@@ -1505,6 +1505,10 @@ file = "config/defaultoptions-common.toml"
 hash = "a1d7ce1bf07d787b9468423697c89a096ed7198d2b74dd55f47b709adf76352a"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "a858316cb44961c366b9a92c36a3ec3abbb2203a585e0397e3a0393cb050e5cb"
+
+[[files]]
 file = "config/drippyloadingscreen/early_window_reference.properties"
 hash = "d0386ba7c7f8f8bc0541ad22436acd904aa06c49b3a2e18f40ca955328e53558"
 
@@ -1682,7 +1686,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "6fbba406272dc4d924c2644072416fa3d60bf3c3dbb5bd903b977e1a6aaafc4e"
+hash = "c9d2b53540698d0ae21936a037812eab8eb7465fcc9bc2ca82d52b0ffd346944"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -2330,7 +2334,7 @@ hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "a0a99f2dec6051c41b1153ccc4e31b39839ee479124ec1df2fa56c0dad5b95ca"
+hash = "b84b5e3689cd100ab59d749adfc90e22139a387d0660fd35980cc7c9907db16d"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -5399,6 +5403,10 @@ file = "kubejs/client_scripts/ponder/thermal_evaporation.js"
 hash = "e38fa4916caaf43810eca767618f0b8b6bd60e64423f404fd1ea26724b47703b"
 
 [[files]]
+file = "kubejs/client_scripts/tooltips/mekanism.js"
+hash = "41cee225cd5fa6e41b788d1f6d6f56cb8bcf4394404e1ffb17eb010b9c36cb94"
+
+[[files]]
 file = "kubejs/client_scripts/vision_potions.js"
 hash = "56edd062c63d24d5441ebbc0a84caed1d00c34a6351a2bf6a7edca10bb965fdd"
 
@@ -5432,6 +5440,14 @@ hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "kubejs/data/create/neoforge/biome_modifier/zinc_ore.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/createnuclear/neoforge/biome_modifier/lead_ore.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/createnuclear/neoforge/biome_modifier/uranium_ore.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
@@ -5535,6 +5551,10 @@ file = "kubejs/data/mekanism/neoforge/biome_modifier/uranium.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "kubejs/data/mekmm/neoforge/biome_modifier/silver.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
 file = "kubejs/kubejsstudio/appearance.json"
 hash = "386d7ace11ba8e9fc47095cbae05d76ac516c82c87a9b01a4dd10d38c136f427"
 
@@ -5568,7 +5588,7 @@ hash = "583b70e27daf90a72827182cd8b1be7b80425d8e1394f8883148d0ba113924ff"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mods/mekanism.js"
-hash = "0ada67a11d56c1fe0850b6bc8ee51d6e80a95cff1d1da4d31c1d1682ecd53eed"
+hash = "c7e2d817ad355cbae11e98e5fadf49e2af4ffa3ca5815b598be7c79b64b38b74"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mods/other.js"
@@ -5609,6 +5629,10 @@ hash = "a66dc8929eea01856a59c989db16b49a9caffcf3b25003cd42cd1706124f8d44"
 [[files]]
 file = "kubejs/server_scripts/starting_items.js"
 hash = "7080e670a717eb418fc17a070685e20d024a36c4483cfa3446ce1af92e776a02"
+
+[[files]]
+file = "kubejs/server_scripts/stress/stress.js"
+hash = "28d5a6406ffb4d24d52d67ff4c2fdd35e087b9b8b47e8c4b09c2c29ffa2f2491"
 
 [[files]]
 file = "kubejs/server_scripts/tags/blocks.js"
@@ -6007,8 +6031,8 @@ hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
 metafile = true
 
 [[files]]
-file = "mods/cura-mek-upgrades-1.0.0.jar"
-hash = "b61c7663a25af6ac13487cc5441979df6c46b1d28518bce3eb14835427770bf1"
+file = "mods/cura-mek-upgrades-1.1.0.jar"
+hash = "523fc7dd8a41a83987287ff2d6f82fed0ab6983efd8707950d88cb9212bdf92b"
 
 [[files]]
 file = "mods/curios.pw.toml"

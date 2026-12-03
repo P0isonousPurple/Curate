@@ -2,6 +2,10 @@
 
 ## 0.1.10
 - Mekanism machines now take up to 24 Speed and 24 Energy Upgrades (was 8). Each upgrade does less, but a full set is now 50x instead of 10x
+- Combined Mekanism factories (Evolved Mekanism Extras, Absolute Overclocked to Infinite Multiversal) now run 2x / 3x / 4x / 5x faster than other factories, so merging two factories is worth it (shown in the tooltip)
+- Evolved Mekanism alloys cost more infuse: Hypercharged 80 Uranium (was 20), Singular 160 Better Gold (was 20), Exoversal 200 Plaslitherite (was 20)
+- Mekanism: More Machine silver ore and Create: Nuclear lead and uranium ore no longer generate (All The Ores already has them). Create: Nuclear thorium and nitrate ore still generate
+- Default keybinds: Jetpack Engine Toggle is now G; Group Management (voice chat), Crafting on a Stick, Curios inventory and Neo Vitae's Edit HUD Layout are unbound so they don't clash with the gadget menu, jetpack and voice chat settings keys
 - New ponder scene for the Hostile Neural Networks Data Center (press W on the Data Center or an IO Port)
 - New ponder scenes for menril processing, by hand and automated (press W on a Squeezer, Drying Basin, their mechanical versions or a Menril Log)
 - New ponder scene for the PneumaticCraft Pressure Chamber (press W on a Pressure Chamber Wall, Glass, Valve or Interface)

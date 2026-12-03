@@ -4,13 +4,16 @@ license = "MIT"
 
 [[mods]]
 modId = "cura_mek_upgrades"
-version = "1.0.0"
+version = "1.1.0"
 displayName = "ProjectCura: Mekanism Upgrades"
 authors = "ProjectCura"
-description = '''Raises the Mekanism speed and energy upgrade cap from 8 to 24 per machine. The strength of a full set is set by maxUpgradeMultiplier in config/Mekanism/general.toml.'''
+description = '''Raises the Mekanism speed and energy upgrade cap from 8 to 24 per machine. The strength of a full set is set by maxUpgradeMultiplier in config/Mekanism/general.toml. Gives Evolved Mekanism Extras' combined factories a built-in speed bonus (x2 / x3 / x4 / x5 per tier).'''
 
 [[mixins]]
 config = "cura_mek_upgrades.mixins.json"
+
+[[mixins]]
+config = "cura_mek_upgrades.emextras.mixins.json"
 
 [[dependencies.cura_mek_upgrades]]
 modId = "neoforge"
@@ -23,5 +26,12 @@ side = "BOTH"
 modId = "mekanism"
 type = "required"
 versionRange = "[10.7,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.cura_mek_upgrades]]
+modId = "emextras"
+type = "optional"
+versionRange = "*"
 ordering = "AFTER"
 side = "BOTH"

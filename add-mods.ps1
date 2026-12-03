@@ -170,7 +170,7 @@ Set-ClientSide shaderpacks/complementary-reimagined.pw.toml
 # programmable controller). Content mod; quest research still pending (docs/quest-plan/plan.md).
 & $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/pneumaticcraft-repressurized'
 
-# Own helper mod (not on any platform): mods/cura-mek-upgrades-1.0.0.jar raises Mekanism's speed/energy upgrade
+# Own helper mod (not on any platform): mods/cura-mek-upgrades-1.1.0.jar raises Mekanism's speed/energy upgrade
 # cap from 8 to 24. Source + build script in tools/cura-mek-upgrades/ (run its build.ps1; the jar ships as a file).
 
 & $packwiz refresh

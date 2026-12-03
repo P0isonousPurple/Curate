@@ -3,7 +3,7 @@
     Builds the ProjectCura Mekanism upgrade helper mod into pack/mods/.
 
 .DESCRIPTION
-    No Gradle: compiles with javac from Prism's Java 21 runtime against the Mekanism jar of
+    No Gradle: compiles with javac from Prism's Java 21 runtime against the Mekanism and Evolved Mekanism Extras jars of
     the dev instance and Prism's NeoForge libraries, then packs the jar with jar.exe.
     Run `packwiz refresh` in pack/ afterwards.
 #>
@@ -16,7 +16,7 @@ $ErrorActionPreference = 'Stop'
 $root    = $PSScriptRoot
 $libs    = Join-Path $env:APPDATA 'PrismLauncher\libraries'
 $modsDir = Join-Path $Instance 'minecraft\mods'
-$outJar  = Join-Path $root '..\..\mods\cura-mek-upgrades-1.0.0.jar'
+$outJar  = Join-Path $root '..\..\mods\cura-mek-upgrades-1.1.0.jar'
 
 function Find-One([string]$dir, [string]$filter) {
     $f = Get-ChildItem -Path $dir -Filter $filter -Recurse -ErrorAction SilentlyContinue |
@@ -28,6 +28,7 @@ function Find-One([string]$dir, [string]$filter) {
 
 $cp = @(
     (Find-One $modsDir 'Mekanism-1.21.1-*.jar'),
+    (Find-One $modsDir 'EvolvedMekanismExtras-*.jar'),
     (Find-One (Join-Path $libs 'net\fabricmc\sponge-mixin') 'sponge-mixin-*.jar'),
     (Find-One (Join-Path $libs 'net\neoforged\fancymodloader\loader') 'loader-*.jar'),
     (Find-One (Join-Path $libs 'net\neoforged\neoforge') 'neoforge-*-universal.jar'),
