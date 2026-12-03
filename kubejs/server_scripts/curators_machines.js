@@ -11,6 +11,7 @@
 //
 // Layouts: one list per layer from the TOP layer down; rows run front to back; 'C' is the
 // controller, ' ' matches anything. Machines form in any horizontal rotation.
+// After changing a layout, regenerate the Multibuilder Tool copies: py -I tools/gen_mbtool_mm.py
 
 let CURA_MM_PORT = (id, input) => ({ port: `mm:${id}`, input: input })
 

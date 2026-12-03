@@ -1758,7 +1758,7 @@ hash = "c9dfd117fd978594bbef652ca7b1a583789b5200bd15023f6b55361877261042"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/extra_powerful_mekanism.snbt"
-hash = "e98f4c7a041544a3a1d20b4a0f2c8bc0a7e5f8944d4ca20b751786245caf4b99"
+hash = "bd6aa19ee7687ebf558411c3cb6eb81527260a32653f3fb19b117050674f8a68"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_tech.snbt"
@@ -1818,7 +1818,7 @@ hash = "4ee7de2ed0230435c1331d601eaf02d75c18984fba73cac13fa0b2426ae37bd4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "142525601df4c3270263c53ca49a42ac7229e0ddb706d105e3c8758f8c5a11ff"
+hash = "2d032db765e80bfda701edb13f1e5fa1c28be26f35af52687c7fd30b559cc4f6"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2154,7 +2154,7 @@ hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
 
 [[files]]
 file = "config/kubejsstudio.json"
-hash = "9fe48fdac4767a75bef53d1a3c524b71ba4938e9dc62ccc32750a1296b96e60b"
+hash = "31cc60f50122b00ad8f9a43e105124a1d97902fa602ed498317063f8007ae6f5"
 
 [[files]]
 file = "config/kubejsstudio/pending.json"
@@ -5120,7 +5120,7 @@ hash = "0c4ff42813d7b5fa209897be46dcb1c4f103003690cf476c9424fc67a7932998"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "2eae67eb5a318fce4c720de0fdefcc16a182c3962395497f1f63912220ddef1b"
+hash = "e443c410a47b057ec9bac0f7690d7c34f40de933797aafde823020959ad74999"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/ponder_boiler.json"
@@ -5879,6 +5879,22 @@ file = "kubejs/data/hostilenetworks/data_models/cataclysm/the_leviathan.json"
 hash = "1a9d205fdcbe6403ee5f916f39269ce15f07bb2e6724c2c6d591eba44dbc6923"
 
 [[files]]
+file = "kubejs/data/mbtool/mbtool_structures/cura_alloy_kiln.nbt"
+hash = "604e751e3781e085605452e3e5574839700f577d7d449961434f18678a8919a7"
+
+[[files]]
+file = "kubejs/data/mbtool/mbtool_structures/cura_arcane_infuser.nbt"
+hash = "d493745ce239fc8df5b99ef679f203426763ff10a1eec8d17a08c3eaed4b0fd8"
+
+[[files]]
+file = "kubejs/data/mbtool/mbtool_structures/cura_sanguine_press.nbt"
+hash = "e5e291785c6c288811b08974d4a7605ad656f9b9799761f1c9ebfe5a3499ab01"
+
+[[files]]
+file = "kubejs/data/mbtool/mbtool_structures/cura_stellar_crucible.nbt"
+hash = "36075b63d4dda8253d1b12e5eba3ae520fe783a7e3beab6643aec4c9a565e6a5"
+
+[[files]]
 file = "kubejs/data/mbtool/mbtool_structures/hnn_data_center.nbt"
 hash = "d2312cac7de1b76d93d0dd263d2a3235121ff559a006c853b669244b3d18831c"
 
@@ -5920,11 +5936,11 @@ hash = "386d7ace11ba8e9fc47095cbae05d76ac516c82c87a9b01a4dd10d38c136f427"
 
 [[files]]
 file = "kubejs/server_scripts/curators_machines.js"
-hash = "fb2ee36d77d3f46230bed35faf18527ae0ab1e686899f18b191efab368107f9c"
+hash = "3c4e2f11c69ba4a7170ee1d18426784424fca00d2475d991a126b5bd83f1a794"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/kubejsstudio.js"
-hash = "0a0638e8c536381eb038071e377a8ebcbf839cdd9fc527c2fe0ae81b492d0fde"
+hash = "52b0f7e182c48136e99cc94ea0bd575c3115878eb8c0e7a96a57e1861f4f5d2a"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/recipes.js"
