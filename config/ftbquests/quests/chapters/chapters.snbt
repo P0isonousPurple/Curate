@@ -291,5 +291,115 @@
 			x: 0.0d
 			y: 9.0d
 		}
+		{
+			dependencies: ["4EA834129BF9E208"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/ae2_beyond_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "51A668A19A8DE753"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_392f4a7692989262"
+			]
+			tasks: [{
+				id: "38C0DC8C61ADDDB2"
+				type: "custom"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["45CDEC528B3E2575"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/me_meets_mekanism_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "11BFD28DE1448551"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_38301de676962256"
+			]
+			tasks: [{
+				id: "297BF48CE412C8AA"
+				type: "custom"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["45CDEC528B3E2575"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/autocrafting_everywhere_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "287BC332AAD33DDF"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_575b8190311cbd9d"
+			]
+			tasks: [{
+				id: "7F4B58095638D227"
+				type: "custom"
+			}]
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["11033B733D0DE5C6"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/mob_farm_automation_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "33B2755EC461CA4C"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_4bdbf07f9e45a9a5"
+			]
+			tasks: [{
+				id: "368FE86AE3D488D8"
+				type: "custom"
+			}]
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["45CDEC528B3E2575"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/curators_machines_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2F4996AADAF4DAFA"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_2d5e58e3b0047360"
+			]
+			tasks: [{
+				id: "71F42FDE2A35E12C"
+				type: "custom"
+			}]
+			x: 11.0d
+			y: 9.0d
+		}
 	]
 }

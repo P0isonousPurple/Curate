@@ -7,7 +7,7 @@ ServerEvents.generateData('after_mods', event => {
         "category": "misc",
         "key": {
           "A": {"tag":"mekanism_extras:alloys/radiance"},
-          "C": {"tag":"c:circuits/basic"},
+          "C": {"tag":"c:circuits/supreme"},
           "R": {"item":"mekanism:robit"},
           "S": {"item":"mekanism:logistical_sorter"},
           "T": {"item":"mekanism:teleportation_core"},
@@ -205,6 +205,21 @@ ServerEvents.generateData('after_mods', event => {
         "requirements": {"eterna":100,"quanta":40,"arcana":20},
         "result": {"id":"kubejs:infused_gold_ingot","count":1},
         "_kubejs_changed_marker": {"source":"server_scripts:recipes/curatio.js","line":53}
+      }
+    )
+})
+// kubejsstudio custom: kubejs:curatio/curatio_6
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kubejs:recipe/curatio/curatio_6',
+      {
+        "type": "mekanism:nucleosynthesizing",
+        "chemical_input": {"amount":100,"chemical":"mekanism:antimatter"},
+        "duration": 1000,
+        "item_input": {"count":4,"item":"kubejs:curatio_5"},
+        "output": {"id":"kubejs:curatio_6","count":1},
+        "per_tick_usage": false,
+        "_kubejs_changed_marker": {"source":"server_scripts:recipes/curatio.js","line":104}
       }
     )
 })

@@ -1,0 +1,14 @@
+{
+  "block.mm.alloy_kiln": "Curator's Alloy Kiln",
+  "block.mm.arcane_infuser": "Curator's Arcane Infuser",
+  "block.mm.curator_chemical_hatch_input": "Curator's Chemical Hatch Input",
+  "block.mm.curator_energy_hatch_input": "Curator's Energy Hatch Input",
+  "block.mm.curator_fluid_hatch_input": "Curator's Fluid Hatch Input",
+  "block.mm.curator_fluid_hatch_output": "Curator's Fluid Hatch Output",
+  "block.mm.curator_item_hatch_input": "Curator's Item Hatch Input",
+  "block.mm.curator_item_hatch_output": "Curator's Item Hatch Output",
+  "block.mm.curator_kinetic_hatch_input": "Curator's Kinetic Hatch Input",
+  "block.mm.curator_source_hatch_input": "Curator's Source Hatch Input",
+  "block.mm.sanguine_press": "Curator's Sanguine Press",
+  "block.mm.stellar_crucible": "Curator's Stellar Crucible"
+}

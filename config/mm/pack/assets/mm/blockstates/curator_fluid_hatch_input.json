@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mm:block/curator_fluid_hatch_input"
+    }
+  }
+}

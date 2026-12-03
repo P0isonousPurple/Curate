@@ -1,1 +1,13 @@
-// 1.21.1	2026-11-11T11:47:29.4654957	Item Models: mm
+// 1.21.1	2026-12-03T13:15:41.1688947	Item Models: mm
+d91d389464dbcbb410d0992e36f74048133e5d6a assets/mm/models/item/alloy_kiln.json
+1029984210f66d288c4be6fa1861a4577c6f8736 assets/mm/models/item/arcane_infuser.json
+7d911a81c59026a75447eebfa47c03b8c648224a assets/mm/models/item/curator_chemical_hatch_input.json
+eb43c4a2e0e06a8ff57e79aacacc1a05f43cb32d assets/mm/models/item/curator_energy_hatch_input.json
+125ea80c9c37a699080158437babeb482ffedba8 assets/mm/models/item/curator_fluid_hatch_input.json
+40f2a77ad7715c1508bc104f9b449e53c49d4dbd assets/mm/models/item/curator_fluid_hatch_output.json
+ce8fe17fbd882a8a6c219157349f3542108136bc assets/mm/models/item/curator_item_hatch_input.json
+d73b34d0aa29a56768b6e38a4c6abcaf1d3df3a8 assets/mm/models/item/curator_item_hatch_output.json
+2816000f3dcf3c22d5380ac108e7333e99232653 assets/mm/models/item/curator_kinetic_hatch_input.json
+07a2498fc6af43481815cc80a7d48808de18a7d2 assets/mm/models/item/curator_source_hatch_input.json
+b95716bf22fe2ea6e23031ae88f55b6528041f89 assets/mm/models/item/sanguine_press.json
+66bb8cd1ad258768fa57825519e2f6a1d318ba0a assets/mm/models/item/stellar_crucible.json

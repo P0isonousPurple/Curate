@@ -231,6 +231,7 @@
 			dependencies: [
 				"5BC76D9D66EC8BD0"
 				"43504B2D355CB763"
+				"5B21606F2EC9CDCF"
 			]
 			id: "21D6AD2BAB7A36A3"
 			rewards: [{
@@ -248,8 +249,8 @@
 				item: { count: 1, id: "mekanism:digital_miner" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -7.5d
+			x: 8.464285714285715d
+			y: -2.249999999999993d
 		}
 		{
 			dependencies: [

@@ -14,14 +14,14 @@
 	images: [
 		{
 			click_action: "none:"
-			height: 17.3333d
+			height: 21.0d
 			id: "21C50A2527F2471F"
 			image: "kubejs:textures/quests/chapters/chapter_4_bg.png"
 			order: -1
 			rotation: 0.0d
-			width: 41.1667d
-			x: 15.0714d
-			y: -0.1429d
+			width: 41.4167d
+			x: 15.1786d
+			y: 1.4286d
 		}
 		{
 			click_action: "none:"
@@ -42,6 +42,126 @@
 			width: 8.0d
 			x: 5.5d
 			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "3A8C312BBC93D6C6"
+			image: "kubejs:textures/quests/chapters/sub/ae2_beyond.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 22.0d
+			y: 8.5d
+		}
+		{
+			click_action: "open_quest:392F4A7692989262"
+			dependency: "4EA834129BF9E208"
+			height: 2.5d
+			id: "44EAECD9423581FC"
+			image: "kubejs:textures/quests/chapters/sub/ae2_beyond.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 22.0d
+			y: 8.5d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "2BD96070771F28AC"
+			image: "kubejs:textures/quests/chapters/sub/me_meets_mekanism.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 25.0d
+			y: 8.5d
+		}
+		{
+			click_action: "open_quest:38301DE676962256"
+			dependency: "45CDEC528B3E2575"
+			height: 2.5d
+			id: "4DC7169D5E745E01"
+			image: "kubejs:textures/quests/chapters/sub/me_meets_mekanism.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 25.0d
+			y: 8.5d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "2538A6E6358BEADE"
+			image: "kubejs:textures/quests/chapters/sub/autocrafting_everywhere.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 28.0d
+			y: 8.5d
+		}
+		{
+			click_action: "open_quest:575B8190311CBD9D"
+			dependency: "45CDEC528B3E2575"
+			height: 2.5d
+			id: "58D3E2E2F7045EC6"
+			image: "kubejs:textures/quests/chapters/sub/autocrafting_everywhere.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 28.0d
+			y: 8.5d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "3B5C92D399FF1CC7"
+			image: "kubejs:textures/quests/chapters/sub/mob_farm_automation.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 19.0d
+			y: 8.5d
+		}
+		{
+			click_action: "open_quest:4BDBF07F9E45A9A5"
+			dependency: "11033B733D0DE5C6"
+			height: 2.5d
+			id: "40CFE64DAFCE4941"
+			image: "kubejs:textures/quests/chapters/sub/mob_farm_automation.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 19.0d
+			y: 8.5d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "70435A41162E21D4"
+			image: "kubejs:textures/quests/chapters/sub/curators_machines.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 31.0d
+			y: 8.5d
+		}
+		{
+			click_action: "open_quest:2D5E58E3B0047360"
+			dependency: "45CDEC528B3E2575"
+			height: 2.5d
+			id: "2D15D9AD88BE58AB"
+			image: "kubejs:textures/quests/chapters/sub/curators_machines.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 31.0d
+			y: 8.5d
 		}
 	]
 	order_index: 3

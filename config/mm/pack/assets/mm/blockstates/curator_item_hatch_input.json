@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mm:block/curator_item_hatch_input"
+    }
+  }
+}

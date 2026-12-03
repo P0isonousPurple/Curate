@@ -144,4 +144,12 @@ ServerEvents.recipes(event => {
     ],
     result: out('kubejs:curatio_8')
   }).id('kubejs:curatio/curatio_8')
+
+  // ---- Blocks of Curatio: 9 ingots <-> 1 block ----
+  for (let i = 1; i <= 8; i++) {
+    event.shapeless(`kubejs:curatio_block_${i}`, [`9x kubejs:curatio_${i}`])
+      .id(`kubejs:curatio/curatio_block_${i}`)
+    event.shapeless(`9x kubejs:curatio_${i}`, [`kubejs:curatio_block_${i}`])
+      .id(`kubejs:curatio/curatio_${i}_from_block`)
+  }
 })

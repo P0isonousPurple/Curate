@@ -1670,7 +1670,7 @@ hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
 
 [[files]]
 file = "config/fml.toml"
-hash = "02cd89e3ccc9465ab429a8cdc0fef57ceddf6b135de3439648d498ec028d0cc6"
+hash = "23710bf5c5cc2268645b9213e4c8f96a0fda4c8069e88fb52b97d7aa11171208"
 
 [[files]]
 file = "config/framedblocks-client.toml"
@@ -1686,7 +1686,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "c9d2b53540698d0ae21936a037812eab8eb7465fcc9bc2ca82d52b0ffd346944"
+hash = "adf29e0d7c85811b1bb5b7ce8897f2e0ec71031dbbca5e70a195987a3eab8689"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -1710,11 +1710,15 @@ hash = "f9ffda2c4e9eb271e1e5495176ca69eea98f2295270a3afb74e86206e882261e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/1__introduction.snbt"
-hash = "0f193a3c4ac77674d841db7b3df0d529a2ac85deabb6726715eeb9f303f7a483"
+hash = "005e6879d58da51a3b607ccf5974bd5c7201d438a3e5ed9346f9c2a147fa65f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/advanced_creations.snbt"
 hash = "76fca02f887a534ff1da0c58b7121c0e7ef622110cc1922a8e93cc2000b14977"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ae2_beyond.snbt"
+hash = "5e53dcf8c993c2dd7db06e850346734b167f38efedb2ce3b03f21e4e3baa07fb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis.snbt"
@@ -1729,20 +1733,28 @@ file = "config/ftbquests/quests/chapters/apothic_spawners.snbt"
 hash = "3c5a8d6ffe11cbfb3d9ba680a0424ed3420449962fe6a7039ab607c0b7d7b923"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/autocrafting_everywhere.snbt"
+hash = "8aaa9cf529d5c02d27d5ef576d02c8a1436414dc69124b87760d589eed2fbefb"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/automations.snbt"
-hash = "f6675b1b89794177cd2f7d9e90dd02a1bd78a4e9c940589a6b1fd276d6c7c0d7"
+hash = "6cd1d0b3d4bea3dbd25ea95446ffbe7e89e7fe47fbd8191c34ea5ea8d4e769c9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/care_for_some_power.snbt"
-hash = "08c71583146c68b288085de25860ad8d46452213d5bed24c34cd9a1d67e88ce7"
+hash = "11c876446feb70378622df3c2fb8b5df5f9d4e9a94c7ab1affba46920a8a951f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapters.snbt"
-hash = "e97b6d8f8a416a58c1669043e22446a5c8a2cf6b7d890935963821b053cf57c2"
+hash = "ae35e5d9956612dcc2573af12e449241b0be0bd6e175f69d1f488c03e097b275"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/curation.snbt"
 hash = "23639194cf4a149d7d832e0df4a78d1bc5ce370f6d4176aefc68eed88af33f27"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/curators_machines.snbt"
+hash = "c9dfd117fd978594bbef652ca7b1a583789b5200bd15023f6b55361877261042"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/extra_powerful_mekanism.snbt"
@@ -1750,7 +1762,7 @@ hash = "e98f4c7a041544a3a1d20b4a0f2c8bc0a7e5f8944d4ca20b751786245caf4b99"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_tech.snbt"
-hash = "62700970504df7c9efdc78d6f5c750b56975531cd4f36804a8586de265d902b5"
+hash = "b55ec6b94a80216918707405790c8707bba37490a30bc05eb137316ce4b8827e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/i_got_the_power.snbt"
@@ -1767,6 +1779,14 @@ hash = "3405eefc4f18076d2f79acdcedad0ac82db78be096c7f3cc2cfcf4b0583f8a33"
 [[files]]
 file = "config/ftbquests/quests/chapters/late_game.snbt"
 hash = "d17cf1017835b62318e1fa3fa8f99a2b8ed3ef4c1bcc3b3de12e18bc7db03677"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/me_meets_mekanism.snbt"
+hash = "036108570ded7c03a0172c97a8af7761a797289e20478849cb5f2eec9f486d31"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mob_farm_automation.snbt"
+hash = "6de4e878fd531e0825673d51930c83ccd258ebd1d65691c09e44f3a12be01965"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/second_sight.snbt"
@@ -1798,7 +1818,7 @@ hash = "4ee7de2ed0230435c1331d601eaf02d75c18984fba73cac13fa0b2426ae37bd4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "366951ab6bb12844608e3005efc90dce9bfe710c4fe50059f0cd3ed815b17cd8"
+hash = "142525601df4c3270263c53ca49a42ac7229e0ddb706d105e3c8758f8c5a11ff"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2102,7 +2122,7 @@ hash = "11961a71f546a5af6a5394cc9bcb327649b51fe7a24231c74a1f2894b0b44d15"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "c6cb5760420758843ba41ef9426586c57977b634839695000e5abcb6bb82db7b"
+hash = "2a9ce4431cadc32de3071aa4852a4ec21e7de02957962f1fd36d72244f8179ab"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -2134,7 +2154,7 @@ hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
 
 [[files]]
 file = "config/kubejsstudio.json"
-hash = "7210962c27edb5fa865ba9dbdc3943831aa5501be7db24a1ae5ad7d251ade22d"
+hash = "9fe48fdac4767a75bef53d1a3c524b71ba4938e9dc62ccc32750a1296b96e60b"
 
 [[files]]
 file = "config/kubejsstudio/pending.json"
@@ -2210,27 +2230,271 @@ hash = "18694db3055cf2a980bb19379d6efb14d1902961e4f5a48ff27c802698ba0304"
 
 [[files]]
 file = "config/mm/pack/.cache/0ac5c42a0c040872f27a50e65de20fe7306d9cf0"
-hash = "5b2cec2a1b1bcaa274966e0564af7e7a5aab2904b0f6d06b49163b56a838e294"
+hash = "e899c4912002b96d0959e4b2ec5c2f3aee8f28347f60c7c97ee5041b77347623"
 
 [[files]]
 file = "config/mm/pack/.cache/59eb3dbb5f86130e09b3c62d89b9525ee01cf52d"
-hash = "aa3ffd2047b4de57b8d6490b1e32209998833235b85cddcfb48810864bd6cf2b"
+hash = "75b154ca5d89564fe52446744e18810a0db8756f69ba900459ddffd621ffdbf5"
 
 [[files]]
 file = "config/mm/pack/.cache/5d7c155008efc6fe4d744502cd6fc13b5ed4ee6b"
-hash = "b0acb400d30ce398fb93aac694f2313545a2b6ad5652399cf16f1712815078bc"
+hash = "ae86eec6a74aa5585df92c017640e4033d10ef35db06f320a382cc6e52905f62"
 
 [[files]]
 file = "config/mm/pack/.cache/a358578d4b4df6570846462a55d6efe8286ff0a1"
-hash = "7d3fc2e4809970eca6e3e57353d1e4b1a2c03dc18a7339481239bfbac3a46073"
+hash = "f739bf4e5b5576eb3f0d097d3aea0422f334752de5e582dbe87b7f318d81b381"
 
 [[files]]
 file = "config/mm/pack/.cache/c4675e2bfd2a93402b231d01cde3741490187212"
-hash = "d34d07a130583d1d723aac504cf5585597139aef989c3a5658ad5b9a76d6d1d3"
+hash = "ab7590d1df75bff6595b8cde2071c725031a36d893d9327d9188bf1c9cf420e3"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/alloy_kiln.json"
+hash = "ed3a3d2f1c441a61d54fbb27855a1521b194ba63f104bde319d1868b0dad3d36"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/arcane_infuser.json"
+hash = "ddf27d12169218eccb515173fa9a98faf41ae417c09cc4857b0c2c0962ed3d81"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/curator_chemical_hatch_input.json"
+hash = "df6f4f4fcf8dbd6f1000826f053eed0a513d0d56c7df0e4599efa18bbcbf7546"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/curator_energy_hatch_input.json"
+hash = "6c9e164997fec9af62e1bbc0a358fe544a597a1a2231bdb76dc78db8674eeea1"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/curator_fluid_hatch_input.json"
+hash = "3cc453de8adc985a6ea9b3f8ee46c10e5444ca04bd155d5177b70fa8b4414ee9"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/curator_fluid_hatch_output.json"
+hash = "58c04a53f5910ec9c6e9f83a60b539657febb6787898d2e315548a9c4864304f"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/curator_item_hatch_input.json"
+hash = "0713de8dcc2b3ff18b3c8a28bf35b0f892e212a731df33d5af0227167384a8d8"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/curator_item_hatch_output.json"
+hash = "d88037a0ec4a5fad8b926f030b7a00d3d8a11a1a6c69d6ef21dd7161c937972a"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/curator_kinetic_hatch_input.json"
+hash = "ed0633edf1e179e1efb74101f681eee0ad07c6e11e8453fdf0ebb08c1154e564"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/curator_source_hatch_input.json"
+hash = "353f25c858a64755a9611c51c4e1fc7d8a4694bc3139fa35997d66d885ccbc5b"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/sanguine_press.json"
+hash = "5240126ccd3d4ddb29d000751bf973ddfa13b5f06e9a3fbf1dd3c838842e23da"
+
+[[files]]
+file = "config/mm/pack/assets/mm/blockstates/stellar_crucible.json"
+hash = "a50a5d85bbb90bb3eeb995071b17dc824962b96536ff6d9e386c643a87f1c9fb"
+
+[[files]]
+file = "config/mm/pack/assets/mm/lang/en_us.json"
+hash = "62c85f77c49d279d54d1155455f189cff87e8282a45d3ba1742b2987f657d1be"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/alloy_kiln.json"
+hash = "90881419255349297c55ee8907c9a88965c2f0c8fe12c213ce56aa162de8e800"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/alloy_kiln_idle.json"
+hash = "64b9380824eee825318ba9225d1c56cd36a756853c23a4a8aab2572cd6408598"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/alloy_kiln_working.json"
+hash = "0687afb7d5eccdcc821d7c2e817f32a909718ebde101539e3724ee3217e5a4ee"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/arcane_infuser.json"
+hash = "735ebae4bb0ab338d7486bdb0b4157877cdf1accd8a6ac9fa31b1d9f2840e609"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/arcane_infuser_idle.json"
+hash = "43a5d6723ee8ea77bb3c017b98a2c70aba6fa0fa8830298aed0768399c0e69e4"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/arcane_infuser_working.json"
+hash = "a5c55914960551fef06dd8e5427e184bdc888c8830a3b566828efa284895514d"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_chemical_hatch_input.json"
+hash = "afa71b076fd31d04b4e967e8495e4a111bc7128aae19fe021b60905895bbbf78"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_energy_hatch_input.json"
+hash = "4403b83366bebed7190ce99f0e12ebea02ff13cbe9693376d4dfbf9a1ba15fbf"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_fluid_hatch_input.json"
+hash = "6d732010d9b89126d1944d233b782680d90b9f20f565c1bbaadb5292bad84ffc"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_fluid_hatch_output.json"
+hash = "a51546fb160a8db9aafb2f44f43999c7ec81229e9f22e4b8049583c278329064"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_item_hatch_input.json"
+hash = "8ad6a4d1b5f16133fa55dc9746758c769cf79310d3bfa3c4353426821177c303"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_item_hatch_output.json"
+hash = "9f24574fe7fe38a39b3188b5a0c0179829cddeb6bd3ecdfbd411daaa68924b3b"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_kinetic_hatch_input.json"
+hash = "7e92e796515bd0746724b81a5680ccc3d5cf5f96a037835c4690cbe1873f6a02"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_source_hatch_input.json"
+hash = "e8890e9b682c725d5e6104aaacf529ef55ac3c357bf7a9aa8a1f62dc15a0c7c4"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_source_hatch_input_fill0.json"
+hash = "1c9a2aa8ea0037b1b9b434bdfe8649c85954189a1ec2d432e827fd6e928baa70"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_source_hatch_input_fill1.json"
+hash = "83b3d95ddaf4c39008e379fa620b3dd48933efdd1191ba8370c911e26db274f0"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_source_hatch_input_fill2.json"
+hash = "6f40eb10144f229c97c1d0aa0bc91c67201f0cf46675018a06cb2bb1f8618208"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/curator_source_hatch_input_fill3.json"
+hash = "51a128473fb9126049fdaab7a33f3a6e635845209bffaf0a18e87b84305416bd"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/sanguine_press.json"
+hash = "3c6a868e64c0c2437643a367bd779312d8d6630fd79d40b6e6718208d843c24f"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/sanguine_press_idle.json"
+hash = "ae03dd0b880fc007a4351493e9fab6f0c4bb2c65008cbf4117ed51505cea4d1a"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/sanguine_press_working.json"
+hash = "4c113658d53dcbdff4fb2d0d9b9eb96e45cafc87cde4f4d3e89647ac2927152b"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/stellar_crucible.json"
+hash = "b4049d5b20f25c81dd5ed5e596e103c69854e5cc19fe567947df4c2e8f1bc9eb"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/stellar_crucible_idle.json"
+hash = "dccacae3697e4ab636d825d2697d7d5c3d777562e9e01ec167f1c3a2a667c8c7"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/block/stellar_crucible_working.json"
+hash = "04ade63a267eff7ca3a784c1b896cda029c4aee7bee5a227b4132b7176d56b77"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/alloy_kiln.json"
+hash = "fa89c469fce68b0b3f9852a86d6bbc2510f7935aecf23a7f69eb5407b34cc6b8"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/arcane_infuser.json"
+hash = "00040c01e97080c8224cf6f55fff90161b5ef264586c4a3d79e733356cafce63"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/curator_chemical_hatch_input.json"
+hash = "b366df7a3d401551c13a2b1954e641d66679a4fcd11d9e806365c36354961fa7"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/curator_energy_hatch_input.json"
+hash = "9405cbae69cd7b0fa48383ad87fa67975b4b60cb25f623def7070ca74a6e0e6c"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/curator_fluid_hatch_input.json"
+hash = "e939d78cb407961ddfebffe4b8929e13a6e96e7d439a61aa1a72b8183ff394ff"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/curator_fluid_hatch_output.json"
+hash = "ad095eafa80170e1360e1e45fe61f8ba96d3ddf2e9000aedabeaf9ece89e1c17"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/curator_item_hatch_input.json"
+hash = "b235c9fdd7dbc4f4ea58b3d22c3880f2dd1b815895b8e49f0fd78bc987306355"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/curator_item_hatch_output.json"
+hash = "937b31e912c0c7f0d3af346cf21389604336f530fdec23ed8923eca51f26dfb1"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/curator_kinetic_hatch_input.json"
+hash = "c893034ade65f44c131a6b9295edc60a545e695fde6414b6dbca6e7dad3914dd"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/curator_source_hatch_input.json"
+hash = "70eba6f7e8e8f851fdf7c070969367c8297a1dbdee7887c3f7d768c29c7bd788"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/sanguine_press.json"
+hash = "611b118b2537ee7795c0ca6a35bdc339b72e10c9a956fadec5940ff17dc7713b"
+
+[[files]]
+file = "config/mm/pack/assets/mm/models/item/stellar_crucible.json"
+hash = "ff4ca766f0b9a534c38c44672ff150308a44f91768bc9772547729cd1330ad73"
 
 [[files]]
 file = "config/mm/pack/data/minecraft/tags/block/mineable/pickaxe.json"
-hash = "b83114c23eeec820ce7eca52011f13013fb6c64002254be7aebe1e4b36244d48"
+hash = "b27d8ec0bd4da99d3e735599205c7cba0efb03483a6736a1b8f6dcc917496a51"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/alloy_kiln.json"
+hash = "b5e25a37dd7f7e682f2ccd712072821dd005138d581bf19f21f30921a974a6e5"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/arcane_infuser.json"
+hash = "8b08e935aab33e4d3961942720f29d26b6c3da8fe15d0a9933c254aab28689c4"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/curator_chemical_hatch_input.json"
+hash = "be6193f7981dab0d3edab9f9d532f76332c70b4e75254cbfa2c056a7d56b806d"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/curator_energy_hatch_input.json"
+hash = "7a64ffb907a6bafa9629954abbac5ebb69b3b9a4c13ddd8f4747f9cc3db78c83"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/curator_fluid_hatch_input.json"
+hash = "5fa5e556a6913f338cf31c47e0818e564824fb8872430fe8edbc57eb77f5b3c3"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/curator_fluid_hatch_output.json"
+hash = "ccbdc42ab90c5213504fa871bb548c94161fc3cb8a15040b438332d0577f8b99"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/curator_item_hatch_input.json"
+hash = "74be3605df10973ebe39cbd6fc89407b102c8d268b0dff4dc0cbcb701d40d85f"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/curator_item_hatch_output.json"
+hash = "9757309e5dee0babbb2eb3d46244fef00cb12710c6a65fc51085bda4104bbb00"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/curator_kinetic_hatch_input.json"
+hash = "45d89fc6db129aab668800ebe6d575c3ce2182f74c80c83dadf50fc2e11c7b1c"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/curator_source_hatch_input.json"
+hash = "84ee41da34965f1d5572e6f5073d3b8fad9f5174efe1411d68b7321c6e84cc15"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/sanguine_press.json"
+hash = "21d9ba592b3b00a0c4f594a1b1af371d652d7ddf4914e28f4ca78429d585352e"
+
+[[files]]
+file = "config/mm/pack/data/mm/loot_table/blocks/stellar_crucible.json"
+hash = "e532aee2ab35d6d2882cc88556003e6b7ce5172e559ed288b9266a971137b280"
 
 [[files]]
 file = "config/mm/working_effects.json"
@@ -2334,7 +2598,7 @@ hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "b84b5e3689cd100ab59d749adfc90e22139a387d0660fd35980cc7c9907db16d"
+hash = "e3af29a80969824ae454723ee7b6098a6435fcd030bb12573ff578a477cfaedc"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -4856,7 +5120,7 @@ hash = "0c4ff42813d7b5fa209897be46dcb1c4f103003690cf476c9424fc67a7932998"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "20ec2746f7e779d3638f3c05cef21152b5dc32704f125349625f28d737be993e"
+hash = "2eae67eb5a318fce4c720de0fdefcc16a182c3962395497f1f63912220ddef1b"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/ponder_boiler.json"
@@ -4969,6 +5233,42 @@ hash = "3a1f73a4fd13375034bd4f1b7ae335049968d6ce76a953c46f752cde63c8de68"
 [[files]]
 file = "kubejs/assets/kubejs/ponder/cura_thermal_small.nbt"
 hash = "6953e9f005178a72a0db904c1ed01309f20f84bc14b2130bc6b56f2f68918bb4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/curatio_block_1.png"
+hash = "81d09c0f156eb04d7ae1b9ac13d99d82ca83a551ca92181a474bcd014a670dea"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/curatio_block_2.png"
+hash = "31357bf5b6abefeb26a5660f388950a2fb460cb253f56b9533616166cc663e2d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/curatio_block_3.png"
+hash = "1f6ee906ec888c90a82fbd06ebdf6b26abfba512e602949adb810b24a87e5cca"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/curatio_block_4.png"
+hash = "635b166880f18daf3002cd4f783f934c9b94115423f33f9e3129cc47c613f728"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/curatio_block_5.png"
+hash = "01fd65ce8a28440a2220cfcff326d24a6afeb1875521778e9b204369253a53af"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/curatio_block_6.png"
+hash = "74de5576fd7950433cf065856fe666e4c7b3a108c6eeacd44efaa5bdfdf9ab33"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/curatio_block_7.png"
+hash = "f0211f30511fb3c01cfbd2c36237f0a9b3296257b451130a5cfd12129e126f5a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/curatio_block_8.png"
+hash = "52b6e08c77dd994ee748ec5e8005365ac13476b5e7ad427aa9ca0975b208451c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/tabula_aetherea_block.png"
+hash = "24c7272580ba5eff77ace7287bba3ddf22cd1477a114c44d66a91ca358268a25"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/chapter_1.png"
@@ -5256,7 +5556,7 @@ hash = "a647153721147ba7c4d2d7b1ff2fc6d867ff9d1b67f63975e8f62762ea96c3d7"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/chapter_4_title.png"
-hash = "da4c9b644b078218430c2e89dbfdd564dad38974d9da2edf8a83fc581986b6ad"
+hash = "418917e3929f89807ae5610f98a0f03285c354d4125d6ee5378996c1b090eb7b"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/chapter_5_bg.png"
@@ -5299,6 +5599,42 @@ file = "kubejs/assets/kubejs/textures/quests/chapters/sub/advanced_creations_tex
 hash = "2fb9d126ad6d8fc85b738122021e9ef3468ebaf3d5948f87dc64f4e97418e6b6"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/ae2_beyond.png"
+hash = "a1bbffe38e700278985b85c4a7b0074b6968723f4b36c4a313d89b561c385829"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/ae2_beyond_small.png"
+hash = "d06bcae959e8c01b1d35bd0a7b5d6efc6e964c01dd5c27402b3fb98cbfa20fce"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/ae2_beyond_text.png"
+hash = "21bc8c75dd91db140a846bacc2ad22c3593ba7b1dce95da1defe5db57205718e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/autocrafting_everywhere.png"
+hash = "5caf4f1f5ad034a400332d09fa7c57769b7498b1bf99cddba918d888a6ed034d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/autocrafting_everywhere_small.png"
+hash = "dfd1f2e6b0c8481f48d700cdcdc7d19fd20da024c3d444f17744d18b73fa0ef4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/autocrafting_everywhere_text.png"
+hash = "c210af570b5730c5bba35cf51f00ed250df7cf88e451f5262986bab4b2a0e45e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/curators_machines.png"
+hash = "42667659a08c7665f70d418aa0ec338bc7f6d0135ed1be738cec3034954c4441"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/curators_machines_small.png"
+hash = "11e5791d30028a60e97a632e1b3e9718d9fe5c0e1475c2e477fed05ea4f27cc2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/curators_machines_text.png"
+hash = "28a9f867d84cf98268eefafcd8c307f4e4ff85100bb61019f0437b377bb84f0b"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/sub/i_got_the_power.png"
 hash = "ecc85d8ca482887a6b4434350d0dbb2bd7541cd299de9ae84c1f93f32c5c5efd"
 
@@ -5323,6 +5659,18 @@ file = "kubejs/assets/kubejs/textures/quests/chapters/sub/i_like_trains_text.png
 hash = "603988061226b99353a0b63becbe6f363eb3869a59b72ef9a74aad023bf78d90"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/me_meets_mekanism.png"
+hash = "0041b9924836d0ee60f6004b5610eb416f364ee59cefe9b22bbd3b5fef1aa9bc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/me_meets_mekanism_small.png"
+hash = "edcca0a88c4ad87e2463d20d61662564da1ff67ce449decccfbbce404d3c0b84"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/me_meets_mekanism_text.png"
+hash = "26a2692ff347ba48d517e0fdb225969af43519436524a6c6105daa635114f657"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_extras.png"
 hash = "c0074731945d45feb8eed1492de90d8841b7e3b47b939f962b456ba69f1f89ba"
 
@@ -5333,6 +5681,18 @@ hash = "b7e9113c799261e291ae551acc8f0e1c98921a820cb738b1062f2d831edef006"
 [[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_extras_text.png"
 hash = "9448e2d95e7d16ca412a488ccbae606a48be218f40728d1e2f8cb3f62e967169"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mob_farm_automation.png"
+hash = "b090c1c5aea2b4895a804f59900a910cd1da7ced51c47360be222a88b647d67b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mob_farm_automation_small.png"
+hash = "500dc382ac027f24fd0012b0af802775cf23d85a54b1ac6808aa528c226945f7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mob_farm_automation_text.png"
+hash = "c24278ab7fa6353226378a79b67f7697710f09e9e314da9441f900588ff99a71"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/sub/the_scheme.png"
@@ -5559,8 +5919,12 @@ file = "kubejs/kubejsstudio/appearance.json"
 hash = "386d7ace11ba8e9fc47095cbae05d76ac516c82c87a9b01a4dd10d38c136f427"
 
 [[files]]
+file = "kubejs/server_scripts/curators_machines.js"
+hash = "fb2ee36d77d3f46230bed35faf18527ae0ab1e686899f18b191efab368107f9c"
+
+[[files]]
 file = "kubejs/server_scripts/kubejsstudio/kubejsstudio.js"
-hash = "85ed2217022f9a427c56e25db17176161d59dca5dddfe138f6371313f1f9ce49"
+hash = "0a0638e8c536381eb038071e377a8ebcbf839cdd9fc527c2fe0ae81b492d0fde"
 
 [[files]]
 file = "kubejs/server_scripts/kubejsstudio/recipes.js"
@@ -5576,7 +5940,7 @@ hash = "3c89025b5a3defdbcbfd38607374868037fb880a59ded253e82cdacd0630364e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/curatio.js"
-hash = "23f8fed91c9f5f4ff977482d2356ed7a64810a81bf2266e98e31a2c1f0b9e13e"
+hash = "9260c097e5d5845f5e7cc7f432f23eab6e969279856543d27b8813c621eb034f"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mods/allthemodium.js"
@@ -5643,8 +6007,12 @@ file = "kubejs/server_scripts/tags/items.js"
 hash = "0fefe03c1fc11dfccca4ca54bf6211c2c488a1f89eb8ebaeccbb99b4334982f0"
 
 [[files]]
+file = "kubejs/startup_scripts/curators_machines.js"
+hash = "a025c0dedde8f6b7e7156d0d4ae7e10097c5edca625152a5c8f672e4678af18d"
+
+[[files]]
 file = "kubejs/startup_scripts/main.js"
-hash = "9ab8e0327ff2ba5f2ac2cd921cdd4e49438b1ac6fc2c5fc5305a7ed02cc3adce"
+hash = "a57e89ae254e557cc72a582b88841bdd1bb012850d90275d14661f44a3b205fd"
 
 [[files]]
 file = "kubejs/startup_scripts/vision_potions.js"

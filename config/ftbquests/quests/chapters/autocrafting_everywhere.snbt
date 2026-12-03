@@ -1,0 +1,659 @@
+{
+	autofocus_id: "75E139E88D431490"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "autocrafting_everywhere"
+	group: "23013BA5E6C5B0E0"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:textures/quests/chapters/sub/autocrafting_everywhere_small.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "575B8190311CBD9D"
+	images: [
+		{
+			click_action: "none:"
+			height: 19.9167d
+			id: "1A53D26CE771B30D"
+			image: "kubejs:textures/quests/chapters/chapter_4_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 21.3333d
+			x: 6.5714d
+			y: 0.9643d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "134D5C95534E84A5"
+			image: "kubejs:textures/quests/chapters/sub/autocrafting_everywhere.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "11244255EFE5DF38"
+			image: "kubejs:textures/quests/chapters/sub/autocrafting_everywhere_text.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 7.2143d
+			y: -5.0d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"75E139E88D431490"
+				"64A2782A6992E2A9"
+				"3BC6415BF13CE295"
+				"61DE0699F529484F"
+				"6991AF4D3B15756F"
+				"21164332226AC0CB"
+				"465665E707F63337"
+				"56369232980F3FA7"
+				"5457A03A353883C8"
+				"4B4DF02F86BD7BC3"
+				"2F93FB666B876467"
+				"3348B525E02AE4D9"
+				"411406024475AC65"
+				"6D2BB3C2C62AC668"
+				"41BA0F69503E15CF"
+				"564BA84B318FA5A2"
+				"2A92122159D31170"
+				"35692B53CDE15FC9"
+				"3CFE406A4DB8E618"
+				"15C507109BE39B93"
+				"56FA2A8F28E73DAB"
+			]
+			hide_dependency_lines: true
+			id: "71A3FF8CFB4BCD4C"
+			rewards: [{
+				command: "/cura_tickets give {p} 40"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "18F031946854FB0C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "none"
+			size: 3.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["45CDEC528B3E2575"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "ae2:processing_pattern"
+			}
+			id: "75E139E88D431490"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "48F1DC885F589C0F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["75E139E88D431490"]
+			icon: {
+				id: "ae2:pattern_provider"
+			}
+			id: "64A2782A6992E2A9"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3EC792ED050E1F74"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2AD0A58BCFBCF638"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64A2782A6992E2A9"]
+			icon: {
+				id: "ae2:certus_quartz_wrench"
+			}
+			id: "3BC6415BF13CE295"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "636595D8E917DA0A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "18BA5DCAB5B41209"
+				item: { count: 1, id: "ae2:certus_quartz_wrench" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BC6415BF13CE295"]
+			icon: {
+				id: "ae2:cable_pattern_provider"
+			}
+			id: "61DE0699F529484F"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "324B0DAD10A9D6D5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "18D862924BE7A998"
+				item: { count: 1, id: "ae2:cable_pattern_provider" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61DE0699F529484F"]
+			icon: {
+				id: "ae2:cable_interface"
+			}
+			id: "6991AF4D3B15756F"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "34C3642FCA679DD5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1EDB89FF376F9993"
+					item: { count: 1, id: "ae2:cable_interface" }
+					type: "item"
+				}
+				{
+					id: "6BD648A55C40C5B9"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"75E139E88D431490"
+				"29610AE0EED8F1E7"
+				"3A1C9DDBDC196DE5"
+			]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "21164332226AC0CB"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "41260C304F9BB5D3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3513A49009C9FC31"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"21164332226AC0CB"
+				"75691C516160E8DE"
+				"3089D8E433986A5B"
+			]
+			icon: {
+				id: "create:basin"
+			}
+			id: "465665E707F63337"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3863E58B9CC70813"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "76F80D0D10B6689B"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"465665E707F63337"
+				"194F9545ADBA52CE"
+			]
+			icon: {
+				id: "create:crushing_wheel"
+			}
+			id: "56369232980F3FA7"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6A294E7791D2D802"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "222FF287F8FD4D0B"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"56369232980F3FA7"
+				"6991AF4D3B15756F"
+				"7CD8190E22FE1474"
+				"65DC3993737FE8CC"
+			]
+			icon: {
+				id: "create:sturdy_sheet"
+			}
+			id: "5457A03A353883C8"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "69F782513B9629A9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "7B866C72FD63D692"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"75E139E88D431490"
+				"4D1D37BB10F71C6F"
+			]
+			icon: {
+				id: "ae2:charger"
+			}
+			id: "4B4DF02F86BD7BC3"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "243A77155AEEC45E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "510C76B478D6559A"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4B4DF02F86BD7BC3"
+				"10044F2AE35DE93F"
+			]
+			icon: {
+				id: "powah:energizing_orb"
+			}
+			id: "2F93FB666B876467"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6338916211B2047D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7E47BAD2F8475557"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2F93FB666B876467"]
+			icon: {
+				id: "industrialforegoing:dissolution_chamber"
+			}
+			id: "3348B525E02AE4D9"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7D385708FB7EEAB8"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "7F53C618CF59EAC8"
+					item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+					type: "item"
+				}
+				{
+					id: "266812350AE63734"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3348B525E02AE4D9"]
+			icon: {
+				id: "pneumaticcraft:pressure_chamber_interface"
+			}
+			id: "411406024475AC65"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "142B9798791CEDFF"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "6E109A298F7576E7"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_interface" }
+					type: "item"
+				}
+				{
+					id: "44915C429B959608"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["75E139E88D431490"]
+			icon: {
+				id: "actuallyadditions:empowerer"
+			}
+			id: "6D2BB3C2C62AC668"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1A3F2502395A4BCD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "5D46F39A24AA5310"
+					item: { count: 1, id: "actuallyadditions:empowerer" }
+					type: "item"
+				}
+				{
+					id: "419ABC78A8847ADF"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6D2BB3C2C62AC668"]
+			icon: {
+				id: "mysticalagriculture:infusion_altar"
+			}
+			id: "41BA0F69503E15CF"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "509C9999941D32A6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "61C55D1E81A15BC1"
+					item: { count: 1, id: "mysticalagriculture:infusion_altar" }
+					type: "item"
+				}
+				{
+					id: "652F581A1B910260"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["41BA0F69503E15CF"]
+			icon: {
+				id: "mysticalagriculture:awakening_altar"
+			}
+			id: "564BA84B318FA5A2"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7239FC1AFE1F28F0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4D5F9F15ABB5F042"
+					item: { count: 1, id: "mysticalagriculture:awakening_altar" }
+					type: "item"
+				}
+				{
+					id: "1432CA0ACA1DEF22"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"75E139E88D431490"
+				"7CD8190E22FE1474"
+			]
+			icon: {
+				id: "kubejs:curatio_1"
+			}
+			id: "2A92122159D31170"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "49BCD1189EA49A94"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2CD84A8FC5340AA1"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2A92122159D31170"]
+			icon: {
+				id: "kubejs:curatio_2"
+			}
+			id: "35692B53CDE15FC9"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "55A96B5C5362E7AC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "27F73A1AABE6AD54"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["35692B53CDE15FC9"]
+			icon: {
+				id: "kubejs:curatio_3"
+			}
+			id: "3CFE406A4DB8E618"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "654397C50C857706"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2D14A8ED0EA44E56"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3CFE406A4DB8E618"]
+			icon: {
+				id: "kubejs:curatio_4"
+			}
+			id: "15C507109BE39B93"
+			rewards: [{
+				command: "/cura_tickets give {p} 5"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "10779BB1251DCFCE"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "17464CF2471ACC73"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"6991AF4D3B15756F"
+				"5457A03A353883C8"
+				"411406024475AC65"
+				"564BA84B318FA5A2"
+				"15C507109BE39B93"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "ae2:pattern_provider"
+			}
+			id: "56FA2A8F28E73DAB"
+			rewards: [{
+				command: "/cura_tickets give {p} 10"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "57C30F708A7DC062"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "gear"
+			size: 2.0d
+			x: 14.0d
+			y: 4.0d
+		}
+	]
+}

@@ -1,1 +1,13 @@
-// 1.21.1	2026-11-11T11:47:29.4639834	Loot Tables
+// 1.21.1	2026-12-03T13:15:41.1678269	Loot Tables
+8a7c40b10d25f4ba646c273f61b8966bb946102b data/mm/loot_table/blocks/alloy_kiln.json
+62c7d914db046df84481c5db28b1044cf998eb43 data/mm/loot_table/blocks/arcane_infuser.json
+82fb346da1ce9d8a9211b26d3fe2d22bd8b0645b data/mm/loot_table/blocks/curator_chemical_hatch_input.json
+ecf2fa689d55b7e4f50f67c520f3142c40c8da12 data/mm/loot_table/blocks/curator_energy_hatch_input.json
+7c712b230691a3c4f70421fa402acc4d7d0a15c2 data/mm/loot_table/blocks/curator_fluid_hatch_input.json
+dc64988381cb6bed37db1ddf924fd42b6cc40e2b data/mm/loot_table/blocks/curator_fluid_hatch_output.json
+e96b1622732e592fa8997315a83a2e59a0cab6bb data/mm/loot_table/blocks/curator_item_hatch_input.json
+2622c3debde12a3a6fef0f682747575f72ae7291 data/mm/loot_table/blocks/curator_item_hatch_output.json
+48fef38cafa5393ce2bb54b992a61bce83c7db34 data/mm/loot_table/blocks/curator_kinetic_hatch_input.json
+7a2d33af3eeca306d7e09b081ff3bfa4610dde85 data/mm/loot_table/blocks/curator_source_hatch_input.json
+937e12523baf947b1c7fd345c8d865fe900b073c data/mm/loot_table/blocks/sanguine_press.json
+c00256b0b7ddb78633fd245efca7769f4455a258 data/mm/loot_table/blocks/stellar_crucible.json

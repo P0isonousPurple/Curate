@@ -63,3 +63,22 @@ StartupEvents.registry('item', event => {
     .component('minecraft:enchantment_glint_override', true)
     .modelGenerator(m => m.parent('minecraft:item/gold_ingot'))
 })
+
+// Blocks of Curatio I-VIII (9 ingots <-> 1 block, server_scripts/recipes/curatio.js). Stats copy the
+// gold block. Textures: kubejs/assets/kubejs/textures/block/curatio_block_<n>.png, made by
+// tools/curatio_blocks.py (vanilla gold block recoloured onto the ingot palette).
+StartupEvents.registry('block', event => {
+  for (let i = 1; i <= CURATIO_INGOTS; i++) {
+    event.create(`curatio_block_${i}`)
+      .soundType('metal')
+      .mapColor('gold')
+      .hardness(3)
+      .resistance(6)
+      .requiresTool(true)
+      .tagBlock('minecraft:mineable/pickaxe')
+      .tagBlock('minecraft:needs_iron_tool')
+      .tagBoth('c:storage_blocks')
+      .tagBoth(`c:storage_blocks/curatio_${i}`)
+      .tagBlock('minecraft:beacon_base_blocks')
+  }
+})

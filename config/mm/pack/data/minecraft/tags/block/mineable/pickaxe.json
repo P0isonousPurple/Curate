@@ -1,3 +1,16 @@
 {
-  "values": []
+  "values": [
+    "mm:alloy_kiln",
+    "mm:arcane_infuser",
+    "mm:stellar_crucible",
+    "mm:sanguine_press",
+    "mm:curator_item_hatch_input",
+    "mm:curator_item_hatch_output",
+    "mm:curator_fluid_hatch_input",
+    "mm:curator_fluid_hatch_output",
+    "mm:curator_energy_hatch_input",
+    "mm:curator_kinetic_hatch_input",
+    "mm:curator_source_hatch_input",
+    "mm:curator_chemical_hatch_input"
+  ]
 }

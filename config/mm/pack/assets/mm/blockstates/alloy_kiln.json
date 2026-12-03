@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=east,state=idle": {
+      "model": "mm:block/alloy_kiln_idle",
+      "y": 270
+    },
+    "facing=east,state=unformed": {
+      "model": "mm:block/alloy_kiln",
+      "y": 270
+    },
+    "facing=east,state=working": {
+      "model": "mm:block/alloy_kiln_working",
+      "y": 270
+    },
+    "facing=north,state=idle": {
+      "model": "mm:block/alloy_kiln_idle",
+      "y": 180
+    },
+    "facing=north,state=unformed": {
+      "model": "mm:block/alloy_kiln",
+      "y": 180
+    },
+    "facing=north,state=working": {
+      "model": "mm:block/alloy_kiln_working",
+      "y": 180
+    },
+    "facing=south,state=idle": {
+      "model": "mm:block/alloy_kiln_idle"
+    },
+    "facing=south,state=unformed": {
+      "model": "mm:block/alloy_kiln"
+    },
+    "facing=south,state=working": {
+      "model": "mm:block/alloy_kiln_working"
+    },
+    "facing=west,state=idle": {
+      "model": "mm:block/alloy_kiln_idle",
+      "y": 90
+    },
+    "facing=west,state=unformed": {
+      "model": "mm:block/alloy_kiln",
+      "y": 90
+    },
+    "facing=west,state=working": {
+      "model": "mm:block/alloy_kiln_working",
+      "y": 90
+    }
+  }
+}
