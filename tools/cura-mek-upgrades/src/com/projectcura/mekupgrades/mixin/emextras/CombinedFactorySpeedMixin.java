@@ -26,18 +26,21 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 }, remap = false)
 public abstract class CombinedFactorySpeedMixin {
 
-    @Shadow
+    // remap = false on every member, not just on @Mixin: Mixin rejects a multi-target mixin with any
+    // remappable @Shadow at load ("Found a remappable @Shadow annotation"), and with required: false
+    // the whole mixin was then silently dropped (1.1.0 bug).
+    @Shadow(remap = false)
     public EMExtraFactoryTier tier;
 
-    @Shadow
+    @Shadow(remap = false)
     private int ticksRequired;
 
-    @Inject(method = "<init>", at = @At("RETURN"))
+    @Inject(method = "<init>", at = @At("RETURN"), remap = false)
     private void cura$applyBaseSpeed(CallbackInfo ci) {
         ticksRequired = cura$scale(ticksRequired);
     }
 
-    @Inject(method = "recalculateUpgrades", at = @At("TAIL"))
+    @Inject(method = "recalculateUpgrades", at = @At("TAIL"), remap = false)
     private void cura$applySpeed(Upgrade upgrade, CallbackInfo ci) {
         if (upgrade == Upgrade.SPEED) {
             ticksRequired = cura$scale(ticksRequired);

@@ -755,5 +755,16 @@
 			x: 16.0d
 			y: 3.0d
 		}
+		{
+			dependencies: ["45CDEC528B3E2575"]
+			id: "5253BE346B8AEF39"
+			tasks: [{
+				id: "79FEE3FF7DA19298"
+				item: { count: 1, id: "mbtool:mbtool" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
 	]
 }

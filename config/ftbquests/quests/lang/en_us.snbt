@@ -2602,6 +2602,10 @@
 	quest.52027F59582C756D.title: "Lead-Coated Laser Focus Matrix"
 	quest.5244CD2E1D0C439D.quest_subtitle: "just craft the pickaxe and mine some cobble"
 	quest.5244CD2E1D0C439D.title: "First Tools!"
+	quest.5253BE346B8AEF39.quest_desc: [
+		"The Multibuilder Tool can build all of these for you."
+		"If you dont have one already, this is the point where you should get one."
+	]
 	quest.52C5038A2BEB85DC.quest_desc: [
 		"The &eReinforced&r parts allow much bigger reactors. Bigger and taller cores are more efficient: each fuel rod heats its neighbours."
 		""

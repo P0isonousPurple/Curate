@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11
+- Avaritia's Ultimate Stew now takes one of every raw fruit, berry, vegetable and mushroom in the pack (45, from vanilla and 9 mods), and Cosmic Meatballs one of every raw meat and fish (19, from vanilla and 5 mods). Processed and golden foods, grains and non-food plants were taken out
+- Fixed: the combined Mekanism factories (Evolved Mekanism Extras) now really run 2x / 3x / 4x / 5x faster. In 0.1.10 the bonus was shown in the tooltip but never applied
+
 ## 0.1.10
 - Mekanism machines now take up to 24 Speed and 24 Energy Upgrades (was 8). Each upgrade does less, but a full set is now 50x instead of 10x
 - Combined Mekanism factories (Evolved Mekanism Extras, Absolute Overclocked to Infinite Multiversal) now run 2x / 3x / 4x / 5x faster than other factories, so merging two factories is worth it (shown in the tooltip)

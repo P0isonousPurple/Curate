@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "cura_mek_upgrades"
-version = "1.1.0"
+version = "1.1.1"
 displayName = "ProjectCura: Mekanism Upgrades"
 authors = "ProjectCura"
 description = '''Raises the Mekanism speed and energy upgrade cap from 8 to 24 per machine. The strength of a full set is set by maxUpgradeMultiplier in config/Mekanism/general.toml. Gives Evolved Mekanism Extras' combined factories a built-in speed bonus (x2 / x3 / x4 / x5 per tier).'''

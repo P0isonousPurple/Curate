@@ -1234,7 +1234,7 @@ hash = "23088e3a58c12aca6332609ee778fccc445da5615ebd3f08897f753f29b944c7"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "f22997cfab668bba498be6d5254d29916d336d83d95065450c2eaeabe7e2cf26"
+hash = "c41cf33245736493ae3cfa4f29caa4886fea35370efbbcfbbfccab83f1c034a5"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -6415,8 +6415,8 @@ hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
 metafile = true
 
 [[files]]
-file = "mods/cura-mek-upgrades-1.1.0.jar"
-hash = "523fc7dd8a41a83987287ff2d6f82fed0ab6983efd8707950d88cb9212bdf92b"
+file = "mods/cura-mek-upgrades-1.1.1.jar"
+hash = "cbef5e4f815eb7f8cf2ddc13879385e13c5d79c304f25a05f71f606e284ab40c"
 
 [[files]]
 file = "mods/curios.pw.toml"

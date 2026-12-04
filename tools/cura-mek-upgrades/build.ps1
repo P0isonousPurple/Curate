@@ -16,7 +16,7 @@ $ErrorActionPreference = 'Stop'
 $root    = $PSScriptRoot
 $libs    = Join-Path $env:APPDATA 'PrismLauncher\libraries'
 $modsDir = Join-Path $Instance 'minecraft\mods'
-$outJar  = Join-Path $root '..\..\mods\cura-mek-upgrades-1.1.0.jar'
+$outJar  = Join-Path $root '..\..\mods\cura-mek-upgrades-1.1.1.jar'
 
 function Find-One([string]$dir, [string]$filter) {
     $f = Get-ChildItem -Path $dir -Filter $filter -Recurse -ErrorAction SilentlyContinue |
