@@ -1686,7 +1686,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "01193f88cf256a8e421f4a398740908dfb2f0fb9f2d2f6bb7c0ded47fc45625f"
+hash = "68bed5e1db5091debe568d867aa83d21c9259806faff7f5766f5a93b66c31e00"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -1818,7 +1818,7 @@ hash = "4ee7de2ed0230435c1331d601eaf02d75c18984fba73cac13fa0b2426ae37bd4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/de_de.snbt"
-hash = "fca379b73ad8eda4e1128b695f98a967f55d52cf866df8b9823b6e6dfd13e1f3"
+hash = "4269b6ba4ede60d6a6fb2c6515e18ddcd11c02dbc73b5a892df7d6129d1a9b97"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -2606,7 +2606,7 @@ hash = "eb884c5f76913c93dcdc0fe5d0ec96850d637d900d5242aedd6c6f5f3cc55971"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "e68f8b253b83c57990458f03732bb3817c76ef62899390ec7eec29da472565c5"
+hash = "c8f834fcbc08c99200afcecd576305944ab7f8693538a65c6dfddde4fc335216"
 
 [[files]]
 file = "config/patchouli-client.toml"

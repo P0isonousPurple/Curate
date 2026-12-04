@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.1.11
+- Renamed the German Second Sight chapter and its completion quest to "Erz- und Beutesicht" to better describe the vision potions
 - German quest book: every chapter is translated (first draft, still being reviewed). Items from mods without a German translation keep their English names, so you can still find them in JEI
 - German names for the pack's own items (chapter items, Curatio ingots and blocks, Infused Gold Ingot, ponder items) and German trivia for the Hostile Neural Networks boss models
 - German ponder scenes: every scene of the pack (Mekanism multiblocks and ore line, Data Center, Pressure Chamber, Integrated Dynamics storage and menril, Curatio assembly) has German text, titles and categories. The Curatio scenes now show the ingredient names the way the game does, so they follow your language too

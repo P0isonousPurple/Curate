@@ -1,7 +1,7 @@
 {
 	chapter.21B7E88CE1F7A07D.title: "&#9159CFZeit für ME"
 	chapter.220E527758F2FD17.subtitle: ["Abgestimmte Ressourcen, Vision Potions und Loot Vision"]
-	chapter.220E527758F2FD17.title: "&dZweites Gesicht"
+	chapter.220E527758F2FD17.title: "&dErz- und Beutesicht"
 	chapter.226ECB577C857FE9.title: "Willkommen bei Curate!"
 	chapter.284EB6597ED0CEB3.title: "&#59CF59Die Grundlagen"
 	chapter.2D5E58E3B0047360.title: "&#9159CFCurator's Machines"
@@ -3487,7 +3487,7 @@
 	quest.66384FADB827156A.title: "Fertigungs-CPU"
 	quest.669FDE689EA23586.quest_desc: ["Stimme Ressourcen an einem &dApothic Enchanting Table&r ab und brau daraus Tränke, mit denen du &6Beute&r und &7Erze&r durch Wände sehen kannst."]
 	quest.669FDE689EA23586.quest_subtitle: "Du kannst das abholen, sobald du dieses Kapitel zu 100% abgeschlossen hast"
-	quest.669FDE689EA23586.title: "&dZweites Gesicht"
+	quest.669FDE689EA23586.title: "&dErz- und Beutesicht"
 	quest.66DE73F417A201AD.quest_desc: [
 		"Ein Unterkapitel, das von Kapitel 3: Gesegnet sei der Mekanismus abzweigt. Es wird dort mit &eUltimative Bauteile&r freigeschaltet."
 		""
