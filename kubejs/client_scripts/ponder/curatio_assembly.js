@@ -16,6 +16,10 @@
     for (let i = 0; i < words.length; i++) out.push(SEC + code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('curatio_assembly', w, n, en, args)
+  // Item names as the game shows them, so they follow the client language too
+  let itemName = id => String(Item.of(id).getHoverName().getString())
 
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
   let boxes = (util, list) => {
@@ -111,14 +115,12 @@
     1: {
       base: 'alltheores:bronze_ingot',
       parts: ['alltheores:enderium_ingot', 'mysticalagriculture:tertium_ingot', 'mekanism:ingot_refined_glowstone'],
-      names: ['Enderium Ingot', 'Tertium Ingot', 'Refined Glowstone'],
       incomplete: 'kubejs:incomplete_curatio_1',
       result: 'kubejs:curatio_1'
     },
     2: {
       base: 'kubejs:curatio_1',
       parts: ['mysticalagriculture:supremium_ingot', 'mekanism:ingot_refined_obsidian', 'kubejs:infused_gold_ingot'],
-      names: ['Supremium Ingot', 'Refined Obsidian', 'Infused Gold Ingot'],
       incomplete: 'kubejs:incomplete_curatio_2',
       result: 'kubejs:curatio_2'
     }
@@ -218,11 +220,11 @@
     scene.world.showSection(build, Facing.down)
     S.tp('all', true)
     scene.idle(20)
-    scene.text(100, w('6', 'Curatio I') + ' and ' + w('6', 'II') + ' are made on a Create ' + w('e', 'sequenced assembly') + ' line. Each pass, three Deployers add an ingot and a Press stamps it.', [8, 3.5, 3.5])
+    scene.text(100, tr(1, '{6|Curatio I} and {6|II} are made on a Create {e|sequenced assembly} line. Each pass, three Deployers add an ingot and a Press stamps it.'), [8, 3.5, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
-    scene.text(80, 'It takes ' + w('e', '4 passes') + ', so the unfinished ingot loops back to the start until it is done.', [2.5, 2.5, 4.5])
+    scene.text(80, tr(2, 'It takes {e|4 passes}, so the unfinished ingot loops back to the start until it is done.'), [2.5, 2.5, 4.5])
       .placeNearTarget()
     scene.idle(90)
     scene.world.hideSection(build, Facing.up)
@@ -234,7 +236,7 @@
     scene.world.showSection(boxes(util, [L.mainBelt]), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.GREEN, 'belt', boxes(util, [L.mainBelt]), 80)
-    scene.text(80, 'A ' + w('e', 'Belt') + ' carries the ingot west, from the input at the east end to the Press.', [8, 1.9, 3.5])
+    scene.text(80, tr(3, 'A {e|Belt} carries the ingot west, from the input at the east end to the Press.'), [8, 1.9, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(90)
@@ -245,20 +247,20 @@
       scene.idle(8)
     }
     scene.idle(10)
-    scene.text(100, 'Each ' + w('e', 'Deployer') + ' holds one ingredient and applies it to the ingot passing below. They follow the recipe order:', [10.5, 3.5, 3.5])
+    scene.text(100, tr(4, 'Each {e|Deployer} holds one ingredient and applies it to the ingot passing below. They follow the recipe order:'), [10.5, 3.5, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
     for (let i = 0; i < 3; i++) {
       let d = L.deployers[i]
       scene.overlay.showOutline(PonderPalette.WHITE, 'station', boxes(util, [d]), 40)
-      scene.text(40, (i + 1) + '. ' + w('e', r.names[i]), [d[0] + 0.5, d[1] + 0.5, d[2] + 0.5])
+      scene.text(40, (i + 1) + '. ' + w('e', itemName(r.parts[i])), [d[0] + 0.5, d[1] + 0.5, d[2] + 0.5])
         .placeNearTarget()
       scene.idle(50)
     }
     scene.world.showSection(boxes(util, [L.press]), Facing.down)
     scene.idle(15)
-    scene.text(70, 'The ' + w('e', 'Mechanical Press') + ' finishes the pass.', [4.5, 3.5, 3.5])
+    scene.text(70, tr(5, 'The {e|Mechanical Press} finishes the pass.'), [4.5, 3.5, 3.5])
       .placeNearTarget()
     scene.idle(80)
 
@@ -267,7 +269,7 @@
     scene.idle(25)
     scene.world.showSection(boxes(util, [L.powerShaft]), Facing.down)
     scene.idle(10)
-    scene.text(60, w('b', 'Rotation') + ' comes in on this shaft.', [10.5, 1.9, 7.5])
+    scene.text(60, tr(6, '{b|Rotation} comes in on this shaft.'), [10.5, 1.9, 7.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(70)
@@ -278,7 +280,7 @@
     let drive = boxes(util, [L.powerShaft, L.riser, L.topShaft, L.driveBelt, L.press].concat(L.deployers))
     ln.speed(drive, -RPM)
     S.create.effects.rotationSpeedIndicator(at(util, [10, 3, 4]))
-    scene.text(90, 'A vertical belt lifts it to the drive belt on top, which turns the Press and the Deployers.', [7, 3.8, 4.5])
+    scene.text(90, tr(7, 'A vertical belt lifts it to the drive belt on top, which turns the Press and the Deployers.'), [7, 3.8, 4.5])
       .placeNearTarget()
     scene.idle(100)
     scene.world.showSection(boxes(util, [L.returnBelt, L.gearshift]), Facing.down)
@@ -289,7 +291,7 @@
     ln.speed(boxes(util, [L.mainBelt]), RPM)
     scene.effects.indicateRedstone(at(util, L.lever))
     scene.overlay.showOutline(PonderPalette.BLUE, 'shift', boxes(util, [L.gearshift, L.lever]), 90)
-    scene.text(90, 'Down below it also runs the return belt. A ' + w('e', 'Gearshift') + ' powered by a lever turns the main belt the other way.', [10.5, 1.9, 4.5])
+    scene.text(90, tr(8, 'Down below it also runs the return belt. A {e|Gearshift} powered by a lever turns the main belt the other way.'), [10.5, 1.9, 4.5])
       .placeNearTarget()
     scene.idle(100)
 
@@ -297,7 +299,7 @@
     scene.world.showSection(boxes(util, [L.inputChest, L.inputFunnel]), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.GREEN, 'input', boxes(util, [L.inputChest, L.inputFunnel]), 80)
-    scene.text(80, 'Put ' + w('a', 'Bronze Ingots') + ' in this chest. The ' + w('e', 'Brass Funnel') + ' puts them on the belt.', [14.5, 2.8, 3.5])
+    scene.text(80, tr(9, 'Put {a|Bronze Ingots} in this chest. The {e|Brass Funnel} puts them on the belt.'), [14.5, 2.8, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(90)
@@ -306,8 +308,8 @@
     let first = true
     let stationText = i => () => {
       let d = i < 3 ? L.deployers[i] : L.press
-      let msg = i < 3 ? w('e', r.names[i]) : 'Pressed: one pass done.'
-      if (i === 0) msg = w('e', r.names[0]) + ' goes on. The ingot is now ' + w('e', 'Incomplete Curatio I') + '.'
+      let msg = i < 3 ? w('e', itemName(r.parts[i])) : tr(28, 'Pressed: one pass done.')
+      if (i === 0) msg = tr(29, '{e|%1} goes on. The ingot is now {e|%2}.', [itemName(r.parts[0]), itemName(r.incomplete)])
       let t = scene.text(i === 0 ? 70 : 40, msg, [d[0] + 0.5, 2.5, d[2] + 0.5]).placeNearTarget()
       if (first) {
         t.attachKeyFrame()
@@ -319,7 +321,7 @@
     // 7 Loop
     scene.world.showSection(boxes(util, [L.westPull, L.westChest]), Facing.down)
     scene.idle(15)
-    scene.text(60, 'At the end, a funnel pulls the ingot into this chest.', [2.5, 2.8, 3.5])
+    scene.text(60, tr(10, 'At the end, a funnel pulls the ingot into this chest.'), [2.5, 2.8, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(20)
@@ -328,24 +330,24 @@
     scene.world.showSection(boxes(util, [L.westPush]), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.MEDIUM, 'filter', boxes(util, [L.westPush]), 110)
-    scene.text(110, 'This funnel only lets ' + w('9', 'Incomplete Curatio I') + ' back out. Put one in its filter: take the first one out of the chest after its first pass.', [2.5, 2.5, 5.5])
+    scene.text(110, tr(11, 'This funnel only lets {9|Incomplete Curatio I} back out. Put one in its filter: take the first one out of the chest after its first pass.'), [2.5, 2.5, 5.5])
       .placeNearTarget()
     scene.idle(120)
     link = ln.spawn([2, 1, 5], Facing.north, r.incomplete)
     scene.overlay.showOutline(PonderPalette.MEDIUM, 'loop', boxes(util, [L.returnBelt]), 60)
-    scene.text(60, 'The ' + w('9', 'return belt') + ' carries it back east.', [7, 1.9, 5.5])
+    scene.text(60, tr(12, 'The {9|return belt} carries it back east.'), [7, 1.9, 5.5])
       .placeNearTarget()
     ln.travel(4)
     scene.world.showSection(boxes(util, [L.eastPull, L.eastChest, L.eastPush]), Facing.down)
     scene.idle(15)
-    scene.text(70, 'A second chest puts it back on the main belt.', [12.5, 2.8, 4.5])
+    scene.text(70, tr(13, 'A second chest puts it back on the main belt.'), [12.5, 2.8, 4.5])
       .placeNearTarget()
     ln.travel(6 - 1.5)
     ln.take([12, 1, 5], L.eastPull)
     scene.idle(10)
     link = ln.spawn([12, 1, 3], Facing.south, r.incomplete)
     ln.travel(2)
-    scene.text(70, 'The next pass begins. After the ' + w('e', '4th') + ' press it is finished.', [10.5, 2.5, 3.5])
+    scene.text(70, tr(14, 'The next pass begins. After the {e|4th} press it is finished.'), [10.5, 2.5, 3.5])
       .placeNearTarget()
     ln.deploy(link, L.deployers[0], r.incomplete)
     scene.idle(30)
@@ -360,14 +362,14 @@
     S.tp('all', true)
     scene.idle(10)
     scene.overlay.showOutline(PonderPalette.FAST, 'feed', boxes(util, L.supplyChests.concat(L.transporters)), 100)
-    scene.text(100, 'Each Deployer holds one stack. To keep it going, an ' + w('d', 'Elite Logistical Transporter') + ' pulls from the chest in front and refills the Deployer.', [8.5, 3.5, 2.5])
+    scene.text(100, tr(15, 'Each Deployer holds one stack. To keep it going, an {d|Elite Logistical Transporter} pulls from the chest in front and refills the Deployer.'), [8.5, 3.5, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
 
     // 9 Done
     link = ln.spawn([7, 1, 3], Facing.up, r.incomplete)
-    scene.text(70, 'On the ' + w('e', '4th pass') + ' the Press turns it into ' + w('6', 'Curatio I') + '.', [4.5, 3.5, 3.5])
+    scene.text(70, tr(16, 'On the {e|4th pass} the Press turns it into {6|Curatio I}.'), [4.5, 3.5, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     ln.travel(3)
@@ -379,10 +381,10 @@
     scene.idle(10)
     scene.effects.indicateSuccess(at(util, L.westChest))
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'out', boxes(util, [L.westChest]), 100)
-    scene.text(100, w('6', 'Curatio I') + ' does not match the filter, so it stays in this chest. Take your ingots from here.', [2.5, 2.8, 4.5])
+    scene.text(100, tr(17, '{6|Curatio I} does not match the filter, so it stays in this chest. Take your ingots from here.'), [2.5, 2.8, 4.5])
       .placeNearTarget()
     scene.idle(110)
-    scene.text(70, 'The same line makes ' + w('6', 'Curatio II') + ': see the next scene.', [8, 3.5, 3.5])
+    scene.text(70, tr(18, 'The same line makes {6|Curatio II}: see the next scene.'), [8, 3.5, 3.5])
       .placeNearTarget()
     scene.idle(80)
     scene.markAsFinished()
@@ -402,13 +404,13 @@
     scene.world.showSection(buildSel(util), Facing.down)
     S.tp('all', true)
     scene.idle(20)
-    scene.text(80, w('6', 'Curatio II') + ' runs on the same line. Only three things change.', [8, 3.5, 3.5])
+    scene.text(80, tr(19, '{6|Curatio II} runs on the same line. Only three things change.'), [8, 3.5, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(90)
 
     // 2 Ingredients
-    scene.text(90, 'First the Deployers: give them the new ingredients, again in recipe order.', [10.5, 3.5, 3.5])
+    scene.text(90, tr(20, 'First the Deployers: give them the new ingredients, again in recipe order.'), [10.5, 3.5, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(100)
@@ -417,15 +419,15 @@
       scene.showControls(40, [d[0] + 0.5, d[1] + 1, d[2] + 0.5], 'down').rightClick().withItem(r.parts[i])
       scene.idle(15)
       ln.setHeld(d, r.parts[i])
-      scene.text(40, (i + 1) + '. ' + w('e', r.names[i]), [d[0] + 0.5, d[1] + 0.5, d[2] + 0.5])
+      scene.text(40, (i + 1) + '. ' + w('e', itemName(r.parts[i])), [d[0] + 0.5, d[1] + 0.5, d[2] + 0.5])
         .placeNearTarget()
       scene.idle(45)
     }
     scene.overlay.showOutline(PonderPalette.FAST, 'feed', boxes(util, L.supplyChests), 80)
-    scene.text(80, 'Restock the ' + w('d', 'chests') + ' in front with the same three items.', [8.5, 2.8, 2.5])
+    scene.text(80, tr(21, 'Restock the {d|chests} in front with the same three items.'), [8.5, 2.8, 2.5])
       .placeNearTarget()
     scene.idle(90)
-    scene.text(80, w('e', 'Infused Gold Ingot') + ' is a second Apothic infusion of an ' + w('e', 'Attuned Gold Ingot') + '.', [6.5, 3.5, 3.5])
+    scene.text(80, tr(22, '{e|Infused Gold Ingot} is a second Apothic infusion of an {e|Attuned Gold Ingot}.'), [6.5, 3.5, 3.5])
       .placeNearTarget()
     scene.idle(90)
 
@@ -436,7 +438,7 @@
     scene.idle(15)
     ln.setFilter(L.westPush, r.incomplete)
     scene.overlay.showOutline(PonderPalette.MEDIUM, 'filter', boxes(util, [L.westPush]), 110)
-    scene.text(110, 'Then the loop funnel: its filter needs an ' + w('9', 'Incomplete Curatio II') + '. Without it the unfinished ingots stay in the chest after one pass.', [2.5, 2.5, 5.5])
+    scene.text(110, tr(23, 'Then the loop funnel: its filter needs an {9|Incomplete Curatio II}. Without it the unfinished ingots stay in the chest after one pass.'), [2.5, 2.5, 5.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(120)
@@ -444,34 +446,34 @@
     // 4 Input
     scene.showControls(50, [14.5, 3, 3.5], 'down').rightClick().withItem(r.base)
     scene.overlay.showOutline(PonderPalette.GREEN, 'input', boxes(util, [L.inputChest, L.inputFunnel]), 70)
-    scene.text(70, 'Last, feed ' + w('a', 'Curatio I') + ' into the input instead of Bronze.', [14.5, 2.8, 3.5])
+    scene.text(70, tr(24, 'Last, feed {a|Curatio I} into the input instead of Bronze.'), [14.5, 2.8, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(80)
 
     // 5 Run
     let link = ln.pass(r, r.base, [() => {
-      scene.text(60, 'Every pass now adds ' + w('e', r.names[0]) + ', ' + w('e', r.names[1]) + ' and ' + w('e', r.names[2]) + '.', [10.5, 2.5, 3.5])
+      scene.text(60, tr(30, 'Every pass now adds {e|%1}, {e|%2} and {e|%3}.', [itemName(r.parts[0]), itemName(r.parts[1]), itemName(r.parts[2])]), [10.5, 2.5, 3.5])
         .placeNearTarget()
         .attachKeyFrame()
     }])
     ln.take([2, 1, 3], L.westPull)
     scene.idle(10)
     link = ln.spawn([2, 1, 5], Facing.north, r.incomplete)
-    scene.text(60, 'It loops like before: ' + w('e', '4 passes') + ' in total.', [7, 1.9, 5.5])
+    scene.text(60, tr(25, 'It loops like before: {e|4 passes} in total.'), [7, 1.9, 5.5])
       .placeNearTarget()
     ln.travel(10)
     ln.take([12, 1, 5], L.eastPull)
     scene.idle(10)
     scene.effects.indicateSuccess(at(util, L.westChest))
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'out', boxes(util, [L.westChest]), 90)
-    scene.text(90, 'After the 4th press, ' + w('6', 'Curatio II') + ' stays in this chest.', [2.5, 2.8, 4.5])
+    scene.text(90, tr(26, 'After the 4th press, {6|Curatio II} stays in this chest.'), [2.5, 2.8, 4.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(100)
 
     // 6 Next
-    scene.text(80, w('e', '32') + ' ' + w('6', 'Curatio II') + ' go into a PneumaticCraft ' + w('e', 'Pressure Chamber') + ' for ' + w('e', 'Curatio III') + '.', [8, 3.5, 3.5])
+    scene.text(80, tr(27, '{e|32} {6|Curatio II} go into a PneumaticCraft {e|Pressure Chamber} for {e|Curatio III}.'), [8, 3.5, 3.5])
       .placeNearTarget()
     scene.idle(90)
     scene.markAsFinished()

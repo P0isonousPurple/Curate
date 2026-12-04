@@ -40,6 +40,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('pressure_chamber', c, n, en, args)
 
   // ---- Selections. Entry: [x,y,z] or [x1,y1,z1,x2,y2,z2] (inclusive).
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
@@ -179,7 +181,7 @@
     scene.idle(15)
     let item = scene.world.createItemEntity([4.5, 3.2, 4.5], [0, 0, 0], 'minecraft:iron_block')
     runFlows(scene, 110, ['air'])
-    scene.text(110, 'The ' + c('block', 'Pressure Chamber') + ' squeezes items with ' + c('air', 'compressed air') + ': Iron into Compressed Iron, Coal into Diamonds, and more.', [4.5, 5.5, 2])
+    scene.text(110, tr(1, 'The {block|Pressure Chamber} squeezes items with {air|compressed air}: Iron into Compressed Iron, Coal into Diamonds, and more.'), [4.5, 5.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(60)
     scene.world.removeEntity(item)
@@ -205,7 +207,7 @@
     scene.world.showSection(boxes(util, L.wallRoof), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'shell', shellSel(util), 90)
-    scene.text(90, 'Build a hollow cube: ' + c('num', '3×3×3, 4×4×4 or 5×5×5') + '. Edges and corners must be ' + c('block', 'Pressure Chamber Walls') + ' or ' + c('block', 'Glass') + '.', [2, 5.5, 2])
+    scene.text(90, tr(2, 'Build a hollow cube: {num|3×3×3, 4×4×4 or 5×5×5}. Edges and corners must be {block|Pressure Chamber Walls} or {block|Glass}.'), [2, 5.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
@@ -216,7 +218,7 @@
     }
     scene.world.showSection(boxes(util, [L.roofGlass]), Facing.down)
     scene.idle(15)
-    scene.text(100, 'Faces can be ' + c('block', 'Walls') + ' or ' + c('block', 'Glass') + ' (they\'re interchangeable), ' + c('block', 'Valves') + ' or ' + c('block', 'Interfaces') + '. The inside must stay ' + c('warn', 'empty') + '.', [4.5, 3.5, 2])
+    scene.text(100, tr(3, 'Faces can be {block|Walls} or {block|Glass} (they\'re interchangeable), {block|Valves} or {block|Interfaces}. The inside must stay {warn|empty}.'), [4.5, 3.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(20)
     scene.overlay.showOutline(PonderPalette.RED, 'interior', boxes(util, [L.interior]), 80)
@@ -228,10 +230,10 @@
     scene.world.showSection(boxes(util, [L.valve]), Facing.north)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'valve', boxes(util, [L.valve]), 190)
-    scene.text(90, 'At least one ' + c('block', 'Pressure Chamber Valve') + ', in a face (never an edge or corner). Air enters through it.', [4.5, 2.5, 7])
+    scene.text(90, tr(4, 'At least one {block|Pressure Chamber Valve}, in a face (never an edge or corner). Air enters through it.'), [4.5, 2.5, 7])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
-    scene.text(90, 'A ' + c('block', 'Reinforced Valve') + ' raises the limit from ' + c('num', '5') + ' to ' + c('num', '20 bar') + '; walls, glass and interfaces stay the same.', [4.5, 2.5, 7])
+    scene.text(90, tr(5, 'A {block|Reinforced Valve} raises the limit from {num|5} to {num|20 bar}; walls, glass and interfaces stay the same.'), [4.5, 2.5, 7])
       .placeNearTarget()
     scene.idle(100)
 
@@ -239,10 +241,10 @@
     scene.world.showSection(boxes(util, [L.ifIn]), Facing.west)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.INPUT, 'in', boxes(util, [L.ifIn]), 210)
-    scene.text(100, 'An ' + c('block', 'Interface') + ' imports on its ' + c('input', 'I') + ' face and exports on its ' + c('output', 'O') + ' face. Point the ' + c('input', 'I') + ' outwards and pipe or hopper items into it.', [7, 3.5, 4.5])
+    scene.text(100, tr(6, 'An {block|Interface} imports on its {input|I} face and exports on its {output|O} face. Point the {input|I} outwards and pipe or hopper items into it.'), [7, 3.5, 4.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(110)
-    scene.text(90, 'It only accepts ' + c('input', 'ingredients') + ' of chamber recipes, and every item moved costs ' + c('air', '1,000 mL') + ' of air.', [7, 3.5, 4.5])
+    scene.text(90, tr(7, 'It only accepts {input|ingredients} of chamber recipes, and every item moved costs {air|1,000 mL} of air.'), [7, 3.5, 4.5])
       .placeNearTarget()
     scene.idle(100)
 
@@ -252,13 +254,13 @@
     scene.world.showSection(boxes(util, [L.ifOut]), Facing.east)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.GREEN, 'out', boxes(util, [L.ifOut]), 90)
-    scene.text(90, 'Point the ' + c('output', 'O') + ' outwards for the output. It pushes ' + c('output', 'crafted items') + ' into the next inventory by itself.', [2, 3.5, 4.5])
+    scene.text(90, tr(8, 'Point the {output|O} outwards for the output. It pushes {output|crafted items} into the next inventory by itself.'), [2, 3.5, 4.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
     scene.world.restoreBlocks(shellSel(util))
     scene.effects.indicateSuccess(util.grid.at(L.ifOut[0], L.ifOut[1], L.ifOut[2]))
     scene.idle(10)
-    scene.text(70, 'Complete: the blocks join into ' + c('num', 'one chamber') + '.', [4.5, 5.5, 2])
+    scene.text(70, tr(9, 'Complete: the blocks join into {num|one chamber}.'), [4.5, 5.5, 2])
       .placeNearTarget()
     scene.idle(80)
 
@@ -270,32 +272,32 @@
     scene.idle(15)
     compressors(scene, util, 'true')
     runFlows(scene, 110, ['air'])
-    scene.text(110, c('block', 'Air Compressors') + ' burn any furnace fuel and only output from their ' + c('num', 'front') + '. Aim it at a ' + c('block', 'Pressure Tube') + ' leading to the valve.', [4.5, 3, 7.5])
+    scene.text(110, tr(10, '{block|Air Compressors} burn any furnace fuel and only output from their {num|front}. Aim it at a {block|Pressure Tube} leading to the valve.'), [4.5, 3, 7.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
 
     // 8 Safety Tube Module
     runFlows(scene, 90, ['air'])
     scene.overlay.showOutline(PonderPalette.RED, 'tube', boxes(util, [L.tubeLow]), 90)
-    scene.text(90, 'A plain ' + c('block', 'Pressure Tube') + ' bursts above ' + c('warn', '5 bar') + '. The ' + c('block', 'Safety Tube Module') + ' vents at ' + c('num', '4.9 bar') + ', but vented air is wasted fuel.', [4.5, 1.5, 8])
+    scene.text(90, tr(11, 'A plain {block|Pressure Tube} bursts above {warn|5 bar}. The {block|Safety Tube Module} vents at {num|4.9 bar}, but vented air is wasted fuel.'), [4.5, 1.5, 8])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
     // 9 Pressure and chamber size
     runFlows(scene, 190, ['air'])
     scene.overlay.showOutline(PonderPalette.WHITE, 'valve', boxes(util, [L.valve]), 90)
-    scene.text(90, 'Every recipe needs a minimum pressure (shown in JEI): ' + c('block', 'Compressed Iron') + ' ' + c('num', '2 bar') + ', ' + c('block', 'Curatio III') + ' ' + c('num', '4 bar') + '.', [4.5, 2.5, 7])
+    scene.text(90, tr(12, 'Every recipe needs a minimum pressure (shown in JEI): {block|Compressed Iron} {num|2 bar}, {block|Curatio III} {num|4 bar}.'), [4.5, 2.5, 7])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
     scene.overlay.showOutline(PonderPalette.WHITE, 'shell', shellSel(util), 90)
-    scene.text(90, 'A 3×3×3 holds ' + c('air', '16,000 mL') + '; this 5×5×5 holds ' + c('num', '27×') + ' that, so it fills slower but loses less per item moved.', [4.5, 5.5, 6])
+    scene.text(90, tr(13, 'A 3×3×3 holds {air|16,000 mL}; this 5×5×5 holds {num|27×} that, so it fills slower but loses less per item moved.'), [4.5, 5.5, 6])
       .placeNearTarget()
     scene.idle(100)
 
     // 10 Running: Iron Block in through the I face (east), Compressed Iron Block out through the O face (west)
     runFlows(scene, 40, ['input'])
     scene.overlay.showOutline(PonderPalette.INPUT, 'in', boxes(util, [L.ifIn]), 60)
-    scene.text(130, c('block', 'Iron Block') + ' in through the ' + c('input', 'I') + ' face, ' + c('block', 'Compressed Iron Block') + ' out through the ' + c('output', 'O') + ' face.', [4.5, 5.5, 4.5])
+    scene.text(130, tr(14, '{block|Iron Block} in through the {input|I} face, {block|Compressed Iron Block} out through the {output|O} face.'), [4.5, 5.5, 4.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(40)
     item = scene.world.createItemEntity([4.5, 3.2, 4.5], [0, 0, 0], 'minecraft:iron_block')
@@ -313,7 +315,7 @@
 
     // 11 Multibuilder Tool shortcut
     scene.showControls(60, [4.5, 6.5, 4.5], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(110, 'The ' + c('block', 'Multibuilder Tool') + ' can place the whole chamber for you. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [4.5, 5.5, 2])
+    scene.text(110, tr(15, 'The {block|Multibuilder Tool} can place the whole chamber for you. {num|Sneak + right-click} it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.'), [4.5, 5.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     scene.markAsFinished()

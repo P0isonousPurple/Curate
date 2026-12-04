@@ -33,6 +33,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('thermal_evaporation', c, n, en, args)
 
   // ---- Selections. Entry: [x,y,z] or [x1,y1,z1,x2,y2,z2] (inclusive).
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
@@ -210,7 +212,7 @@
 
     // 1 What it does
     intro(scene, util, L, pipes,
-      'The ' + c('block', 'Thermal Evaporation Plant') + ' boils ' + c('water', 'Water') + ' down into ' + c('brine', 'Brine') + ', and Brine into ' + c('lithium', 'Lithium') + '.',
+      tr(1, 'The {block|Thermal Evaporation Plant} boils {water|Water} down into {brine|Brine}, and Brine into {lithium|Lithium}.'),
       [3.5, 10, 2])
 
     // 2 Base
@@ -221,7 +223,7 @@
       scene.idle(8)
     }
     scene.idle(10)
-    scene.text(90, 'Start with a ' + c('num', '4x4') + ' floor of ' + c('block', 'Thermal Evaporation Blocks') + ' and hollow walls. The inside stays empty.', [2.5, 2, 2.5])
+    scene.text(90, tr(2, 'Start with a {num|4x4} floor of {block|Thermal Evaporation Blocks} and hollow walls. The inside stays empty.'), [2.5, 2, 2.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
@@ -229,7 +231,7 @@
     scene.world.showSection(boxes(util, [L.controller]), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'part', boxes(util, [L.controller]), 80)
-    scene.text(80, 'Exactly ' + c('num', 'one') + ' ' + c('block', 'Controller') + ' goes in a wall. Its GUI shows the temperature and the output rate.', centre(L.controller))
+    scene.text(80, tr(3, 'Exactly {num|one} {block|Controller} goes in a wall. Its GUI shows the temperature and the output rate.'), centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(90)
 
@@ -240,7 +242,7 @@
     }
     scene.world.showSection(box(util, 2, 16, 2, 5, 17, 5).substract(boxes(util, L.solars)), Facing.down)
     scene.idle(15)
-    scene.text(120, 'The tower is ' + c('num', '3 to 18') + ' blocks tall and ' + c('num', 'open at the top') + '. Wall faces can be ' + c('block', 'Structural Glass') + '; the edges stay Evaporation Blocks. Taller = hotter and a bigger tank.', [2, 10, 2])
+    scene.text(120, tr(4, 'The tower is {num|3 to 18} blocks tall and {num|open at the top}. Wall faces can be {block|Structural Glass}; the edges stay Evaporation Blocks. Taller = hotter and a bigger tank.'), [2, 10, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(130)
 
@@ -250,7 +252,7 @@
     scene.overlay.showOutline(PonderPalette.INPUT, 'water', boxes(util, [L.valveWater]), 90)
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'brine', boxes(util, [L.valveBrine]), 90)
     scene.overlay.showOutline(PonderPalette.RED, 'heat', boxes(util, [L.valveHeat]), 90)
-    scene.text(90, c('block', 'Valves') + ' move fluids and heat in and out. They have no modes: any valve does any job.', centre(L.valveWater))
+    scene.text(90, tr(5, '{block|Valves} move fluids and heat in and out. They have no modes: any valve does any job.'), centre(L.valveWater))
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
@@ -259,7 +261,7 @@
     scene.idle(10)
     runFlows(scene, L, 90, ['water'])
     scene.overlay.showOutline(PonderPalette.INPUT, 'water', boxes(util, [L.valveWater]), 90)
-    scene.text(90, 'Pipe ' + c('water', 'Water') + ' into any valve. It fills the tower from the bottom.', [0.5, 2.5, 4.5])
+    scene.text(90, tr(6, 'Pipe {water|Water} into any valve. It fills the tower from the bottom.'), [0.5, 2.5, 4.5])
       .placeNearTarget().attachKeyFrame()
     for (let y = 1; y <= 15; y += 3) {
       fillWater(scene, util, L, y, y + 2)
@@ -273,7 +275,7 @@
     pipes(['brine'], true)
     scene.idle(10)
     scene.showControls(70, [6.3, 3, 4.5], 'down').rightClick().withItem('mekanism:configurator').whileSneaking()
-    scene.text(110, 'The plant ' + c('warn', "doesn't push") + ' its output. ' + c('num', 'Sneak + right-click') + ' the pipe side touching the valve with a ' + c('block', 'Configurator') + ' until it says ' + c('num', 'Pull') + '.', [6.5, 2.5, 4.5])
+    scene.text(110, tr(7, 'The plant {warn|doesn\'t push} its output. {num|Sneak + right-click} the pipe side touching the valve with a {block|Configurator} until it says {num|Pull}.'), [6.5, 2.5, 4.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(80)
     runFlows(scene, L, 60, ['water', 'brine'])
@@ -286,14 +288,14 @@
     scene.idle(15)
     runFlows(scene, L, 110, ['heat'])
     scene.overlay.showOutline(PonderPalette.RED, 'heat', boxes(util, [L.valveHeat]), 110)
-    scene.text(110, 'Heat makes it faster. Powered ' + c('block', 'Resistive Heaters') + ' next to a ' + c('block', 'Thermodynamic Conductor') + ' push ' + c('heat', 'heat') + ' in through a valve. Hot biomes help too.', [4.5, 1.5, 6.5])
+    scene.text(110, tr(8, 'Heat makes it faster. Powered {block|Resistive Heaters} next to a {block|Thermodynamic Conductor} push {heat|heat} in through a valve. Hot biomes help too.'), [4.5, 1.5, 6.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
 
     // 9 Solar
     scene.world.showSection(boxes(util, L.solars), Facing.down)
     scene.idle(20)
-    scene.text(90, c('block', 'Advanced Solar Generators') + ' on the four top corners add ' + c('heat', 'heat') + ' while they see the sun.', [2.5, 18, 2.5])
+    scene.text(90, tr(9, '{block|Advanced Solar Generators} on the four top corners add {heat|heat} while they see the sun.'), [2.5, 18, 2.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
@@ -301,12 +303,12 @@
     scene.rotateCameraY(180)
     scene.idle(25)
     runFlows(scene, L, 120, ['water', 'brine', 'heat'])
-    scene.text(110, 'When the plant forms, the ' + c('block', 'Controller') + ' shows the temperature and mB/t. Not forming? Compare with JEI\'s multiblock preview.', centre(L.controller))
+    scene.text(110, tr(10, 'When the plant forms, the {block|Controller} shows the temperature and mB/t. Not forming? Compare with JEI\'s multiblock preview.'), centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     // Multibuilder Tool (mbtool:mbtool) shortcut
     scene.showControls(60, centre(L.controller), 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(110, 'Built one by hand? The ' + c('block', 'Multibuilder Tool') + ' places a whole Evaporation Tower in one go. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', centre(L.controller))
+    scene.text(110, tr(11, 'Built one by hand? The {block|Multibuilder Tool} places a whole Evaporation Tower in one go. {num|Sneak + right-click} it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.'), centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     scene.markAsFinished()
@@ -314,14 +316,16 @@
 
   // ===================================================================================================
   // Scene 2: cura_evaporation_tiers on kubejs:cura_morethermal_small
-  let TIERS = [
-    { key: 'basic', name: 'Basic', text: 'speed keeps scaling with heat up to ' + c('num', '6,000 K') + ' (Mekanism\'s plant: 3,000 K) and it stores ' + c('num', '20,000 mB') + ' of output (Mekanism\'s: 10,000).' },
-    { key: 'advanced', name: 'Advanced', text: 'up to ' + c('num', '12,000 K') + ', ' + c('num', '80,000 mB') + ' of output.' },
-    { key: 'elite', name: 'Elite', text: 'up to ' + c('num', '24,000 K') + ', ' + c('num', '640,000 mB') + ' of output.' },
-    { key: 'ultimate', name: 'Ultimate', text: 'up to ' + c('num', '48,000 K') + ', ' + c('num', '10,240,000 mB') + ' of output.' }
-  ]
+  let TIERS = ['basic', 'advanced', 'elite', 'ultimate']
   let sceneTiers = (scene, util) => {
     let L = SMALL
+    // One text per TIERS entry, built here so tr() sees the current language
+    let tierText = [
+      tr(21, '{basic|Basic}: speed keeps scaling with heat up to {num|6,000 K} (Mekanism\'s plant: 3,000 K) and it stores {num|20,000 mB} of output (Mekanism\'s: 10,000).'),
+      tr(22, '{advanced|Advanced}: up to {num|12,000 K}, {num|80,000 mB} of output.'),
+      tr(23, '{elite|Elite}: up to {num|24,000 K}, {num|640,000 mB} of output.'),
+      tr(24, '{ultimate|Ultimate}: up to {num|48,000 K}, {num|10,240,000 mB} of output.')
+    ]
     setup(scene, util, L)
     let pipes = modelDataBlocks(scene, util, L.pipes)
     // Every MoreThermal casing block of the tower (floor, walls y1-3, corner columns y4-16, y17 ring)
@@ -340,25 +344,24 @@
     fillWater(scene, util, L, 1, 15)
     scene.idle(20)
     runFlows(scene, L, 100, ['water', 'brine', 'heat'])
-    scene.text(100, c('block', 'More Thermal Evaporation') + ' plants are built exactly like Mekanism\'s: same tower, valves, heat and solar. Use ' + c('num', 'one tier') + ' per plant.', [3.5, 10, 2])
+    scene.text(100, tr(12, '{block|More Thermal Evaporation} plants are built exactly like Mekanism\'s: same tower, valves, heat and solar. Use {num|one tier} per plant.'), [3.5, 10, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(110)
 
     // 2-5 One chapter per tier
     for (let i = 0; i < TIERS.length; i++) {
-      let t = TIERS[i]
       if (i > 0) {
-        setTier(t.key)
+        setTier(TIERS[i])
         scene.idle(10)
       }
       scene.overlay.showOutline(PonderPalette.WHITE, 'tower', box(util, 2, 0, 2, 5, 17, 5), 80)
-      scene.text(i === 0 ? 110 : 80, c(t.key, t.name) + ': ' + t.text, [2, 9, 2])
+      scene.text(i === 0 ? 110 : 80, tierText[i], [2, 9, 2])
         .placeNearTarget().attachKeyFrame()
       scene.idle(i === 0 ? 120 : 90)
     }
     // Multibuilder Tool (mbtool:mbtool) shortcut
     scene.showControls(60, [3.5, 10, 2], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(90, 'The ' + c('block', 'Multibuilder Tool') + ' has every tier of this plant too: pick the one you want from its structure list.', [3.5, 10, 2])
+    scene.text(90, tr(13, 'The {block|Multibuilder Tool} has every tier of this plant too: pick the one you want from its structure list.'), [3.5, 10, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
     scene.markAsFinished()
@@ -373,13 +376,13 @@
 
     // 1 What it is
     intro(scene, util, L, pipes,
-      'A ' + c('num', 'Large') + ' plant is a ' + c('num', '9x9 octagon') + ' with ' + c('num', '6x') + ' the performance of a 4x4 plant of the same tier.',
+      tr(14, 'A {num|Large} plant is a {num|9x9 octagon} with {num|6x} the performance of a 4x4 plant of the same tier.'),
       [6.5, 10, 2])
 
     // 2 Floor
     scene.world.showSection(boxes(util, L.casingFloor), Facing.down)
     scene.idle(15)
-    scene.text(90, 'The floor, walls and top each follow a ' + c('num', 'fixed shape') + '. Copy it from here or from JEI\'s multiblock preview.', [6.5, 1, 6.5])
+    scene.text(90, tr(15, 'The floor, walls and top each follow a {num|fixed shape}. Copy it from here or from JEI\'s multiblock preview.'), [6.5, 1, 6.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
@@ -394,7 +397,7 @@
     scene.overlay.showOutline(PonderPalette.INPUT, 'water', boxes(util, [L.valveWater]), 80)
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'brine', boxes(util, [L.valveBrine]), 80)
     scene.overlay.showOutline(PonderPalette.RED, 'heat', boxes(util, [L.valveHeat]), 80)
-    scene.text(80, 'Same parts as before: one ' + c('block', 'Controller') + ', ' + c('block', 'Valves') + ' anywhere in the walls.', centre(L.controller))
+    scene.text(80, tr(16, 'Same parts as before: one {block|Controller}, {block|Valves} anywhere in the walls.'), centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(90)
 
@@ -404,7 +407,7 @@
       scene.idle(4)
     }
     scene.idle(10)
-    scene.text(70, 'At least ' + c('num', '5') + ' and up to ' + c('num', '18') + ' blocks tall.', [2, 10, 6.5])
+    scene.text(70, tr(17, 'At least {num|5} and up to {num|18} blocks tall.'), [2, 10, 6.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(80)
 
@@ -413,7 +416,7 @@
     scene.idle(15)
     scene.world.showSection(boxes(util, L.solars), Facing.down)
     scene.idle(15)
-    scene.text(90, 'The top is a ' + c('num', 'smaller ring') + '. The ' + c('block', 'Solar Generators') + ' sit on its four inner corners.', [3.5, 18, 3.5])
+    scene.text(90, tr(18, 'The top is a {num|smaller ring}. The {block|Solar Generators} sit on its four inner corners.'), [3.5, 18, 3.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
@@ -428,12 +431,12 @@
       fillWater(scene, util, L, y, y + 2)
       scene.idle(8)
     }
-    scene.text(90, 'Pipes, ' + c('num', 'Pull') + ' on the output and ' + c('heat', 'heat') + ' work just like on the small plant.', [10.5, 2.5, 6.5])
+    scene.text(90, tr(19, 'Pipes, {num|Pull} on the output and {heat|heat} work just like on the small plant.'), [10.5, 2.5, 6.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
     // Multibuilder Tool (mbtool:mbtool) shortcut
     scene.showControls(60, [6.5, 10, 2], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(80, 'No need to copy the shape block by block: the ' + c('block', 'Multibuilder Tool') + ' has the large plant in every tier.', [6.5, 10, 2])
+    scene.text(80, tr(20, 'No need to copy the shape block by block: the {block|Multibuilder Tool} has the large plant in every tier.'), [6.5, 10, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(90)
     scene.markAsFinished()

@@ -34,6 +34,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('menril', c, n, en, args)
 
   // ---- Selections. Entry: [x,y,z] or [x1,y1,z1,x2,y2,z2] (inclusive).
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
@@ -130,7 +132,7 @@
     // 1 Menril
     scene.world.showSection(sq.add(basin), Facing.down)
     scene.idle(15)
-    scene.text(80, c('log', 'Menril Logs') + ' are full of ' + c('resin', 'Menril Resin') + '. Squeeze it out and let it dry into ' + c('crystal', 'Crystallized Menril') + '.', [3, 2, 2.5])
+    scene.text(80, tr(1, '{log|Menril Logs} are full of {resin|Menril Resin}. Squeeze it out and let it dry into {crystal|Crystallized Menril}.'), [3, 2, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(90)
@@ -140,13 +142,13 @@
     // 2 Load it
     scene.overlay.showOutline(PonderPalette.WHITE, 'sq', sq, 60)
     scene.showControls(60, [3.5, 2, 2.5], 'down').rightClick().withItem('integrateddynamics:menril_log')
-    scene.text(60, 'Right-click the ' + c('block', 'Squeezer') + ' with a ' + c('log', 'Menril Log') + ' to put it in.', [3.5, 1.5, 2.5])
+    scene.text(60, tr(2, 'Right-click the {block|Squeezer} with a {log|Menril Log} to put it in.'), [3.5, 1.5, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(70)
 
     // 3 Jump: height 1 (plate at the top) -> 7 (bottom), one step per jump
-    scene.text(110, 'Now jump on it. Every jump pushes the plate down a step: after ' + c('num', '6 jumps') + ' it hits the bottom and the log is squeezed.', [3.5, 2, 2.5])
+    scene.text(110, tr(3, 'Now jump on it. Every jump pushes the plate down a step: after {num|6 jumps} it hits the bottom and the log is squeezed.'), [3.5, 2, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(20)
@@ -160,21 +162,21 @@
     // 4 Into the basin: resin leaves along the squeezer's axis, into a tank on either end
     scene.world.showSection(basin, Facing.down)
     scene.idle(15)
-    scene.text(90, 'The ' + c('resin', 'Menril Resin') + ' runs out of the ends of the ' + c('block', 'Squeezer') + ' into a tank there, like a ' + c('block', 'Drying Basin') + '.', [2.5, 1.8, 2.5])
+    scene.text(90, tr(4, 'The {resin|Menril Resin} runs out of the ends of the {block|Squeezer} into a tank there, like a {block|Drying Basin}.'), [2.5, 1.8, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     flow(scene, 'resin', [3.1, 1.4, 2.5], [-0.04, 0, 0], 60, 15)
     scene.idle(100)
 
     // 5 Drying, then take it out and reset the plate
-    scene.text(90, 'After ' + c('num', '7.5 seconds') + ' the ' + c('num', '1000 mB') + ' of resin has dried into a ' + c('crystal', 'Block of Crystallized Menril') + '. Right-click to take it out.', [2.5, 1.8, 2.5])
+    scene.text(90, tr(5, 'After {num|7.5 seconds} the {num|1000 mB} of resin has dried into a {crystal|Block of Crystallized Menril}. Right-click to take it out.'), [2.5, 1.8, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(50)
     scene.effects.indicateSuccess(util.grid.at(2, 1, 2))
     scene.showControls(40, [2.5, 2, 2.5], 'down').rightClick()
     scene.idle(50)
-    scene.text(70, 'A ' + c('energy', 'redstone pulse') + ' resets the ' + c('block', 'Squeezer') + "'s plate for the next log.", [3.5, 1.8, 2.5])
+    scene.text(70, tr(6, 'A {energy|redstone pulse} resets the {block|Squeezer}\'s plate for the next log.'), [3.5, 1.8, 2.5])
       .placeNearTarget()
     scene.idle(20)
     scene.effects.indicateRedstone(util.grid.at(3, 1, 2))
@@ -245,7 +247,7 @@
     pipes('all', true)
     setLit(scene, util, true)
     scene.idle(15)
-    scene.text(90, 'The ' + c('block', 'Mechanical Squeezer') + ' and ' + c('block', 'Mechanical Drying Basin') + ' do the same job on power, about ' + c('num', '10x') + ' faster. Logs go in, ' + c('crystal', 'Crystallized Menril') + ' comes out. No jumping.', [3, 2.5, 2.5])
+    scene.text(90, tr(7, 'The {block|Mechanical Squeezer} and {block|Mechanical Drying Basin} do the same job on power, about {num|10x} faster. Logs go in, {crystal|Crystallized Menril} comes out. No jumping.'), [3, 2.5, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     flows.log(scene, 90)
@@ -261,7 +263,7 @@
     // 2 Mechanical Squeezer
     scene.world.showSection(at(L.squeezer), Facing.down)
     scene.idle(15)
-    scene.text(100, 'The ' + c('block', 'Mechanical Squeezer') + ' turns one ' + c('log', 'Menril Log') + ' into ' + c('num', '1000 mB') + ' of ' + c('resin', 'Menril Resin') + ' plus ' + c('num', '2-4') + ' ' + c('crystal', 'Crystallized Menril Chunks') + ', in under a second.', [3.5, 2.5, 2.5])
+    scene.text(100, tr(8, 'The {block|Mechanical Squeezer} turns one {log|Menril Log} into {num|1000 mB} of {resin|Menril Resin} plus {num|2-4} {crystal|Crystallized Menril Chunks}, in under a second.'), [3.5, 2.5, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
@@ -270,12 +272,12 @@
     scene.world.showSection(at(L.basin), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'basin', at(L.basin), 100)
-    scene.text(100, 'Turn on ' + c('num', 'Auto-eject Fluid') + ' in the squeezer\'s menu and it pushes the resin into the ' + c('block', 'Mechanical Drying Basin') + ' next to it.', [2.5, 2.5, 2.5])
+    scene.text(100, tr(9, 'Turn on {num|Auto-eject Fluid} in the squeezer\'s menu and it pushes the resin into the {block|Mechanical Drying Basin} next to it.'), [2.5, 2.5, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     flows.resin(scene, 100)
     scene.idle(110)
-    scene.text(70, 'Every ' + c('num', '1000 mB') + ' becomes one ' + c('crystal', 'Block of Crystallized Menril') + '.', [2.5, 2.5, 2.5])
+    scene.text(70, tr(10, 'Every {num|1000 mB} becomes one {crystal|Block of Crystallized Menril}.'), [2.5, 2.5, 2.5])
       .placeNearTarget()
     scene.idle(80)
 
@@ -287,7 +289,7 @@
     pipes(['cables'], true)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.RED, 'power', boxes(util, L.pipes.cables).add(at(L.cube)), 100)
-    scene.text(100, 'Both machines run on ' + c('energy', 'FE') + ', ' + c('num', '80 FE/t') + ' each while working. Any cable and power source will do.', [3.5, 2.5, 3.5])
+    scene.text(100, tr(11, 'Both machines run on {energy|FE}, {num|80 FE/t} each while working. Any cable and power source will do.'), [3.5, 2.5, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     flows.energy(scene, 100)
@@ -304,7 +306,7 @@
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.INPUT, 'in', boxes(util, L.pipes.input).add(at(L.chestIn)), 120)
     scene.showControls(50, [4.5, 2.7, 2.2], 'down').rightClick().withItem('mekanism:configurator').whileSneaking()
-    scene.text(120, 'A ' + c('block', 'Logistical Transporter') + ' on the input chest: ' + c('num', 'sneak + right-click') + ' the side facing the chest with a ' + c('block', 'Configurator') + ' until it says ' + c('num', 'Pull') + '. It feeds the ' + c('log', 'logs') + ' into the squeezer.', [4.5, 2.5, 2.5])
+    scene.text(120, tr(12, 'A {block|Logistical Transporter} on the input chest: {num|sneak + right-click} the side facing the chest with a {block|Configurator} until it says {num|Pull}. It feeds the {log|logs} into the squeezer.'), [4.5, 2.5, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     flows.log(scene, 120)
@@ -317,7 +319,7 @@
     scene.world.showSection(at(L.chestOut), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'out', boxes(util, L.pipes.output).add(at(L.chestOut)), 120)
-    scene.text(120, 'The machines don\'t push their items out. A transporter under each one, with its top side set to ' + c('num', 'Pull') + ', takes the ' + c('crystal', 'chunks') + ' and ' + c('crystal', 'blocks') + ' to the output chest.', [2.5, 1.5, 2.5])
+    scene.text(120, tr(13, 'The machines don\'t push their items out. A transporter under each one, with its top side set to {num|Pull}, takes the {crystal|chunks} and {crystal|blocks} to the output chest.'), [2.5, 1.5, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     flows.chunks(scene, 120)
@@ -327,14 +329,14 @@
     scene.idle(130)
     scene.overlay.showOutline(PonderPalette.RED, 'none', util.select.position(3, 1, 2), 90)
     scene.showControls(50, [3.9, 1.5, 2.5], 'right').rightClick().withItem('mekanism:configurator').whileSneaking()
-    scene.text(90, 'Set the east side of the transporter under the squeezer to ' + c('num', 'None') + ', or the chunks go into the input chest.', [3.9, 1.5, 2.5])
+    scene.text(90, tr(14, 'Set the east side of the transporter under the squeezer to {num|None}, or the chunks go into the input chest.'), [3.9, 1.5, 2.5])
       .placeNearTarget()
     flows.chunks(scene, 90)
     flows.blocks(scene, 90)
     scene.idle(100)
 
     // 7 Running
-    scene.text(100, 'Each ' + c('log', 'log') + ' ends up as one ' + c('crystal', 'Block of Crystallized Menril') + ' plus ' + c('num', '2-4') + ' ' + c('crystal', 'chunks') + '. Keep the input chest stocked and it runs on its own.', [3, 2.5, 2.5])
+    scene.text(100, tr(15, 'Each {log|log} ends up as one {crystal|Block of Crystallized Menril} plus {num|2-4} {crystal|chunks}. Keep the input chest stocked and it runs on its own.'), [3, 2.5, 2.5])
       .placeNearTarget()
       .attachKeyFrame()
     flows.log(scene, 100)

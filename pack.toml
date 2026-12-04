@@ -1,12 +1,12 @@
 name = "Curate"
 author = "PoisonousPurple"
-version = "0.1.10"
+version = "0.1.11"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d3ae4d7dd50b04c7e80ea39984fba1e9d2b29e20783bb69aa6e81dc7e99d351e"
+hash = "7ab5dfd8a33431213349e7702a5e5e4cef0621d095588573fc84efe9a3677030"
 
 [versions]
 minecraft = "1.21.1"

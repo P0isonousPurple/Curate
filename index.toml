@@ -1686,7 +1686,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "adf29e0d7c85811b1bb5b7ce8897f2e0ec71031dbbca5e70a195987a3eab8689"
+hash = "01193f88cf256a8e421f4a398740908dfb2f0fb9f2d2f6bb7c0ded47fc45625f"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -1726,7 +1726,7 @@ hash = "149a42467772f91ac649c439e25a1b854eb1726a0b4be82fc0d387777d12eb9e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
-hash = "67c2f4c26a0cf41d2bca63c8c1283c36df34130fd9b1aa687544c935c6c00662"
+hash = "c72e82818f6ffd511102399a217c197b4d79a368b372ee79de637ded4d003bdb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apothic_spawners.snbt"
@@ -1754,7 +1754,7 @@ hash = "23639194cf4a149d7d832e0df4a78d1bc5ce370f6d4176aefc68eed88af33f27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/curators_machines.snbt"
-hash = "c9dfd117fd978594bbef652ca7b1a583789b5200bd15023f6b55361877261042"
+hash = "10289138ad91adbe0db3d635fefcd14336258e40af1a02e98aa431c0f28dfe6d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/extra_powerful_mekanism.snbt"
@@ -1817,8 +1817,12 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "4ee7de2ed0230435c1331d601eaf02d75c18984fba73cac13fa0b2426ae37bd4"
 
 [[files]]
+file = "config/ftbquests/quests/lang/de_de.snbt"
+hash = "fca379b73ad8eda4e1128b695f98a967f55d52cf866df8b9823b6e6dfd13e1f3"
+
+[[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2d032db765e80bfda701edb13f1e5fa1c28be26f35af52687c7fd30b559cc4f6"
+hash = "281d758235f83f4106db57c039fea9afaebb731b112f3d9bb883ecf1c4d557e3"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2154,7 +2158,7 @@ hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
 
 [[files]]
 file = "config/kubejsstudio.json"
-hash = "31cc60f50122b00ad8f9a43e105124a1d97902fa602ed498317063f8007ae6f5"
+hash = "124ff0170cfcee6111094a4074eb5273fa4a4e1e711f7a3c7f6809cb97d55289"
 
 [[files]]
 file = "config/kubejsstudio/pending.json"
@@ -2597,8 +2601,12 @@ file = "config/ok_zoomer/config.json5"
 hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
 
 [[files]]
+file = "config/overloadedarmorbar-client.toml"
+hash = "eb884c5f76913c93dcdc0fe5d0ec96850d637d900d5242aedd6c6f5f3cc55971"
+
+[[files]]
 file = "config/packetfixer.properties"
-hash = "e3af29a80969824ae454723ee7b6098a6435fcd030bb12573ff578a477cfaedc"
+hash = "e68f8b253b83c57990458f03732bb3817c76ef62899390ec7eec29da472565c5"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -5119,6 +5127,10 @@ file = "kubejs/assets/ftbquests/models/item/book.json"
 hash = "0c4ff42813d7b5fa209897be46dcb1c4f103003690cf476c9424fc67a7932998"
 
 [[files]]
+file = "kubejs/assets/kubejs/lang/de_de.json"
+hash = "e0f6da27419e1b4e8948c392df8688d8f5b982e2e493f9956a1057dddf1997bc"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "e443c410a47b057ec9bac0f7690d7c34f40de933797aafde823020959ad74999"
 
@@ -5712,47 +5724,47 @@ hash = "58ee049a0a31b0f139e19dc71603fe1532852354c95e1d3af1d1bbbd50af3cab"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/boiler.js"
-hash = "d59f7ed11425451a50f853f16f5d3e92e53977f7621d728b748707800c5233c5"
+hash = "ac0243ad96e682babea193f710121b567d28cae4f6ae438d0ce4995fa52b2319"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/curatio_assembly.js"
-hash = "92cd467af1f7edfddaa8470b8f7a6c31220e4056ce22e84420c38fd05ed8664c"
+hash = "f3cac65b6cc8b7505f1d04aaeaa27aa556ce0f9f3c5048250c486608cd40ef81"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/data_center.js"
-hash = "503005f063211832ce36fc7537ae6ee3bfec02e7bcb14ddc7f4abc2e77ab9d79"
+hash = "8fd24280a92037620cc91b643e3ed732355ab9795913ec2c2c62992c49616d82"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/fission_reactor.js"
-hash = "07cfe8da6c5550ec21ef90c4c606a69eddede5de092e460e67599e131f8c664e"
+hash = "d33c5844fade8284b7f69a75dd80aa5eb51f1c7fe6c742eaac1a0b2ec508497e"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/fusion_reactor.js"
-hash = "4992e19ddcece222f540b6e9482f12995188e29ff956a32f82e68ced3e55e13f"
+hash = "b624ac82f7c080aa488f88a5b3e19f6dd4c4d6662ec381cb85314325665ed9ed"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/id_storage.js"
-hash = "8442e24e4440cccff3bef985776a085abc960f8891e62dbf8d5940b1250a0483"
+hash = "721dab41fe56cc23a135710790ea11749c7cc9fdff756ae10004eabf688aefe2"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/industrial_turbine.js"
-hash = "773c085b97b21a470937b943d7a8c0f558ab65b3febbb9ace8fb4d4fd51755e7"
+hash = "d936e40bbec09affb59176a8b5ad9ad0d01a7e1bc65171d512c196cddd871c39"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/menril.js"
-hash = "fff1508cbe41fe6452a1278480b381dc53cd5aebf46ca289e578e1b3b4053f6c"
+hash = "4a91e00c484f5734c9b579b1d630cdfe78836db6ba9d7d5f50444bdfbcbdd03c"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/ore_processing.js"
-hash = "63b83985df6e22a8ac9bcda37c3172e7719af24e2d636b8626c4097d140e2e7d"
+hash = "98dbea9adb8083d33b662a8315d8997fe9289dd879cfe6a7e4af0305b56b3987"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/pressure_chamber.js"
-hash = "b735d409130d2b852f42a315146b83b77de57dd2a2ffcbfb779fa7f256953c57"
+hash = "31d2ef293f4dcad2b26d10afc1ec2b20a0394d3a7d5191b92644726ec231adf0"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/sps.js"
-hash = "e98afc5d5c87b50ad9577f022b7facb961cb4fc41f587c0c376f57c0bca4ad13"
+hash = "afa3f007ee798796e8170e6c28d83f775b0dd9caad54e38510c359b9e3fc55d0"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/tags.js"
@@ -5760,7 +5772,7 @@ hash = "d4c5681cf506a5f5e5a8eeb809e3fdc305ca41146f581efac060bb2fbc56c01b"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/thermal_evaporation.js"
-hash = "e38fa4916caaf43810eca767618f0b8b6bd60e64423f404fd1ea26724b47703b"
+hash = "f2cf3d927adbe11e31647741803155f9448d5d48dca780d7798a44e8d3010d73"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips/mekanism.js"
@@ -5963,6 +5975,10 @@ file = "kubejs/server_scripts/recipes/mods/allthemodium.js"
 hash = "0bbc85237244799b3c0d519be71954f04783151b734acf5d9df8eb4ff53e61da"
 
 [[files]]
+file = "kubejs/server_scripts/recipes/mods/avaritia.js"
+hash = "3532d942e875d14f721ac4750f833ac944f1573dbdc4a9921f028ca316b68e2f"
+
+[[files]]
 file = "kubejs/server_scripts/recipes/mods/create.js"
 hash = "583b70e27daf90a72827182cd8b1be7b80425d8e1394f8883148d0ba113924ff"
 
@@ -6027,8 +6043,16 @@ file = "kubejs/startup_scripts/curators_machines.js"
 hash = "a025c0dedde8f6b7e7156d0d4ae7e10097c5edca625152a5c8f672e4678af18d"
 
 [[files]]
+file = "kubejs/startup_scripts/kubejsstudio/item_properties.js"
+hash = "687d4d5f2ef8a5ea1d8d066cd880700cf59ad0feb69ce03aa645772b48adfdc6"
+
+[[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "a57e89ae254e557cc72a582b88841bdd1bb012850d90275d14661f44a3b205fd"
+
+[[files]]
+file = "kubejs/startup_scripts/ponder_lang.js"
+hash = "21dc988713b61e6841490ea51d628ac3f25320ac7814461d7e4dc7519fc05c36"
 
 [[files]]
 file = "kubejs/startup_scripts/vision_potions.js"
@@ -7006,6 +7030,11 @@ metafile = true
 [[files]]
 file = "mods/ok-zoomer.pw.toml"
 hash = "55ef06345f5e222d564229ff9a2ee536d048d9ac2833de71d887d44b4dafd818"
+metafile = true
+
+[[files]]
+file = "mods/overloaded-armor-bar.pw.toml"
+hash = "21efe2d869c14907ab1d7e0563bcba29ba581cbdc279c3560abe23c84f199d28"
 metafile = true
 
 [[files]]

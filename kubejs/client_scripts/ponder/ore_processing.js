@@ -32,6 +32,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('ore_processing', c, n, en, args)
 
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
   let at = (util, x, y, z) => util.select.position(x, y, z)
@@ -165,11 +167,11 @@
         placeInput(scene, util, 4)
 
         // 1 What it does
-        intro(scene, util, Z.enrich, c('t2', '2x:') + ' ' + c('machine', 'Enrichment Chamber') + ' turns 1 ' + c('ore', 'Ore') + ' into 2 Dusts, an ' + c('machine', 'Energized Smelter') + ' turns them into ' + c('ingot', 'Ingots') + '.')
+        intro(scene, util, Z.enrich, tr(1, '{t2|2x:} {machine|Enrichment Chamber} turns 1 {ore|Ore} into 2 Dusts, an {machine|Energized Smelter} turns them into {ingot|Ingots}.'))
 
         // 2 Silk Touch
         scene.showControls(80, [2.5, 2.2, 3.5], 'down').withItem('minecraft:iron_ore')
-        scene.text(80, 'Feed it ' + c('ore', 'ore blocks') + ', not raw ore: 1 Ore gives 2 Dusts, but 3 Raw Ore only 4. Mine your ores with ' + c('t5', 'Silk Touch') + '.', [2.5, 1.5, 3.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, tr(2, 'Feed it {ore|ore blocks}, not raw ore: 1 Ore gives 2 Dusts, but 3 Raw Ore only 4. Mine your ores with {t5|Silk Touch}.'), [2.5, 1.5, 3.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
 
         // 3 Enrichment Chamber + input
@@ -178,7 +180,7 @@
         scene.world.showSection(inputSel(util, 4), Facing.down)
         scene.idle(15)
         itemFlow(scene, 'ore', 4, 60)
-        scene.text(80, 'Ores go in through any side set to ' + c('input', 'Input') + ' (red) in the Side Config: a Hopper, a pipe or a Digital Miner.', [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, tr(3, 'Ores go in through any side set to {input|Input} (red) in the Side Config: a Hopper, a pipe or a Digital Miner.'), [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
 
         // 4 Smelter + chest
@@ -186,18 +188,18 @@
         scene.idle(10)
         scene.world.showSection(at(util, 2, 1, 1), Facing.down)
         scene.idle(15)
-        scene.text(70, 'Place the ' + c('machine', 'Energized Smelter') + ' right against it, and a Chest after that. No pipes needed.', [3, 1.5, 2.5]).placeNearTarget().attachKeyFrame()
+        scene.text(70, tr(4, 'Place the {machine|Energized Smelter} right against it, and a Chest after that. No pipes needed.'), [3, 1.5, 2.5]).placeNearTarget().attachKeyFrame()
         scene.idle(80)
 
         // 5 Side config + auto-eject
-        sideConfig(scene, util, Z.enrich, 'Side Config: set the face touching the next block to ' + c('output', 'Output') + ' (dark blue) and turn on ' + c('machine', 'Auto-Eject') + '. Do it on both machines.')
+        sideConfig(scene, util, Z.enrich, tr(5, 'Side Config: set the face touching the next block to {output|Output} (dark blue) and turn on {machine|Auto-Eject}. Do it on both machines.'))
 
         // 6 Power
-        scene.text(80, 'Every machine also needs power: a Universal Cable or an Energy Cube on any free side.', [2.5, 1.5, 2.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, tr(6, 'Every machine also needs power: a Universal Cable or an Energy Cube on any free side.'), [2.5, 1.5, 2.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
 
         // 7 Running
-        running(scene, util, Z.enrich, '1 ' + c('ore', 'Ore') + ' → 2 ' + c('ingot', 'Ingots'))
+        running(scene, util, Z.enrich, tr(7, '1 {ore|Ore} → 2 {ingot|Ingots}'))
   }
 
     // ---------------------------------------------------------------- 3x
@@ -206,13 +208,13 @@
         placeInput(scene, util, 6)
 
         // 1 What it does
-        intro(scene, util, Z.purif, c('t3', '3x:') + ' Ore → ' + c('machine', 'Purification Chamber') + ' → Clumps → ' + c('machine', 'Crusher') + ' → Dirty Dust → ' + c('machine', 'Enrichment Chamber') + ' → Dust → ' + c('machine', 'Smelter') + ' → ' + c('ingot', 'Ingot'))
+        intro(scene, util, Z.purif, tr(8, '{t3|3x:} Ore → {machine|Purification Chamber} → Clumps → {machine|Crusher} → Dirty Dust → {machine|Enrichment Chamber} → Dust → {machine|Smelter} → {ingot|Ingot}'))
 
         // 2 Start from the 2x line
         placeInput(scene, util, 4)
         scene.world.showSection(lineSel(util, 4), Facing.down)
         scene.idle(20)
-        scene.text(70, 'Start with your ' + c('t2', '2x') + ' line: it stays the end of every higher tier.', [3, 1.5, 3.5]).placeNearTarget().attachKeyFrame()
+        scene.text(70, tr(9, 'Start with your {t2|2x} line: it stays the end of every higher tier.'), [3, 1.5, 3.5]).placeNearTarget().attachKeyFrame()
         scene.idle(80)
 
         // 3 Crusher
@@ -220,7 +222,7 @@
         scene.world.showSection(machine(util, Z.crusher), Facing.down)
         scene.idle(20)
         scene.overlay.showOutline(PonderPalette.WHITE, 'new', machine(util, Z.crusher), 80)
-        scene.text(80, 'The ' + c('machine', 'Crusher') + ' turns Clumps into Dirty Dust. The ' + c('machine', 'Enrichment Chamber') + ' cleans Dirty Dust into Dust.', [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, tr(10, 'The {machine|Crusher} turns Clumps into Dirty Dust. The {machine|Enrichment Chamber} cleans Dirty Dust into Dust.'), [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
 
         // 4 Purification Chamber
@@ -229,19 +231,19 @@
         scene.world.showSection(inputSel(util, 6), Facing.down)
         scene.idle(15)
         scene.overlay.showOutline(PonderPalette.WHITE, 'new', machine(util, Z.purif), 80)
-        scene.text(80, 'The ' + c('machine', 'Purification Chamber') + ' turns 1 ' + c('ore', 'Ore') + ' into 3 Clumps, using ' + c('oxygen', 'Oxygen') + '.', [3, 1.5, 5.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, tr(11, 'The {machine|Purification Chamber} turns 1 {ore|Ore} into 3 Clumps, using {oxygen|Oxygen}.'), [3, 1.5, 5.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
 
         // 5 Oxygen tank
         tankIn(scene, util, Z.purif, 'oxygen', PonderPalette.RED,
-          c('oxygen', 'Oxygen') + ' comes from an ' + c('machine', 'Electrolytic Separator') + ' (' + c('water', 'Water') + ' → Hydrogen + ' + c('oxygen', 'Oxygen') + '). Store it in a ' + c('machine', 'Chemical Tank') + '.',
-          'Tank on top: bottom face to ' + c('output', 'Output') + ', ' + c('machine', 'Auto-Eject') + ' on. No tube needed.')
+          tr(12, '{oxygen|Oxygen} comes from an {machine|Electrolytic Separator} ({water|Water} → Hydrogen + {oxygen|Oxygen}). Store it in a {machine|Chemical Tank}.'),
+          tr(13, 'Tank on top: bottom face to {output|Output}, {machine|Auto-Eject} on. No tube needed.'))
 
         // 6 Side config
-        sideConfig(scene, util, Z.purif, 'Each machine: the face toward the next one on ' + c('output', 'Output') + ', ' + c('machine', 'Auto-Eject') + ' on.')
+        sideConfig(scene, util, Z.purif, tr(14, 'Each machine: the face toward the next one on {output|Output}, {machine|Auto-Eject} on.'))
 
         // 7 Running
-        running(scene, util, Z.purif, '1 ' + c('ore', 'Ore') + ' → 3 ' + c('ingot', 'Ingots'))
+        running(scene, util, Z.purif, tr(15, '1 {ore|Ore} → 3 {ingot|Ingots}'))
   }
 
     // ---------------------------------------------------------------- 4x
@@ -250,13 +252,13 @@
         placeInput(scene, util, 7)
 
         // 1 What it does
-        intro(scene, util, Z.inject, c('t4', '4x:') + ' the ' + c('machine', 'Chemical Injection Chamber') + ' goes in front of the ' + c('t3', '3x') + ' line: Ore → Shards → Clumps → Dirty Dust → Dust → ' + c('ingot', 'Ingot'))
+        intro(scene, util, Z.inject, tr(16, '{t4|4x:} the {machine|Chemical Injection Chamber} goes in front of the {t3|3x} line: Ore → Shards → Clumps → Dirty Dust → Dust → {ingot|Ingot}'))
 
         // 2 Start from the 3x line
         placeInput(scene, util, 6)
         scene.world.showSection(lineSel(util, 6), Facing.down)
         scene.idle(20)
-        scene.text(60, 'Start with your ' + c('t3', '3x') + ' line.', [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
+        scene.text(60, tr(17, 'Start with your {t3|3x} line.'), [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
         scene.idle(70)
 
         // 3 Injection Chamber
@@ -266,21 +268,21 @@
         scene.world.showSection(inputSel(util, 7), Facing.down)
         scene.idle(15)
         scene.overlay.showOutline(PonderPalette.WHITE, 'new', machine(util, Z.inject), 90)
-        scene.text(90, 'The ' + c('machine', 'Chemical Injection Chamber') + ' turns 1 ' + c('ore', 'Ore') + ' into 4 Shards. The ' + c('machine', 'Purification Chamber') + ' turns each Shard into a Clump.', [3, 1.5, 6.5]).placeNearTarget().attachKeyFrame()
+        scene.text(90, tr(18, 'The {machine|Chemical Injection Chamber} turns 1 {ore|Ore} into 4 Shards. The {machine|Purification Chamber} turns each Shard into a Clump.'), [3, 1.5, 6.5]).placeNearTarget().attachKeyFrame()
         scene.idle(100)
 
         // 4 HCl tank
         tankIn(scene, util, Z.inject, 'hcl', PonderPalette.GREEN,
-          'It needs ' + c('hcl', 'Hydrogen Chloride') + ' in a ' + c('machine', 'Chemical Tank') + '. The Hydrogen Chloride quest shows how to make it.',
-          'Same as the ' + c('oxygen', 'Oxygen') + ' tank: bottom face to ' + c('output', 'Output') + ', ' + c('machine', 'Auto-Eject') + ' on.')
+          tr(19, 'It needs {hcl|Hydrogen Chloride} in a {machine|Chemical Tank}. The Hydrogen Chloride quest shows how to make it.'),
+          tr(20, 'Same as the {oxygen|Oxygen} tank: bottom face to {output|Output}, {machine|Auto-Eject} on.'))
 
         // 5 Bottleneck
         scene.overlay.showOutline(PonderPalette.RED, 'slow', box(util, 2, 1, 2, 2, 1, 5), 90)
-        scene.text(90, 'Every machine after it now handles 4 items per ore, so they become the bottleneck. Factories and Speed Upgrades fix that (see Scaling up).', [3, 1.5, 3.5]).placeNearTarget().attachKeyFrame()
+        scene.text(90, tr(21, 'Every machine after it now handles 4 items per ore, so they become the bottleneck. Factories and Speed Upgrades fix that (see Scaling up).'), [3, 1.5, 3.5]).placeNearTarget().attachKeyFrame()
         scene.idle(100)
 
         // 6 Running
-        running(scene, util, Z.inject, '1 ' + c('ore', 'Ore') + ' → 4 ' + c('ingot', 'Ingots'))
+        running(scene, util, Z.inject, tr(22, '1 {ore|Ore} → 4 {ingot|Ingots}'))
   }
 
     // ---------------------------------------------------------------- 5x
@@ -289,13 +291,13 @@
         placeInput(scene, util, 10)
 
         // 1 What it does
-        intro(scene, util, Z.dissolve, c('t5', '5x:') + ' the full Mekanism ore line. Three chemical machines go in front of the ' + c('t4', '4x') + ' line.')
+        intro(scene, util, Z.dissolve, tr(23, '{t5|5x:} the full Mekanism ore line. Three chemical machines go in front of the {t4|4x} line.'))
 
         // 2 Start from the 4x line
         placeInput(scene, util, 7)
         scene.world.showSection(lineSel(util, 7), Facing.down)
         scene.idle(20)
-        scene.text(60, 'Start with your ' + c('t4', '4x') + ' line.', [3, 1.5, 5.5]).placeNearTarget().attachKeyFrame()
+        scene.text(60, tr(24, 'Start with your {t4|4x} line.'), [3, 1.5, 5.5]).placeNearTarget().attachKeyFrame()
         scene.idle(70)
 
         // 3 Crystallizer
@@ -303,18 +305,18 @@
         scene.world.showSection(machine(util, Z.cryst), Facing.down)
         scene.idle(20)
         scene.overlay.showOutline(PonderPalette.WHITE, 'new', machine(util, Z.cryst), 90)
-        scene.text(90, 'The ' + c('machine', 'Chemical Crystallizer') + ' grows 1 Crystal from 200 mB ' + c('clean', 'Clean Slurry') + ': 5 Crystals per ore. The Injection Chamber turns each Crystal into a Shard.', [3, 1.5, 7.5]).placeNearTarget().attachKeyFrame()
+        scene.text(90, tr(25, 'The {machine|Chemical Crystallizer} grows 1 Crystal from 200 mB {clean|Clean Slurry}: 5 Crystals per ore. The Injection Chamber turns each Crystal into a Shard.'), [3, 1.5, 7.5]).placeNearTarget().attachKeyFrame()
         scene.idle(100)
 
         // 4 Washer + water tank
         scene.world.showSection(machine(util, Z.washer), Facing.down)
         scene.idle(20)
         scene.overlay.showOutline(PonderPalette.WHITE, 'new', machine(util, Z.washer), 80)
-        scene.text(80, 'The ' + c('machine', 'Chemical Washer') + ' washes ' + c('dirty', 'Dirty Slurry') + ' into ' + c('clean', 'Clean Slurry') + ', using 5 mB ' + c('water', 'Water') + ' per mB.', [3, 1.5, 8.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, tr(26, 'The {machine|Chemical Washer} washes {dirty|Dirty Slurry} into {clean|Clean Slurry}, using 5 mB {water|Water} per mB.'), [3, 1.5, 8.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
         tankIn(scene, util, Z.washer, 'water', PonderPalette.BLUE,
-          c('water', 'Water') + ' from a ' + c('machine', 'Fluid Tank') + ' on top (or any water supply).',
-          'Bottom face to ' + c('output', 'Output') + ', ' + c('machine', 'Auto-Eject') + ' on. No pump needed.')
+          tr(27, '{water|Water} from a {machine|Fluid Tank} on top (or any water supply).'),
+          tr(28, 'Bottom face to {output|Output}, {machine|Auto-Eject} on. No pump needed.'))
 
         // 5 Dissolution Chamber + acid tank + input
         scene.world.showSection(machine(util, Z.dissolve), Facing.down)
@@ -322,21 +324,21 @@
         scene.world.showSection(inputSel(util, 10), Facing.down)
         scene.idle(15)
         scene.overlay.showOutline(PonderPalette.WHITE, 'new', machine(util, Z.dissolve), 80)
-        scene.text(80, 'The ' + c('machine', 'Chemical Dissolution Chamber') + ' dissolves 1 ' + c('ore', 'Ore') + ' into 1000 mB ' + c('dirty', 'Dirty Slurry') + ', using ' + c('acid', 'Sulfuric Acid') + '.', [3, 1.5, 9.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, tr(29, 'The {machine|Chemical Dissolution Chamber} dissolves 1 {ore|Ore} into 1000 mB {dirty|Dirty Slurry}, using {acid|Sulfuric Acid}.'), [3, 1.5, 9.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
         tankIn(scene, util, Z.dissolve, 'acid', PonderPalette.OUTPUT,
-          c('acid', 'Sulfuric Acid') + ' in a ' + c('machine', 'Chemical Tank') + '. The Sulfuric Acid quest shows how to brew it.',
-          'Bottom face to ' + c('output', 'Output') + ', ' + c('machine', 'Auto-Eject') + ' on.')
+          tr(30, '{acid|Sulfuric Acid} in a {machine|Chemical Tank}. The Sulfuric Acid quest shows how to brew it.'),
+          tr(31, 'Bottom face to {output|Output}, {machine|Auto-Eject} on.'))
 
         // 6 Slurries need no tubes
         dust(scene, 'dirty', [3.1, 1.5, 9.5], [0, 0, -0.05], 90, 20)
         dust(scene, 'clean', [3.1, 1.5, 8.5], [0, 0, -0.05], 90, 20)
         scene.overlay.showOutline(PonderPalette.OUTPUT, 'push', box(util, 2, 1, 7, 2, 1, 9), 100)
-        scene.text(100, 'Slurries are chemicals, but touching machines pass them on with Side Config and ' + c('machine', 'Auto-Eject') + ' too. Each machine holds one slurry at a time: a new metal waits until the last one is done.', [3, 1.5, 8.5]).placeNearTarget().attachKeyFrame()
+        scene.text(100, tr(32, 'Slurries are chemicals, but touching machines pass them on with Side Config and {machine|Auto-Eject} too. Each machine holds one slurry at a time: a new metal waits until the last one is done.'), [3, 1.5, 8.5]).placeNearTarget().attachKeyFrame()
         scene.idle(110)
 
         // 7 Running
-        running(scene, util, Z.dissolve, '1 ' + c('ore', 'Ore') + ' → 5 ' + c('ingot', 'Ingots'))
+        running(scene, util, Z.dissolve, tr(33, '1 {ore|Ore} → 5 {ingot|Ingots}'))
   }
 
     // ---------------------------------------------------------------- Scaling up
@@ -350,12 +352,12 @@
         setActive(scene, util, Z.dissolve, true)
         runFlows(scene, Z.dissolve, 110)
         scene.overlay.showOutline(PonderPalette.RED, 'slow', box(util, 2, 1, 2, 2, 1, 7), 110)
-        scene.text(110, 'Each machine takes 10 s per item. From the ' + c('machine', 'Crystallizer') + ' on, every machine works 5 times per ore: one plain line does about 1 ore every 50 s.', [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
+        scene.text(110, tr(34, 'Each machine takes 10 s per item. From the {machine|Crystallizer} on, every machine works 5 times per ore: one plain line does about 1 ore every 50 s.'), [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
         scene.idle(120)
 
         // 2 Speed Upgrades
         scene.showControls(80, [2.5, 2.2, 7.5], 'down').rightClick().withItem('mekanism:upgrade_speed').whileSneaking()
-        scene.text(80, c('machine', 'Sneak + right-click') + ' a machine with a ' + c('machine', 'Speed Upgrade') + '. Up to 24 fit and a full set makes it 50x faster, but it uses much more power.', [3, 1.5, 7.5]).placeNearTarget().attachKeyFrame()
+        scene.text(80, tr(35, '{machine|Sneak + right-click} a machine with a {machine|Speed Upgrade}. Up to 24 fit and a full set makes it 50x faster, but it uses much more power.'), [3, 1.5, 7.5]).placeNearTarget().attachKeyFrame()
         scene.idle(90)
 
         // 3 Factories
@@ -368,19 +370,19 @@
           scene.idle(8)
         }
         scene.overlay.showOutline(PonderPalette.GREEN, 'fast', box(util, 2, 1, 2, 2, 1, 6), 110)
-        scene.text(110, c('machine', 'Factories') + ' work on several items at once: 3, 5, 7 or 9 (Basic to Ultimate). Right-click a machine with a ' + c('machine', 'Tier Installer') + ' to upgrade it in place.', [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
+        scene.text(110, tr(36, '{machine|Factories} work on several items at once: 3, 5, 7 or 9 (Basic to Ultimate). Right-click a machine with a {machine|Tier Installer} to upgrade it in place.'), [3, 1.5, 4.5]).placeNearTarget().attachKeyFrame()
         scene.idle(120)
-        scene.text(70, 'Turn on ' + c('machine', 'Auto-Sort') + ' in the factory GUI so the items spread over all slots.', [3, 1.5, 3.5]).placeNearTarget()
+        scene.text(70, tr(37, 'Turn on {machine|Auto-Sort} in the factory GUI so the items spread over all slots.'), [3, 1.5, 3.5]).placeNearTarget()
         scene.idle(80)
 
         // 4 Ratios
         scene.overlay.showOutline(PonderPalette.WHITE, 'chem', box(util, 2, 1, 7, 2, 1, 9), 100)
-        scene.text(100, 'The ' + c('machine', 'Dissolution Chamber') + ' needs only 5 s per ore, so it is rarely the bottleneck. Give the ' + c('machine', 'Washer') + ' and ' + c('machine', 'Crystallizer') + ' Speed Upgrades.', [3, 1.5, 8.5]).placeNearTarget().attachKeyFrame()
+        scene.text(100, tr(38, 'The {machine|Dissolution Chamber} needs only 5 s per ore, so it is rarely the bottleneck. Give the {machine|Washer} and {machine|Crystallizer} Speed Upgrades.'), [3, 1.5, 8.5]).placeNearTarget().attachKeyFrame()
         scene.idle(110)
 
         // 5 Feeding it
         runFlows(scene, Z.dissolve, 100)
-        scene.text(100, 'A ' + c('machine', 'Digital Miner') + ' with a ' + c('ore', '#c:ores') + ' filter mines in Silk Touch: send its output into the input chest.', [2.5, 2.5, 10.5]).placeNearTarget().attachKeyFrame()
+        scene.text(100, tr(39, 'A {machine|Digital Miner} with a {ore|#c:ores} filter mines in Silk Touch: send its output into the input chest.'), [2.5, 2.5, 10.5]).placeNearTarget().attachKeyFrame()
         scene.idle(110)
         scene.markAsFinished()
   }

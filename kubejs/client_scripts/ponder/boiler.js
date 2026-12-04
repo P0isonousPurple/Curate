@@ -28,6 +28,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('boiler', c, n, en, args)
 
   // ---- Selections. Entry: [x,y,z] or [x1,y1,z1,x2,y2,z2] (inclusive).
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
@@ -149,8 +151,7 @@
     runFlow(scene, 'sodium', 100)
     runFlow(scene, 'steam', 100)
     runFlow(scene, 'coolant', 100)
-    scene.text(90, 'The ' + c('block', 'Thermoelectric Boiler') + ' turns ' + c('water', 'Water') + ' into ' +
-      c('steam', 'Steam') + ' with heat, usually from ' + c('hot', 'Superheated Sodium') + ' out of a Fission Reactor.',
+    scene.text(90, tr(1, 'The {block|Thermoelectric Boiler} turns {water|Water} into {steam|Steam} with heat, usually from {hot|Superheated Sodium} out of a Fission Reactor.'),
       [4, 6.5, 4])
       .placeNearTarget()
       .attachKeyFrame()
@@ -169,8 +170,7 @@
     let roofRing = box(util, B.x1, 6, B.z1, B.x2, 6, B.z2).substract(boxes(util, [B.roofCentre]))
     scene.world.showSection(roofRing, Facing.down)
     scene.idle(15)
-    scene.text(90, 'Build a hollow box. The edges must be ' + c('block', 'Boiler Casing') +
-      '; floor, walls and roof can be casing or ' + c('block', 'Structural Glass') + '.', [2, 4, 2])
+    scene.text(90, tr(2, 'Build a hollow box. The edges must be {block|Boiler Casing}; floor, walls and roof can be casing or {block|Structural Glass}.'), [2, 4, 2])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(100)
@@ -179,12 +179,11 @@
     scene.world.showSection(boxes(util, B.elements), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.GREEN, 'elements', boxes(util, B.elements), 160)
-    scene.text(80, c('block', 'Superheating Elements') + ' sit at the bottom, in the water part. At least one is ' +
-      'required, and they must all touch in one group.', [4, 2.5, 4])
+    scene.text(80, tr(3, '{block|Superheating Elements} sit at the bottom, in the water part. At least one is required, and they must all touch in one group.'), [4, 2.5, 4])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(90)
-    scene.text(70, 'Each element raises the ' + c('mode', 'Boil Capacity') + ': more elements, more steam per tick.',
+    scene.text(70, tr(4, 'Each element raises the {mode|Boil Capacity}: more elements, more steam per tick.'),
       [4, 2.5, 4])
       .placeNearTarget()
     scene.idle(80)
@@ -192,15 +191,13 @@
     // 4 Pressure Dispersers: split water part / steam part
     scene.world.showSection(boxes(util, B.dispersers), Facing.down)
     scene.idle(15)
-    scene.text(90, 'A full layer of ' + c('block', 'Pressure Dispersers') + ' fills the whole inside. It splits the boiler: ' +
-      c('water', 'Water') + ' below, ' + c('steam', 'Steam') + ' above.', [4, 4.5, 4])
+    scene.text(90, tr(5, 'A full layer of {block|Pressure Dispersers} fills the whole inside. It splits the boiler: {water|Water} below, {steam|Steam} above.'), [4, 4.5, 4])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(100)
     scene.overlay.showOutline(PonderPalette.BLUE, 'water', boxes(util, [B.waterOutline]), 90)
     scene.overlay.showOutline(PonderPalette.WHITE, 'steam', boxes(util, B.steamSpace), 90)
-    scene.text(80, 'Leave the rest of the inside empty. More room on each side means bigger ' + c('water', 'Water') +
-      ' and ' + c('steam', 'Steam') + ' tanks.', [4, 5.5, 4])
+    scene.text(80, tr(6, 'Leave the rest of the inside empty. More room on each side means bigger {water|Water} and {steam|Steam} tanks.'), [4, 5.5, 4])
       .placeNearTarget()
     scene.idle(90)
 
@@ -217,7 +214,7 @@
     }
     scene.world.showSection(boxes(util, [B.roofCentre]), Facing.down)
     scene.idle(15)
-    scene.text(60, 'Close the walls and roof, leaving room for the valves.', [2, 4, 4])
+    scene.text(60, tr(7, 'Close the walls and roof, leaving room for the valves.'), [2, 4, 4])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(70)
@@ -231,13 +228,12 @@
       scene.idle(6)
     }
     scene.idle(10)
-    scene.text(70, c('block', 'Boiler Valves') + ' are the ports. They go in the walls, never on an edge.', [7, 3.5, 4])
+    scene.text(70, tr(8, '{block|Boiler Valves} are the ports. They go in the walls, never on an edge.'), [7, 3.5, 4])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(80)
 
-    scene.text(100, 'Sneak + right-click with a ' + c('block', 'Configurator') + ' to cycle the mode: ' +
-      c('mode', 'Input') + ', ' + c('mode', 'Output Steam') + ', ' + c('mode', 'Output Coolant') + '.', [7, 5.5, 3.5])
+    scene.text(100, tr(9, 'Sneak + right-click with a {block|Configurator} to cycle the mode: {mode|Input}, {mode|Output Steam}, {mode|Output Coolant}.'), [7, 5.5, 3.5])
       .placeNearTarget()
     scene.idle(20)
     scene.showControls(30, [7, 5.5, 3.5], 'right').rightClick().withItem('mekanism:configurator').whileSneaking()
@@ -256,8 +252,7 @@
     scene.overlay.showOutline(PonderPalette.INPUT, 'in', boxes(util, [B.valves.waterIn, B.valves.sodiumIn]), 80)
     scene.overlay.showOutline(PonderPalette.RED, 'steam', pos(util, B.valves.steam), 80)
     scene.overlay.showOutline(PonderPalette.MEDIUM, 'coolant', pos(util, B.valves.coolant), 80)
-    scene.text(70, 'Here: two ' + c('mode', 'Input') + ' valves below, ' + c('mode', 'Output Steam') + ' and ' +
-      c('mode', 'Output Coolant') + ' above.', [7, 4, 4])
+    scene.text(70, tr(10, 'Here: two {mode|Input} valves below, {mode|Output Steam} and {mode|Output Coolant} above.'), [7, 4, 4])
       .placeNearTarget()
     scene.idle(80)
 
@@ -266,8 +261,7 @@
     scene.idle(10)
     runFlow(scene, 'water', 110)
     runFlow(scene, 'sodium', 110)
-    scene.text(90, c('water', 'Water') + ' and ' + c('hot', 'Superheated Sodium') + ' both go in through ' +
-      c('mode', 'Input') + ' valves. Any input valve takes either one.', [8, 2.5, 4])
+    scene.text(90, tr(11, '{water|Water} and {hot|Superheated Sodium} both go in through {mode|Input} valves. Any input valve takes either one.'), [8, 2.5, 4])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(20)
@@ -284,8 +278,7 @@
     runFlow(scene, 'sodium', 120)
     runFlow(scene, 'steam', 120)
     runFlow(scene, 'coolant', 120)
-    scene.text(100, 'Output valves push on their own: ' + c('steam', 'Steam') + ' to your Industrial Turbine, cooled ' +
-      c('cool', 'Sodium') + ' back to the reactor.', [8, 5.5, 4])
+    scene.text(100, tr(12, 'Output valves push on their own: {steam|Steam} to your Industrial Turbine, cooled {cool|Sodium} back to the reactor.'), [8, 5.5, 4])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
@@ -293,15 +286,14 @@
     // 9 Without a reactor: any heat source works
     scene.rotateCameraY(180)
     scene.idle(25)
-    scene.text(100, 'No reactor? Heat into any casing or valve boils water too, e.g. a ' + c('block', 'Resistive Heater') +
-      ' through a ' + c('block', 'Thermodynamic Conductor') + '. The elements still cap the boil rate.', [2, 3.5, 4])
+    scene.text(100, tr(13, 'No reactor? Heat into any casing or valve boils water too, e.g. a {block|Resistive Heater} through a {block|Thermodynamic Conductor}. The elements still cap the boil rate.'), [2, 3.5, 4])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
 
     // Multibuilder Tool (mbtool:mbtool) shortcut
     scene.showControls(60, [2, 4.5, 4], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(110, 'Built one by hand? The ' + c('block', 'Multibuilder Tool') + ' places a whole boiler in one go. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [2, 4.5, 4])
+    scene.text(110, tr(14, 'Built one by hand? The {block|Multibuilder Tool} places a whole boiler in one go. {num|Sneak + right-click} it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.'), [2, 4.5, 4])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     scene.markAsFinished()

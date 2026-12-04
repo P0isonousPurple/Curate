@@ -1,6 +1,10 @@
 # Changelog
 
 ## 0.1.11
+- German quest book: every chapter is translated (first draft, still being reviewed). Items from mods without a German translation keep their English names, so you can still find them in JEI
+- German names for the pack's own items (chapter items, Curatio ingots and blocks, Infused Gold Ingot, ponder items) and German trivia for the Hostile Neural Networks boss models
+- German ponder scenes: every scene of the pack (Mekanism multiblocks and ore line, Data Center, Pressure Chamber, Integrated Dynamics storage and menril, Curatio assembly) has German text, titles and categories. The Curatio scenes now show the ingredient names the way the game does, so they follow your language too
+- Fixed the Ponder text helper failing to load in client scripts
 - Avaritia's Ultimate Stew now takes one of every raw fruit, berry, vegetable and mushroom in the pack (45, from vanilla and 9 mods), and Cosmic Meatballs one of every raw meat and fish (19, from vanilla and 5 mods). Processed and golden foods, grains and non-food plants were taken out
 - Fixed: the combined Mekanism factories (Evolved Mekanism Extras) now really run 2x / 3x / 4x / 5x faster. In 0.1.10 the bonus was shown in the tooltip but never applied
 

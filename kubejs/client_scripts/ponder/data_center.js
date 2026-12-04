@@ -40,6 +40,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('data_center', c, n, en, args)
 
   // ---- Selections. Entry: [x,y,z] or [x1,y1,z1,x2,y2,z2] (inclusive).
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
@@ -289,7 +291,7 @@
     setRunning(scene, util, mobs, true)
     scene.idle(20)
     runFlows(scene, 110, ['energy', 'input', 'output'])
-    scene.text(110, 'The ' + c('block', 'Data Center') + ' runs up to ' + c('model', '25 Self Aware Data Models') + ' at once. Each one turns a ' + c('input', 'Prediction Matrix') + ' straight into ' + c('output', 'real drops') + '.', [7.5, 7.5, 2])
+    scene.text(110, tr(1, 'The {block|Data Center} runs up to {model|25 Self Aware Data Models} at once. Each one turns a {input|Prediction Matrix} straight into {output|real drops}.'), [7.5, 7.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     scene.world.hideSection(buildSel(util), Facing.up)
@@ -304,7 +306,7 @@
     scene.world.showSection(shellFloorSel(util), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'shell', shellFloorSel(util), 70)
-    scene.text(70, 'The shell is ' + c('num', '7×7×7') + '. Its floor is ' + c('block', 'obsidian') + '.', [7.5, 2, 5.5])
+    scene.text(70, tr(2, 'The shell is {num|7×7×7}. Its floor is {block|obsidian}.'), [7.5, 2, 5.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(80)
 
@@ -312,7 +314,7 @@
     scene.world.showSection(boxes(util, [L.controller]), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'controller', boxes(util, [L.controller]), 80)
-    scene.text(80, 'Put the ' + c('block', 'Data Center') + ' in the ' + c('num', 'bottom row') + ' of one wall, ' + c('num', 'facing outwards') + '.', centre(L.controller))
+    scene.text(80, tr(3, 'Put the {block|Data Center} in the {num|bottom row} of one wall, {num|facing outwards}.'), centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(90)
 
@@ -323,7 +325,7 @@
     }
     scene.world.showSection(roofSel(util), Facing.down)
     scene.idle(15)
-    scene.text(90, 'Walls and ceiling are ' + c('block', 'black stained glass') + '. The ' + c('num', '5×5×5') + ' inside ' + c('warn', 'must stay empty') + '.', [4, 5.5, 5.5])
+    scene.text(90, tr(4, 'Walls and ceiling are {block|black stained glass}. The {num|5×5×5} inside {warn|must stay empty}.'), [4, 5.5, 5.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(20)
     scene.overlay.showOutline(PonderPalette.RED, 'interior', boxes(util, [L.interior]), 70)
@@ -332,7 +334,7 @@
     // 5 IO ports: dropped in on Energy, then switched with plain right-clicks
     scene.world.showSection(boxes(util, ports()), Facing.east)
     scene.idle(15)
-    scene.text(80, c('block', 'IO Ports') + ' replace any wall or ceiling block. ' + c('num', 'Right-click') + ' one to switch its mode.', centre(L.portEnergy))
+    scene.text(80, tr(5, '{block|IO Ports} replace any wall or ceiling block. {num|Right-click} one to switch its mode.'), centre(L.portEnergy))
       .placeNearTarget().attachKeyFrame()
     scene.idle(90)
     let clicks = [
@@ -353,7 +355,7 @@
     scene.overlay.showOutline(PonderPalette.INPUT, 'in', boxes(util, [L.portIn]), 100)
     scene.overlay.showOutline(PonderPalette.GREEN, 'energy', boxes(util, [L.portEnergy]), 100)
     scene.overlay.showOutline(PonderPalette.RED, 'out', boxes(util, [L.portOut]), 100)
-    scene.text(100, c('energy', 'Energy') + ' takes power; ' + c('model', 'Models') + ', ' + c('input', 'Inputs') + ' and ' + c('output', 'Outputs') + ' open those slots of the controller.', centre(L.portEnergy))
+    scene.text(100, tr(6, '{energy|Energy} takes power; {model|Models}, {input|Inputs} and {output|Outputs} open those slots of the controller.'), centre(L.portEnergy))
       .placeNearTarget()
     scene.idle(110)
 
@@ -364,7 +366,7 @@
     scene.idle(10)
     runFlows(scene, 110, ['energy'])
     scene.overlay.showOutline(PonderPalette.GREEN, 'energy', boxes(util, [L.portEnergy]), 110)
-    scene.text(110, 'Feed ' + c('energy', 'FE') + ' into the ' + c('energy', 'Energy') + ' port. Each running model costs its ' + c('num', 'sim cost ×1.5') + ' FE/t; the controller stores ' + c('num', '8M FE') + '.', centre(L.portEnergy))
+    scene.text(110, tr(7, 'Feed {energy|FE} into the {energy|Energy} port. Each running model costs its {num|sim cost ×1.5} FE/t; the controller stores {num|8M FE}.'), centre(L.portEnergy))
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
 
@@ -375,14 +377,14 @@
     scene.idle(10)
     runFlows(scene, 160, ['energy', 'input'])
     scene.overlay.showOutline(PonderPalette.INPUT, 'in', boxes(util, [L.portIn]), 160)
-    scene.text(160, 'Every model uses one ' + c('input', 'Prediction Matrix') + ' per cycle. A ' + c('block', 'crafter') + ' makes them from a chest of ingredients, a ' + c('block', 'drawer') + ' buffers them, and a transporter pulls them into the ' + c('input', 'Inputs') + ' port.', centre(L.drawer))
+    scene.text(160, tr(8, 'Every model uses one {input|Prediction Matrix} per cycle. A {block|crafter} makes them from a chest of ingredients, a {block|drawer} buffers them, and a transporter pulls them into the {input|Inputs} port.'), centre(L.drawer))
       .placeNearTarget().attachKeyFrame()
     scene.idle(170)
 
     // 8 Models and drops (GUI; from the mod's lang text, not checked in game)
     scene.showControls(60, [L.controller[0] + 0.5, L.controller[1] + 1, L.controller[2] + 0.5], 'down').rightClick().withItem('hostilenetworks:data_model')
     scene.overlay.showOutline(PonderPalette.WHITE, 'controller', boxes(util, [L.controller]), 120)
-    scene.text(120, c('num', 'Right-click') + ' the controller and put ' + c('model', 'Self Aware') + ' models into its ' + c('num', '5×5') + ' grid, or pipe them into a ' + c('model', 'Models') + ' port. Right-click a model in the GUI to choose which drop it makes.', centre(L.controller))
+    scene.text(120, tr(9, '{num|Right-click} the controller and put {model|Self Aware} models into its {num|5×5} grid, or pipe them into a {model|Models} port. Right-click a model in the GUI to choose which drop it makes.'), centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(130)
 
@@ -393,7 +395,7 @@
     scene.idle(10)
     runFlows(scene, 90, ['output'])
     scene.overlay.showOutline(PonderPalette.RED, 'out', boxes(util, [L.portOut]), 90)
-    scene.text(90, 'Ports never push: ' + c('output', 'pull') + ' from the ' + c('output', 'Outputs') + ' port.', centre(L.portOut))
+    scene.text(90, tr(10, 'Ports never push: {output|pull} from the {output|Outputs} port.'), centre(L.portOut))
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
@@ -401,13 +403,13 @@
     setRunning(scene, util, mobs, true)
     scene.idle(10)
     runFlows(scene, 110, ['energy', 'input', 'output'])
-    scene.text(100, c('energy', 'Powered') + ', ' + c('input', 'fed') + ' and complete: your models\' mobs appear inside the glass.', [7.5, 7.5, 2])
+    scene.text(100, tr(11, '{energy|Powered}, {input|fed} and complete: your models\' mobs appear inside the glass.'), [7.5, 7.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
 
     // 11 Multibuilder Tool shortcut (structure kubejs/data/mbtool/mbtool_structures/hnn_data_center.nbt)
     scene.showControls(60, [7.5, 8, 5.5], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(110, 'The ' + c('block', 'Multibuilder Tool') + ' can place the whole shell for you. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [7.5, 7.5, 2])
+    scene.text(110, tr(12, 'The {block|Multibuilder Tool} can place the whole shell for you. {num|Sneak + right-click} it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.'), [7.5, 7.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     scene.markAsFinished()

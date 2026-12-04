@@ -29,6 +29,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('sps', c, n, en, args)
 
   // ---- Selections. Entry: [x,y,z] or [x1,y1,z1,x2,y2,z2] (inclusive).
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
@@ -153,7 +155,7 @@
     pipes('all', true)
     scene.idle(20)
     runFlows(scene, 100, ['energy', 'polonium', 'antimatter'])
-    scene.text(100, 'The ' + c('block', 'Supercritical Phase Shifter') + ' (SPS) turns ' + c('polonium', 'Polonium') + ' into ' + c('antimatter', 'Antimatter') + ', using an ' + c('energy', 'enormous amount of power') + '.', [5.5, 7.5, 2])
+    scene.text(100, tr(1, 'The {block|Supercritical Phase Shifter} (SPS) turns {polonium|Polonium} into {antimatter|Antimatter}, using an {energy|enormous amount of power}.'), [5.5, 7.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(110)
     scene.world.hideSection(allSel(util), Facing.up)
@@ -169,7 +171,7 @@
       scene.idle(y === 1 ? 12 : 6)
     }
     scene.idle(10)
-    scene.text(120, 'A ' + c('num', '7x7x7') + ' box with the ' + c('num', 'corners cut off') + '. The frame is ' + c('block', 'SPS Casing') + '; the faces can be Casing or ' + c('block', 'Structural Glass') + '. JEI\'s multiblock preview shows the exact shape.', [2, 4, 2])
+    scene.text(120, tr(2, 'A {num|7x7x7} box with the {num|corners cut off}. The frame is {block|SPS Casing}; the faces can be Casing or {block|Structural Glass}. JEI\'s multiblock preview shows the exact shape.'), [2, 4, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(130)
 
@@ -177,7 +179,7 @@
     scene.world.showSection(boxes(util, [L.coil]), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.RED, 'coil', boxes(util, [L.coil]), 100)
-    scene.text(100, 'A ' + c('block', 'Supercharged Coil') + ' goes ' + c('num', 'inside') + ', against the port it will draw power from. A coil without a port ' + c('warn', 'stops the SPS from forming') + '.', centre(L.coil))
+    scene.text(100, tr(3, 'A {block|Supercharged Coil} goes {num|inside}, against the port it will draw power from. A coil without a port {warn|stops the SPS from forming}.'), centre(L.coil))
       .placeNearTarget().attachKeyFrame()
     scene.idle(110)
 
@@ -189,7 +191,7 @@
     scene.overlay.showOutline(PonderPalette.INPUT, 'top', boxes(util, [L.portTop]), 90)
     scene.overlay.showOutline(PonderPalette.INPUT, 'in', boxes(util, [L.portIn]), 90)
     scene.overlay.showOutline(PonderPalette.INPUT, 'out', boxes(util, [L.portOut]), 90)
-    scene.text(90, 'Close the top. ' + c('block', 'SPS Ports') + ' can go in any face; they start as ' + c('num', 'Input') + '.', centre(L.portIn))
+    scene.text(90, tr(4, 'Close the top. {block|SPS Ports} can go in any face; they start as {num|Input}.'), centre(L.portIn))
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
     scene.rotateCameraY(180)
@@ -198,7 +200,7 @@
     scene.idle(20)
     scene.world.setBlocks(boxes(util, [L.portOut]), PORT_OUT, false)
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'out', boxes(util, [L.portOut]), 80)
-    scene.text(80, c('num', 'Sneak + right-click') + ' a port with a ' + c('block', 'Configurator') + ' to switch it to ' + c('num', 'Output') + '.', centre(L.portOut))
+    scene.text(80, tr(5, '{num|Sneak + right-click} a port with a {block|Configurator} to switch it to {num|Output}.'), centre(L.portOut))
       .placeNearTarget()
     scene.idle(90)
     scene.rotateCameraY(180)
@@ -209,7 +211,7 @@
     scene.idle(10)
     runFlows(scene, 100, ['energy'])
     scene.overlay.showOutline(PonderPalette.RED, 'coil', boxes(util, [L.coil, L.portTop]), 100)
-    scene.text(100, c('energy', 'Power') + ' goes into the ' + c('num', 'port the coil sits on') + ', and the coil feeds it to the SPS. More ports with coils let it take in more power.', [5.5, 8.5, 5.5])
+    scene.text(100, tr(6, '{energy|Power} goes into the {num|port the coil sits on}, and the coil feeds it to the SPS. More ports with coils let it take in more power.'), [5.5, 8.5, 5.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(110)
 
@@ -218,7 +220,7 @@
     scene.idle(10)
     runFlows(scene, 80, ['energy', 'polonium'])
     scene.overlay.showOutline(PonderPalette.INPUT, 'in', boxes(util, [L.portIn]), 80)
-    scene.text(80, 'Pipe ' + c('polonium', 'Polonium') + ' into an ' + c('num', 'Input') + ' port.', [5.5, 4.5, 0.5])
+    scene.text(80, tr(7, 'Pipe {polonium|Polonium} into an {num|Input} port.'), [5.5, 4.5, 0.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(90)
 
@@ -229,7 +231,7 @@
     scene.idle(10)
     runFlows(scene, 80, ['energy', 'polonium', 'antimatter'])
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'out', boxes(util, [L.portOut]), 80)
-    scene.text(80, c('num', 'Output') + ' ports push ' + c('antimatter', 'Antimatter') + ' out by themselves: a plain tube is enough.', [5.5, 4.5, 9.5])
+    scene.text(80, tr(8, '{num|Output} ports push {antimatter|Antimatter} out by themselves: a plain tube is enough.'), [5.5, 4.5, 9.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(90)
 
@@ -237,12 +239,12 @@
     scene.rotateCameraY(180)
     scene.idle(25)
     runFlows(scene, 130, ['energy', 'polonium', 'antimatter'])
-    scene.text(130, c('antimatter', '1 mB Antimatter') + ' takes ' + c('polonium', '1000 mB Polonium') + ' and ' + c('energy', '1 GJ (400M FE)') + '. ' + c('num', '1000 mB') + ' of Antimatter in a ' + c('block', 'Chemical Crystallizer') + ' makes one ' + c('antimatter', 'Antimatter Pellet') + '.', [5.5, 7.5, 2])
+    scene.text(130, tr(9, '{antimatter|1 mB Antimatter} takes {polonium|1000 mB Polonium} and {energy|1 GJ (400M FE)}. {num|1000 mB} of Antimatter in a {block|Chemical Crystallizer} makes one {antimatter|Antimatter Pellet}.'), [5.5, 7.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(140)
     // Multibuilder Tool (mbtool:mbtool) shortcut
     scene.showControls(60, [5.5, 7.5, 2], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(110, 'The ' + c('block', 'Multibuilder Tool') + ' can place the whole SPS shell for you. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [5.5, 7.5, 2])
+    scene.text(110, tr(10, 'The {block|Multibuilder Tool} can place the whole SPS shell for you. {num|Sneak + right-click} it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.'), [5.5, 7.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     scene.markAsFinished()

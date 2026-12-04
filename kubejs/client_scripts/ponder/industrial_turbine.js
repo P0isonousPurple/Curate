@@ -32,6 +32,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('industrial_turbine', c, n, en, args)
 
   // ---- Selections. Entry: [x,y,z] or [x1,y1,z1,x2,y2,z2] (inclusive).
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
@@ -266,9 +268,7 @@
     s.pipes('all', true)
     scene.idle(20)
     s.spin(1)
-    scene.text(110, 'The ' + c('block', 'Industrial Turbine') + ' turns ' + c('steam', 'Steam') + ' into ' +
-      c('power', 'power') + '. Steam rises past spinning blades, and the ' + c('block', 'Rotational Complex') +
-      ' passes that motion to ' + c('block', 'Electromagnetic Coils') + '.', [6.5, 11, 2])
+    scene.text(110, tr(1, 'The {block|Industrial Turbine} turns {steam|Steam} into {power|power}. Steam rises past spinning blades, and the {block|Rotational Complex} passes that motion to {block|Electromagnetic Coils}.'), [6.5, 11, 2])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(120)
@@ -284,8 +284,7 @@
     scene.idle(15)
     scene.world.showSection(boxes(util, T.edges), Facing.down)
     scene.idle(15)
-    scene.text(100, 'Start with a hollow box of ' + c('block', 'Turbine Casing') + ', up to ' + c('num', '17×17×18') +
-      '. Width and length must be ' + c('num', 'odd') + ', so the rotor sits in the exact centre.', [2, 10, 2])
+    scene.text(100, tr(2, 'Start with a hollow box of {block|Turbine Casing}, up to {num|17×17×18}. Width and length must be {num|odd}, so the rotor sits in the exact centre.'), [2, 10, 2])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
@@ -298,8 +297,7 @@
     }
     scene.idle(10)
     scene.showControls(70, [6.5, 7, 6.5], 'down').rightClick().withItem('mekanismgenerators:turbine_blade')
-    scene.text(100, 'A column of ' + c('block', 'Turbine Rotors') + ' goes in the centre, from the floor up. ' +
-      'Right-click each rotor with up to ' + c('num', '2') + ' ' + c('block', 'Turbine Blades') + '.', [6.5, 4.5, 6.5])
+    scene.text(100, tr(3, 'A column of {block|Turbine Rotors} goes in the centre, from the floor up. Right-click each rotor with up to {num|2} {block|Turbine Blades}.'), [6.5, 4.5, 6.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
@@ -308,7 +306,7 @@
     scene.world.showSection(util.select.position(T.complex[0], T.complex[1], T.complex[2]), Facing.down)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'complex', util.select.position(T.complex[0], T.complex[1], T.complex[2]), 90)
-    scene.text(90, 'The ' + c('block', 'Rotational Complex') + ' sits directly on the top rotor.', [6.5, 7.5, 6.5])
+    scene.text(90, tr(4, 'The {block|Rotational Complex} sits directly on the top rotor.'), [6.5, 7.5, 6.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(100)
@@ -316,8 +314,7 @@
     scene.world.showSection(box(util, d[0], d[1], d[2], d[3], d[4], d[5])
       .substract(util.select.position(T.complex[0], T.complex[1], T.complex[2])), Facing.down)
     scene.idle(15)
-    scene.text(100, c('block', 'Pressure Dispersers') + ' fill the rest of that layer, wall to wall. ' +
-      'Everything below them is the steam cavity, where the blades turn.', [3, 7.5, 3])
+    scene.text(100, tr(5, '{block|Pressure Dispersers} fill the rest of that layer, wall to wall. Everything below them is the steam cavity, where the blades turn.'), [3, 7.5, 3])
       .placeNearTarget()
     scene.idle(110)
 
@@ -325,8 +322,7 @@
     let k = T.coils
     scene.world.showSection(box(util, k[0], k[1], k[2], k[3], k[4], k[5]), Facing.down)
     scene.idle(15)
-    scene.text(110, c('block', 'Electromagnetic Coils') + ' go above the complex, touching it and each other. ' +
-      'Each coil handles ' + c('num', '4') + ' blades: ' + c('num', '10') + ' blades here need ' + c('num', '3') + ' coils.', [6.5, 8.5, 5])
+    scene.text(110, tr(6, '{block|Electromagnetic Coils} go above the complex, touching it and each other. Each coil handles {num|4} blades: {num|10} blades here need {num|3} coils.'), [6.5, 8.5, 5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(120)
@@ -339,8 +335,7 @@
       scene.idle(10)
     }
     scene.idle(5)
-    scene.text(100, 'Optional: ' + c('block', 'Saturating Condensers') + ' anywhere above the dispersers turn used ' +
-      c('steam', 'Steam') + ' back into ' + c('water', 'Water') + '.', [4, 9.5, 4])
+    scene.text(100, tr(7, 'Optional: {block|Saturating Condensers} anywhere above the dispersers turn used {steam|Steam} back into {water|Water}.'), [4, 9.5, 4])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
@@ -351,7 +346,7 @@
       scene.idle(6)
     }
     scene.idle(10)
-    scene.text(80, 'The faces can be casing or ' + c('block', 'Structural Glass') + '. Only the edges must be casing.', [2, 4, 6.5])
+    scene.text(80, tr(8, 'The faces can be casing or {block|Structural Glass}. Only the edges must be casing.'), [2, 4, 6.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(90)
@@ -363,8 +358,7 @@
     }
     scene.world.showSection(box(util, 2, T.roofY, 2, 10, T.roofY, 10), Facing.down)
     scene.idle(15)
-    scene.text(110, c('block', 'Turbine Vents') + ' go on the walls and roof, level with the complex or higher. ' +
-      'Each vent lets ' + c('num', '32,000 mB/t') + ' of ' + c('steam', 'Steam') + ' through, so more vents mean more steam.', [2, 9, 6.5])
+    scene.text(110, tr(9, '{block|Turbine Vents} go on the walls and roof, level with the complex or higher. Each vent lets {num|32,000 mB/t} of {steam|Steam} through, so more vents mean more steam.'), [2, 9, 6.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(120)
@@ -372,15 +366,14 @@
     // 9 Done
     s.pipes('all', true)
     scene.idle(10)
-    scene.text(100, 'Ponder can\'t form multiblocks. In game a formed turbine opens its GUI on right-click. ' +
-      'The next scene shows how to run it.', [6.5, 11, 2])
+    scene.text(100, tr(10, 'Ponder can\'t form multiblocks. In game a formed turbine opens its GUI on right-click. The next scene shows how to run it.'), [6.5, 11, 2])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
 
     // Multibuilder Tool (mbtool:mbtool) shortcut
     scene.showControls(60, [6.5, 11, 2], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(110, 'Built one by hand? The ' + c('block', 'Multibuilder Tool') + ' places a whole turbine in one go. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.', [6.5, 11, 2])
+    scene.text(110, tr(11, 'Built one by hand? The {block|Multibuilder Tool} places a whole turbine in one go. {num|Sneak + right-click} it to pick the structure and load the blocks, charge it with FE, then right-click where it should go.'), [6.5, 11, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     scene.markAsFinished()
@@ -395,8 +388,7 @@
     // 1 Intro
     scene.world.showSection(s.whole, Facing.down)
     scene.idle(25)
-    scene.text(80, c('steam', 'Steam') + ' goes in, ' + c('power', 'power') + ' and ' + c('water', 'Water') +
-      ' come out. All three connections are on the back.', [6.5, 11, 2])
+    scene.text(80, tr(12, '{steam|Steam} goes in, {power|power} and {water|Water} come out. All three connections are on the back.'), [6.5, 11, 2])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(90)
@@ -408,8 +400,7 @@
     let vp = util.select.position(T.valvePower[0], T.valvePower[1], T.valvePower[2])
     scene.overlay.showOutline(PonderPalette.INPUT, 'steam', vs, 110)
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'power', vp, 110)
-    scene.text(100, c('block', 'Turbine Valves') + ' sit low in the walls, below the dispersers. The same block takes ' +
-      c('steam', 'Steam') + ' in and sends ' + c('power', 'power') + ' out. There are no modes to set.', [10.5, 2.5, 6.5])
+    scene.text(100, tr(13, '{block|Turbine Valves} sit low in the walls, below the dispersers. The same block takes {steam|Steam} in and sends {power|power} out. There are no modes to set.'), [10.5, 2.5, 6.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
@@ -423,15 +414,14 @@
     s.spin(1)
     fillSteam(scene, s, 8)
     scene.overlay.showOutline(PonderPalette.INPUT, 'steam', vs, 90)
-    scene.text(100, c('steam', 'Steam') + ' from a boiler or water-cooled reactor comes in through a valve and rises through the blades.', [10.5, 2.5, 9.5])
+    scene.text(100, tr(14, '{steam|Steam} from a boiler or water-cooled reactor comes in through a valve and rises through the blades.'), [10.5, 2.5, 9.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(110)
 
     // 4 Blades, complex, coils
     scene.overlay.showOutline(PonderPalette.WHITE, 'complex', util.select.position(T.complex[0], T.complex[1], T.complex[2]), 110)
-    scene.text(110, 'The blades drive the ' + c('block', 'Rotational Complex') + ', and its ' + c('block', 'Coils') +
-      ' make the power. This turbine has ' + c('num', '10') + ' blades and ' + c('num', '3') + ' coils, enough for ' + c('num', '12') + '.', [6.5, 7.5, 6.5])
+    scene.text(110, tr(15, 'The blades drive the {block|Rotational Complex}, and its {block|Coils} make the power. This turbine has {num|10} blades and {num|3} coils, enough for {num|12}.'), [6.5, 7.5, 6.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(120)
@@ -441,7 +431,7 @@
     scene.idle(10)
     flow(scene, 'power', [10.9, 2.5, 3.5], [0.12, 0, 0], 380, 15)
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'power', vp, 90)
-    scene.text(90, 'Valves push the ' + c('power', 'power') + ' into cables by themselves.', [11.5, 2.5, 3.5])
+    scene.text(90, tr(16, 'Valves push the {power|power} into cables by themselves.'), [11.5, 2.5, 3.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(100)
@@ -451,8 +441,7 @@
     scene.idle(10)
     flow(scene, 'water', [10.9, 8.5, 9.5], [0.12, 0, 0], 270, 15)
     scene.overlay.showOutline(PonderPalette.MEDIUM, 'water', util.select.position(T.ventWater[0], T.ventWater[1], T.ventWater[2]), 110)
-    scene.text(110, 'The condensers turn the used steam into ' + c('water', 'Water') + ', and the ' + c('block', 'Vents') +
-      ' push it out. Pipe it back to the boiler or reactor and it never runs dry.', [10.5, 8.5, 9.5])
+    scene.text(110, tr(17, 'The condensers turn the used steam into {water|Water}, and the {block|Vents} push it out. Pipe it back to the boiler or reactor and it never runs dry.'), [10.5, 8.5, 9.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(120)
@@ -460,16 +449,13 @@
     // 7 Limits
     scene.rotateCameraY(-180)
     scene.idle(30)
-    scene.text(130, 'Max steam per tick: the lower of rotor volume × ' + c('block', 'Dispersers') + ' × ' + c('num', '1280') +
-      ', and ' + c('block', 'Vents') + ' × ' + c('num', '32,000') + ' mB/t. Blades beyond ' + c('block', 'Coils') + ' × ' + c('num', '4') +
-      ' add nothing. Bigger turbines need more of all three.', [6.5, 11, 2])
+    scene.text(130, tr(18, 'Max steam per tick: the lower of rotor volume × {block|Dispersers} × {num|1280}, and {block|Vents} × {num|32,000} mB/t. Blades beyond {block|Coils} × {num|4} add nothing. Bigger turbines need more of all three.'), [6.5, 11, 2])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(140)
 
     // 8 Dumping
-    scene.text(110, 'If the power isn\'t used, steam backs up. Set ' + c('num', 'Dumping excess Steam') + ' in the GUI to vent it, but ' +
-      c('warn', 'dumped steam is lost') + ': it never comes back as water.', [2, 6, 6.5])
+    scene.text(110, tr(19, 'If the power isn\'t used, steam backs up. Set {num|Dumping excess Steam} in the GUI to vent it, but {warn|dumped steam is lost}: it never comes back as water.'), [2, 6, 6.5])
       .placeNearTarget()
       .attachKeyFrame()
     scene.idle(120)
@@ -478,7 +464,7 @@
 
     // Multibuilder Tool (mbtool:mbtool) shortcut
     scene.showControls(60, [2, 6, 6.5], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(90, 'Need a second turbine? The ' + c('block', 'Multibuilder Tool') + ' builds one from the blocks you load into it.', [2, 6, 6.5])
+    scene.text(90, tr(20, 'Need a second turbine? The {block|Multibuilder Tool} builds one from the blocks you load into it.'), [2, 6, 6.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
     scene.markAsFinished()

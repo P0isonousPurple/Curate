@@ -33,6 +33,8 @@
     for (let i = 0; i < words.length; i++) out.push(code + words[i])
     return out.join(' ') + SEC + 'r'
   }
+  // Scene text: tr(n, English markup, [args]); see startup_scripts/ponder_lang.js
+  let tr = (n, en, args) => global.curaPonderText('fusion_reactor', c, n, en, args)
 
   // ---- Selections. Entry: [x,y,z] or [x1,y1,z1,x2,y2,z2] (inclusive).
   let box = (util, x1, y1, z1, x2, y2, z2) => util.select.fromTo(x1, y1, z1, x2, y2, z2)
@@ -181,7 +183,7 @@
     laserBeams(scene, 100)
     fuelFlows(scene, 100)
     powerFlow(scene, 100)
-    scene.text(100, 'The ' + c('block', 'Fusion Reactor') + ' burns ' + c('deuterium', 'Deuterium') + ' and ' + c('tritium', 'Tritium') + ' into huge amounts of ' + c('power', 'power') + '. A ' + c('laser', 'laser') + ' starts it.', [11.5, 5.5, 4.5])
+    scene.text(100, tr(1, 'The {block|Fusion Reactor} burns {deuterium|Deuterium} and {tritium|Tritium} into huge amounts of {power|power}. A {laser|laser} starts it.'), [11.5, 5.5, 4.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(110)
     scene.world.hideSection(buildSel(util), Facing.up)
@@ -198,13 +200,13 @@
     }
     scene.idle(10)
     scene.overlay.showOutline(PonderPalette.WHITE, 'reactor', box(util, 9, 1, 2, 13, 4, 6), 90)
-    scene.text(90, 'A ' + c('num', '5x5x5') + ' with the edges cut off, made of ' + c('block', 'Fusion Reactor Frames') + '. Copy the shape from JEI\'s multiblock preview.', [9, 3, 2])
+    scene.text(90, tr(2, 'A {num|5x5x5} with the edges cut off, made of {block|Fusion Reactor Frames}. Copy the shape from JEI\'s multiblock preview.'), [9, 3, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(100)
 
     // 3 Glass
     scene.overlay.showOutline(PonderPalette.WHITE, 'glass', boxes(util, L.glass), 70)
-    scene.text(70, 'Faces (not edges) can be ' + c('block', 'Reactor Glass') + '.', [9, 3.5, 3.5])
+    scene.text(70, tr(3, 'Faces (not edges) can be {block|Reactor Glass}.'), [9, 3.5, 3.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(80)
 
@@ -215,7 +217,7 @@
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'ctrl', sel(util, L.controller), 120)
     scene.showControls(60, [11.5, 6, 4.5], 'down').rightClick().withItem('mekanismgenerators:hohlraum')
-    scene.text(120, 'One ' + c('block', 'Controller') + ' goes in the centre of the top. Fill a ' + c('block', 'Hohlraum') + ' with ' + c('fuel', 'D-T Fuel') + ' (in a Chemical Tank\'s fill slot) and put it in.', centre(L.controller))
+    scene.text(120, tr(4, 'One {block|Controller} goes in the centre of the top. Fill a {block|Hohlraum} with {fuel|D-T Fuel} (in a Chemical Tank\'s fill slot) and put it in.'), centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(130)
 
@@ -225,7 +227,7 @@
     scene.overlay.showOutline(PonderPalette.INPUT, 'portD', sel(util, L.portD), 80)
     scene.overlay.showOutline(PonderPalette.INPUT, 'portT', sel(util, L.portT), 80)
     scene.overlay.showOutline(PonderPalette.INPUT, 'portP', sel(util, L.portPower), 80)
-    scene.text(80, c('block', 'Fusion Reactor Ports') + ' move fuel, water, steam and power. They start in ' + c('num', 'input') + ' mode.', centre(L.portPower))
+    scene.text(80, tr(5, '{block|Fusion Reactor Ports} move fuel, water, steam and power. They start in {num|input} mode.'), centre(L.portPower))
       .placeNearTarget().attachKeyFrame()
     scene.idle(90)
 
@@ -235,7 +237,7 @@
     fuelFlows(scene, 110)
     scene.overlay.showOutline(PonderPalette.INPUT, 'portD', sel(util, L.portD), 110)
     scene.overlay.showOutline(PonderPalette.INPUT, 'portT', sel(util, L.portT), 110)
-    scene.text(110, 'Pipe ' + c('deuterium', 'Deuterium') + ' and ' + c('tritium', 'Tritium') + ' into ports, one each: the reactor mixes them itself. Premixed ' + c('fuel', 'D-T Fuel') + ' works too.', [11.5, 3.5, 0.5])
+    scene.text(110, tr(6, 'Pipe {deuterium|Deuterium} and {tritium|Tritium} into ports, one each: the reactor mixes them itself. Premixed {fuel|D-T Fuel} works too.'), [11.5, 3.5, 0.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
 
@@ -247,7 +249,7 @@
     setActive(scene, util, L.portPower, true)
     scene.overlay.showOutline(PonderPalette.OUTPUT, 'portP', sel(util, L.portPower), 110)
     powerFlow(scene, 110)
-    scene.text(110, c('power', 'Power') + ' and ' + c('steam', 'Steam') + ' only leave ports in ' + c('num', 'output') + ' mode. ' + c('num', 'Sneak + right-click') + ' the port with a ' + c('block', 'Configurator') + ' to switch it.', centre(L.portPower))
+    scene.text(110, tr(7, '{power|Power} and {steam|Steam} only leave ports in {num|output} mode. {num|Sneak + right-click} the port with a {block|Configurator} to switch it.'), centre(L.portPower))
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
 
@@ -255,7 +257,7 @@
     scene.world.showSection(sel(util, L.adapter), Facing.south)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.WHITE, 'adapter', sel(util, L.adapter), 100)
-    scene.text(100, 'A ' + c('block', 'Logic Adapter') + ' gives a redstone signal: ' + c('num', 'Ready') + ' (hot enough to ignite), ' + c('num', 'Capacity') + ' or ' + c('num', 'Depleted') + '.', centre(L.adapter))
+    scene.text(100, tr(8, 'A {block|Logic Adapter} gives a redstone signal: {num|Ready} (hot enough to ignite), {num|Capacity} or {num|Depleted}.'), centre(L.adapter))
       .placeNearTarget().attachKeyFrame()
     scene.idle(110)
 
@@ -263,7 +265,7 @@
     scene.world.showSection(sel(util, L.matrix), Facing.east)
     scene.idle(15)
     scene.overlay.showOutline(PonderPalette.RED, 'matrix', sel(util, L.matrix), 70)
-    scene.text(70, 'The ' + c('block', 'Laser Focus Matrix') + ' in a face takes the ignition ' + c('laser', 'laser') + '.', centre(L.matrix))
+    scene.text(70, tr(9, 'The {block|Laser Focus Matrix} in a face takes the ignition {laser|laser}.'), centre(L.matrix))
       .placeNearTarget().attachKeyFrame()
     scene.idle(80)
 
@@ -280,20 +282,20 @@
     scene.idle(5)
     laserBeams(scene, 120)
     scene.overlay.showOutline(PonderPalette.RED, 'amp', sel(util, L.amplifier), 120)
-    scene.text(120, c('block', 'Lasers') + ' charge a ' + c('block', 'Laser Amplifier') + '. ' + c('block', 'Laser Tractor Beams') + ' merge several beams and pass them on.', centre(L.amplifier))
+    scene.text(120, tr(10, '{block|Lasers} charge a {block|Laser Amplifier}. {block|Laser Tractor Beams} merge several beams and pass them on.'), centre(L.amplifier))
       .placeNearTarget().attachKeyFrame()
     scene.idle(130)
     pipes(['laserCables'], true)
     scene.idle(10)
     laserBeams(scene, 70)
-    scene.text(70, 'Power the ' + c('block', 'Lasers') + ' with cables.', [4.5, 6.5, 1.5])
+    scene.text(70, tr(11, 'Power the {block|Lasers} with cables.'), [4.5, 6.5, 1.5])
       .placeNearTarget()
     scene.idle(80)
 
     // 11 Ignition
     scene.world.showSection(sel(util, L.lever), Facing.west)
     scene.idle(15)
-    scene.text(110, 'Set the amplifier\'s redstone mode to ' + c('num', 'Normal') + ' and let it charge: one shot must heat the plasma past the ' + c('num', 'ignition temperature') + ' shown in the controller.', centre(L.amplifier))
+    scene.text(110, tr(12, 'Set the amplifier\'s redstone mode to {num|Normal} and let it charge: one shot must heat the plasma past the {num|ignition temperature} shown in the controller.'), centre(L.amplifier))
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     scene.showControls(40, [7.5, 2.5, 4.5], 'down').rightClick()
@@ -305,7 +307,7 @@
     scene.idle(30)
     setActive(scene, util, L.controller, true)
     scene.effects.indicateSuccess(util.grid.at(11, 5, 4))
-    scene.text(70, 'Flip the lever: the amplifier fires into the matrix and the reactor ' + c('laser', 'ignites') + '.', centre(L.matrix))
+    scene.text(70, tr(13, 'Flip the lever: the amplifier fires into the matrix and the reactor {laser|ignites}.'), centre(L.matrix))
       .placeNearTarget()
     scene.idle(80)
     scene.world.setBlocks(sel(util, L.lever), 'minecraft:lever[face=wall,facing=east,powered=false]', false)
@@ -313,19 +315,19 @@
     // 12 Running
     fuelFlows(scene, 120)
     powerFlow(scene, 120)
-    scene.text(120, 'The ' + c('block', 'Hohlraum') + ' burns up and the reactor runs on its fuel. Set the ' + c('num', 'injection rate') + ' in the controller (even numbers): higher = hotter = more ' + c('power', 'power') + '.', centre(L.controller))
+    scene.text(120, tr(14, 'The {block|Hohlraum} burns up and the reactor runs on its fuel. Set the {num|injection rate} in the controller (even numbers): higher = hotter = more {power|power}.'), centre(L.controller))
       .placeNearTarget().attachKeyFrame()
     scene.idle(130)
 
     // 13 Water cooling (text only: the build has no water/steam ports)
     fuelFlows(scene, 110)
     powerFlow(scene, 110)
-    scene.text(110, 'Pipe ' + c('water', 'Water') + ' into a port and take ' + c('steam', 'Steam') + ' out of an output port to your turbines: about ' + c('num', '3x') + ' the power.', [13, 3.5, 2])
+    scene.text(110, tr(15, 'Pipe {water|Water} into a port and take {steam|Steam} out of an output port to your turbines: about {num|3x} the power.'), [13, 3.5, 2])
       .placeNearTarget().attachKeyFrame()
     scene.idle(120)
     // Multibuilder Tool (mbtool:mbtool) shortcut
     scene.showControls(60, [11.5, 5.5, 4.5], 'down').rightClick().withItem('mbtool:mbtool')
-    scene.text(130, 'The ' + c('block', 'Multibuilder Tool') + ' can place the reactor and its frame for you. ' + c('num', 'Sneak + right-click') + ' it to pick the structure and load the blocks, charge it with FE, then right-click where it should go. The Hohlraum and the laser setup are still up to you.', [11.5, 5.5, 4.5])
+    scene.text(130, tr(16, 'The {block|Multibuilder Tool} can place the reactor and its frame for you. {num|Sneak + right-click} it to pick the structure and load the blocks, charge it with FE, then right-click where it should go. The Hohlraum and the laser setup are still up to you.'), [11.5, 5.5, 4.5])
       .placeNearTarget().attachKeyFrame()
     scene.idle(140)
     scene.markAsFinished()
