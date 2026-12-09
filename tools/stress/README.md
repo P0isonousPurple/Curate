@@ -1,11 +1,12 @@
 # Stress-test logger
 
 Records server performance during multiplayer test sessions (plan: `docs/stresstest-plan.md` in the
-workspace). Two parts:
+workspace). Three parts:
 
 - `kubejs/server_scripts/stress/stress.js`: the in-game logger. **It ships with the pack** (so a
   server built with `build-dist` has it), but it does nothing until an op starts a run.
 - `tools/stress/analyze.py` (this folder, dev only): turns a run into CSV files and a summary.
+- `tools/stress/viewer.html` (this folder, dev only): a web page to explore and compare runs with charts.
 
 ## In game (op, or the server console / RCON)
 
@@ -73,6 +74,28 @@ It prints a segment table and writes to `<label>/out/`:
 | `events.csv` | Marks, `#lag` / `#bug`, starts and stops, with the TPS and max MSPT of the sample each fell in |
 | `segments.csv` | One row per segment: exact MSPT percentiles from the raw tick times, TPS, entity and chunk peaks, GC time, CPU, report counts, verdict |
 | `summary.md` | The segment table judged against the plan's criteria, peak entity types, all `#lag` / `#bug` reports |
+
+### Viewer
+
+Open `tools/stress/viewer.html` in a browser (double-click it; no server or internet needed) and drop
+one or more run folders, or the whole `curastress` folder, onto it (or use **Load folder…**). Files are
+grouped by the run label inside them, so loose `part-*.json` files work too. Nothing leaves the browser.
+
+- **Run** tab: summary tiles for the selected range, a segment and event lane, and time charts that
+  share one time axis: every tick's MSPT (dots) with per-sample p95 and average, TPS, load per
+  dimension (entities, chunks, block-entity tickers, force-loaded chunks), CPU, GC per collector and
+  player ping. Drag across any chart to zoom, double-click or Esc to zoom out, click a segment or
+  event row to jump to it. Below: the segment table (same numbers as `segments.csv`, with a
+  **Download segments.csv** button), the events with the server numbers at that moment, the tick-time
+  distribution, a top-down map of player positions per dimension, and per-dimension and entity-type
+  peaks.
+- **Compare runs** tab: every segment of every loaded run in one table with a bar column, filterable
+  (e.g. `RC` to follow the Reference Checks across sessions).
+
+The verdict is stricter than the analyzer's in two places, both from the plan's section 1: a normal-play
+segment is also red if TPS stayed below 19 for more than 60 s in a row, and a segment whose mark contains
+`Surge` is judged by TPS (green ≥ 19, yellow 17–19, red below 17 or with a tick over 2 s). A zoomed range
+inside a single segment is judged like that segment.
 
 Reading the numbers:
 

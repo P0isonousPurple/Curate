@@ -17,6 +17,8 @@ RecipeViewerEvents.removeEntries('item', event => {
   for (let i = 1; i <= 6; i++) {
     event.remove(`kubejs:chapter_${i}`)
   }
+  // Disabled items (recipe removed in server_scripts/recipes/mods/mekanism.js).
+  event.remove('mekmm:large_wind_generator')
 })
 
 ItemEvents.modifyTooltips(event => {

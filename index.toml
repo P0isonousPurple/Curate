@@ -1234,7 +1234,7 @@ hash = "23088e3a58c12aca6332609ee778fccc445da5615ebd3f08897f753f29b944c7"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "c41cf33245736493ae3cfa4f29caa4886fea35370efbbcfbbfccab83f1c034a5"
+hash = "1b8180fe804aa5add698c511e9b0bfcd112cda700734d79d1eecac57053d43d3"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -1686,7 +1686,7 @@ hash = "8918825d748fa0f95a35ca2656ba3b8f2057d5e3979c6a327210e954bae1aae7"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "68bed5e1db5091debe568d867aa83d21c9259806faff7f5766f5a93b66c31e00"
+hash = "0e4634a126150b0f38246d578b081e57c402f7bc8b25960c3d34c2e374ee09ac"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -1718,7 +1718,7 @@ hash = "76fca02f887a534ff1da0c58b7121c0e7ef622110cc1922a8e93cc2000b14977"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2_beyond.snbt"
-hash = "5e53dcf8c993c2dd7db06e850346734b167f38efedb2ce3b03f21e4e3baa07fb"
+hash = "011ffa111c6369f8db1b12efd427db522f40fe1509d98454b973c9b877439034"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis.snbt"
@@ -1734,7 +1734,7 @@ hash = "3c5a8d6ffe11cbfb3d9ba680a0424ed3420449962fe6a7039ab607c0b7d7b923"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/autocrafting_everywhere.snbt"
-hash = "8aaa9cf529d5c02d27d5ef576d02c8a1436414dc69124b87760d589eed2fbefb"
+hash = "75a9a57f833f26252fb6b3758370614c35ef1e50ee5505add2a859c37c0307b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/automations.snbt"
@@ -1742,11 +1742,11 @@ hash = "6cd1d0b3d4bea3dbd25ea95446ffbe7e89e7fe47fbd8191c34ea5ea8d4e769c9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/care_for_some_power.snbt"
-hash = "11c876446feb70378622df3c2fb8b5df5f9d4e9a94c7ab1affba46920a8a951f"
+hash = "e705d817cd53bedadc56224d86df58f24f884fb4147b8292d3e41c6d958b189f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapters.snbt"
-hash = "ae35e5d9956612dcc2573af12e449241b0be0bd6e175f69d1f488c03e097b275"
+hash = "2c14a2e7ab1d08a3d8399366547a03db0746939c397f370afc75fd2d90a33fa6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/curation.snbt"
@@ -1754,11 +1754,11 @@ hash = "23639194cf4a149d7d832e0df4a78d1bc5ce370f6d4176aefc68eed88af33f27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/curators_machines.snbt"
-hash = "10289138ad91adbe0db3d635fefcd14336258e40af1a02e98aa431c0f28dfe6d"
+hash = "7cad368bc7429f42f0317396e1de349d820045f8c7b659ce739eb4d2975e25ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/extra_powerful_mekanism.snbt"
-hash = "bd6aa19ee7687ebf558411c3cb6eb81527260a32653f3fb19b117050674f8a68"
+hash = "46f94af48b659264b367207e0a1d92592de53e30c36eae719265bb03aa57ba48"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_tech.snbt"
@@ -1782,11 +1782,19 @@ hash = "d17cf1017835b62318e1fa3fa8f99a2b8ed3ef4c1bcc3b3de12e18bc7db03677"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/me_meets_mekanism.snbt"
-hash = "036108570ded7c03a0172c97a8af7761a797289e20478849cb5f2eec9f486d31"
+hash = "481e7dcfe7b25e757a86c06cadf7a325ecb6775e7c7f06e3ee9bda00edb6fdde"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mekanism_evolved.snbt"
+hash = "84e478244caeb8f9dcb88a7ffb81a333a67bb7314a59b804f035b34a0e7d0bab"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mekanism_more_machines.snbt"
+hash = "bf38db602b6a8cf4b7e105ef9a4b5357651cb7f01d97f909443529c8c009dbea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mob_farm_automation.snbt"
-hash = "6de4e878fd531e0825673d51930c83ccd258ebd1d65691c09e44f3a12be01965"
+hash = "308c9625e153f5796b66b3e9f3102963e2428b32625f37d47f16e1f81174562d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/second_sight.snbt"
@@ -1818,11 +1826,11 @@ hash = "4ee7de2ed0230435c1331d601eaf02d75c18984fba73cac13fa0b2426ae37bd4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/de_de.snbt"
-hash = "4269b6ba4ede60d6a6fb2c6515e18ddcd11c02dbc73b5a892df7d6129d1a9b97"
+hash = "94bc531d4c37eea2ae623f2fd68585b8b02eaa65f023c2d5305058761eeb18b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "281d758235f83f4106db57c039fea9afaebb731b112f3d9bb883ecf1c4d557e3"
+hash = "a5b44cb4373e9c23660ae28b27473825a654d218965bf51b0d2e2c69e1b13752"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2606,7 +2614,7 @@ hash = "eb884c5f76913c93dcdc0fe5d0ec96850d637d900d5242aedd6c6f5f3cc55971"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "c8f834fcbc08c99200afcecd576305944ab7f8693538a65c6dfddde4fc335216"
+hash = "c12c4444b9ea4e0b01c54e9eef114777b0a5b4a31ea5dc94f5af21f7513ddf77"
 
 [[files]]
 file = "config/patchouli-client.toml"
@@ -5683,6 +5691,18 @@ file = "kubejs/assets/kubejs/textures/quests/chapters/sub/me_meets_mekanism_text
 hash = "26a2692ff347ba48d517e0fdb225969af43519436524a6c6105daa635114f657"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_evolved.png"
+hash = "0ebe5756e7137e502e3181fb2e8fbf7f8dace898d00f2d3d3485780435f71e22"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_evolved_small.png"
+hash = "01a60e48d5d30b89ce035d9909a34672b4a40d9b6243731f895e1382d81a28d3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_evolved_text.png"
+hash = "0ba71a1ff0eb4bce250ecd093efd7ad57dee7a6354eb28c647ae85a33cfe321d"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_extras.png"
 hash = "c0074731945d45feb8eed1492de90d8841b7e3b47b939f962b456ba69f1f89ba"
 
@@ -5693,6 +5713,18 @@ hash = "b7e9113c799261e291ae551acc8f0e1c98921a820cb738b1062f2d831edef006"
 [[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_extras_text.png"
 hash = "9448e2d95e7d16ca412a488ccbae606a48be218f40728d1e2f8cb3f62e967169"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_more_machines.png"
+hash = "d93af497956d9e20c84d41f6498d665473f7450ead95acbcfac3b44e637d3e72"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_more_machines_small.png"
+hash = "15e33d052cef95dd93dc993b2b96f40d3aea5bfc4cff21a64a542436de7fca3e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mekanism_more_machines_text.png"
+hash = "eae3f2d5e3b73eadcb4ae336ef1437e0cdb223493123bc9e213450a2128bd1c9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/quests/chapters/sub/mob_farm_automation.png"
@@ -5720,7 +5752,7 @@ hash = "8f0de60e52472935f6e6d079d4a39db1875e84e4553ce2511904e335b60ca00d"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
-hash = "58ee049a0a31b0f139e19dc71603fe1532852354c95e1d3af1d1bbbd50af3cab"
+hash = "e0219eaad87a1e575d2e9671461a725dd5a9da8ba0bd9f1175fc07b5864fc5aa"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/boiler.js"
@@ -5939,6 +5971,10 @@ file = "kubejs/data/mekanism/neoforge/biome_modifier/uranium.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
+file = "kubejs/data/mekmm/data_maps/item/item_replicator.json"
+hash = "4e9f7f904dbabbaf0d70a61264fcbf7372cdc8e679a7e2c0d5bc100b8f9661e8"
+
+[[files]]
 file = "kubejs/data/mekmm/neoforge/biome_modifier/silver.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
@@ -5984,7 +6020,7 @@ hash = "583b70e27daf90a72827182cd8b1be7b80425d8e1394f8883148d0ba113924ff"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mods/mekanism.js"
-hash = "c7e2d817ad355cbae11e98e5fadf49e2af4ffa3ca5815b598be7c79b64b38b74"
+hash = "0af8361d7308a729d96ab96b25b4ed6e2b381aeca8e2a05952cc76cb661a8074"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mods/other.js"

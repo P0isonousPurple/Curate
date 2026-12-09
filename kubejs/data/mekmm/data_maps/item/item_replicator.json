@@ -1,0 +1,107 @@
+{
+  "replace": true,
+  "values": {
+    "#c:stones": {
+      "uu_amount": 1
+    },
+    "#minecraft:logs": {
+      "uu_amount": 4
+    },
+    "#minecraft:planks": {
+      "uu_amount": 1
+    },
+    "#c:ingots/iron": {
+      "uu_amount": 5
+    },
+    "#c:ingots/gold": {
+      "uu_amount": 5
+    },
+    "#c:ingots/copper": {
+      "uu_amount": 5
+    },
+    "#c:ingots/aluminum": {
+      "uu_amount": 5
+    },
+    "#c:ingots/lead": {
+      "uu_amount": 5
+    },
+    "#c:ingots/nickel": {
+      "uu_amount": 5
+    },
+    "#c:ingots/osmium": {
+      "uu_amount": 5
+    },
+    "#c:ingots/silver": {
+      "uu_amount": 5
+    },
+    "#c:ingots/tin": {
+      "uu_amount": 5
+    },
+    "#c:ingots/uranium": {
+      "uu_amount": 5
+    },
+    "#c:ingots/zinc": {
+      "uu_amount": 5
+    },
+    "#c:ingots/steel": {
+      "uu_amount": 5
+    },
+    "#c:ingots/bronze": {
+      "uu_amount": 5
+    },
+    "#c:ingots/brass": {
+      "uu_amount": 5
+    },
+    "#c:ingots/constantan": {
+      "uu_amount": 5
+    },
+    "#c:ingots/electrum": {
+      "uu_amount": 5
+    },
+    "#c:ingots/invar": {
+      "uu_amount": 5
+    },
+    "#c:ores/iron": {
+      "uu_amount": 1
+    },
+    "#c:ores/gold": {
+      "uu_amount": 1
+    },
+    "#c:ores/copper": {
+      "uu_amount": 1
+    },
+    "#c:ores/coal": {
+      "uu_amount": 1
+    },
+    "#c:ores/redstone": {
+      "uu_amount": 1
+    },
+    "#c:ores/lapis": {
+      "uu_amount": 1
+    },
+    "#c:ores/aluminum": {
+      "uu_amount": 1
+    },
+    "#c:ores/lead": {
+      "uu_amount": 1
+    },
+    "#c:ores/nickel": {
+      "uu_amount": 1
+    },
+    "#c:ores/osmium": {
+      "uu_amount": 1
+    },
+    "#c:ores/silver": {
+      "uu_amount": 1
+    },
+    "#c:ores/tin": {
+      "uu_amount": 1
+    },
+    "#c:ores/zinc": {
+      "uu_amount": 1
+    },
+    "#c:ores/uranium": {
+      "uu_amount": 1
+    }
+  }
+}

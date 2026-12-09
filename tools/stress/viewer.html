@@ -1,0 +1,1348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cura stress run viewer</title>
+<!--
+  Viewer for /cura_stress runs (README.md next to this file). Open it in a browser and load a run
+  folder (local/curastress/<label>/) or its part-*.json files. Nothing is uploaded; no dependencies.
+  Segment statistics match analyze.py (exact percentiles from the raw tick times).
+-->
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,.10); --wash: rgba(11,11,11,.035); --hover: rgba(11,11,11,.05);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  --good: #0aac23; --warn: #fbb315; --serious: #f18a59; --crit: #dc3c3d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,.10); --wash: rgba(255,255,255,.04); --hover: rgba(255,255,255,.06);
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--page); color: var(--ink); }
+header { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--border);
+  display: flex; gap: 10px; align-items: center; padding: 10px 20px; flex-wrap: wrap; }
+header h1 { font-size: 16px; margin: 0 12px 0 0; font-weight: 650; }
+button, select, input[type=text] { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--border);
+  border-radius: 7px; padding: 5px 10px; }
+button { cursor: pointer; }
+button:hover { background: var(--hover); }
+button.on { background: var(--ink); color: var(--surface); }
+.spacer { flex: 1; }
+.muted { color: var(--ink2); }
+main { padding: 16px 20px 40px; max-width: 1600px; margin: 0 auto; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+.card h2 { font-size: 15px; margin: 0 0 4px; }
+.card h3 { font-size: 14px; margin: 0; font-weight: 600; }
+.sub { color: var(--ink2); font-size: 12.5px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(520px, 1fr)); gap: 14px; align-items: start; }
+.grid2 > .card { margin-bottom: 0; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+#drop { border: 2px dashed var(--axis); border-radius: 12px; padding: 60px 20px; text-align: center; }
+#drop.over { border-color: var(--s1); background: var(--hover); }
+#drop p { max-width: 640px; margin: 8px auto; }
+body.dragging::after { content: "Drop run folders or part files"; position: fixed; inset: 0; display: grid; place-items: center;
+  background: color-mix(in srgb, var(--page) 85%, transparent); font-size: 22px; font-weight: 600; z-index: 50; }
+code { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; background: var(--wash); padding: 1px 4px; border-radius: 4px; }
+.status { font-size: 12.5px; color: var(--ink2); }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px; }
+.tile { border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; }
+.tile .k { font-size: 12px; color: var(--ink2); }
+.tile .v { font-size: 22px; font-weight: 600; line-height: 1.25; }
+.tile .v small { font-size: 13px; font-weight: 500; color: var(--ink2); }
+.filters { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+.filters label { display: inline-flex; gap: 5px; align-items: center; }
+
+.chart { padding: 10px 12px 8px; margin-bottom: 10px; }
+.chart-head { display: flex; gap: 14px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; margin-bottom: 4px; }
+.legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12.5px; color: var(--ink2); align-items: center; }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.legend i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; }
+.legend i.dot { width: 8px; height: 8px; border-radius: 50%; }
+.plot { position: relative; width: 100%; }
+.plot canvas { position: absolute; left: 0; top: 0; }
+.plot canvas.over { cursor: crosshair; touch-action: none; }
+
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 13px; }
+th, td { padding: 5px 8px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th { font-weight: 600; color: var(--ink2); font-size: 12px; position: sticky; top: 0; background: var(--surface); }
+th.l, td.l { text-align: left; }
+td.wrap { white-space: normal; min-width: 180px; text-align: left; }
+tbody tr.click { cursor: pointer; }
+tbody tr.click:hover { background: var(--hover); }
+tbody tr.sel { background: var(--wash); box-shadow: inset 3px 0 0 var(--s1); }
+.scroll { max-height: 420px; overflow: auto; }
+.chip { display: inline-flex; gap: 5px; align-items: center; font-weight: 600; font-size: 12.5px; }
+.chip b { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; color: #fff; font-size: 11px; }
+.chip.green b { background: var(--good); }
+.chip.yellow b { background: var(--warn); color: #0b0b0b; }
+.chip.red b { background: var(--crit); }
+.chip em { font-style: normal; font-weight: 400; color: var(--ink2); font-size: 11.5px; }
+.kind { display: inline-block; min-width: 46px; font-weight: 600; }
+.kind::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 2px; background: var(--ink2); vertical-align: 1px; }
+.kind.lag::before { background: var(--crit); transform: rotate(45deg); }
+.kind.bug::before { background: var(--warn); }
+.kind.mark::before { background: var(--ink); border-radius: 50%; }
+.bar { position: relative; height: 14px; background: var(--wash); border-radius: 3px; min-width: 120px; }
+.bar > span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--s1); }
+.hist td.lbl { text-align: left; color: var(--ink2); width: 90px; }
+.hist td.b { width: 60%; }
+.hist tr.budget td { border-top: 2px solid var(--axis); }
+
+#tip { position: fixed; z-index: 30; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+  box-shadow: 0 4px 16px rgba(0,0,0,.18); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; max-width: 360px; display: none;
+  font-variant-numeric: tabular-nums; }
+#tip .t { font-weight: 600; margin-bottom: 4px; }
+#tip .r { display: flex; gap: 10px; justify-content: space-between; }
+#tip .r span:first-child { display: inline-flex; gap: 6px; align-items: center; color: var(--ink2); }
+#tip i { display: inline-block; width: 10px; height: 3px; border-radius: 2px; }
+#tip .note { color: var(--ink2); margin-top: 4px; white-space: normal; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Cura stress run viewer</h1>
+  <button id="btnFiles" title="Pick part-*.json and run.json files">Load files…</button>
+  <button id="btnFolder" title="Pick a run folder (local/curastress/&lt;label&gt;/) or the whole curastress folder">Load folder…</button>
+  <input id="inFiles" type="file" accept=".json,application/json" multiple hidden>
+  <input id="inFolder" type="file" webkitdirectory multiple hidden>
+  <select id="runSel" hidden aria-label="Run"></select>
+  <span id="tabs" hidden>
+    <button id="tabRun" class="on">Run</button>
+    <button id="tabCmp">Compare runs</button>
+  </span>
+  <span class="spacer"></span>
+  <span id="status" class="status"></span>
+</header>
+
+<main id="empty">
+  <div id="drop">
+    <h2>Load a stress run</h2>
+    <p>Drop a run folder (<code>local/curastress/&lt;label&gt;/</code> from the server), several of them, or the whole
+      <code>curastress</code> folder here. Loose <code>part-*.json</code> files work too; they are grouped by their run label.</p>
+    <p class="muted">Everything stays in this browser tab. Statistics match <code>analyze.py</code>; the verdict uses the
+      success criteria of the stress-test plan (section 1).</p>
+    <p><button id="btnFiles2">Load files…</button> <button id="btnFolder2">Load folder…</button></p>
+  </div>
+</main>
+
+<main id="runView" hidden>
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <div>
+        <h2 id="runTitle"></h2>
+        <div id="runInfo" class="sub"></div>
+      </div>
+      <div class="row">
+        <button id="btnCsv" title="segments.csv like analyze.py writes it">Download segments.csv</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="filters">
+    <label>Range <select id="segSel"></select></label>
+    <span id="rangeInfo" class="muted"></span>
+    <button id="btnReset">Whole run</button>
+    <label><input type="checkbox" id="chkEv" checked> Event lines</label>
+    <span class="muted">Drag across a chart to zoom, double-click to zoom out.</span>
+  </div>
+
+  <div class="card">
+    <div class="row" style="justify-content:space-between;margin-bottom:8px">
+      <h3 id="tilesTitle">Selected range</h3>
+      <span id="verdictBox"></span>
+    </div>
+    <div class="tiles" id="tiles"></div>
+  </div>
+
+  <div id="charts"></div>
+
+  <div class="card">
+    <h2>Segments</h2>
+    <div class="sub" style="margin-bottom:8px">One row per <code>/cura_stress mark</code> (and per server start or <code>/reload</code>). Click a row to zoom to it.
+      Verdict: normal play green at avg ≤ 35 ms and p95 ≤ 50 ms, yellow at avg ≤ 45 ms and p95 ≤ 70 ms, red above or with TPS &lt; 19 for more than 60 s.
+      Segments named “Surge” are judged by TPS instead: green ≥ 19, yellow 17–19, red &lt; 17 or a tick over 2 s.</div>
+    <div class="tablewrap"><table id="segTable"></table></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Events</h2>
+      <div class="sub" style="margin-bottom:6px">Marks, <code>#lag</code> and <code>#bug</code> with the server numbers of the sample they fell in. A <code>#lag</code> without a server spike points at the player's client or connection.</div>
+      <div class="filters" style="margin-bottom:6px">
+        <label><input type="checkbox" data-ev="lag" checked> #lag</label>
+        <label><input type="checkbox" data-ev="bug" checked> #bug</label>
+        <label><input type="checkbox" data-ev="mark" checked> Marks</label>
+        <label><input type="checkbox" data-ev="life"> Start / stop / resume</label>
+        <label><input type="checkbox" id="evInView" checked> Only in selected range</label>
+      </div>
+      <div class="tablewrap scroll"><table id="evTable"></table></div>
+    </div>
+    <div class="card">
+      <h2>Tick time distribution</h2>
+      <div class="sub" style="margin-bottom:6px">All ticks in the selected range. Ticks over 50 ms make the server fall behind 20 TPS.</div>
+      <table id="histTable" class="hist"></table>
+    </div>
+    <div class="card" id="mapCard">
+      <div class="row" style="justify-content:space-between">
+        <div><h2>Player positions</h2><div class="sub">Sampled positions in the selected range, seen from above (north up). Reports are drawn where they were made.</div></div>
+        <label>Dimension <select id="mapDim"></select></label>
+      </div>
+      <div class="legend" id="mapLegend" style="margin:6px 0"></div>
+      <div class="plot" id="mapPlot" style="height:420px"><canvas></canvas></div>
+    </div>
+    <div>
+      <div class="card">
+        <h2>Dimensions</h2>
+        <div class="sub" style="margin-bottom:6px">Peaks in the selected range. Dimensions that stayed empty are hidden.</div>
+        <div class="tablewrap"><table id="dimTable"></table></div>
+      </div>
+      <div class="card">
+        <h2>Entity types</h2>
+        <div class="sub" style="margin-bottom:6px">Highest count in one sample of the selected range (the logger keeps the 8 most common types per sample).</div>
+        <div class="tablewrap"><table id="entTable"></table></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<main id="cmpView" hidden>
+  <div class="card">
+    <h2>Compare runs</h2>
+    <div class="sub">Every segment of every loaded run, e.g. to follow the Reference Checks from S1 RC1 to S3 RC2. Click a row to open it.</div>
+    <div class="filters" style="margin:10px 0 6px">
+      <label>Filter segments <input type="text" id="cmpFilter" placeholder="e.g. RC or Surge" size="24"></label>
+      <label>Bars show <select id="cmpMetric">
+        <option value="mspt_p95">MSPT p95</option><option value="mspt_avg">MSPT avg</option><option value="tps">TPS</option>
+        <option value="entities_max">Entities max</option><option value="chunks_max">Chunks max</option>
+      </select></label>
+    </div>
+    <div class="tablewrap"><table id="cmpTable"></table></div>
+  </div>
+  <div class="card">
+    <h2>Loaded runs</h2>
+    <div class="tablewrap"><table id="runsTable"></table></div>
+  </div>
+</main>
+
+<div id="tip"></div>
+
+<script>
+'use strict';
+
+// ---------- constants from docs/stresstest-plan.md section 1 ----------
+const GREEN = [35, 50];          // normal play: avg, p95
+const YELLOW = [45, 70];
+const LOW_TPS = 19, LOW_TPS_SECONDS = 60;
+const SURGE_GREEN = 19, SURGE_YELLOW = 17, SURGE_MAX_TICK = 2000;
+const LIFE_KINDS = new Set(['start', 'stop', 'resume', 'server_stop']);
+
+// ---------- state ----------
+const S = {
+  runs: new Map(), cur: null, view: null, seg: null, hoverT: null, drag: null,
+  mspt: 'auto', showEv: true, dimMetric: 'entities', mapDim: null,
+  evKinds: { lag: true, bug: true, mark: true, life: false }, evInView: true, charts: [], map: null,
+};
+let C = {};
+
+// ---------- helpers ----------
+const $ = s => document.querySelector(s);
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pad = n => String(n).padStart(2, '0');
+const isNum = v => typeof v === 'number' && isFinite(v);
+function num(v, d = 2) {
+  if (!isNum(v)) return '–';
+  let s = v.toFixed(d);
+  if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, '');
+  return s;
+}
+const int = v => isNum(v) ? Math.round(v).toLocaleString('en-US') : '–';
+function hms(t) { const d = new Date(t); return `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`; }
+function hm(t) { const d = new Date(t); return `${pad(d.getHours())}:${pad(d.getMinutes())}`; }
+function ymd(t) { const d = new Date(t); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; }
+function dur(ms) {
+  const s = Math.round(ms / 1000);
+  if (s < 90) return `${s} s`;
+  const m = Math.round(s / 60);
+  if (m < 90) return `${m} min`;
+  return `${Math.floor(m / 60)} h ${pad(m % 60)} min`;
+}
+function pct(sorted, q) {
+  if (!sorted.length) return null;
+  return sorted[Math.min(sorted.length - 1, Math.max(0, Math.ceil(q * sorted.length) - 1))];
+}
+function lowerBound(arr, x) { let lo = 0, hi = arr.length; while (lo < hi) { const m = (lo + hi) >> 1; if (arr[m] < x) lo = m + 1; else hi = m; } return lo; }
+function niceStep(range, target) {
+  const raw = range / Math.max(1, target), p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p;
+  return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p;
+}
+function readTheme() {
+  const cs = getComputedStyle(document.documentElement);
+  for (const k of ['page', 'surface', 'ink', 'ink2', 'grid', 'axis', 'wash', 's1', 's2', 's3', 's4', 's5', 's6', 's7', 's8', 'good', 'warn', 'serious', 'crit'])
+    C[k] = cs.getPropertyValue('--' + k).trim();
+}
+const col = c => C[c] || c;  // series colours are slot names ("s1") resolved per theme
+
+// ---------- loading ----------
+async function filesFromDrop(dt) {
+  const entries = [...dt.items].map(i => i.webkitGetAsEntry && i.webkitGetAsEntry()).filter(Boolean);
+  if (!entries.length) return [...dt.files].map(f => ({ file: f, path: f.name }));
+  const out = [];
+  async function walk(entry, path) {
+    if (entry.isFile) {
+      out.push({ file: await new Promise((res, rej) => entry.file(res, rej)), path: path + entry.name });
+    } else if (entry.isDirectory) {
+      const rd = entry.createReader();
+      let batch;
+      do {
+        batch = await new Promise((res, rej) => rd.readEntries(res, rej));
+        for (const e of batch) await walk(e, path + entry.name + '/');
+      } while (batch.length);
+    }
+  }
+  for (const e of entries) await walk(e, '');
+  return out;
+}
+
+async function ingest(list) {
+  let parts = 0, metas = 0, skipped = 0;
+  const touched = new Set();
+  for (const { file, path } of list) {
+    if (!/\.json$/i.test(file.name)) continue;
+    let j;
+    try { j = JSON.parse(await file.text()); } catch (e) { skipped++; continue; }
+    const folder = (path || '').split('/').slice(-2, -1)[0] || '';
+    const isPart = j && j.boot != null && (Array.isArray(j.samples) || Array.isArray(j.events));
+    const isMeta = j && j.label && (Array.isArray(j.boots) || j.intervalSec != null) && !isPart;
+    if (!isPart && !isMeta) { skipped++; continue; }   // active.json, analyzer output, unrelated files
+    const label = String(j.label || folder || 'unnamed');
+    let run = S.runs.get(label);
+    if (!run) { run = { label, meta: null, parts: new Map() }; S.runs.set(label, run); }
+    if (isPart) { run.parts.set(`${j.boot}-${j.part}`, j); parts++; } else { run.meta = j; metas++; }
+    touched.add(label);
+  }
+  for (const label of touched) {
+    const run = S.runs.get(label);
+    if (!run.parts.size) continue;
+    buildRun(run);
+  }
+  $('#status').textContent = `Loaded ${parts} part file(s)${metas ? `, ${metas} run.json` : ''}${skipped ? `, skipped ${skipped} other file(s)` : ''}.`;
+  const ok = [...touched].filter(l => S.runs.get(l).samples);
+  if (!ok.length) {
+    if (!S.cur) $('#status').textContent += ' No stress-run data found.';
+    return;
+  }
+  refreshRunSelect();
+  openRun(S.runs.get(ok[0]));
+}
+
+// ---------- model ----------
+function totals(s) {
+  const dims = Object.values(s.dims || {});
+  const total = k => { const v = dims.map(d => d[k]).filter(isNum); return v.length ? v.reduce((a, b) => a + b, 0) : null; };
+  const gc = Object.values(s.gc || {});
+  return {
+    chunks: total('chunks'), ticking: total('ticking'), entities: total('entities'), blockEntities: total('blockEntities'),
+    forceLoaded: total('forceLoaded'), vanillaForced: total('vanillaForced'),
+    gcCount: gc.length ? gc.reduce((a, g) => a + (g.count || 0), 0) : null,
+    gcMs: gc.length ? gc.reduce((a, g) => a + (g.ms || 0), 0) : null,
+  };
+}
+
+function buildRun(r) {
+  const parts = [...r.parts.values()].sort((a, b) => a.boot - b.boot || a.part - b.part);
+  const samples = [], events = [], seen = new Set();
+  for (const p of parts) {
+    for (const s of p.samples || []) {
+      const key = `${p.boot}:${s.t}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      samples.push({ ...s, boot: p.boot, tickMs: s.tickMs || [] });
+    }
+    for (const e of p.events || []) events.push({ ...e, boot: p.boot });
+  }
+  samples.sort((a, b) => a.t - b.t);
+  events.sort((a, b) => a.t - b.t);
+  r.samples = samples.length ? samples : null;
+  r.events = events;
+  if (!samples.length) return;
+
+  const secs = samples.map(s => s.seconds).filter(isNum).sort((a, b) => a - b);
+  r.interval = (r.meta && r.meta.intervalSec) || pct(secs, 0.5) || 10;
+  let nTicks = 0;
+  samples.forEach((s, i) => {
+    s.i = i;
+    s.start = s.t - (s.seconds || 0) * 1000;
+    s.mid = (s.start + s.t) / 2;
+    s.tot = totals(s);
+    const prev = samples[i - 1];
+    s.brk = !prev || prev.boot !== s.boot || s.start - prev.t > 5000;
+    nTicks += s.tickMs.length;
+  });
+  // Raw ticks, spread evenly over their sample's window (the logger keeps their order, not their time)
+  r.tickT = new Float64Array(nTicks); r.tickV = new Float64Array(nTicks);
+  let k = 0;
+  for (const s of samples) {
+    const n = s.tickMs.length, w = s.t - s.start;
+    for (let j = 0; j < n; j++) { r.tickT[k] = s.start + (j + 0.5) / n * w; r.tickV[k] = s.tickMs[j]; k++; }
+  }
+  r.mid = Float64Array.from(samples, s => s.mid);
+  r.t0 = Math.min(samples[0].start, events.length ? events[0].t : Infinity);
+  r.t1 = Math.max(samples[samples.length - 1].t, events.length ? events[events.length - 1].t : -Infinity);
+  r.boots = [...new Set(samples.map(s => s.boot))];
+
+  // Fixed colour per entity for the whole run (colour follows the entity, not its rank in a view)
+  const pOrder = [];
+  for (const s of samples) for (const p of s.players || []) if (p.name && p.name !== '?' && !pOrder.includes(p.name)) pOrder.push(p.name);
+  r.players = pOrder;
+  r.playerColor = name => { const i = pOrder.indexOf(name); return i >= 0 && i < 8 ? 's' + (i + 1) : 'ink2'; };
+
+  const dimPeak = {};
+  for (const s of samples) for (const [d, v] of Object.entries(s.dims || {})) {
+    const score = (v.entities || 0) + (v.chunks || 0) + (v.blockEntities || 0) + (v.forceLoaded || 0);
+    dimPeak[d] = Math.max(dimPeak[d] || 0, score);
+  }
+  r.dimsActive = Object.keys(dimPeak).filter(d => dimPeak[d] > 0).sort((a, b) => dimPeak[b] - dimPeak[a]);
+  r.dimsShown = r.dimsActive.slice(0, r.dimsActive.length > 8 ? 7 : 8);
+  r.dimColor = d => { const i = r.dimsShown.indexOf(d); return i >= 0 ? 's' + (i + 1) : 'ink2'; };
+
+  const gcNames = [];
+  for (const s of samples) for (const g of Object.keys(s.gc || {})) if (!gcNames.includes(g)) gcNames.push(g);
+  r.gcNames = gcNames.slice(0, 8);
+
+  // Segments: consecutive samples with the same mark and boot (like analyze.py)
+  const segs = [];
+  for (const s of samples) {
+    const last = segs[segs.length - 1];
+    if (last && last.mark === s.mark && last.boot === s.boot) last.samples.push(s);
+    else segs.push({ mark: s.mark, boot: s.boot, samples: [s] });
+  }
+  segs.forEach((g, i) => {
+    g.i = i;
+    g.t0 = g.samples[0].start;
+    g.t1 = g.samples[g.samples.length - 1].t;
+    g.st = stats(g.samples, events, g.t0, g.t1, g.mark);
+  });
+  r.segs = segs;
+}
+
+function stats(samples, events, t0, t1, name) {
+  let n = 0;
+  for (const s of samples) n += s.tickMs.length;
+  const ticks = new Float64Array(n);
+  let k = 0, sum = 0, over50 = 0, over100 = 0;
+  for (const s of samples) for (const v of s.tickMs) { ticks[k++] = v; sum += v; if (v > 50) over50++; if (v > 100) over100++; }
+  ticks.sort();
+  const secs = samples.reduce((a, s) => a + (s.seconds || 0), 0);
+  const tot = samples.map(s => s.tot);
+  const mx = key => { const v = tot.map(t => t[key]).filter(isNum); return v.length ? Math.max(...v) : null; };
+  const mean = key => { const v = tot.map(t => t[key]).filter(isNum); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+  const cpu = samples.map(s => s.cpu && s.cpu.process).filter(isNum);
+  let run = 0, lowTps = 0;
+  for (const s of samples) {
+    if (s.brk) run = 0;
+    if (isNum(s.tps) && s.tps < LOW_TPS) { run += s.seconds || 0; lowTps = Math.max(lowTps, run); } else run = 0;
+  }
+  const ev = events.filter(e => e.t >= t0 && e.t <= t1);
+  const st = {
+    segment: name, start: t0, end: t1, minutes: secs / 60, samples: samples.length,
+    players_max: Math.max(0, ...samples.map(s => (s.players || []).length)),
+    tps: secs ? n / secs : null,
+    tps_worst_sample: Math.min(...samples.map(s => s.tps).filter(isNum)),
+    mspt_avg: n ? sum / n : null, mspt_p50: pct(ticks, 0.5), mspt_p95: pct(ticks, 0.95), mspt_p99: pct(ticks, 0.99),
+    mspt_max: n ? ticks[n - 1] : null,
+    ticks: n, ticks_over_50ms_pct: n ? 100 * over50 / n : null, ticks_over_100ms: over100,
+    low_tps_seconds: lowTps,
+    chunks_avg: mean('chunks'), chunks_max: mx('chunks'), entities_avg: mean('entities'), entities_max: mx('entities'),
+    block_entities_max: mx('blockEntities'), force_loaded_max: mx('forceLoaded'),
+    gc_ms_total: tot.reduce((a, t) => a + (t.gcMs || 0), 0),
+    cpu_process_avg: cpu.length ? cpu.reduce((a, b) => a + b, 0) / cpu.length : null,
+    lag_reports: ev.filter(e => e.kind === 'lag').length, bug_reports: ev.filter(e => e.kind === 'bug').length,
+    logger_ms_max: Math.max(0, ...samples.map(s => s.selfMs || 0)),
+    sortedTicks: ticks,
+  };
+  if (!isFinite(st.tps_worst_sample)) st.tps_worst_sample = null;
+  st.verdict = judge(st, name);
+  return st;
+}
+
+function judge(st, name) {
+  if (st.mspt_avg == null) return null;
+  if (/surge/i.test(name || '')) {
+    const why = [];
+    let v = 'green';
+    if (st.tps < SURGE_YELLOW) { v = 'red'; why.push(`TPS ${num(st.tps)} < ${SURGE_YELLOW}`); }
+    else if (st.tps < SURGE_GREEN) { v = 'yellow'; why.push(`TPS ${num(st.tps)} < ${SURGE_GREEN}`); }
+    if (st.mspt_max > SURGE_MAX_TICK) { v = 'red'; why.push(`tick of ${int(st.mspt_max)} ms`); }
+    return { v, basis: 'surge', why: why.join(', ') || `TPS ${num(st.tps)}` };
+  }
+  const why = [];
+  let v;
+  if (st.mspt_avg <= GREEN[0] && st.mspt_p95 <= GREEN[1]) v = 'green';
+  else if (st.mspt_avg <= YELLOW[0] && st.mspt_p95 <= YELLOW[1]) v = 'yellow';
+  else v = 'red';
+  if (v !== 'green') why.push(`avg ${num(st.mspt_avg, 1)} ms, p95 ${num(st.mspt_p95, 1)} ms`);
+  if (st.low_tps_seconds > LOW_TPS_SECONDS) { v = 'red'; why.push(`TPS < ${LOW_TPS} for ${Math.round(st.low_tps_seconds)} s`); }
+  return { v, basis: 'normal play', why: why.join(', ') };
+}
+
+function chip(verdict, withBasis) {
+  if (!verdict) return '<span class="muted">–</span>';
+  const icon = { green: '✓', yellow: '!', red: '✕' }[verdict.v];
+  const basis = withBasis || verdict.basis === 'surge' ? ` <em>${verdict.basis}</em>` : '';
+  return `<span class="chip ${verdict.v}" title="${esc(verdict.basis + (verdict.why ? ': ' + verdict.why : ''))}"><b>${icon}</b>${verdict.v}${basis}</span>`;
+}
+
+function sampleAt(r, t) {
+  // the sample whose window contains t (the first sample taken at or after t), like analyze.py
+  const s = r.samples;
+  let lo = 0, hi = s.length;
+  while (lo < hi) { const m = (lo + hi) >> 1; if (s[m].t < t) lo = m + 1; else hi = m; }
+  return s[lo] || null;
+}
+function nearestSample(r, t) {
+  const i = lowerBound(r.mid, t);
+  const a = r.samples[i - 1], b = r.samples[i];
+  if (!a) return b; if (!b) return a;
+  return t - a.mid < b.mid - t ? a : b;
+}
+// The selected range: a selected segment's own samples (the zoom adds a little padding), else the zoomed view
+function samplesInView(r) { return S.seg ? S.seg.samples : r.samples.filter(s => s.mid >= S.view.t0 && s.mid <= S.view.t1); }
+function inRange(t) { return S.seg ? t >= S.seg.t0 && t <= S.seg.t1 : t >= S.view.t0 && t <= S.view.t1; }
+
+// ---------- time chart ----------
+class TimeChart {
+  constructor(parent, cfg) {
+    this.cfg = cfg;
+    const card = el('div', 'card chart');
+    const head = el('div', 'chart-head');
+    head.appendChild(el('div', '', `<h3>${cfg.title}</h3>${cfg.sub ? `<div class="sub">${cfg.sub}</div>` : ''}`));
+    const right = el('div', 'row');
+    this.legendEl = el('div', 'legend');
+    right.appendChild(this.legendEl);
+    if (cfg.controls) right.appendChild(cfg.controls);
+    head.appendChild(right);
+    card.appendChild(head);
+    this.plot = el('div', 'plot');
+    this.plot.style.height = cfg.height + 'px';
+    this.base = el('canvas'); this.over = el('canvas', 'over');
+    this.plot.append(this.base, this.over);
+    card.appendChild(this.plot);
+    parent.appendChild(card);
+    this.m = { l: 58, r: 16, t: 8, b: cfg.noX ? 4 : 22 };
+    this.bind();
+  }
+  size() {
+    const w = this.plot.clientWidth, h = this.cfg.height, d = window.devicePixelRatio || 1;
+    for (const c of [this.base, this.over]) {
+      if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) {
+        c.width = Math.round(w * d); c.height = Math.round(h * d); c.style.width = w + 'px'; c.style.height = h + 'px';
+      }
+    }
+    this.w = w; this.h = h; this.d = d;
+    this.a = { x: this.m.l, y: this.m.t, w: Math.max(10, w - this.m.l - this.m.r), h: h - this.m.t - this.m.b };
+  }
+  sx(t) { return this.a.x + (t - S.view.t0) / (S.view.t1 - S.view.t0) * this.a.w; }
+  tx(x) { return S.view.t0 + (x - this.a.x) / this.a.w * (S.view.t1 - S.view.t0); }
+  render() {
+    const r = S.cur, cfg = this.cfg;
+    this.size();
+    const ctx = this.base.getContext('2d');
+    ctx.setTransform(this.d, 0, 0, this.d, 0, 0);
+    ctx.clearRect(0, 0, this.w, this.h);
+    const a = this.a;
+    const legend = cfg.legend ? cfg.legend() : [];
+    this.legendEl.innerHTML = legend.map(i => `<span><i class="${i.dot ? 'dot' : ''}" style="background:var(--${i.color})"></i>${esc(i.name)}</span>`).join('');
+
+    // segment bands
+    r.segs.forEach((g, i) => {
+      if (i % 2 === 0) return;
+      const x0 = Math.max(a.x, this.sx(g.t0)), x1 = Math.min(a.x + a.w, this.sx(g.t1));
+      if (x1 > x0) { ctx.fillStyle = C.wash; ctx.fillRect(x0, a.y, x1 - x0, a.h); }
+    });
+
+    if (cfg.draw) { cfg.draw(ctx, this); this.xAxis(ctx); this.renderOverlay(); return; }
+
+    const series = cfg.series();
+    // y domain from the visible data
+    const v0 = S.view.t0, v1 = S.view.t1;
+    let lo = cfg.yLo != null ? cfg.yLo : 0, hi = cfg.yMinHi || 1, dataLo = Infinity;
+    for (const s of series) {
+      const t = s.t, v = s.v1 || s.v;
+      const i0 = Math.max(0, lowerBound(t, v0) - 1), i1 = Math.min(t.length, lowerBound(t, v1) + 1);
+      for (let i = i0; i < i1; i++) { const y = v[i]; if (y === y) { if (y > hi) hi = y; if (y < dataLo) dataLo = y; } }
+    }
+    if (cfg.yAutoLo && dataLo < Infinity) lo = Math.min(cfg.yAutoLo, Math.floor(dataLo));
+    const log = cfg.log && cfg.log();
+    const fixedHi = cfg.yHi && cfg.yHi();
+    if (fixedHi) hi = fixedHi;
+    let ticks;
+    if (log) {
+      lo = 1; hi = Math.max(hi * 1.2, 100);
+      ticks = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 60000].filter(v => v <= hi);
+      const L0 = Math.log10(lo), L1 = Math.log10(hi);
+      this.sy = v => a.y + a.h - (Math.log10(Math.max(lo, Math.min(hi, v))) - L0) / (L1 - L0) * a.h;
+    } else {
+      if (!fixedHi) hi = hi + (hi - lo) * 0.06;
+      const step = niceStep(hi - lo, Math.max(2, Math.floor(a.h / 40)));
+      if (!fixedHi) hi = Math.ceil(hi / step) * step;
+      lo = Math.floor(lo / step) * step;
+      ticks = [];
+      for (let v = lo; v <= hi + step * 1e-6; v += step) ticks.push(+v.toFixed(6));
+      this.sy = v => a.y + a.h - (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * a.h;
+    }
+    // grid
+    ctx.font = '11px system-ui, -apple-system, "Segoe UI", sans-serif';
+    ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+    for (const v of ticks) {
+      const y = Math.round(this.sy(v)) + 0.5;
+      ctx.strokeStyle = C.grid; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(a.x, y); ctx.lineTo(a.x + a.w, y); ctx.stroke();
+      ctx.fillStyle = C.ink2;
+      ctx.fillText(v >= 1000 ? (v / 1000) + 'k' : String(v), a.x - 6, y);
+    }
+    if (cfg.unit) { ctx.save(); ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillStyle = C.ink2; ctx.fillText(cfg.unit, 4, a.y); ctx.restore(); }
+    // reference lines
+    for (const ref of cfg.refs || []) {
+      if (ref.v < lo || ref.v > hi) continue;
+      const y = Math.round(this.sy(ref.v)) + 0.5;
+      ctx.strokeStyle = C.ink2; ctx.lineWidth = 1; ctx.setLineDash([4, 3]);
+      ctx.beginPath(); ctx.moveTo(a.x, y); ctx.lineTo(a.x + a.w, y); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = C.ink2; ctx.textAlign = 'right'; ctx.textBaseline = 'bottom';
+      ctx.fillText(ref.label, a.x + a.w - 2, y - 2);
+    }
+    this.eventLines(ctx);
+    // series
+    ctx.save();
+    ctx.beginPath(); ctx.rect(a.x, a.y - 2, a.w, a.h + 4); ctx.clip();
+    for (const s of series) this.drawSeries(ctx, s, v0, v1);
+    ctx.restore();
+    // baseline
+    ctx.strokeStyle = C.axis; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(a.x, a.y + a.h + 0.5); ctx.lineTo(a.x + a.w, a.y + a.h + 0.5); ctx.stroke();
+    this.xAxis(ctx);
+    this.renderOverlay();
+  }
+  drawSeries(ctx, s, v0, v1) {
+    const t = s.t, v = s.v;
+    const i0 = Math.max(0, lowerBound(t, v0) - 1), i1 = Math.min(t.length, lowerBound(t, v1) + 1);
+    ctx.globalAlpha = s.alpha || 1;
+    if (s.kind === 'dots') {
+      ctx.fillStyle = col(s.color);
+      const sz = s.size || 2;
+      for (let i = i0; i < i1; i++) ctx.fillRect(this.sx(t[i]) - sz / 2, this.sy(v[i]) - sz / 2, sz, sz);
+    } else if (s.kind === 'bar') {
+      ctx.fillStyle = col(s.color);
+      for (let i = i0; i < i1; i++) {
+        if (!(s.v1[i] > s.v0[i])) continue;
+        const x0 = this.sx(s.x0[i]), x1 = this.sx(t[i]);
+        const y0 = this.sy(s.v0[i]), y1 = this.sy(s.v1[i]);
+        const gap = x1 - x0 > 4 ? 1 : 0;
+        ctx.fillRect(x0 + gap, y1, Math.max(1, x1 - x0 - 2 * gap), Math.max(1, y0 - y1 - (s.v0[i] > 0 ? 1 : 0)));
+      }
+    } else {
+      ctx.strokeStyle = col(s.color); ctx.fillStyle = col(s.color);
+      ctx.lineWidth = s.width || 2; ctx.lineJoin = 'round';
+      ctx.beginPath();
+      let open = false, runLen = 0;
+      const lone = [];
+      for (let i = i0; i < i1; i++) {
+        const y = v[i];
+        if (y !== y || (s.brk && s.brk[i])) {
+          if (runLen === 1) lone.push(i - 1);
+          open = false; runLen = 0;
+          if (y !== y) continue;
+        }
+        const X = this.sx(t[i]), Y = this.sy(y);
+        if (!open) { ctx.moveTo(X, Y); open = true; } else ctx.lineTo(X, Y);
+        runLen++;
+      }
+      if (runLen === 1) lone.push(i1 - 1);
+      ctx.stroke();
+      for (const i of lone) { if (v[i] === v[i]) { ctx.beginPath(); ctx.arc(this.sx(t[i]), this.sy(v[i]), 3, 0, 7); ctx.fill(); } }
+    }
+    ctx.globalAlpha = 1;
+  }
+  eventLines(ctx) {
+    if (!S.showEv) return;
+    const a = this.a;
+    for (const e of S.cur.events) {
+      const kind = e.kind === 'lag' || e.kind === 'bug' || e.kind === 'mark' ? e.kind : null;
+      if (!kind) continue;
+      const x = Math.round(this.sx(e.t)) + 0.5;
+      if (x < a.x || x > a.x + a.w) continue;
+      ctx.strokeStyle = kind === 'lag' ? C.crit : kind === 'bug' ? C.warn : C.axis;
+      ctx.globalAlpha = kind === 'mark' ? 1 : 0.7;
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(x, a.y); ctx.lineTo(x, a.y + a.h); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+  }
+  xAxis(ctx) {
+    if (this.cfg.noX) return;
+    const a = this.a, span = S.view.t1 - S.view.t0;
+    const steps = [1, 2, 5, 10, 15, 30, 60, 120, 300, 600, 900, 1800, 3600, 7200, 10800, 21600, 43200, 86400].map(s => s * 1000);
+    const target = span / Math.max(2, a.w / 110);
+    const step = steps.find(s => s >= target) || steps[steps.length - 1];
+    const tz = new Date(S.view.t0).getTimezoneOffset() * 60000;
+    let t = Math.ceil((S.view.t0 - tz) / step) * step + tz;
+    ctx.font = '11px system-ui, -apple-system, "Segoe UI", sans-serif';
+    ctx.fillStyle = C.ink2; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    for (; t <= S.view.t1; t += step) {
+      const x = this.sx(t);
+      ctx.fillText(step < 60000 ? hms(t) : hm(t), x, a.y + a.h + 6);
+      ctx.fillStyle = C.axis; ctx.fillRect(Math.round(x), a.y + a.h + 1, 1, 3); ctx.fillStyle = C.ink2;
+    }
+  }
+  renderOverlay() {
+    const ctx = this.over.getContext('2d');
+    ctx.setTransform(this.d, 0, 0, this.d, 0, 0);
+    ctx.clearRect(0, 0, this.w, this.h);
+    const a = this.a;
+    if (S.drag && S.drag.chart === this) {
+      const x0 = Math.min(S.drag.x0, S.drag.x1), x1 = Math.max(S.drag.x0, S.drag.x1);
+      ctx.fillStyle = C.wash; ctx.fillRect(x0, a.y, x1 - x0, a.h);
+      ctx.fillStyle = C.s1; ctx.globalAlpha = 0.12; ctx.fillRect(x0, a.y, x1 - x0, a.h); ctx.globalAlpha = 1;
+      ctx.strokeStyle = C.s1; ctx.lineWidth = 1; ctx.strokeRect(x0 + 0.5, a.y + 0.5, x1 - x0, a.h - 1);
+    }
+    if (S.hoverT != null && S.hoverT >= S.view.t0 && S.hoverT <= S.view.t1) {
+      const x = Math.round(this.sx(S.hoverT)) + 0.5;
+      ctx.strokeStyle = C.ink; ctx.globalAlpha = 0.45; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(x, a.y); ctx.lineTo(x, a.y + a.h); ctx.stroke(); ctx.globalAlpha = 1;
+    }
+  }
+  bind() {
+    const o = this.over;
+    const pos = e => { const b = o.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
+    const clampX = x => Math.max(this.a.x, Math.min(this.a.x + this.a.w, x));
+    o.addEventListener('pointerdown', e => {
+      if (e.button !== 0) return;
+      const [x] = pos(e);
+      if (x < this.a.x || x > this.a.x + this.a.w) return;
+      S.drag = { chart: this, x0: x, x1: x };
+      o.setPointerCapture(e.pointerId);
+    });
+    o.addEventListener('pointermove', e => {
+      const [x, y] = pos(e);
+      if (S.drag && S.drag.chart === this) S.drag.x1 = clampX(x);
+      const inside = x >= this.a.x && x <= this.a.x + this.a.w;
+      S.hoverT = inside ? this.tx(x) : null;
+      overlays();
+      if (inside && !S.drag && this.cfg.tip) showTip(e, this.cfg.tip(this.tx(x), x, y, this));
+      else hideTip();
+    });
+    o.addEventListener('pointerup', () => {
+      const d = S.drag;
+      S.drag = null;
+      if (d && Math.abs(d.x1 - d.x0) > 6) {
+        const t0 = this.tx(Math.min(d.x0, d.x1)), t1 = this.tx(Math.max(d.x0, d.x1));
+        setView(t0, t1, null);
+      } else overlays();
+    });
+    o.addEventListener('pointerleave', () => { if (!S.drag) { S.hoverT = null; overlays(); } hideTip(); });
+    o.addEventListener('dblclick', () => zoomOut());
+  }
+}
+
+let overlayQueued = false;
+function overlays() {
+  if (overlayQueued) return;
+  overlayQueued = true;
+  requestAnimationFrame(() => { overlayQueued = false; for (const c of S.charts) c.renderOverlay(); });
+}
+
+// ---------- tooltip ----------
+function showTip(e, html) {
+  const tip = $('#tip');
+  if (!html) { hideTip(); return; }
+  tip.innerHTML = html;
+  tip.style.display = 'block';
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = e.clientX + 16, y = e.clientY + 14;
+  if (x + w > innerWidth - 8) x = e.clientX - w - 16;
+  if (y + h > innerHeight - 8) y = innerHeight - h - 8;
+  tip.style.left = x + 'px'; tip.style.top = y + 'px';
+}
+function hideTip() { $('#tip').style.display = 'none'; }
+const tipRow = (name, value, color) => `<div class="r"><span>${color ? `<i style="background:var(--${color})"></i>` : ''}${esc(name)}</span><span>${value}</span></div>`;
+function tipHead(s) {
+  return `<div class="t">${hms(s.start)} – ${hms(s.t)}</div><div class="muted" style="margin-bottom:4px">${esc(s.mark)} · ${num(s.seconds, 1)} s, ${s.ticks ?? s.tickMs.length} ticks</div>`;
+}
+const sampleTip = rows => t => { const s = nearestSample(S.cur, t); return s ? tipHead(s) + rows(s) : null; };
+
+// ---------- charts ----------
+function buildCharts() {
+  const r = S.cur, host = $('#charts');
+  host.innerHTML = '';
+  S.charts = [];
+  const n = r.samples.length;
+  const colOf = f => Float64Array.from(r.samples, s => { const v = f(s); return isNum(v) ? v : NaN; });
+  const brk = Uint8Array.from(r.samples, s => s.brk ? 1 : 0);
+
+  // Events lane: segments and events
+  S.charts.push(new TimeChart(host, {
+    title: 'Segments and events', height: 58, noX: true,
+    legend: () => [{ name: 'Mark', color: 'ink', dot: true }, { name: '#lag', color: 'crit', dot: true }, { name: '#bug', color: 'warn', dot: true }, { name: 'Start / stop / resume', color: 'ink2', dot: true }],
+    draw(ctx, ch) {
+      const a = ch.a;
+      ctx.font = '12px system-ui, -apple-system, "Segoe UI", sans-serif';
+      ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+      for (const g of S.cur.segs) {
+        const x0 = Math.max(a.x, ch.sx(g.t0)), x1 = Math.min(a.x + a.w, ch.sx(g.t1));
+        if (x1 - x0 < 2) continue;
+        const sel = S.seg === g;
+        ctx.fillStyle = sel ? C.s1 : C.ink2; ctx.globalAlpha = sel ? 0.25 : 0.12;
+        ctx.fillRect(x0 + 1, a.y, x1 - x0 - 2, 22);
+        ctx.globalAlpha = 1;
+        ctx.save(); ctx.beginPath(); ctx.rect(x0 + 4, a.y, x1 - x0 - 8, 22); ctx.clip();
+        ctx.fillStyle = C.ink; ctx.fillText(g.mark || '–', x0 + 6, a.y + 11);
+        ctx.restore();
+      }
+      const y = a.y + 36;
+      ctx.strokeStyle = C.axis; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(a.x, y + 0.5); ctx.lineTo(a.x + a.w, y + 0.5); ctx.stroke();
+      for (const e of S.cur.events) {
+        const x = ch.sx(e.t);
+        if (x < a.x - 4 || x > a.x + a.w + 4) continue;
+        drawGlyph(ctx, e.kind, x, y, 5);
+      }
+    },
+    tip(t, x, y, ch) {
+      let best = null, bd = 7;
+      for (const e of S.cur.events) { const d = Math.abs(ch.sx(e.t) - x); if (d < bd) { bd = d; best = e; } }
+      if (best && y > 24) return eventTip(best);
+      const g = S.cur.segs.find(g => t >= g.t0 && t <= g.t1);
+      if (!g) return null;
+      return `<div class="t">${esc(g.mark)}</div><div class="muted">${hms(g.t0)} – ${hms(g.t1)} · ${dur(g.t1 - g.t0)}</div>`
+        + tipRow('TPS', num(g.st.tps)) + tipRow('MSPT avg / p95', `${num(g.st.mspt_avg, 1)} / ${num(g.st.mspt_p95, 1)} ms`)
+        + `<div style="margin-top:4px">${chip(g.st.verdict, true)}</div><div class="note">Click its row in the segment table to zoom in.</div>`;
+    },
+  }));
+
+  // MSPT
+  const sel = el('select');
+  sel.innerHTML = '<option value="auto">Scale: without rare spikes</option><option value="full">Scale: full range</option><option value="log">Scale: log</option>';
+  sel.value = S.mspt;
+  sel.setAttribute('aria-label', 'MSPT scale');
+  sel.onchange = () => { S.mspt = sel.value; S.charts[1].render(); };
+  const p95 = colOf(s => s.msptP95), avg = colOf(s => s.msptAvg);
+  // "auto": top of the scale at the 99.9th percentile of the visible ticks; rarer spikes sit on the top edge
+  const autoHi = () => {
+    if (S.mspt !== 'auto') return null;
+    const i0 = lowerBound(r.tickT, S.view.t0), i1 = lowerBound(r.tickT, S.view.t1);
+    if (i1 - i0 < 20) return null;
+    const v = r.tickV.slice(i0, i1).sort();
+    const top = v[v.length - 1], q = pct(v, 0.999);
+    if (top <= q * 1.3) return null;
+    return Math.max(60, Math.ceil(q * 1.15 / 10) * 10);
+  };
+  S.charts.push(new TimeChart(host, {
+    title: 'Tick time (MSPT)', height: 250, unit: 'ms', controls: sel, yMinHi: 55,
+    sub: 'Every tick as a dot, spread over its sample. Lines: p95 and average per sample. 50 ms is the budget for 20 TPS. '
+      + 'Without rare spikes, the slowest 0.1 % of ticks sit on the top edge (hover for the max).',
+    legend: () => [{ name: 'Each tick', color: 's1', dot: true }, { name: 'p95 per sample', color: 's2' }, { name: 'Average per sample', color: 's3' }],
+    log: () => S.mspt === 'log', yHi: autoHi,
+    refs: [{ v: 50, label: '50 ms' }],
+    series: () => [
+      { kind: 'dots', t: r.tickT, v: r.tickV, color: 's1', alpha: r.tickT.length > 20000 ? 0.3 : 0.5, size: r.tickT.length > 20000 ? 1.6 : 2.4 },
+      { kind: 'line', t: r.mid, v: p95, brk, color: 's2' },
+      { kind: 'line', t: r.mid, v: avg, brk, color: 's3' },
+    ],
+    tip: sampleTip(s => tipRow('p95', num(s.msptP95) + ' ms', 's2') + tipRow('Average', num(s.msptAvg) + ' ms', 's3')
+      + tipRow('p50 / p99', `${num(s.msptP50)} / ${num(s.msptP99)} ms`) + tipRow('Max', num(s.msptMax) + ' ms')
+      + tipRow('Ticks > 50 / > 100 ms', `${s.over50ms ?? '–'} / ${s.over100ms ?? '–'}`)),
+  }));
+
+  // TPS
+  const tps = colOf(s => s.tps);
+  S.charts.push(new TimeChart(host, {
+    title: 'TPS', height: 150, yAutoLo: 16, yMinHi: 20.5,
+    sub: 'Per sample. Above 20 right after a spike is real: the server runs missed ticks back to back. 0 means no tick finished in that sample.',
+    refs: [{ v: 20, label: '20' }, { v: 19, label: '19' }, { v: 17, label: '17' }],
+    series: () => [{ kind: 'line', t: r.mid, v: tps, brk, color: 's1' }],
+    tip: sampleTip(s => tipRow('TPS', num(s.tps), 's1') + tipRow('Players', (s.players || []).length) + tipRow('Logger cost', (s.selfMs ?? '–') + ' ms')),
+  }));
+
+  // Per-dimension load
+  const metrics = { entities: 'Entities', chunks: 'Loaded chunks', ticking: 'Ticking chunks', blockEntities: 'Block-entity tickers', forceLoaded: 'Force-loaded chunks (FTB)', vanillaForced: 'Force-loaded chunks (/forceload)' };
+  const msel = el('select');
+  msel.innerHTML = Object.entries(metrics).map(([k, v]) => `<option value="${k}">${v}</option>`).join('');
+  msel.value = S.dimMetric;
+  msel.setAttribute('aria-label', 'Load metric');
+  const dimChart = new TimeChart(host, {
+    title: 'Load per dimension', height: 190, controls: msel, yMinHi: 1,
+    sub: 'Choose the metric on the right. Dimensions keep their colour for the whole run.',
+    legend: () => {
+      const l = r.dimsShown.map(d => ({ name: d, color: r.dimColor(d) }));
+      if (r.dimsActive.length > r.dimsShown.length) l.push({ name: 'Other dimensions', color: 'ink2' });
+      return l;
+    },
+    series: () => {
+      const m = S.dimMetric;
+      const out = r.dimsShown.map(d => ({ kind: 'line', t: r.mid, brk, color: r.dimColor(d), v: colOf(s => s.dims && s.dims[d] && s.dims[d][m]) }));
+      if (r.dimsActive.length > r.dimsShown.length) {
+        const rest = r.dimsActive.slice(r.dimsShown.length);
+        out.push({ kind: 'line', t: r.mid, brk, color: 'ink2', v: colOf(s => rest.reduce((a, d) => a + ((s.dims[d] && s.dims[d][m]) || 0), 0)) });
+      }
+      return out;
+    },
+    tip: sampleTip(s => {
+      const m = S.dimMetric;
+      let rows = r.dimsActive.map(d => s.dims && s.dims[d] && isNum(s.dims[d][m]) ? tipRow(d, int(s.dims[d][m]), r.dimColor(d)) : '').join('');
+      return `<div class="muted">${metrics[m]}</div>` + rows + tipRow('All dimensions', int(s.tot[m]));
+    }),
+  });
+  msel.onchange = () => { S.dimMetric = msel.value; dimChart.render(); };
+  S.charts.push(dimChart);
+
+  // CPU
+  S.charts.push(new TimeChart(host, {
+    title: 'CPU', height: 150, unit: '%', yMinHi: 10,
+    sub: 'From spark, 10 s window, as a share of the whole machine.',
+    legend: () => [{ name: 'Server process', color: 's1' }, { name: 'Whole system', color: 's2' }],
+    series: () => [
+      { kind: 'line', t: r.mid, v: colOf(s => s.cpu && s.cpu.system), brk, color: 's2' },
+      { kind: 'line', t: r.mid, v: colOf(s => s.cpu && s.cpu.process), brk, color: 's1' },
+    ],
+    tip: sampleTip(s => tipRow('Server process', num(s.cpu && s.cpu.process, 1) + ' %', 's1') + tipRow('Whole system', num(s.cpu && s.cpu.system, 1) + ' %', 's2')),
+  }));
+
+  // GC (stacked bars per collector)
+  if (r.gcNames.length) {
+    const x0 = Float64Array.from(r.samples, s => s.start);
+    const stacks = [];
+    let base = new Float64Array(n);
+    r.gcNames.forEach((g, i) => {
+      const v1 = Float64Array.from(r.samples, (s, j) => base[j] + ((s.gc && s.gc[g] && s.gc[g].ms) || 0));
+      stacks.push({ kind: 'bar', t: r.samples.map(s => s.t), x0, v0: base, v1, v: v1, color: 's' + (i + 1) });
+      base = v1;
+    });
+    S.charts.push(new TimeChart(host, {
+      title: 'Garbage collection', height: 150, unit: 'ms', yMinHi: 10,
+      sub: 'GC time per sample and collector (spark). Concurrent collectors run beside the game threads, so their time is not a pause.',
+      legend: () => r.gcNames.map((g, i) => ({ name: g, color: 's' + (i + 1) })),
+      series: () => stacks.map(s => ({ ...s, t: Float64Array.from(s.t) })),
+      tip: sampleTip(s => r.gcNames.map((g, i) => tipRow(g, s.gc && s.gc[g] ? `${s.gc[g].count}× · ${int(s.gc[g].ms)} ms` : '–', 's' + (i + 1))).join('')),
+    }));
+  }
+
+  // Ping
+  if (r.players.length) {
+    S.charts.push(new TimeChart(host, {
+      title: 'Player ping', height: 160, unit: 'ms', yMinHi: 50,
+      sub: 'Per player, as the server sees it.',
+      legend: () => {
+        const l = r.players.slice(0, 8).map(p => ({ name: p, color: r.playerColor(p) }));
+        if (r.players.length > 8) l.push({ name: `${r.players.length - 8} more`, color: 'ink2' });
+        return l;
+      },
+      series: () => r.players.map(p => ({
+        kind: 'line', t: r.mid, brk, color: r.playerColor(p), width: 1.75,
+        v: colOf(s => { const q = (s.players || []).find(q => q.name === p); return q && q.ping; }),
+      })),
+      tip: sampleTip(s => (s.players || []).map(p => tipRow(p.name, `${p.ping ?? '–'} ms <span class="muted">${esc(shortDim(p.dim))}</span>`, r.playerColor(p.name))).join('') || '<div class="muted">No players online</div>'),
+    }));
+  }
+}
+
+function drawGlyph(ctx, kind, x, y, r) {
+  ctx.save();
+  if (kind === 'lag') {
+    ctx.fillStyle = C.crit; ctx.translate(x, y); ctx.rotate(Math.PI / 4); ctx.fillRect(-r * 0.75, -r * 0.75, r * 1.5, r * 1.5);
+  } else if (kind === 'bug') {
+    ctx.fillStyle = C.warn; ctx.fillRect(x - r * 0.8, y - r * 0.8, r * 1.6, r * 1.6);
+  } else if (kind === 'mark') {
+    ctx.fillStyle = C.ink; ctx.beginPath(); ctx.arc(x, y, r * 0.85, 0, 7); ctx.fill();
+  } else {
+    ctx.strokeStyle = C.ink2; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(x, y, r * 0.7, 0, 7); ctx.stroke();
+  }
+  ctx.restore();
+}
+const shortDim = d => String(d || '').replace(/^minecraft:/, '');
+
+function eventTip(e) {
+  const s = sampleAt(S.cur, e.t);
+  let h = `<div class="t"><span class="kind ${esc(e.kind)}">${esc(e.kind)}</span> ${hms(e.t)}</div>`;
+  if (e.text) h += `<div style="white-space:normal;margin-bottom:4px">${esc(e.text)}</div>`;
+  if (e.name) h += tipRow('Player', esc(e.name)) + tipRow('Where', `${esc(shortDim(e.dim))} ${e.x} ${e.y} ${e.z}`) + tipRow('Ping', `${e.ping ?? '–'} ms`);
+  if (s && (e.kind === 'lag' || e.kind === 'bug')) h += tipRow('Sample TPS', num(s.tps)) + tipRow('Sample max MSPT', num(s.msptMax) + ' ms');
+  if (e.kind === 'lag' && s) h += `<div class="note">${serverSpike(s) ? 'The server lagged in this sample.' : 'No server spike in this sample: client or connection.'}</div>`;
+  return h;
+}
+const serverSpike = s => (isNum(s.msptMax) && s.msptMax > 50) || (isNum(s.tps) && s.tps < LOW_TPS);
+
+// ---------- player map ----------
+class PlayerMap {
+  constructor() {
+    this.plot = $('#mapPlot'); this.cv = this.plot.querySelector('canvas');
+    this.cv.addEventListener('pointermove', e => this.hover(e));
+    this.cv.addEventListener('pointerleave', hideTip);
+  }
+  render() {
+    const r = S.cur, dim = S.mapDim;
+    const w = this.plot.clientWidth, h = 420, d = window.devicePixelRatio || 1;
+    this.cv.width = Math.round(w * d); this.cv.height = Math.round(h * d); this.cv.style.width = w + 'px'; this.cv.style.height = h + 'px';
+    const ctx = this.cv.getContext('2d');
+    ctx.setTransform(d, 0, 0, d, 0, 0); ctx.clearRect(0, 0, w, h);
+    $('#mapLegend').innerHTML = r.players.slice(0, 8).map(p => `<span><i class="dot" style="background:var(--${r.playerColor(p)})"></i>${esc(p)}</span>`).join('')
+      + '<span><i class="dot" style="background:var(--crit);border-radius:1px;transform:rotate(45deg)"></i>#lag</span><span><i class="dot" style="background:var(--warn);border-radius:1px"></i>#bug</span>';
+    const tracks = new Map(), pts = [], lastIdx = new Map();
+    for (const s of samplesInView(r)) for (const p of s.players || []) {
+      if (p.dim !== dim || !isNum(p.x)) continue;
+      // break the track across restarts and while the player was offline or in another dimension
+      const pt = { x: p.x, z: p.z, y: p.y, name: p.name, ping: p.ping, t: s.t, brk: s.brk || lastIdx.get(p.name) !== s.i - 1 };
+      lastIdx.set(p.name, s.i);
+      pts.push(pt);
+      if (!tracks.has(p.name)) tracks.set(p.name, []);
+      tracks.get(p.name).push(pt);
+    }
+    const evs = r.events.filter(e => (e.kind === 'lag' || e.kind === 'bug') && e.dim === dim && inRange(e.t))
+      .map(e => ({ ...e, ev: true }));
+    const all = pts.concat(evs);
+    this.pts = []; this.evs = [];
+    if (!all.length) {
+      ctx.fillStyle = C.ink2; ctx.font = '13px system-ui, -apple-system, "Segoe UI", sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText('No player positions in this dimension and range', w / 2, h / 2);
+      return;
+    }
+    let x0 = Math.min(...all.map(p => p.x)), x1 = Math.max(...all.map(p => p.x));
+    let z0 = Math.min(...all.map(p => p.z)), z1 = Math.max(...all.map(p => p.z));
+    const m = 36, aw = w - 2 * m, ah = h - 2 * m;
+    let span = Math.max(x1 - x0, z1 - z0, 32) * 1.08;
+    const scale = Math.min(aw / span, ah / span);
+    const cx = (x0 + x1) / 2, cz = (z0 + z1) / 2;
+    const X = x => w / 2 + (x - cx) * scale, Z = z => h / 2 + (z - cz) * scale;
+    // grid in block coordinates
+    const step = niceStep(Math.max(aw, ah) / scale, 8);
+    ctx.font = '11px system-ui, -apple-system, "Segoe UI", sans-serif'; ctx.lineWidth = 1;
+    const bx0 = cx - w / 2 / scale, bx1 = cx + w / 2 / scale, bz0 = cz - h / 2 / scale, bz1 = cz + h / 2 / scale;
+    for (let v = Math.ceil(bx0 / step) * step; v <= bx1; v += step) {
+      const x = Math.round(X(v)) + 0.5;
+      ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h - 16); ctx.stroke();
+      ctx.fillStyle = C.ink2; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
+      if (x > 60 && x < w - 24) ctx.fillText(String(v), x, h - 2);
+    }
+    for (let v = Math.ceil(bz0 / step) * step; v <= bz1; v += step) {
+      const y = Math.round(Z(v)) + 0.5;
+      ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(40, y); ctx.lineTo(w, y); ctx.stroke();
+      ctx.fillStyle = C.ink2; ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillText(String(v), 36, y);
+    }
+    ctx.fillStyle = C.ink2; ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillText('x →   z ↓', 44, 4);
+    // tracks
+    for (const [name, tr] of tracks) {
+      const c = col(r.playerColor(name));
+      ctx.strokeStyle = c; ctx.lineWidth = 1.5; ctx.globalAlpha = 0.55; ctx.beginPath();
+      tr.forEach((p, i) => { const fn = i === 0 || p.brk ? 'moveTo' : 'lineTo'; ctx[fn](X(p.x), Z(p.z)); });
+      ctx.stroke(); ctx.globalAlpha = 1;
+      ctx.fillStyle = c;
+      for (const p of tr) { ctx.beginPath(); ctx.arc(X(p.x), Z(p.z), 2.2, 0, 7); ctx.fill(); }
+      const last = tr[tr.length - 1];
+      ctx.beginPath(); ctx.arc(X(last.x), Z(last.z), 5, 0, 7); ctx.fill();
+      ctx.strokeStyle = C.surface; ctx.lineWidth = 2; ctx.stroke();
+      ctx.fillStyle = C.ink; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.font = '12px system-ui, -apple-system, "Segoe UI", sans-serif';
+      ctx.fillText(name, X(last.x) + 8, Z(last.z));
+    }
+    for (const e of evs) drawGlyph(ctx, e.kind, X(e.x), Z(e.z), 6);
+    this.pts = pts.map(p => ({ ...p, sx: X(p.x), sy: Z(p.z) }));
+    this.evs = evs.map(e => ({ ...e, sx: X(e.x), sy: Z(e.z) }));
+  }
+  hover(e) {
+    const b = this.cv.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top;
+    let best = null, bd = 12 * 12;
+    for (const p of this.evs.concat(this.pts)) { const d = (p.sx - x) ** 2 + (p.sy - y) ** 2; if (d < bd) { bd = d; best = p; } }
+    if (!best) return hideTip();
+    if (best.ev) return showTip(e, eventTip(best));
+    showTip(e, `<div class="t">${esc(best.name)}</div>` + tipRow('Time', hms(best.t)) + tipRow('Position', `${best.x} ${best.y} ${best.z}`) + tipRow('Ping', `${best.ping ?? '–'} ms`));
+  }
+}
+
+// ---------- views ----------
+function refreshRunSelect() {
+  const sel = $('#runSel');
+  const runs = [...S.runs.values()].filter(r => r.samples).sort((a, b) => a.t0 - b.t0);
+  sel.innerHTML = runs.map(r => `<option value="${esc(r.label)}">${esc(r.label)} · ${ymd(r.t0)}</option>`).join('');
+  sel.hidden = false;
+  $('#tabs').hidden = runs.length < 1;
+  $('#tabCmp').hidden = false;
+}
+
+function openRun(r, seg) {
+  S.cur = r; S.seg = null;
+  $('#runSel').value = r.label;
+  $('#empty').hidden = true;
+  showTab('run');
+  $('#runTitle').textContent = r.label;
+  const ev = r.events, lag = ev.filter(e => e.kind === 'lag').length, bug = ev.filter(e => e.kind === 'bug').length;
+  $('#runInfo').textContent = `${ymd(r.t0)} ${hms(r.t0)} to ${ymd(r.t1) !== ymd(r.t0) ? ymd(r.t1) + ' ' : ''}${hms(r.t1)} · ${dur(r.t1 - r.t0)} · `
+    + `${r.samples.length} samples every ${num(r.interval, 1)} s · ${r.segs.length} segments · ${r.boots.length} server start(s) or /reload(s) with data · `
+    + `${r.players.length} player(s) · ${lag} #lag, ${bug} #bug`;
+  // segment select
+  $('#segSel').innerHTML = '<option value="">Whole run</option>' + r.segs.map(g => `<option value="${g.i}">${esc(g.mark)} (${hm(g.t0)})</option>`).join('');
+  // map dimensions: the one with most player samples first
+  const dc = {};
+  for (const s of r.samples) for (const p of s.players || []) if (p.dim) dc[p.dim] = (dc[p.dim] || 0) + 1;
+  const dims = Object.keys(dc).sort((a, b) => dc[b] - dc[a]);
+  $('#mapDim').innerHTML = dims.map(d => `<option>${esc(d)}</option>`).join('');
+  S.mapDim = dims[0] || null;
+  $('#mapCard').hidden = !dims.length;
+  buildCharts();
+  if (!S.map) S.map = new PlayerMap();
+  if (seg) selectSegment(seg); else setView(r.t0, r.t1, null);
+}
+
+function setView(t0, t1, seg) {
+  const r = S.cur;
+  if (t1 - t0 < 2000) { const c = (t0 + t1) / 2; t0 = c - 1000; t1 = c + 1000; }
+  S.view = { t0, t1 };
+  S.seg = seg;
+  $('#segSel').value = seg ? String(seg.i) : '';
+  const whole = t0 <= r.t0 && t1 >= r.t1;
+  $('#rangeInfo').textContent = whole ? '' : `${hms(t0)} – ${hms(t1)} (${dur(t1 - t0)})`;
+  $('#btnReset').hidden = whole && !seg;
+  renderAll();
+}
+function selectSegment(g) {
+  const pad = Math.max(2000, (g.t1 - g.t0) * 0.02);
+  setView(g.t0 - pad, g.t1 + pad, g);
+}
+function zoomOut() {
+  const r = S.cur, v = S.view;
+  if (v.t0 <= r.t0 && v.t1 >= r.t1) return;
+  const c = (v.t0 + v.t1) / 2, half = (v.t1 - v.t0) * 1.5;
+  let t0 = Math.max(r.t0, c - half), t1 = Math.min(r.t1, c + half);
+  if (t1 - t0 >= (r.t1 - r.t0) * 0.9) { t0 = r.t0; t1 = r.t1; }
+  setView(t0, t1, null);
+}
+
+function renderAll() {
+  readTheme();
+  renderTiles();
+  for (const c of S.charts) c.render();
+  renderSegTable();
+  renderEvents();
+  renderHist();
+  renderDims();
+  if (S.map && S.mapDim) S.map.render();
+}
+
+let viewStats = null;
+function renderTiles() {
+  const r = S.cur, ss = samplesInView(r);
+  // a range inside one segment is judged like that segment (surge rules for a surge)
+  const marks = new Set(ss.map(s => s.mark));
+  const st = S.seg ? S.seg.st : ss.length ? stats(ss, r.events, S.view.t0, S.view.t1, marks.size === 1 ? [...marks][0] : '') : null;
+  viewStats = st;
+  $('#tilesTitle').textContent = S.seg ? `Segment: ${S.seg.mark}` : (S.view.t0 <= r.t0 && S.view.t1 >= r.t1 ? 'Whole run' : 'Selected range');
+  if (!st) { $('#tiles').innerHTML = '<div class="muted">No samples in this range.</div>'; $('#verdictBox').innerHTML = ''; return; }
+  $('#verdictBox').innerHTML = chip(st.verdict, true) + (st.verdict && st.verdict.why ? ` <span class="muted">${esc(st.verdict.why)}</span>` : '');
+  const tile = (k, v, unit = '') => `<div class="tile"><div class="k">${k}</div><div class="v">${v}${unit ? ` <small>${unit}</small>` : ''}</div></div>`;
+  $('#tiles').innerHTML = [
+    tile('Duration', dur(st.minutes * 60000)),
+    tile('TPS', num(st.tps)),
+    tile('Worst sample TPS', num(st.tps_worst_sample)),
+    tile('MSPT average', num(st.mspt_avg, 1), 'ms'),
+    tile('MSPT p95', num(st.mspt_p95, 1), 'ms'),
+    tile('MSPT p99', num(st.mspt_p99, 1), 'ms'),
+    tile('Longest tick', num(st.mspt_max, 0), 'ms'),
+    tile('Ticks > 50 ms', num(st.ticks_over_50ms_pct, 1), '%'),
+    tile('Players (max)', st.players_max),
+    tile('Entities (max)', int(st.entities_max)),
+    tile('Chunks (max)', int(st.chunks_max)),
+    tile('BE tickers (max)', int(st.block_entities_max)),
+    tile('Force-loaded (max)', int(st.force_loaded_max)),
+    tile('GC time', int(st.gc_ms_total), 'ms'),
+    tile('CPU process (avg)', num(st.cpu_process_avg, 1), '%'),
+    tile('#lag / #bug', `${st.lag_reports} / ${st.bug_reports}`),
+  ].join('');
+}
+
+const SEG_COLS = [
+  ['Segment', g => esc(g.mark), 'l'], ['Start', g => hms(g.t0)], ['Min', g => num(g.st.minutes, 1)], ['Players', g => g.st.players_max],
+  ['TPS', g => num(g.st.tps)], ['Worst TPS', g => num(g.st.tps_worst_sample)], ['MSPT avg', g => num(g.st.mspt_avg)],
+  ['p95', g => num(g.st.mspt_p95)], ['p99', g => num(g.st.mspt_p99)], ['max', g => num(g.st.mspt_max)],
+  ['> 50 ms', g => num(g.st.ticks_over_50ms_pct, 1) + ' %'], ['Verdict', g => chip(g.st.verdict), 'l'],
+  ['Entities max', g => int(g.st.entities_max)], ['Chunks max', g => int(g.st.chunks_max)], ['BE max', g => int(g.st.block_entities_max)],
+  ['FL chunks', g => int(g.st.force_loaded_max)], ['GC ms', g => int(g.st.gc_ms_total)], ['CPU %', g => num(g.st.cpu_process_avg, 1)],
+  ['#lag', g => g.st.lag_reports], ['#bug', g => g.st.bug_reports], ['Logger ms', g => g.st.logger_ms_max],
+];
+function renderSegTable() {
+  const r = S.cur;
+  const t = $('#segTable');
+  t.innerHTML = `<thead><tr>${SEG_COLS.map(c => `<th class="${c[2] || ''}">${c[0]}</th>`).join('')}</tr></thead><tbody>`
+    + r.segs.map(g => `<tr class="click${S.seg === g ? ' sel' : ''}" data-i="${g.i}">${SEG_COLS.map(c => `<td class="${c[2] || ''}">${c[1](g)}</td>`).join('')}</tr>`).join('')
+    + '</tbody>';
+  t.querySelectorAll('tr[data-i]').forEach(tr => tr.onclick = () => selectSegment(r.segs[+tr.dataset.i]));
+}
+
+function renderEvents() {
+  const r = S.cur;
+  const keep = e => {
+    if (LIFE_KINDS.has(e.kind)) return S.evKinds.life;
+    if (!(e.kind in S.evKinds)) return true;
+    return S.evKinds[e.kind];
+  };
+  const list = r.events.filter(e => keep(e) && (!S.evInView || inRange(e.t)));
+  const t = $('#evTable');
+  if (!list.length) { t.innerHTML = '<tbody><tr><td class="l muted">No events of these kinds here.</td></tr></tbody>'; return; }
+  t.innerHTML = '<thead><tr><th class="l">Time</th><th class="l">Kind</th><th class="l">Player</th><th class="l">Where</th><th>Ping</th><th>TPS</th><th>Max MSPT</th><th class="l">Server</th><th class="l">Text / segment</th></tr></thead><tbody>'
+    + list.map((e, i) => {
+      const s = sampleAt(r, e.t), rep = e.kind === 'lag' || e.kind === 'bug';
+      const server = e.kind === 'lag' && s ? (serverSpike(s) ? 'spike' : '<span class="muted">normal</span>') : '';
+      return `<tr class="click" data-t="${e.t}"><td class="l">${hms(e.t)}</td><td class="l"><span class="kind ${esc(e.kind)}">${esc(e.kind)}</span></td>`
+        + `<td class="l">${esc(e.name || '')}</td><td class="l">${e.name ? `${esc(shortDim(e.dim))} ${e.x} ${e.y} ${e.z}` : ''}</td>`
+        + `<td>${e.ping ?? ''}</td><td>${rep && s ? num(s.tps) : ''}</td><td>${rep && s ? num(s.msptMax) : ''}</td><td class="l">${server}</td>`
+        + `<td class="wrap">${esc(e.text || (rep ? '' : e.mark || ''))}${rep && e.mark ? ` <span class="muted">· ${esc(e.mark)}</span>` : ''}</td></tr>`;
+    }).join('') + '</tbody>';
+  t.querySelectorAll('tr[data-t]').forEach(tr => tr.onclick = () => {
+    const tt = +tr.dataset.t, half = Math.max(60000, r.interval * 6000);
+    setView(Math.max(r.t0, tt - half), Math.min(r.t1, tt + half), null);
+  });
+}
+
+const HIST_BINS = [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 75, 100, 250, 500, 1000, 2000, Infinity];
+function renderHist() {
+  const st = viewStats, t = $('#histTable');
+  if (!st || !st.ticks) { t.innerHTML = '<tbody><tr><td class="l muted">No ticks in this range.</td></tr></tbody>'; return; }
+  const a = st.sortedTicks, counts = [];
+  for (let i = 0; i < HIST_BINS.length - 1; i++) counts.push(lowerBound(a, HIST_BINS[i + 1]) - lowerBound(a, HIST_BINS[i]));
+  // trim empty bins at the top end (keep the 50 ms boundary visible)
+  let last = counts.length - 1;
+  while (last > 10 && counts[last] === 0) last--;
+  const maxC = Math.max(...counts);
+  let html = '<thead><tr><th class="l">Tick time</th><th class="l"></th><th>Ticks</th><th>Share</th></tr></thead><tbody>';
+  for (let i = 0; i <= last; i++) {
+    const lo = HIST_BINS[i], hi = HIST_BINS[i + 1];
+    const label = hi === Infinity ? `≥ ${lo} ms` : `${lo}–${hi} ms`;
+    html += `<tr class="${lo === 50 ? 'budget' : ''}"${lo === 50 ? ' title="Over the 50 ms budget"' : ''}><td class="lbl">${label}</td>`
+      + `<td class="b"><div class="bar"><span style="width:${maxC ? (100 * counts[i] / maxC).toFixed(2) : 0}%"></span></div></td>`
+      + `<td>${int(counts[i])}</td><td>${counts[i] && counts[i] / a.length < 0.0001 ? '&lt; 0.01' : num(100 * counts[i] / a.length, 2)} %</td></tr>`;
+  }
+  t.innerHTML = html + '</tbody>';
+}
+
+function renderDims() {
+  const r = S.cur, ss = samplesInView(r);
+  const peak = {};
+  for (const s of ss) for (const [d, v] of Object.entries(s.dims || {})) {
+    const p = peak[d] || (peak[d] = { chunks: 0, ticking: 0, entities: 0, blockEntities: 0, forceLoaded: 0, vanillaForced: 0, players: 0 });
+    for (const k of ['chunks', 'ticking', 'entities', 'blockEntities', 'forceLoaded', 'vanillaForced']) if (isNum(v[k])) p[k] = Math.max(p[k], v[k]);
+    p.players = Math.max(p.players, (s.players || []).filter(q => q.dim === d).length);
+  }
+  const rows = Object.entries(peak).filter(([, p]) => p.chunks || p.entities || p.blockEntities || p.forceLoaded || p.players)
+    .sort((a, b) => b[1].chunks - a[1].chunks);
+  $('#dimTable').innerHTML = rows.length ? '<thead><tr><th class="l">Dimension</th><th>Players</th><th>Chunks</th><th>Ticking</th><th>Entities</th><th>BE tickers</th><th>FL (FTB)</th><th>/forceload</th></tr></thead><tbody>'
+    + rows.map(([d, p]) => `<tr><td class="l">${esc(d)}</td><td>${p.players}</td><td>${int(p.chunks)}</td><td>${int(p.ticking)}</td><td>${int(p.entities)}</td><td>${int(p.blockEntities)}</td><td>${int(p.forceLoaded)}</td><td>${int(p.vanillaForced)}</td></tr>`).join('') + '</tbody>'
+    : '<tbody><tr><td class="l muted">No samples in this range.</td></tr></tbody>';
+  const ent = {};
+  for (const s of ss) for (const [name, c] of s.topEntities || []) ent[name] = Math.max(ent[name] || 0, c);
+  const top = Object.entries(ent).sort((a, b) => b[1] - a[1]).slice(0, 15);
+  const maxE = top.length ? top[0][1] : 1;
+  $('#entTable').innerHTML = top.length ? '<thead><tr><th class="l">Type</th><th class="l"></th><th>Peak</th></tr></thead><tbody>'
+    + top.map(([n, c]) => `<tr><td class="l">${esc(n)}</td><td style="width:45%"><div class="bar"><span style="width:${(100 * c / maxE).toFixed(1)}%"></span></div></td><td>${int(c)}</td></tr>`).join('') + '</tbody>'
+    : '<tbody><tr><td class="l muted">No entity data.</td></tr></tbody>';
+}
+
+// ---------- compare ----------
+function renderCompare() {
+  const runs = [...S.runs.values()].filter(r => r.samples).sort((a, b) => a.t0 - b.t0);
+  $('#runsTable').innerHTML = '<thead><tr><th class="l">Run</th><th class="l">Start</th><th>Duration</th><th>Samples</th><th>Segments</th><th>Boots</th><th>Players</th><th>#lag</th><th>#bug</th></tr></thead><tbody>'
+    + runs.map(r => `<tr class="click" data-run="${esc(r.label)}"><td class="l">${esc(r.label)}</td><td class="l">${ymd(r.t0)} ${hm(r.t0)}</td><td>${dur(r.t1 - r.t0)}</td><td>${r.samples.length}</td><td>${r.segs.length}</td><td>${r.boots.length}</td><td>${r.players.length}</td>`
+      + `<td>${r.events.filter(e => e.kind === 'lag').length}</td><td>${r.events.filter(e => e.kind === 'bug').length}</td></tr>`).join('') + '</tbody>';
+  const f = $('#cmpFilter').value.trim().toLowerCase(), metric = $('#cmpMetric').value;
+  const rows = [];
+  for (const r of runs) for (const g of r.segs) if (!f || String(g.mark).toLowerCase().includes(f) || r.label.toLowerCase().includes(f)) rows.push({ r, g });
+  const vals = rows.map(x => x.g.st[metric]).filter(isNum);
+  const maxV = Math.max(1, ...vals);
+  const fmtM = v => metric.startsWith('mspt') || metric === 'tps' ? num(v, metric === 'tps' ? 2 : 1) : int(v);
+  $('#cmpTable').innerHTML = `<thead><tr><th class="l">Run</th><th class="l">Segment</th><th class="l">Start</th><th>Min</th><th>Players</th><th>TPS</th><th>MSPT avg</th><th>p95</th><th>p99</th><th>max</th><th>&gt; 50 ms</th><th class="l">Verdict</th><th>Entities max</th><th>Chunks max</th><th>BE max</th><th>FL</th><th>#lag</th><th class="l">${esc($('#cmpMetric').selectedOptions[0].text)}</th></tr></thead><tbody>`
+    + rows.map(({ r, g }, i) => `<tr class="click" data-k="${i}"><td class="l">${esc(r.label)}</td><td class="l">${esc(g.mark)}</td><td class="l">${ymd(g.t0)} ${hm(g.t0)}</td><td>${num(g.st.minutes, 1)}</td><td>${g.st.players_max}</td>`
+      + `<td>${num(g.st.tps)}</td><td>${num(g.st.mspt_avg)}</td><td>${num(g.st.mspt_p95)}</td><td>${num(g.st.mspt_p99)}</td><td>${num(g.st.mspt_max)}</td><td>${num(g.st.ticks_over_50ms_pct, 1)} %</td>`
+      + `<td class="l">${chip(g.st.verdict)}</td><td>${int(g.st.entities_max)}</td><td>${int(g.st.chunks_max)}</td><td>${int(g.st.block_entities_max)}</td><td>${int(g.st.force_loaded_max)}</td><td>${g.st.lag_reports}</td>`
+      + `<td class="l"><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="width:160px"><span style="width:${isNum(g.st[metric]) ? (100 * g.st[metric] / maxV).toFixed(1) : 0}%"></span></div>${fmtM(g.st[metric])}</div></td></tr>`).join('')
+    + '</tbody>';
+  $('#cmpTable').querySelectorAll('tr[data-k]').forEach(tr => tr.onclick = () => { const x = rows[+tr.dataset.k]; openRun(x.r, x.g); });
+  $('#runsTable').querySelectorAll('tr[data-run]').forEach(tr => tr.onclick = () => openRun(S.runs.get(tr.dataset.run)));
+}
+
+function showTab(which) {
+  $('#runView').hidden = which !== 'run';
+  $('#cmpView').hidden = which !== 'cmp';
+  $('#tabRun').classList.toggle('on', which === 'run');
+  $('#tabCmp').classList.toggle('on', which === 'cmp');
+  if (which === 'cmp') renderCompare();
+}
+
+// ---------- CSV ----------
+function segmentsCsv(r) {
+  const fields = ['segment', 'start', 'end', 'minutes', 'samples', 'players_max', 'tps', 'tps_worst_sample', 'mspt_avg', 'mspt_p50', 'mspt_p95', 'mspt_p99', 'mspt_max',
+    'ticks_over_50ms_pct', 'ticks_over_100ms', 'verdict', 'chunks_avg', 'chunks_max', 'entities_avg', 'entities_max', 'block_entities_max', 'force_loaded_max',
+    'gc_ms_total', 'cpu_process_avg', 'lag_reports', 'bug_reports', 'logger_ms_max'];
+  const ts = t => `${ymd(t)} ${hms(t)}`;
+  const cell = v => { const s = v == null ? '' : String(v); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  const round = (v, d) => isNum(v) ? Math.round(v * 10 ** d) / 10 ** d : v;
+  const lines = [fields.join(',')];
+  for (const g of r.segs) {
+    const st = g.st;
+    const row = { ...st, start: ts(st.start), end: ts(st.end), minutes: round(st.minutes, 1), tps: round(st.tps, 2), mspt_avg: round(st.mspt_avg, 2),
+      ticks_over_50ms_pct: round(st.ticks_over_50ms_pct, 1), chunks_avg: round(st.chunks_avg, 0), entities_avg: round(st.entities_avg, 0),
+      cpu_process_avg: round(st.cpu_process_avg, 1), verdict: st.verdict ? st.verdict.v : '' };
+    lines.push(fields.map(f => cell(row[f])).join(','));
+  }
+  return lines.join('\n') + '\n';
+}
+function download(name, text) {
+  const a = el('a');
+  a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' }));
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// ---------- wiring ----------
+const pickFiles = () => $('#inFiles').click(), pickFolder = () => $('#inFolder').click();
+$('#btnFiles').onclick = pickFiles; $('#btnFiles2').onclick = pickFiles;
+$('#btnFolder').onclick = pickFolder; $('#btnFolder2').onclick = pickFolder;
+for (const id of ['#inFiles', '#inFolder']) $(id).onchange = e => {
+  const list = [...e.target.files].map(f => ({ file: f, path: f.webkitRelativePath || f.name }));
+  e.target.value = '';
+  ingest(list);
+};
+let dragDepth = 0;
+addEventListener('dragenter', e => { e.preventDefault(); dragDepth++; document.body.classList.add('dragging'); });
+addEventListener('dragleave', e => { if (--dragDepth <= 0) { dragDepth = 0; document.body.classList.remove('dragging'); } });
+addEventListener('dragover', e => e.preventDefault());
+addEventListener('drop', e => {
+  e.preventDefault(); dragDepth = 0; document.body.classList.remove('dragging');
+  filesFromDrop(e.dataTransfer).then(ingest);
+});
+$('#runSel').onchange = e => openRun(S.runs.get(e.target.value));
+$('#tabRun').onclick = () => { if (S.cur) { showTab('run'); renderAll(); } };
+$('#tabCmp').onclick = () => showTab('cmp');
+$('#segSel').onchange = e => { const v = e.target.value; if (v === '') setView(S.cur.t0, S.cur.t1, null); else selectSegment(S.cur.segs[+v]); };
+$('#btnReset').onclick = () => setView(S.cur.t0, S.cur.t1, null);
+$('#chkEv').onchange = e => { S.showEv = e.target.checked; for (const c of S.charts) c.render(); };
+document.querySelectorAll('[data-ev]').forEach(cb => cb.onchange = () => { S.evKinds[cb.dataset.ev] = cb.checked; renderEvents(); });
+$('#evInView').onchange = e => { S.evInView = e.target.checked; renderEvents(); };
+$('#mapDim').onchange = e => { S.mapDim = e.target.value; S.map.render(); };
+$('#cmpFilter').oninput = renderCompare;
+$('#cmpMetric').onchange = renderCompare;
+$('#btnCsv').onclick = () => download(`${S.cur.label}-segments.csv`, segmentsCsv(S.cur));
+addEventListener('keydown', e => { if (e.key === 'Escape' && S.cur && !$('#runView').hidden) zoomOut(); });
+let resizeT;
+addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(() => { if (S.cur && !$('#runView').hidden) renderAll(); }, 120); });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (S.cur && !$('#runView').hidden) renderAll(); });
+readTheme();
+</script>
+</body>
+</html>

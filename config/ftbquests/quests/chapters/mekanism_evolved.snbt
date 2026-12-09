@@ -1,0 +1,1438 @@
+{
+	autofocus_id: "64DDCAE116C12D57"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism_evolved"
+	group: "23013BA5E6C5B0E0"
+	icon: {
+		components: {
+			"ftbquests:icon": "kubejs:textures/quests/chapters/sub/mekanism_evolved_small.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "35ADE9366E69FB20"
+	images: [
+		{
+			click_action: "none:"
+			height: 26.6667d
+			id: "4928DE402EFB4192"
+			image: "kubejs:textures/quests/chapters/chapter_3_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 37.1667d
+			x: 13.3571d
+			y: 3.8571d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "47127D730A7A618D"
+			image: "kubejs:textures/quests/chapters/sub/mekanism_evolved.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "3A88AD0C492358D4"
+			image: "kubejs:textures/quests/chapters/sub/mekanism_evolved_text.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 7.2143d
+			y: -5.0d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"64DDCAE116C12D57"
+				"4078260B9F5F3407"
+				"7DDBDCD8687AFE99"
+				"1A6598B28095323E"
+				"60FCAA6CD409F41A"
+				"25D81AFC14F347A9"
+				"55B102A97C1BDD93"
+				"620335EE908EDCA3"
+				"79FFEBC131F6A4AD"
+				"1F735C07D9940502"
+				"521518E4FBA10935"
+				"7E3AD7F53F797212"
+				"55CE9D69CDF22647"
+				"6B9E9A87F2362B4D"
+				"6BE3B3112A91E0B7"
+				"18C252C8FA38D5FF"
+				"491B2DD822510FB3"
+				"287CE5F312E5DE01"
+				"4A6A00E783C57421"
+				"361E783A6933BA87"
+				"5406287AEDF96E5B"
+				"14E0D5D3B8512316"
+				"537D0F2F83012DF3"
+				"63464C305E55AB0F"
+				"20DC8D543F695FA6"
+				"73DE4BBA7BA01061"
+				"499EA8674CB80A88"
+				"4C4E89E41CDB4BB0"
+				"5EB49C19E83E42F7"
+				"2EA2088E8267332E"
+				"47E54B253B400580"
+				"5F9AA5660AEF8C33"
+				"720DDAD5B7C36045"
+				"1E54304C6CF4F494"
+				"1FF68716CD3E3DEC"
+				"61680A763EA58E2E"
+				"4358CDC1CF4AC934"
+				"68FB7A8E941A4A91"
+				"776C19FF3650C4E8"
+				"75DA145C589C834C"
+				"29399EAC830C8483"
+				"283626F3476306C8"
+				"6795A9179CDA9204"
+				"7419F54493974895"
+				"1491561D75661493"
+				"64595FB78EAF9150"
+				"70B6004022F7BB78"
+				"3651CB03E22E0764"
+				"63491F5E66547674"
+				"20D8A57262F7B803"
+				"53EAAD36F7965AAC"
+			]
+			hide_dependency_lines: true
+			id: "6AA0B8DE0BC0D674"
+			rewards: [{
+				command: "/cura_tickets give {p} 75"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "373A0D18E99A39CB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "none"
+			size: 3.0d
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"599C9528C498D8A7"
+				"6F334F6082AD2A63"
+			]
+			hide_until_deps_complete: true
+			id: "64DDCAE116C12D57"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "425ABD0278469DA0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3D31FA863133DA6A"
+				item: { count: 1, id: "evolvedmekanism:enriched_uranium" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64DDCAE116C12D57"]
+			id: "4078260B9F5F3407"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "74B36802D841A331"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "54E09B2A7AB4440C"
+				item: { count: 1, id: "evolvedmekanism:alloy_hypercharged" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4078260B9F5F3407"]
+			id: "7DDBDCD8687AFE99"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "17E3AA313B145F24"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7824ECD85BC18448"
+				item: { count: 1, id: "evolvedmekanism:overclocked_control_circuit" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DDBDCD8687AFE99"]
+			id: "1A6598B28095323E"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "38CF406C76A52549"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "59ACEF34F43EF7F2"
+				item: { count: 1, id: "evolvedmekanism:overclocked_tier_installer" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A6598B28095323E"]
+			icon: {
+				id: "evolvedmekanism:overclocked_smelting_factory"
+			}
+			id: "60FCAA6CD409F41A"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "55B404502D63E229"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2908A53C56ED0D40"
+				item: { components: { "ftbfiltersystem:filter": "or(item(evolvedmekanism:overclocked_smelting_factory)item(evolvedmekanism:overclocked_enriching_factory)item(evolvedmekanism:overclocked_crushing_factory)item(evolvedmekanism:overclocked_compressing_factory)item(evolvedmekanism:overclocked_combining_factory)item(evolvedmekanism:overclocked_purifying_factory)item(evolvedmekanism:overclocked_injecting_factory)item(evolvedmekanism:overclocked_infusing_factory)item(evolvedmekanism:overclocked_sawing_factory)item(evolvedmekanism:overclocked_alloying_factory)item(evolvedmekanism:overclocked_chemixing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A6598B28095323E"]
+			id: "25D81AFC14F347A9"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7C0A3F1A44D0AEEB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "7B958421B8FBB58D"
+					item: { count: 1, id: "evolvedmekanism:overclocked_energy_cube" }
+					type: "item"
+				}
+				{
+					id: "22FBB8D6A8AD48AD"
+					item: { count: 1, id: "evolvedmekanism:overclocked_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "46681AC388DB1743"
+					item: { count: 1, id: "evolvedmekanism:overclocked_bin" }
+					type: "item"
+				}
+				{
+					id: "570BA12F45A59AF5"
+					item: { count: 1, id: "evolvedmekanism:qio_drive_boosted" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"4078260B9F5F3407"
+				"5A5CD7878D40084E"
+				"7582B0B9173BCED5"
+			]
+			hide_until_deps_complete: true
+			id: "55B102A97C1BDD93"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "113585DAA4782535"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "50770823B215EA60"
+				item: { count: 1, id: "evolvedmekanism:alloy_subatomic" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"55B102A97C1BDD93"
+				"7DDBDCD8687AFE99"
+			]
+			id: "620335EE908EDCA3"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4187C8338047ABBE"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "142171E6D0226A1C"
+				item: { count: 1, id: "evolvedmekanism:quantum_control_circuit" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["620335EE908EDCA3"]
+			id: "79FFEBC131F6A4AD"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4FA81220458F4E1B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "648F1AE4D70BE1C3"
+				item: { count: 1, id: "evolvedmekanism:quantum_tier_installer" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"79FFEBC131F6A4AD"
+				"60FCAA6CD409F41A"
+			]
+			icon: {
+				id: "evolvedmekanism:quantum_smelting_factory"
+			}
+			id: "1F735C07D9940502"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6A3AB93B0B638FD9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "691CA872914CCEBE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(evolvedmekanism:quantum_smelting_factory)item(evolvedmekanism:quantum_enriching_factory)item(evolvedmekanism:quantum_crushing_factory)item(evolvedmekanism:quantum_compressing_factory)item(evolvedmekanism:quantum_combining_factory)item(evolvedmekanism:quantum_purifying_factory)item(evolvedmekanism:quantum_injecting_factory)item(evolvedmekanism:quantum_infusing_factory)item(evolvedmekanism:quantum_sawing_factory)item(evolvedmekanism:quantum_alloying_factory)item(evolvedmekanism:quantum_chemixing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["79FFEBC131F6A4AD"]
+			id: "521518E4FBA10935"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "198DE640690A8EA9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "390F7FE3F8816F7C"
+					item: { count: 1, id: "evolvedmekanism:quantum_energy_cube" }
+					type: "item"
+				}
+				{
+					id: "5FFD1D6222C7B8D8"
+					item: { count: 1, id: "evolvedmekanism:quantum_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "5763DA7D64ABDDC4"
+					item: { count: 1, id: "evolvedmekanism:quantum_bin" }
+					type: "item"
+				}
+				{
+					id: "4C00E2C2D9DD16DA"
+					item: { count: 1, id: "evolvedmekanism:qio_drive_singularity" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["537D0F2F83012DF3"]
+			id: "7E3AD7F53F797212"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "33C1AAB5B5DCFC52"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "7D7D0A6131E6C1FB"
+				item: { count: 1, id: "evolvedmekanism:alloy_singular" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"7E3AD7F53F797212"
+				"620335EE908EDCA3"
+			]
+			id: "55CE9D69CDF22647"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "244C9F438A6E95A0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "6181D0632AF854AB"
+				item: { count: 1, id: "evolvedmekanism:dense_control_circuit" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["55CE9D69CDF22647"]
+			id: "6B9E9A87F2362B4D"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "65470DEAD40BAA76"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7ACB8238426968B6"
+				item: { count: 1, id: "evolvedmekanism:dense_tier_installer" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"6B9E9A87F2362B4D"
+				"1F735C07D9940502"
+			]
+			icon: {
+				id: "evolvedmekanism:dense_smelting_factory"
+			}
+			id: "6BE3B3112A91E0B7"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5EB1F8C18002B9EA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7DE3093EDDE2300D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(evolvedmekanism:dense_smelting_factory)item(evolvedmekanism:dense_enriching_factory)item(evolvedmekanism:dense_crushing_factory)item(evolvedmekanism:dense_compressing_factory)item(evolvedmekanism:dense_combining_factory)item(evolvedmekanism:dense_purifying_factory)item(evolvedmekanism:dense_injecting_factory)item(evolvedmekanism:dense_infusing_factory)item(evolvedmekanism:dense_sawing_factory)item(evolvedmekanism:dense_alloying_factory)item(evolvedmekanism:dense_chemixing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6B9E9A87F2362B4D"]
+			id: "18C252C8FA38D5FF"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "36B71C6185A8E02E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "7A2E9AD01B54D770"
+					item: { count: 1, id: "evolvedmekanism:dense_energy_cube" }
+					type: "item"
+				}
+				{
+					id: "145E40540FE31CE0"
+					item: { count: 1, id: "evolvedmekanism:dense_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "53C7638181B0693D"
+					item: { count: 1, id: "evolvedmekanism:dense_bin" }
+					type: "item"
+				}
+				{
+					id: "604FC071A743A0A3"
+					item: { count: 1, id: "evolvedmekanism:qio_drive_hypra_solidified" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["73DE4BBA7BA01061"]
+			id: "491B2DD822510FB3"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "384597A2206F8CFE"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "614679C0464CF206"
+				item: { count: 1, id: "evolvedmekanism:alloy_exoversal" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"491B2DD822510FB3"
+				"55CE9D69CDF22647"
+			]
+			id: "287CE5F312E5DE01"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "42CB512F97BAD6E0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "3106398A5D08A7B4"
+				item: { count: 1, id: "evolvedmekanism:multiversal_control_circuit" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["287CE5F312E5DE01"]
+			id: "4A6A00E783C57421"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "52244EAC274BDA7F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7CE0B97D6B0B12B3"
+				item: { count: 1, id: "evolvedmekanism:multiversal_tier_installer" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"4A6A00E783C57421"
+				"6BE3B3112A91E0B7"
+			]
+			icon: {
+				id: "evolvedmekanism:multiversal_smelting_factory"
+			}
+			id: "361E783A6933BA87"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "75486B2F0AE20484"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "46ED63025B6964CC"
+				item: { components: { "ftbfiltersystem:filter": "or(item(evolvedmekanism:multiversal_smelting_factory)item(evolvedmekanism:multiversal_enriching_factory)item(evolvedmekanism:multiversal_crushing_factory)item(evolvedmekanism:multiversal_compressing_factory)item(evolvedmekanism:multiversal_combining_factory)item(evolvedmekanism:multiversal_purifying_factory)item(evolvedmekanism:multiversal_injecting_factory)item(evolvedmekanism:multiversal_infusing_factory)item(evolvedmekanism:multiversal_sawing_factory)item(evolvedmekanism:multiversal_alloying_factory)item(evolvedmekanism:multiversal_chemixing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4A6A00E783C57421"]
+			id: "5406287AEDF96E5B"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "50BBB181C1BC968E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "67FECB0C22FBCB0C"
+					item: { count: 1, id: "evolvedmekanism:multiversal_energy_cube" }
+					type: "item"
+				}
+				{
+					id: "63F1798D24175D4A"
+					item: { count: 1, id: "evolvedmekanism:multiversal_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "60CBCE5252545E8B"
+					item: { count: 1, id: "evolvedmekanism:multiversal_bin" }
+					type: "item"
+				}
+				{
+					id: "28E5638F5CFA6125"
+					item: { count: 1, id: "evolvedmekanism:qio_drive_black_hole" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 12.25d
+		}
+		{
+			dependencies: ["620335EE908EDCA3"]
+			id: "14E0D5D3B8512316"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "561DE3D6910023C9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "378A1720E2EFAEF4"
+					item: { count: 1, id: "evolvedmekanism:apt_casing" }
+					type: "item"
+				}
+				{
+					id: "20547F227116434F"
+					item: { count: 1, id: "evolvedmekanism:apt_port" }
+					type: "item"
+				}
+			]
+			x: 10.428571428571423d
+			y: 5.214285714285708d
+		}
+		{
+			dependencies: ["14E0D5D3B8512316"]
+			id: "537D0F2F83012DF3"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "114977294F63986F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "13C82B5B01D88CD1"
+				item: { count: 1, id: "evolvedmekanism:ingot_better_gold" }
+				type: "item"
+			}]
+			x: 8.964285714285708d
+			y: 5.178571428571416d
+		}
+		{
+			dependencies: ["7E3AD7F53F797212"]
+			id: "63464C305E55AB0F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "20067DB3B70F9393"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "1A8EDEFB01AAE645"
+				item: { count: 1, id: "evolvedmekanism:supercharging_element" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["55CE9D69CDF22647"]
+			id: "20DC8D543F695FA6"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "62840CFE5A73EBCC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "59C4D6718F03EB3D"
+				item: { count: 1, id: "evolvedmekanism:chemixer" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["20DC8D543F695FA6"]
+			id: "73DE4BBA7BA01061"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "26B786C627D30BE8"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "39501D69CF14804A"
+				item: { count: 1, id: "evolvedmekanism:ingot_plaslitherite" }
+				type: "item"
+			}]
+			x: 8.964285714285715d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4A6A00E783C57421"]
+			id: "499EA8674CB80A88"
+			rewards: [{
+				command: "/cura_tickets give {p} 5"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1CA8926321C9BD3E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4994BE1693198A14"
+				item: { count: 1, id: "evolvedmekanism:max_tier_installer" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 12.25d
+		}
+		{
+			dependencies: ["491B2DD822510FB3"]
+			icon: {
+				id: "evolvedmekanism:alloy_creative"
+			}
+			id: "4C4E89E41CDB4BB0"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6427C1C88B1B538E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4FB474EA5889B051"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["60FCAA6CD409F41A"]
+			id: "5EB49C19E83E42F7"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "185512E506389825"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "36135771401775F9"
+				item: { count: 1, id: "emextras:base_control_circuit" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5EB49C19E83E42F7"
+				"2E72B5ABA59A5DCF"
+			]
+			hide_until_deps_complete: true
+			id: "2EA2088E8267332E"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7F5761E77486300A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "7DB9E5CC2D813A99"
+				item: { count: 1, id: "emextras:absolute_overclocked_control_circuit" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2EA2088E8267332E"
+				"24CA2FF1FC714173"
+			]
+			hide_until_deps_complete: true
+			id: "47E54B253B400580"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4688BA456172E53F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "6BC32FF157024D32"
+				item: { count: 1, id: "emextras:absolute_overclocked_tier_installer" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"47E54B253B400580"
+				"30AB211DE1E2C8F7"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "emextras:absolute_overclocked_smelting_factory"
+			}
+			id: "5F9AA5660AEF8C33"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "135C064776922145"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "1922197829B7A689"
+				item: { components: { "ftbfiltersystem:filter": "or(item(emextras:absolute_overclocked_smelting_factory)item(emextras:absolute_overclocked_enriching_factory)item(emextras:absolute_overclocked_crushing_factory)item(emextras:absolute_overclocked_compressing_factory)item(emextras:absolute_overclocked_combining_factory)item(emextras:absolute_overclocked_purifying_factory)item(emextras:absolute_overclocked_injecting_factory)item(emextras:absolute_overclocked_infusing_factory)item(emextras:absolute_overclocked_sawing_factory)item(emextras:absolute_overclocked_alloying_factory)item(emextras:absolute_overclocked_centrifuging_factory)item(emextras:absolute_overclocked_crystallizing_factory)item(emextras:absolute_overclocked_dissolving_factory)item(emextras:absolute_overclocked_lathing_factory)item(emextras:absolute_overclocked_liquifying_factory)item(emextras:absolute_overclocked_oxidizing_factory)item(emextras:absolute_overclocked_painting_factory)item(emextras:absolute_overclocked_pigment_extracting_factory)item(emextras:absolute_overclocked_planting_factory)item(emextras:absolute_overclocked_pressing_factory)item(emextras:absolute_overclocked_pressurised_reacting_factory)item(emextras:absolute_overclocked_recycling_factory)item(emextras:absolute_overclocked_replicating_factory)item(emextras:absolute_overclocked_rolling_mill_factory)item(emextras:absolute_overclocked_stamping_factory)item(emextras:absolute_overclocked_washing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1F735C07D9940502"
+				"5B21606F2EC9CDCF"
+			]
+			hide_until_deps_complete: true
+			id: "720DDAD5B7C36045"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "2186FAFAA11EC5DD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "30C361C28919B46C"
+				item: { count: 1, id: "emextras:supreme_quantum_control_circuit" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"720DDAD5B7C36045"
+				"2C2CE7ED4B63D227"
+			]
+			hide_until_deps_complete: true
+			id: "1E54304C6CF4F494"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "71C302C8982C1FE1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "497688F74CEE33D3"
+				item: { count: 1, id: "emextras:supreme_quantum_tier_installer" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"1E54304C6CF4F494"
+				"16AD71C3C8CE8A1B"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "emextras:supreme_quantum_smelting_factory"
+			}
+			id: "1FF68716CD3E3DEC"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6FCDF86B4FE377A0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "75231717968E5C66"
+				item: { components: { "ftbfiltersystem:filter": "or(item(emextras:supreme_quantum_smelting_factory)item(emextras:supreme_quantum_enriching_factory)item(emextras:supreme_quantum_crushing_factory)item(emextras:supreme_quantum_compressing_factory)item(emextras:supreme_quantum_combining_factory)item(emextras:supreme_quantum_purifying_factory)item(emextras:supreme_quantum_injecting_factory)item(emextras:supreme_quantum_infusing_factory)item(emextras:supreme_quantum_sawing_factory)item(emextras:supreme_quantum_alloying_factory)item(emextras:supreme_quantum_centrifuging_factory)item(emextras:supreme_quantum_crystallizing_factory)item(emextras:supreme_quantum_dissolving_factory)item(emextras:supreme_quantum_lathing_factory)item(emextras:supreme_quantum_liquifying_factory)item(emextras:supreme_quantum_oxidizing_factory)item(emextras:supreme_quantum_painting_factory)item(emextras:supreme_quantum_pigment_extracting_factory)item(emextras:supreme_quantum_planting_factory)item(emextras:supreme_quantum_pressing_factory)item(emextras:supreme_quantum_pressurised_reacting_factory)item(emextras:supreme_quantum_recycling_factory)item(emextras:supreme_quantum_replicating_factory)item(emextras:supreme_quantum_rolling_mill_factory)item(emextras:supreme_quantum_stamping_factory)item(emextras:supreme_quantum_washing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"6BE3B3112A91E0B7"
+				"3C0A1C411C640CA6"
+			]
+			hide_until_deps_complete: true
+			id: "61680A763EA58E2E"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "14398DD443F8D8F3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "70AA83CFC794F035"
+				item: { count: 1, id: "emextras:cosmic_dense_control_circuit" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"61680A763EA58E2E"
+				"2E170EC451A20390"
+			]
+			hide_until_deps_complete: true
+			id: "4358CDC1CF4AC934"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1C2850CE75E06579"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A3726CE6FF91905"
+				item: { count: 1, id: "emextras:cosmic_dense_tier_installer" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"4358CDC1CF4AC934"
+				"3409B1AA38309D3C"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "emextras:cosmic_dense_smelting_factory"
+			}
+			id: "68FB7A8E941A4A91"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6C5CB197CA0C9D16"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "564AD1BE626DC9F3"
+				item: { components: { "ftbfiltersystem:filter": "or(item(emextras:cosmic_dense_smelting_factory)item(emextras:cosmic_dense_enriching_factory)item(emextras:cosmic_dense_crushing_factory)item(emextras:cosmic_dense_compressing_factory)item(emextras:cosmic_dense_combining_factory)item(emextras:cosmic_dense_purifying_factory)item(emextras:cosmic_dense_injecting_factory)item(emextras:cosmic_dense_infusing_factory)item(emextras:cosmic_dense_sawing_factory)item(emextras:cosmic_dense_alloying_factory)item(emextras:cosmic_dense_centrifuging_factory)item(emextras:cosmic_dense_crystallizing_factory)item(emextras:cosmic_dense_dissolving_factory)item(emextras:cosmic_dense_lathing_factory)item(emextras:cosmic_dense_liquifying_factory)item(emextras:cosmic_dense_oxidizing_factory)item(emextras:cosmic_dense_painting_factory)item(emextras:cosmic_dense_pigment_extracting_factory)item(emextras:cosmic_dense_planting_factory)item(emextras:cosmic_dense_pressing_factory)item(emextras:cosmic_dense_pressurised_reacting_factory)item(emextras:cosmic_dense_recycling_factory)item(emextras:cosmic_dense_replicating_factory)item(emextras:cosmic_dense_rolling_mill_factory)item(emextras:cosmic_dense_stamping_factory)item(emextras:cosmic_dense_washing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"361E783A6933BA87"
+				"53428BDD50625FF1"
+			]
+			hide_until_deps_complete: true
+			id: "776C19FF3650C4E8"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "7B14764618497802"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "137003BBEB51D208"
+				item: { count: 1, id: "emextras:infinite_multiversal_control_circuit" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"776C19FF3650C4E8"
+				"4F863C791CBC2662"
+			]
+			hide_until_deps_complete: true
+			id: "75DA145C589C834C"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "3560A6880BE67606"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4410A4F677FA0ACF"
+				item: { count: 1, id: "emextras:infinite_multiversal_tier_installer" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"75DA145C589C834C"
+				"5F50C1EBDE4CE397"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "emextras:infinite_multiversal_smelting_factory"
+			}
+			id: "29399EAC830C8483"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "63752CD79C76AFD5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "64B734297176B638"
+				item: { components: { "ftbfiltersystem:filter": "or(item(emextras:infinite_multiversal_smelting_factory)item(emextras:infinite_multiversal_enriching_factory)item(emextras:infinite_multiversal_crushing_factory)item(emextras:infinite_multiversal_compressing_factory)item(emextras:infinite_multiversal_combining_factory)item(emextras:infinite_multiversal_purifying_factory)item(emextras:infinite_multiversal_injecting_factory)item(emextras:infinite_multiversal_infusing_factory)item(emextras:infinite_multiversal_sawing_factory)item(emextras:infinite_multiversal_alloying_factory)item(emextras:infinite_multiversal_centrifuging_factory)item(emextras:infinite_multiversal_crystallizing_factory)item(emextras:infinite_multiversal_dissolving_factory)item(emextras:infinite_multiversal_lathing_factory)item(emextras:infinite_multiversal_liquifying_factory)item(emextras:infinite_multiversal_oxidizing_factory)item(emextras:infinite_multiversal_painting_factory)item(emextras:infinite_multiversal_pigment_extracting_factory)item(emextras:infinite_multiversal_planting_factory)item(emextras:infinite_multiversal_pressing_factory)item(emextras:infinite_multiversal_pressurised_reacting_factory)item(emextras:infinite_multiversal_recycling_factory)item(emextras:infinite_multiversal_replicating_factory)item(emextras:infinite_multiversal_rolling_mill_factory)item(emextras:infinite_multiversal_stamping_factory)item(emextras:infinite_multiversal_washing_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["64DDCAE116C12D57"]
+			id: "283626F3476306C8"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "4305487EA60257B5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				count: 4L
+				id: "59FA1DE0DE99D617"
+				item: { count: 1, id: "evolvedmekanism:noctis_rozuli" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["283626F3476306C8"]
+			id: "6795A9179CDA9204"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "279352A6C1154007"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "51BBD93DDEF0D848"
+					item: { count: 1, id: "evolvedmekanism:lunar_panel" }
+					type: "item"
+				}
+				{
+					id: "5CBF7A9E981CD75D"
+					item: { count: 1, id: "evolvedmekanism:lunar_generator" }
+					type: "item"
+				}
+				{
+					id: "451D85B9DC01C186"
+					item: { count: 1, id: "evolvedmekanism:lunar_neutron_activator" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"283626F3476306C8"
+				"7DDBDCD8687AFE99"
+			]
+			id: "7419F54493974895"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "11C134432397570C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "6FBF327F7C662D54"
+					item: { count: 1, id: "evolvedmekanism:enchanting_station" }
+					type: "item"
+				}
+				{
+					id: "6517759E07972EBE"
+					item: { count: 1, id: "evolvedmekanism:laser_disenchanter" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7419F54493974895"]
+			id: "1491561D75661493"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "70029B5C0A245D9A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "14A0BC69935FFAF6"
+				item: { count: 1, id: "evolvedmekanism:sortifichantor" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1A6598B28095323E"]
+			id: "64595FB78EAF9150"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "22920C932B08DE12"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "3629A08732A92475"
+					item: { count: 1, id: "morethermalevaporation:overclocked_thermal_evaporation_controller" }
+					type: "item"
+				}
+				{
+					id: "6D5EB74DA18C1AA4"
+					item: { count: 1, id: "morethermalevaporation:overclocked_thermal_evaporation_valve" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2297380B44F5DDCE"
+					item: { count: 1, id: "morethermalevaporation:overclocked_thermal_evaporation_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["64DDCAE116C12D57"]
+			id: "70B6004022F7BB78"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "49E9F2E4C5045F4A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2705BA4FA80359BE"
+				item: { count: 1, id: "evolvedmekanism:alloyer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["70B6004022F7BB78"]
+			id: "3651CB03E22E0764"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "6C6726ADB8D74BD3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "3A0560F2A855DFE7"
+					item: { count: 1, id: "evolvedmekanism:fluid_combiner" }
+					type: "item"
+				}
+				{
+					id: "1D5D7C87A9C6FB11"
+					item: { count: 1, id: "evolvedmekanism:fluid_alloyer" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["70B6004022F7BB78"]
+			id: "63491F5E66547674"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "77C23A5739F1785B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "729B97269B2361D3"
+					item: { count: 1, id: "evolvedmekanism:thermalizer" }
+					type: "item"
+				}
+				{
+					id: "37D536B4E922C32F"
+					item: { count: 1, id: "evolvedmekanism:solidification_chamber" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["70B6004022F7BB78"]
+			icon: {
+				id: "evolvedmekanism:basic_alloying_factory"
+			}
+			id: "20D8A57262F7B803"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "1314583649FF232A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "2C89B29A1621BB5F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(evolvedmekanism:basic_alloying_factory)item(evolvedmekanism:advanced_alloying_factory)item(evolvedmekanism:elite_alloying_factory)item(evolvedmekanism:ultimate_alloying_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.428571428571409d
+			y: 2.892857142857139d
+		}
+		{
+			dependencies: [
+				"20D8A57262F7B803"
+				"30AB211DE1E2C8F7"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "emextras:absolute_alloying_factory"
+			}
+			id: "53EAAD36F7965AAC"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "275ADC6437253751"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "4540E36C7EFA4FE8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(emextras:absolute_alloying_factory)item(emextras:supreme_alloying_factory)item(emextras:cosmic_alloying_factory)item(emextras:infinite_alloying_factory))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+	]
+}

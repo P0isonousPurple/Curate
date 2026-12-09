@@ -126,6 +126,54 @@
 			x: 23.0d
 			y: -4.5d
 		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "11BD282EEE16F2D4"
+			image: "kubejs:textures/quests/chapters/sub/mekanism_more_machines.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 10.25d
+			y: -4.5d
+		}
+		{
+			click_action: "open_quest:483AECE450E75B9D"
+			dependency: "14C902DD3EAA315A"
+			height: 2.5d
+			id: "56A853C619D7E82E"
+			image: "kubejs:textures/quests/chapters/sub/mekanism_more_machines.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 10.25d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "26D846ACE64D7A81"
+			image: "kubejs:textures/quests/chapters/sub/mekanism_evolved.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 26.0d
+			y: -4.5d
+		}
+		{
+			click_action: "open_quest:35ADE9366E69FB20"
+			dependency: "599C9528C498D8A7"
+			height: 2.5d
+			id: "223DA75B01BD09A5"
+			image: "kubejs:textures/quests/chapters/sub/mekanism_evolved.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 26.0d
+			y: -4.5d
+		}
 	]
 	order_index: 2
 	quest_links: [ ]

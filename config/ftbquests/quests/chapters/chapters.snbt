@@ -401,5 +401,49 @@
 			x: 11.0d
 			y: 9.0d
 		}
+		{
+			dependencies: ["14C902DD3EAA315A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/mekanism_more_machines_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "26E099B49B5763E8"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_483aece450e75b9d"
+			]
+			tasks: [{
+				id: "2E6C6A84E7B9224B"
+				type: "custom"
+			}]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["599C9528C498D8A7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/mekanism_evolved_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6A432C22378A8EC2"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_35ade9366e69fb20"
+			]
+			tasks: [{
+				id: "22D6C94AD93BE9E1"
+				type: "custom"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
 	]
 }

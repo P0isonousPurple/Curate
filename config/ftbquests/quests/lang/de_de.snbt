@@ -5,14 +5,16 @@
 	chapter.226ECB577C857FE9.title: "Willkommen bei Curate!"
 	chapter.284EB6597ED0CEB3.title: "&#59CF59Die Grundlagen"
 	chapter.2D5E58E3B0047360.title: "&#9159CFCurator's Machines"
+	chapter.35ADE9366E69FB20.title: "&#5975CFMekanism: Evolved"
 	chapter.38301DE676962256.title: "&#9159CFME trifft Mekanism"
 	chapter.392F4A7692989262.title: "&#9159CFAE2: Darüber hinaus"
 	chapter.3C5A825DEF137EC9.title: "&#59CFAADas muss wohl Magie sein"
 	chapter.3E82D7527A6F5237.title: "Apothic Spawners"
 	chapter.4153ECD2328C14F3.title: "&#59CFAAIch mag Züge"
 	chapter.47B384DBF3F07A68.title: "&#CF59CDLate Game"
+	chapter.483AECE450E75B9D.title: "&#5975CFMekanism: More Machines"
 	chapter.4997AE6AECD6C036.title: "&#59CFAACreate für Fortgeschrittene"
-	chapter.4A4DF91A047E0FA4.title: "&#5975CFGesegnet sei der Mekanismus"
+	chapter.4A4DF91A047E0FA4.title: "&#5975CFGesegnet seist du, Mekanism"
 	chapter.4BDBF07F9E45A9A5.title: "&#9159CFMobfarm-Automatisierung"
 	chapter.4E5A780958006BF3.title: "&#5975CFI GOT THE POWER!"
 	chapter.51A7A8E96307C4FE.title: "&#5975CFMekanism: Extras"
@@ -44,12 +46,15 @@
 	image.107D9DDCE3ADE9E2.title: "&#59cf59Der Anfang"
 	image.10964F8759906B53.title: "&8Kapitel 4: Zeit für ME &7(gesperrt)"
 	image.11244255EFE5DF38.title: "&#9159CFAutocrafting überall"
+	image.11BD282EEE16F2D4.title: "&8Mekanism: More Machines &7(gesperrt)"
 	image.199A89EBC07B8A7F.title: "&#5975CFMekanism: Extras"
 	image.1B3CC97554C2173C.title: "Erkundung"
 	image.1CA1F6E2B13EDF36.title: "&8Mekanism: Extras &7(gesperrt)"
 	image.205316471C6A8934.title: "&8Kapitel 2: Zeit für Create &7(gesperrt)"
+	image.223DA75B01BD09A5.title: "&#5975CFMekanism: Evolved &7(zum Öffnen klicken)"
 	image.2538A6E6358BEADE.title: "&8Autocrafting überall &7(gesperrt)"
 	image.25DAC08AA58E0D9C.title: "&#59CFAAZeit für Create"
+	image.26D846ACE64D7A81.title: "&8Mekanism: Evolved &7(gesperrt)"
 	image.2B7E4C19A5D3F081.title: "&8I GOT THE POWER! &7(gesperrt)"
 	image.2BD96070771F28AC.title: "&8ME trifft Mekanism &7(gesperrt)"
 	image.2D15D9AD88BE58AB.title: "&#9159CFCurator's Machines &7(zum Öffnen klicken)"
@@ -66,14 +71,15 @@
 	image.41FCA730BA7F62B7.title: "&#9159CFKapitel 4&r Zeit für ME &7(zum Öffnen klicken)"
 	image.43D109EE0F1B4B8E.title: "> run welcome"
 	image.44EAECD9423581FC.title: "&#9159CFAE2: Darüber hinaus &7(zum Öffnen klicken)"
-	image.478655A71FB61319.title: "&#5975CFGesegnet sei der Mekanismus"
+	image.478655A71FB61319.title: "&#5975CFGesegnet seist du, Mekanism"
 	image.4D5393F41F793DA4.title: "Mehrspieler"
 	image.4DC7169D5E745E01.title: "&#9159CFME trifft Mekanism &7(zum Öffnen klicken)"
-	image.4FF6F1AB0CB9AC79.title: "&8Kapitel 3: Gesegnet sei der Mekanismus &7(gesperrt)"
+	image.4FF6F1AB0CB9AC79.title: "&8Kapitel 3: Gesegnet seist du, Mekanism &7(gesperrt)"
 	image.506B5A830EA5D119.title: "&#9159CFZeit für ME"
 	image.5075014CD0CC9965.title: "&#9159CFME trifft Mekanism"
-	image.524AB562D1476A86.title: "&#5975CFKapitel 3&r Gesegnet sei der Mekanismus &7(zum Öffnen klicken)"
+	image.524AB562D1476A86.title: "&#5975CFKapitel 3&r Gesegnet seist du, Mekanism &7(zum Öffnen klicken)"
 	image.54610DD4A5AE324B.title: "&#5975CFI GOT THE POWER!"
+	image.56A853C619D7E82E.title: "&#5975CFMekanism: More Machines &7(zum Öffnen klicken)"
 	image.58D3E2E2F7045EC6.title: "&#9159CFAutocrafting überall &7(zum Öffnen klicken)"
 	image.5B2CB66BF003DADC.title: "&#59CFAAIch mag Züge"
 	image.5E427089E971742F.title: "&#59CFAADer Masterplan"
@@ -359,6 +365,13 @@
 		"&7&oEine Mechanische Pumpe von Create an einer unendlichen Quelle geht auch.&r"
 	]
 	quest.14106C729CF0CF92.title: "Wasserversorgung"
+	quest.1491561D75661493.quest_desc: [
+		"Stahl, Glasscheiben, ein Overclocked Control Circuit, Noctis Rozuli und eine Holztruhe."
+		""
+		"Eine Sortiermaschine für Verzauberte Bücher und Ausrüstung. Schau in JEI nach, was sie annimmt."
+	]
+	quest.1491561D75661493.quest_subtitle: "Stahl, Glas und ein Edelstein"
+	quest.1491561D75661493.title: "Sortifichantor"
 	quest.14C902DD3EAA315A.quest_desc: [
 		"Das &eStahlgehäuse&r ist die Basis fast jeder Mekanism-Maschine: Stahl, Glas und ein Osmium Ingot."
 		""
@@ -366,6 +379,16 @@
 	]
 	quest.14C902DD3EAA315A.quest_subtitle: "das Gerüst jeder Maschine"
 	quest.14C902DD3EAA315A.title: "Stahlgehäuse"
+	quest.14E0D5D3B8512316.quest_desc: [
+		"Eine Multiblock-Struktur, die Gold in &6Better Gold&r verwandelt:"
+		"&7-&r &eAPT Casing&r: ein &eSPS-Gehäuse&r + &d50 mB Antimatter&r im Antiprotonischen Kernsynthesizer"
+		"&7-&r &eAPT Port&r: 4 APT Casings um einen &3Quantum Control Circuit&r"
+		""
+		"Die Form findest du in &eJEI&r (Just Enough Mekanism Multiblocks). Versorge ihn mit Energie, Gold und &eSpent Nuclear Waste&r: 100 mB pro Barren oder Staub, 900 mB pro Block."
+		"&7&oSpent Nuclear Waste bleibt übrig, wenn die Druckreaktionskammer Plutonium Pellets oder Polonium Pellets herstellt.&r"
+	]
+	quest.14E0D5D3B8512316.quest_subtitle: "Antimatter Protomolecular Transmutator"
+	quest.14E0D5D3B8512316.title: "&6Der APT"
 	quest.15556DD8BC096161.quest_desc: ["Zählt die Kapitel, die du bisher freigeschaltet hast. Der Balken füllt sich, wenn du neue öffnest."]
 	quest.15556DD8BC096161.quest_subtitle: "Wie viele Kapitel du öffnen kannst"
 	quest.15556DD8BC096161.title: "Freigeschaltete Kapitel"
@@ -459,6 +482,15 @@
 	]
 	quest.188A4F96264B3284.quest_subtitle: "fünf mal fünf mal fünf"
 	quest.188A4F96264B3284.title: "Die Kammer"
+	quest.18C252C8FA38D5FF.quest_desc: [
+		"Speicher, Transport und Generatoren bekommen alle &6Dense&r-Version, jeweils mit dem Stufennamen vorn: Energy Cube, Induction Cell und Induction Provider, Bin, Fluid Tank und Chemical Tank, Universal Cable, Mechanical Pipe, Pressurized Tube, Logistical Transporter, Thermodynamic Conductor, Personal Chest und Personal Barrel, Solar, Wind und Lunar Generator."
+		""
+		"Ein Dense Energy Cube fasst &e16,4 Milliarden J&r."
+		""
+		"&eHypra-Solidified QIO Drive&r: 4 Singularity QIO Drives (Evolved) + ein Better Gold Nugget + Blei."
+	]
+	quest.18C252C8FA38D5FF.quest_subtitle: "16,4 Milliarden J in einem Würfel"
+	quest.18C252C8FA38D5FF.title: "&6Dense-Speicher"
 	quest.191E93F97AD5B7A4.quest_desc: ["Zeigt die Schablonen in jedem Schablonen-Provider im Netzwerk, damit du sie hinzufügen, tauschen und korrigieren kannst, ohne zu jedem einzelnen zu laufen."]
 	quest.191E93F97AD5B7A4.quest_subtitle: "alle Schablonen an einem Ort"
 	quest.191E93F97AD5B7A4.title: "ME Schablonen-Konsole"
@@ -544,6 +576,14 @@
 	]
 	quest.1A5F262FD4C94842.quest_subtitle: "Meteoritenmetall"
 	quest.1A5F262FD4C94842.title: "Sky Osmium"
+	quest.1A6598B28095323E.quest_desc: [
+		"4 Hypercharged Alloy, 2 Overclocked Control Circuits, 2 &eUranium Ingots&r und Bretter."
+		""
+		"Klicke damit rechts auf eine platzierte ultimative Maschine, Fabrik oder einen Speicherblock, um sie an Ort und Stelle aufzurüsten. Jede Evolved-Stufe funktioniert so, und die Installer brauchen immer die Legierung der Stufe, ihren Schaltkreis und ein Metall:"
+		"&bOverclocked&r Uran  &3Quantum&r Zinn  &6Dense&r Bronze  &#E0409FMultiversal&r Netherit"
+	]
+	quest.1A6598B28095323E.quest_subtitle: "Hypercharged Alloy, Schaltkreise, Uran"
+	quest.1A6598B28095323E.title: "&bOverclocked Tier Installer"
 	quest.1A845F6450B0C42E.quest_desc: [
 		"Ein gestuftes Gateway: Stell seine Gate Pearl her (siehe JEI) und öffne es, während World Tier &eSummit&r aktiv ist. In keinem anderen Tier lässt es sich öffnen."
 		""
@@ -570,6 +610,20 @@
 		""
 		"Stell es her, wenn du mit Mekanism oder Extreme Reactors anfängst und darin noch nicht so erfahren bist. Das spart dir jede Menge Zeit!"
 	]
+	quest.1B790D09E428BB23.quest_desc: [
+		"Stahlgehäuse, Verstärkte Legierungen, elitäre Schaltkreise und Bio-Brennstoff."
+		""
+		"Leg einen Samen, Setzling oder eine Feldfrucht hinein, und sie lässt ihn mit Nutrient Solution immer weiter wachsen: kein Ackerboden, kein Wasser, kein Licht. &eDer Samen bleibt in der Maschine&r, verbraucht wird nur die Lösung."
+		"Sie zieht Vanilla-Feldfrüchte, Setzlinge und Blumen, Feldfrüchte aus Farmer's Delight, Pflanzen aus Ars Nouveau und Menril."
+		""
+		"&aMystical Agriculture:&r Die Ressourcensamen der Stufen 1 bis 5 ergeben &e1 Essenz&r pro Durchlauf, und höhere Stufen verbrauchen mehr Lösung pro Tick:"
+		"&7-&r Stufe 1 (Inferium, Elemente): &e5 mB/t&r"
+		"&7-&r Stufe 2: &e10 mB/t&r, Stufe 3: &e20 mB/t&r, Stufe 4: &e40 mB/t&r, Stufe 5: &e80 mB/t&r"
+		""
+		"&cAchte auf den Tank:&r Die Maschine fasst &e210 mB&r Lösung pro Slot. Geschwindigkeitsupgrades erhöhen den Verbrauch pro Tick, und sobald ein Tick mehr braucht, als der Tank fasst, bleibt sie stehen. Mit &eChemical Upgrades&r senkst du den Verbrauch wieder. Planting Factories haben einen größeren Tank, 210 mB pro Slot."
+	]
+	quest.1B790D09E428BB23.quest_subtitle: "Landwirtschaft ohne Farm"
+	quest.1B790D09E428BB23.title: "Planting Station"
 	quest.1B7C4CCF36BD0DA7.quest_desc: [
 		"Zerlegt Affix-Ausrüstung in ihr &eSeltenheitsmaterial&r. Jede Seltenheit hat ihr eigenes Material, und jedes neue World Tier macht das nächste häufig."
 		""
@@ -683,6 +737,9 @@
 	quest.1E1E3AD8F65AB001.title: "Stilecht"
 	quest.1E2F1BAAC22E81D8.quest_subtitle: "Jetpack go brrrrrrrr"
 	quest.1E2F1BAAC22E81D8.title: "Iron Jetpacks"
+	quest.1E54304C6CF4F494.quest_desc: ["&eAlloyer&r: 2 Supreme Quantum Circuits + der &cSupreme&r Tier Installer + der &3Quantum&r Tier Installer."]
+	quest.1E54304C6CF4F494.quest_subtitle: "&cSupreme&r + &3Quantum&r"
+	quest.1E54304C6CF4F494.title: "Supreme Quantum Installer"
 	quest.1E7FB9C046C86763.quest_desc: ["Dafür kannst du den &lKompass des Entdeckers&r benutzen!"]
 	quest.1E7FB9C046C86763.title: "Finde eine Bastionsruine"
 	quest.1EB945030BFF4201.quest_desc: [
@@ -705,6 +762,9 @@
 		"Praktisch, um eine Maschine zu testen, bevor du eine richtige Antriebsquelle baust. Macht aber hungrig!"
 	]
 	quest.1F00BCA0042DB923.quest_subtitle: "Muskelkraft"
+	quest.1F735C07D9940502.quest_desc: ["Benutze den Quantum Tier Installer an einer Overclocked Factory oder stell eine her: die Overclocked Factory mit 4 Subatomic Alloy, 2 Schaltkreisen und 2 Tin Ingots."]
+	quest.1F735C07D9940502.quest_subtitle: "13 Prozesse"
+	quest.1F735C07D9940502.title: "&3Quantum Factory"
 	quest.1FD3FE5BDAE8067A.quest_desc: [
 		"Der &eMob Masher&r tötet jeden Mob, der hineinläuft. Seine Kills &azählen als Spieler-Kills&r, also bekommst du die XP und die seltenen Drops, die es nur bei Spieler-Kills gibt."
 		""
@@ -712,6 +772,13 @@
 	]
 	quest.1FD3FE5BDAE8067A.quest_subtitle: "der echte Grinder"
 	quest.1FD3FE5BDAE8067A.title: "Mob Masher"
+	quest.1FF68716CD3E3DEC.quest_desc: [
+		"Beide Elternfabriken (&cSupreme&r und &3Quantum&r) desselben Typs, die beiden Legierungen, der Hybrid-Schaltkreis und ein Stahlgehäuse."
+		""
+		"&e14 Prozesse mit 3x Tempo.&r"
+	]
+	quest.1FF68716CD3E3DEC.quest_subtitle: "14 Prozesse, 3x Tempo"
+	quest.1FF68716CD3E3DEC.title: "Supreme Quantum Factory"
 	quest.202402D9E16B004A.quest_desc: [
 		"Der &eAlloy Kiln&r schmilzt Barren direkt zu ATO-Legierungen: Bronze, Messing, Elektrum, Invar, Konstantan, Enderium, Lumium, Signalum und Stahl. Eine Maschine für alle neun, angetrieben von Create: kein Staub, kein Hammer, kein Gespann aus Kombinierer und Alloyer."
 		""
@@ -738,6 +805,21 @@
 	quest.2050A3CB33BF8982.title: "Überlauf"
 	quest.20A07C71BA4A1AAB.quest_desc: ["Ein &eHypertube Accelerator&r beschleunigt alles, was hindurchfliegt. Rechtsklicke ihn, um stattdessen in den &eBrake&r-Modus zu wechseln."]
 	quest.20A07C71BA4A1AAB.title: "Überholspur"
+	quest.20D8A57262F7B803.quest_desc: [
+		"Der Alloyer bekommt wie jede andere Maschine Fabriken: die Alloying Factory von Basic bis Ultimate, danach alle Evolved-Stufen."
+		""
+		"Auch der Chemixer bekommt eine: die Chemixing Factory."
+	]
+	quest.20D8A57262F7B803.quest_subtitle: "der Alloyer, mal viele"
+	quest.20D8A57262F7B803.title: "Alloying Factory"
+	quest.20DC8D543F695FA6.quest_desc: [
+		"Ein &eAlloyer&r mit Singular Alloy, Dense Control Circuits und Osmium."
+		""
+		"Er macht &#E0409FPlaslitherite&r: ein Netheritbarren + &e100 mB Lithium&r + 3 HDPE-Pellets. Aus Netherite Dust wird auf dieselbe Weise Plaslitherite Dust."
+		"&7&oLithium: Eine Thermische Verdampfungsanlage macht es aus Sole.&r"
+	]
+	quest.20DC8D543F695FA6.quest_subtitle: "ein Mischer für ein einziges Material"
+	quest.20DC8D543F695FA6.title: "Chemixer"
 	quest.20E6BC3BCF873BE9.quest_desc: [
 		"&eQIO&r ist das kabellose Lagersystem von Mekanism."
 		""
@@ -747,6 +829,13 @@
 	]
 	quest.20E6BC3BCF873BE9.quest_subtitle: "Quanten-Itemspeicher"
 	quest.20E6BC3BCF873BE9.title: "QIO"
+	quest.20E8ED0F9428988B.quest_desc: [
+		"Ein Ultimativer Energie-Würfel, ein Teleportationskern, ein Robit, HDPE Platten und Ultimative Steuerschaltkreise."
+		""
+		"Sie lädt die Items in deinem Inventar, deine Rüstung und deine Curios-Slots kabellos auf, mit bis zu 100.000 J/t."
+	]
+	quest.20E8ED0F9428988B.quest_subtitle: "nie wieder Akkus tauschen"
+	quest.20E8ED0F9428988B.title: "Kabelloses Laden"
 	quest.20ED702C025CB5F8.quest_desc: ["Wäscht &eDirty Slurry&r mit &9Wasser&r zu &eClean Slurry&r. Braucht eine stetige Wasserversorgung."]
 	quest.20ED702C025CB5F8.title: "Chemische Waschanlage"
 	quest.21079360DFB4BB50.quest_desc: [
@@ -874,6 +963,14 @@
 	]
 	quest.23C9A4EB5BE38BCB.quest_subtitle: "+0,5 Angriffsschaden pro Stufe"
 	quest.23C9A4EB5BE38BCB.title: "Angriffsschaden III"
+	quest.2422313CCBFE94BB.quest_desc: [
+		"Die &eWireless Transmission Station&r (Quantenverschränkungsporter, Hochaufgeladene Spule, Plutonium Pellets, Robit) überträgt alles auf einmal:"
+		"&7-&r Energie 10M J/t, Flüssigkeiten 10.000 mB/t, Chemikalien 40.000 mB/t, Items 64 pro Tick, und Wärme"
+		""
+		"Verbinde die Maschinen, die sie versorgen soll, mit dem &eConnector&r (ein Teleportationskern an einem Stock)."
+	]
+	quest.2422313CCBFE94BB.quest_subtitle: "Kabel sind jetzt optional"
+	quest.2422313CCBFE94BB.title: "Alles kabellos"
 	quest.243600A908757705.quest_desc: [
 		"Dieses Kapitel führt dich durch deine ersten Stunden in Curate."
 		""
@@ -944,13 +1041,22 @@
 		"Nicht in derselben Liga wie die Reaktoren, aber ein solider, sicherer Generator, sobald du im End Fuß gefasst hast."
 	]
 	quest.257AF9B5BBAA64FA.title: "Dragon Star Generator"
+	quest.25D81AFC14F347A9.quest_desc: [
+		"Speicher, Transport und Generatoren bekommen alle &bOverclocked&r-Version, jeweils mit dem Stufennamen vorn: Energy Cube, Induction Cell und Induction Provider, Bin, Fluid Tank und Chemical Tank, Universal Cable, Mechanical Pipe, Pressurized Tube, Logistical Transporter, Thermodynamic Conductor, Personal Chest und Personal Barrel, Solar, Wind und Lunar Generator."
+		""
+		"Ein Overclocked Energy Cube fasst &e1,02 Milliarden J&r."
+		""
+		"&eBoosted QIO Drive&r: 4 Supermassive QIO-Laufwerke + ein Uranium Crystal + Blei."
+	]
+	quest.25D81AFC14F347A9.quest_subtitle: "1,02 Milliarden J in einem Würfel"
+	quest.25D81AFC14F347A9.title: "&bOverclocked-Speicher"
 	quest.260065025F67B80B.quest_desc: [
 		"Zeigt deinen Fortschritt in diesem Kapitel: Der Balken zählt seine abgeschlossenen Quests."
 		""
 		"&7Gesperrt&r, bis das Kapitel selbst freigeschaltet ist; abgeschlossen, sobald jede Quest darin erledigt ist."
 	]
 	quest.260065025F67B80B.quest_subtitle: "Hauptkapitel"
-	quest.260065025F67B80B.title: "&#5975CFKapitel 3: Gesegnet sei der Mekanismus"
+	quest.260065025F67B80B.title: "&#5975CFKapitel 3: Gesegnet seist du, Mekanism"
 	quest.2607C5E74656DE92.quest_desc: [
 		"Verbessert einen Spawner (rechtsklicke ihn mit der Rune). Jedes World Tier schaltet eine stärkere Rune frei; diese hier wird aus dem Summit-Material gebaut."
 		""
@@ -968,8 +1074,33 @@
 	quest.26668D0CA9B71047.quest_desc: ["Das &eMessing Terminal&r ist die verbesserte Version des Andesit Terminals, für Aufbauten, die mehr brauchen als einen einfachen Münzschlitz."]
 	quest.26668D0CA9B71047.quest_subtitle: "die Premiumstufe"
 	quest.26668D0CA9B71047.title: "Mautstation"
+	quest.26807BCFAC3B0FA4.quest_desc: [
+		"Der &eAmbient Gas Collector&r (Stahlgehäuse, ein Ultimativer Chemikalienbehälter, Ultimative Druckschläuche, Atomlegierung und Osmium Blocks) holt &dUnstable Dimensional Gas&r aus der Luft."
+		""
+		"Er erzeugt &e1 mB pro Tick&r und arbeitet nur, solange der Block über ihm frei ist. Bau nichts darüber."
+		""
+		"&7&oDer nächste Schritt braucht 10.000 mB pro Kristall, also plane eine ganze Reihe Sammler ein.&r"
+	]
+	quest.26807BCFAC3B0FA4.quest_subtitle: "Unstable Dimensional Gas"
+	quest.26807BCFAC3B0FA4.title: "Aus dünner Luft"
 	quest.26AD8071C9C65F01.quest_desc: ["Eine richtig coole Mod, mit der du im Spiel Fotos schießen und sie in ein Album legen oder einrahmen kannst!"]
+	quest.26E099B49B5763E8.quest_desc: [
+		"Ein Unterkapitel, das von Kapitel 3: Gesegnet seist du, Mekanism abzweigt. Es wird dort mit &eStahlgehäuse&r freigeschaltet."
+		""
+		"Der Balken zählt seine abgeschlossenen Quests."
+	]
+	quest.26E099B49B5763E8.quest_subtitle: "Unterkapitel von Kapitel 3"
+	quest.26E099B49B5763E8.title: "&#5975CFMekanism: More Machines"
 	quest.270A0916114C46FB.title: "Bling-Bling für mich!"
+	quest.283626F3476306C8.quest_desc: [
+		"&dNoctis Rozuli Ore&r kommt in der Oberwelt vor. Bau es ab wie jedes Edelsteinerz."
+		""
+		"&7&oKein Glück bei der Suche? Der Antiprotonische Kernsynthesizer macht aus Rosa Wolle und 2 mB Antimatter einen Noctis Rozuli Block.&r"
+		""
+		"Es ist die Grundlage für die Nacht- und Verzauberungsmaschinen von Evolved Mekanism."
+	]
+	quest.283626F3476306C8.quest_subtitle: "ein rosa Edelstein aus der Tiefe"
+	quest.283626F3476306C8.title: "&dNoctis Rozuli"
 	quest.2842480E9BE650F7.quest_desc: ["Mit der &eBanking Anleitung&r bringst du einer Lohe das Bankgeschäft bei."]
 	quest.2842480E9BE650F7.quest_subtitle: "Banking für Lohen"
 	quest.2842480E9BE650F7.title: "Das Kleingedruckte"
@@ -994,6 +1125,9 @@
 	]
 	quest.287BC332AAD33DDF.quest_subtitle: "Unterkapitel von Kapitel 4"
 	quest.287BC332AAD33DDF.title: "&#9159CFAutocrafting überall"
+	quest.287CE5F312E5DE01.quest_desc: ["Werkbank: der &eDense Control Circuit&r in der Mitte, &e4 Exoversal Alloy&r drumherum."]
+	quest.287CE5F312E5DE01.quest_subtitle: "Exoversal x4"
+	quest.287CE5F312E5DE01.title: "&#E0409FMultiversal Control Circuit"
 	quest.289AF7AD31B8966D.quest_desc: [
 		"&lWillkommen, Kurator!&r"
 		"Das Kollektiv hat dich auserwählt, um unsere Sammlung zu erweitern!"
@@ -1038,6 +1172,13 @@
 	]
 	quest.2937349CC086C376.quest_subtitle: "der Kristall der Wahl"
 	quest.2937349CC086C376.title: "Certusquarz"
+	quest.29399EAC830C8483.quest_desc: [
+		"Beide Elternfabriken (&dInfinite&r und &#E0409FMultiversal&r) desselben Typs, die beiden Legierungen, der Hybrid-Schaltkreis und ein Stahlgehäuse."
+		""
+		"&e18 Prozesse mit 5x Tempo.&r"
+	]
+	quest.29399EAC830C8483.quest_subtitle: "18 Prozesse, 5x Tempo"
+	quest.29399EAC830C8483.title: "Infinite Multiversal Factory"
 	quest.293EC444B52B4411.quest_desc: [
 		"Die &e256M MEGA Chemical Storage Cell&r ist die größte Chemikalienzelle, die es gibt. Ein paar davon fassen die Produktion einer ganzen Mekanism-Basis."
 		""
@@ -1278,6 +1419,13 @@
 		"Der Weg über die Infusion spart dir zwei Atomlegierungen. Jede Stufe hat dieselben zwei Möglichkeiten, also vergleiche die Kosten unterwegs."
 	]
 	quest.2E72B5ABA59A5DCF.title: "&aAbsolute Control Circuit"
+	quest.2EA2088E8267332E.quest_desc: [
+		"&eEvolved Mekanism Extras&r fügt auf jeder Sprosse eine Hybrid-Stufe hinzu. Jede braucht ein Teil aus &dMekanism: Extras&r und eins aus &bEvolved&r."
+		""
+		"&eAlloyer&r: 2 Base Control Circuits + ein &aAbsolute&r Control Circuit + ein &bOverclocked&r Control Circuit &7→&r 2 Schaltkreise"
+	]
+	quest.2EA2088E8267332E.quest_subtitle: "&aAbsolute&r + &bOverclocked&r"
+	quest.2EA2088E8267332E.title: "Absolute Overclocked Circuit"
 	quest.2EE1A9CF4D190C9D.quest_desc: [
 		"&eKettenförderer&r laufen zwischen großen Zahnrädern und tragen Pakete quer durch deine Basis."
 		""
@@ -1321,6 +1469,18 @@
 	]
 	quest.2F93FB666B876467.quest_subtitle: "Powah auf Bestellung"
 	quest.2F93FB666B876467.title: "Orb-Fütterung"
+	quest.2FCE4C6F57A73F47.quest_desc: [
+		"Jeder Replikator kostet ein UU Matter, Atomlegierung, Ultimative Steuerschaltkreise und ein Stahlgehäuse. Leg das, was du kopieren willst, als &eVorlage&r hinein: Sie wird nicht verbraucht, nur das flüssige UU Matter."
+		""
+		"&eReplicator&r (pro Kopie): Barren 5 mB, Erze, Stein und Bretter 1 mB, Stämme 4 mB."
+		"&7&oIn Curate kopiert er nur Stein, Stämme, Bretter und gängige Metalle (Eisen, Gold, Kupfer, Zinn, Blei, Osmium, Uran, Stahl, Bronze, Messing und Ähnliches) und ihre Erze. Keine Edelsteine, kein Netherit, keine Endgame-Metalle.&r"
+		"&eFluid Replicator&r: 1 mB ergibt 500 mB Wasser oder Lava."
+		"&eChemical Replicator&r: 1 mB ergibt 100 mB Fissile Fuel, und 249 mB ergeben 1 mB Antimatter."
+		""
+		"&71 UU Matter = 500 mB = 100 Barren.&r"
+	]
+	quest.2FCE4C6F57A73F47.quest_subtitle: "Kopieren, Einfügen"
+	quest.2FCE4C6F57A73F47.title: "&dReplikation"
 	quest.2FD64A64977901C1.quest_desc: [
 		"Zerlege &#BB00BBEpic&r-Ausrüstung im Salvaging Table, um &eArcane Sands&r zu bekommen."
 		""
@@ -1389,7 +1549,7 @@
 		""
 		"Verbessere eine platzierte Ultimative Fabrik mit dem &aAbsolute Tier Installer&r oder stell sie aus einer her: die Ultimative Fabrik mit den Legierungen und Schaltkreisen der Stufe und &a2 Smaragden&r."
 		""
-		"&7&oIn Curate lassen sich nur die 9 Standard-Fabriktypen herstellen (Schmelzen, Anreichern, Zerkleinern, Komprimieren, Kombinieren, Reinigen, Injizieren, Infundieren, Sägen). Die anderen Typen brauchen Addons, die nicht im Pack sind.&r"
+		"&7&oDiese Quest nimmt die 9 Standard-Fabriktypen. Die 16 Typen aus Mekanism: More Machines bekommen ebenfalls Extras-Stufen.&r"
 	]
 	quest.30AB211DE1E2C8F7.quest_subtitle: "11 Vorgänge"
 	quest.30AB211DE1E2C8F7.title: "&aAbsolute Factory"
@@ -1503,6 +1663,18 @@
 	]
 	quest.32F2154557ED8D6B.quest_subtitle: "viel SU, mit Vorsicht"
 	quest.32F2154557ED8D6B.title: "&cCreate Nuclear"
+	quest.32F7343847CDA501.quest_desc: [
+		"&eMekanism: More Machine&r füllt die Lücken, die Mekanism gelassen hat:"
+		"&7-&r Maschinen, die es nie hatte: den &eRecycler&r, &eCNC Stamper&r und &eCNC Lathe&r, den &ePresser&r und die &ePlanting Station&r"
+		"&7-&r &a16 neue Fabriktypen&r für Maschinen, die nie eine Fabrik bekommen haben"
+		"&7-&r &eLarge&r-Versionen von Chemiemaschinen und Generatoren in einem einzigen Block"
+		"&7-&r &ekabelloses&r Laden und Übertragen"
+		"&7-&r und ganz am Ende &dUU Matter&r: Mach aus Stein Barren."
+		""
+		"Jede Reihe hier steht für einen dieser Punkte. Die frühen Reihen brauchen nur ein Stahlgehäuse, die späteren werden mit Kapitel 3 freigeschaltet."
+	]
+	quest.32F7343847CDA501.quest_subtitle: "klick auf das Häkchen"
+	quest.32F7343847CDA501.title: "Mehr Maschinen"
 	quest.33106540FBD2F4C3.quest_desc: [
 		"Naquadah Ingot + &eHydrofluoric Acid&r &7→&r &eChemische Auflösungskammer&r &7→&r 100 mB &2Naquadah Hexafluoride&r"
 		""
@@ -1626,6 +1798,16 @@
 	]
 	quest.35390B97089D4B97.quest_subtitle: "Gießereiarbeit"
 	quest.35390B97089D4B97.title: "Gusseisen"
+	quest.3543FE351640D633.quest_desc: [
+		"Mekanism gibt nur 9 Maschinen eine Fabrik. Dieser Mod ergänzt den Rest:"
+		"&7Centrifuging, Crystallizing, Dissolving, Lathe, Liquifying, Oxidizing, Painting, Pigment Extracting, Planting, Pressing, Pressurised Reacting, Recycling, Replicating, Rolling Mill, Stamping, Washing&r"
+		""
+		"Eine Basic Factory ist die Maschine mit 4 einfachen Legierungen, 4 einfachen Schaltkreisen und 2 Eisen. Stufe sie wie jede Fabrik auf: Advanced bis Ultimate, und weiter mit den Stufen aus &dMekanism: Extras&r und &bMekanism: Evolved&r."
+		""
+		"&7&oDie Rolling Mill Factory hat in Curate nichts zu tun.&r"
+	]
+	quest.3543FE351640D633.quest_subtitle: "16 neue Fabriktypen"
+	quest.3543FE351640D633.title: "Die anderen Fabriken"
 	quest.355605E94D1A9D5D.quest_desc: [
 		"&eExtendo Griff&r: viel mehr Reichweite, solange er in deiner Nebenhand ist."
 		"&eKartoffelkanone&r: verschießt fast jedes Essen (und ein paar andere Items). Verbraucht Luft aus dem Rückentank."
@@ -1677,6 +1859,9 @@
 	]
 	quest.360C7B639C2D183E.quest_subtitle: "der Wither darf ruhen"
 	quest.360C7B639C2D183E.title: "Synthetische Sterne"
+	quest.361E783A6933BA87.quest_desc: ["Benutze den Multiversal Tier Installer an einer Dense Factory oder stell eine her: die Dense Factory mit 4 Exoversal Alloy, 2 Schaltkreisen und 2 Netheritbarren."]
+	quest.361E783A6933BA87.quest_subtitle: "17 Prozesse"
+	quest.361E783A6933BA87.title: "&#E0409FMultiversal Factory"
 	quest.363C3C1B4335FA24.quest_desc: [
 		"Create: New Age stellt seine eigenen Platinen her."
 		""
@@ -1685,6 +1870,13 @@
 	]
 	quest.363C3C1B4335FA24.quest_subtitle: "fast von Hand gedruckt"
 	quest.363C3C1B4335FA24.title: "Schaltkreise"
+	quest.3651CB03E22E0764.quest_desc: [
+		"&eFluid Combiner&r: ein Kombinierer mit Einfachen Flüssigkeitsbehältern. &eFluid Alloyer&r: zwei Fluid Combiner auf einem Stahlgehäuse."
+		""
+		"Rezepte von Kombinierer und Alloyer, die statt eines zweiten Items eine Flüssigkeit nehmen."
+	]
+	quest.3651CB03E22E0764.quest_subtitle: "flüssige Zutaten"
+	quest.3651CB03E22E0764.title: "Fluid Combiner und Alloyer"
 	quest.368C7492E2FC2A0A.quest_desc: ["Der Brennstoff für den Reforging Table."]
 	quest.368C7492E2FC2A0A.quest_subtitle: "Brennstoff fürs Reforging"
 	quest.368C7492E2FC2A0A.title: "Sigil of Rebirth"
@@ -1751,6 +1943,13 @@
 	]
 	quest.38024657DD8FFC3C.quest_subtitle: "in jeder Farbe"
 	quest.38024657DD8FFC3C.title: "Post per Bahn"
+	quest.380AF02A13E17C2A.quest_desc: [
+		"&eLarge Solar Neutron Activator&r: drei Erweiterte Solargeneratoren und ein Laser. Polonium ohne ein ganzes Feld voller Aktivatoren."
+		""
+		"&eLarge Antiprotonic Nucleosynthesizer&r: zwei Antimaterie Pellets und eine Persönliche Truhe oder ein Persönliches Fass. Praktisch für das UU-Matter-Rezept mit 5.000 Ticks."
+	]
+	quest.380AF02A13E17C2A.quest_subtitle: "die Late-Game-Maschinen, größer"
+	quest.380AF02A13E17C2A.title: "Antimatter in groß"
 	quest.387B60FF6F74790A.quest_desc: [
 		"Finde mich in einer Bastionsruine!"
 		""
@@ -1772,6 +1971,15 @@
 	]
 	quest.38A9398BAA3E82A1.quest_subtitle: "ein neues Erz, am besten im End zu finden"
 	quest.38A9398BAA3E82A1.title: "&2Naquadah"
+	quest.38F52F3015DFE9EF.quest_desc: [
+		"&eLarge Heat Generator&r (Überhitzungselemente, Ultimative Flüssigkeitstanks): 1.000 J/t von allein, +350 J/t für jeden Lavablock drumherum, +750 J/t im Nether. Bis zu etwa 30.000 J/t."
+		""
+		"&eLarge Gas-Burning Generator&r (Advanced Electrolysis Cores, Ultimate Max Chemical Tanks): verbrennt dieselben Gase wie der normale, aus einem Tank mit 180.000 mB."
+		""
+		"&7&oDer Large Wind Generator ist in Curate deaktiviert.&r"
+	]
+	quest.38F52F3015DFE9EF.quest_subtitle: "Wärme und Gas"
+	quest.38F52F3015DFE9EF.title: "Große Generatoren"
 	quest.39934AC2121D82C3.quest_desc: [
 		"Mix &fKupfer&r und &fZink&r in einem &6erhitzten&r Becken, um Messing herzustellen."
 		""
@@ -1983,6 +2191,13 @@
 	]
 	quest.3F98F2D2CF3E9FAC.quest_subtitle: "256M Gedächtnis"
 	quest.3F98F2D2CF3E9FAC.title: "Galaxiehirn"
+	quest.4078260B9F5F3407.quest_desc: [
+		"&eMetallurgische Infusionsanlage&r: &eAtomlegierung&r + &e80 mB Uran&r &7→&r &bHypercharged Alloy&r"
+		""
+		"Ein Enriched Uranium sind 80 mB, also ein Enriched Uranium pro Legierung. Uranium Dust geht auch, aber mit schlechterem Verhältnis."
+	]
+	quest.4078260B9F5F3407.quest_subtitle: "Atomlegierung + Uran"
+	quest.4078260B9F5F3407.title: "&bHypercharged Alloy"
 	quest.40F4006BCE42A66F.quest_desc: [
 		"Steam 'n' Rails fügt &eBreitspur&r- und &eSchmalspur&r-Gleise für jede unterstützte Holzart hinzu (Rezepte in JEI)."
 		""
@@ -2024,6 +2239,9 @@
 	quest.41BA0F69503E15CF.title: "Infusion per Redstone"
 	quest.43504B2D355CB763.quest_desc: ["Atomlegierung, Diamant, Gold und Enderperlen. Dieser Kern treibt die Langstrecken-Technik von Mekanism an: das &eDigitale Abbaugerät&r, &eTeleporter&r, &eQIO&r-Speicher und &eQuantenverschränkungsporter&r."]
 	quest.43504B2D355CB763.title: "Teleportationskern"
+	quest.4358CDC1CF4AC934.quest_desc: ["&eAlloyer&r: 2 Cosmic Dense Circuits + der &9Cosmic&r Tier Installer + der &6Dense&r Tier Installer."]
+	quest.4358CDC1CF4AC934.quest_subtitle: "&9Cosmic&r + &6Dense&r"
+	quest.4358CDC1CF4AC934.title: "Cosmic Dense Installer"
 	quest.43E36E8BD9E9EEAD.quest_desc: [
 		"Stats  Power hat elektrische Versionen der Create-Verarbeitung:"
 		""
@@ -2265,6 +2483,9 @@
 	]
 	quest.47C638A01237A634.quest_subtitle: "jeder Generator tut's"
 	quest.47C638A01237A634.title: "Es werde Energie"
+	quest.47E54B253B400580.quest_desc: ["&eAlloyer&r: 2 Absolute Overclocked Circuits + der &aAbsolute&r Tier Installer + der &bOverclocked&r Tier Installer."]
+	quest.47E54B253B400580.quest_subtitle: "&aAbsolute&r + &bOverclocked&r"
+	quest.47E54B253B400580.title: "Absolute Overclocked Installer"
 	quest.47F26A2E715F2F6A.quest_desc: [
 		"Das &eJetpack&r fliegt mit &fHydrogen&r. Füll es auf, indem du es in den Item-Slot eines Chemikalienbehälters legst oder in den Hydrogen-Slot des Elektrolyseurs."
 		""
@@ -2309,6 +2530,13 @@
 	]
 	quest.49118549119742EF.quest_subtitle: "ein Stern in einer Kiste"
 	quest.49118549119742EF.title: "&6Fusion"
+	quest.491B2DD822510FB3.quest_desc: [
+		"&eMetallurgische Infusionsanlage&r: &6Singular Alloy&r + &e200 mB Plaslitherite&r &7→&r &#E0409FExoversal Alloy&r"
+		""
+		"Reichere Plaslitherite Dust vorher an: Ein &eEnriched Plaslitherite&r sind 80 mB, also zweieinhalb pro Legierung."
+	]
+	quest.491B2DD822510FB3.quest_subtitle: "Singular Alloy + Plaslitherite"
+	quest.491B2DD822510FB3.title: "&#E0409FExoversal Alloy"
 	quest.491D8E997D8E1C2B.quest_desc: [
 		"Normale Abzweigungen stellen sich nur für Züge mit Fahrplan um. Mit einer &eAndesit-Weiche&r stellst du die Weiche selbst."
 		""
@@ -2330,6 +2558,13 @@
 	]
 	quest.497C7F0F3678C1A8.quest_subtitle: "druck dir ein Haus"
 	quest.497C7F0F3678C1A8.title: "Bauplankanone"
+	quest.499EA8674CB80A88.quest_desc: [
+		"Alle acht Tier Installer, von Basic bis Multiversal, in einem Item."
+		""
+		"Er rüstet jede Maschine mit einem Klick direkt auf die höchste Stufe auf, die sie unterstützt."
+	]
+	quest.499EA8674CB80A88.quest_subtitle: "direkt ganz nach oben"
+	quest.499EA8674CB80A88.title: "&#E0409FMaximum Tier Installer"
 	quest.4A19F05F4B06E423.quest_desc: [
 		"Tonnen für radioaktiven Abfall, hergestellt mit &7Lead Blocks&r."
 		""
@@ -2338,6 +2573,13 @@
 	quest.4A19F05F4B06E423.title: "Absolute Waste Barrel"
 	quest.4A4C86777E400E7F.quest_desc: ["Der &eChemische Oxidierer&r macht aus festen Items Gase. Du brauchst ihn für &eSulfur Dioxide&r und später für &eUranium Oxide&r."]
 	quest.4A4C86777E400E7F.title: "Chemischer Oxidierer"
+	quest.4A6A00E783C57421.quest_desc: [
+		"4 Exoversal Alloy, 2 Multiversal Control Circuits, 2 &eNetheritbarren&r und Bretter."
+		""
+		"Klicke damit rechts auf eine platzierte ultimative oder Dense-Maschine, -Fabrik oder einen Speicherblock, um sie an Ort und Stelle aufzurüsten."
+	]
+	quest.4A6A00E783C57421.quest_subtitle: "Exoversal Alloy, Schaltkreise, Netherit"
+	quest.4A6A00E783C57421.title: "&#E0409FMultiversal Tier Installer"
 	quest.4A7A0587BE2CE6EC.quest_desc: [
 		"Jedes Erz im Pack hat seine eigene Vision Potion: eine &dVision Potion&r, gebraut mit dem abgestimmten Rohmaterial oder Edelstein dieses Erzes."
 		""
@@ -2430,6 +2672,15 @@
 	quest.4C1C700F416F171F.quest_desc: ["Rüste das Set auf &eNetherit&r auf. Mit allen drei Teilen bist du immun gegen Feuer und kannst über den Grund von Lavaseen laufen, solange der Tank Luft hat."]
 	quest.4C1C700F416F171F.quest_subtitle: "schwimm in Lava"
 	quest.4C1C700F416F171F.title: "Netherit-Tauchen"
+	quest.4C4E89E41CDB4BB0.quest_desc: [
+		"Die Stufe nach Multiversal ist &#C040FFCreative&r: Creative Factories, Energy Cubes, Induction Cells und Generators."
+		""
+		"Für all das brauchst du &#C040FFCreative Alloy&r, und in Curate stellt sie noch nichts her. Sie kommt mit &eCuratio&r."
+		""
+		"&7&oKlick vorerst auf das Häkchen.&r"
+	]
+	quest.4C4E89E41CDB4BB0.quest_subtitle: "kommt mit Curatio"
+	quest.4C4E89E41CDB4BB0.title: "&#C040FFCreative Alloy"
 	quest.4CD8FCB21EA51DC4.quest_desc: [
 		"Nebeneinander platzierte Mechanische Handwerkseinheiten bilden ein Herstellungsraster. Manche Rezepte sind zu groß für eine Werkbank und brauchen diese."
 		""
@@ -2492,6 +2743,16 @@
 	]
 	quest.4EA834129BF9E208.quest_subtitle: "schneller denken"
 	quest.4EA834129BF9E208.title: "Größere CPU"
+	quest.4ED5B91F00BC2393.quest_desc: [
+		"Die &eDruckreaktionskammer&r macht einen &eEmpty Crystal&r aus:"
+		"&7-&r &e64 Scrap Boxes&r"
+		"&7-&r &e10.000 mB Fusionsbrennstoff&r als &6Flüssigkeit&r: Mach D-T Fuel mit einem &eRotationskondensator&r flüssig"
+		"&7-&r &e10.000 mB Unstable Dimensional Gas&r"
+		""
+		"Das dauert 1.500 Ticks und hinterlässt 1.000 mB Nuclear Waste."
+	]
+	quest.4ED5B91F00BC2393.quest_subtitle: "Scrap, Fusionsbrennstoff und Gas"
+	quest.4ED5B91F00BC2393.title: "Empty Crystal"
 	quest.4F863C791CBC2662.quest_desc: [
 		"Spectrum Alloys und Infinite Control Circuits um Bretter herum, dazu ein &aPlutonium Pellet&r und ein &bPolonium Pellet&r."
 		""
@@ -2599,6 +2860,16 @@
 		"Sie sitzt in der Reaktorwand und nimmt den Zündlaser auf, wie die Laser-Fokusmatrix des Fusionsreaktors."
 	]
 	quest.52027F59582C756D.title: "Lead Coated Laser Focus Matrix"
+	quest.521518E4FBA10935.quest_desc: [
+		"Speicher, Transport und Generatoren bekommen alle &3Quantum&r-Version, jeweils mit dem Stufennamen vorn: Energy Cube, Induction Cell und Induction Provider, Bin, Fluid Tank und Chemical Tank, Universal Cable, Mechanical Pipe, Pressurized Tube, Logistical Transporter, Thermodynamic Conductor, Personal Chest und Personal Barrel, Solar, Wind und Lunar Generator."
+		""
+		"Ein Quantum Energy Cube fasst &e4,1 Milliarden J&r."
+		""
+		"&eSingularity QIO Drive&r: 4 Boosted QIO Drives + ein Antimaterie Pellet + Blei."
+		"&7&oMekanism: Extras hat QIO-Laufwerke mit denselben Namen. Diese Quests wollen die von Evolved Mekanism.&r"
+	]
+	quest.521518E4FBA10935.quest_subtitle: "4,1 Milliarden J in einem Würfel"
+	quest.521518E4FBA10935.title: "&3Quantum-Speicher"
 	quest.5244CD2E1D0C439D.quest_subtitle: "stell einfach die Spitzhacke her und bau etwas Bruchstein ab"
 	quest.5244CD2E1D0C439D.title: "Erste Werkzeuge!"
 	quest.5253BE346B8AEF39.quest_desc: [
@@ -2621,6 +2892,13 @@
 	]
 	quest.53041B41738F69F3.quest_subtitle: "+0,5 Angriffsschaden pro Stufe"
 	quest.53041B41738F69F3.title: "Angriffsschaden II"
+	quest.5323A9769DEDBD17.quest_desc: [
+		"Der &eAdvanced Electrolysis Core&r ist ein Elektrolytischer Kern mit ultimativen Legierungen und Lapislazuli-, Diamant- und Netherite Dust."
+		""
+		"Zwei davon, ein Ultimativer Flüssigkeitstank und ein Ultimate Max Chemical Tank ergeben den &eLarge Electrolytic Separator&r: Hydrogen, Oxygen, Chlorine und Sodium in großen Mengen."
+	]
+	quest.5323A9769DEDBD17.quest_subtitle: "ein besserer Elektrolysekern"
+	quest.5323A9769DEDBD17.title: "Großer Separator"
 	quest.533931120E9E8EB6.quest_desc: [
 		"Das &eBlaze Upgrade Smithing Template&r macht aus einem Lohenbrenner eine Verzauberungsmaschine. Such danach in Beutetruhen im &cNether&r (Bastionen, Festungen)."
 		""
@@ -2640,6 +2918,13 @@
 	]
 	quest.53486C7BE6379719.quest_subtitle: "ein Raum in einer Zelle"
 	quest.53486C7BE6379719.title: "Taschendimension"
+	quest.537D0F2F83012DF3.quest_desc: [
+		"Das Produkt des APT. Zerkleinere es zu &eBetter Gold Dust&r und reichere den an, um das Infusionsmaterial für die &6Singular Alloy&r zu bekommen."
+		""
+		"&7&oAus Better Gold entstehen außerdem ein Werkzeug- und Rüstungsset (mit Mekanism Tools) und das Hypra-Solidified QIO Drive.&r"
+	]
+	quest.537D0F2F83012DF3.quest_subtitle: "Gold, nur besser"
+	quest.537D0F2F83012DF3.title: "&6Better Gold"
 	quest.5383863CE0AECE95.quest_desc: [
 		"&eUniversalkabel&r leiten Energie von Generatoren zu Maschinen. Maschinen nehmen Energie von jeder Seite an."
 		""
@@ -2671,6 +2956,19 @@
 	]
 	quest.53E780D6A6E248CA.quest_subtitle: "Reichweite? Welche Reichweite?"
 	quest.53E780D6A6E248CA.title: "Quantenverbindung"
+	quest.53EAAD36F7965AAC.quest_desc: ["Mekanism: Extras hat keine Alloying Factory. &eEvolved Mekanism Extras&r ergänzt eine für jede Extras-Stufe: &aAbsolute&r, &cSupreme&r, &9Cosmic&r und &dInfinite&r, ausgehend von der Ultimate Alloying Factory."]
+	quest.53EAAD36F7965AAC.quest_subtitle: "eine Lücke schließen"
+	quest.53EAAD36F7965AAC.title: "Extras-Alloying"
+	quest.5406287AEDF96E5B.quest_desc: [
+		"Speicher, Transport und Generatoren bekommen alle &#E0409FMultiversal&r-Version, jeweils mit dem Stufennamen vorn: Energy Cube, Induction Cell und Induction Provider, Bin, Fluid Tank und Chemical Tank, Universal Cable, Mechanical Pipe, Pressurized Tube, Logistical Transporter, Thermodynamic Conductor, Personal Chest und Personal Barrel, Solar, Wind und Lunar Generator."
+		""
+		"Ein Multiversal Energy Cube fasst &e65,5 Milliarden J&r."
+		""
+		"&eBlack-Hole QIO Drive&r: 4 Hypra-Solidified QIO Drives + ein Plaslitherite Nugget + Blei."
+		"&7&oMekanism: Extras hat QIO-Laufwerke mit denselben Namen. Diese Quests wollen die von Evolved Mekanism.&r"
+	]
+	quest.5406287AEDF96E5B.quest_subtitle: "65,5 Milliarden J in einem Würfel"
+	quest.5406287AEDF96E5B.title: "&#E0409FMultiversal-Speicher"
 	quest.541FD758A931CD72.quest_desc: [
 		"Dein ME-System läuft. Jetzt mach es &agigantisch&r."
 		""
@@ -2680,6 +2978,15 @@
 	]
 	quest.541FD758A931CD72.quest_subtitle: "Kannst du abholen, sobald du dieses Kapitel zu 100 % abgeschlossen hast"
 	quest.541FD758A931CD72.title: "&#9159CFAE2: Darüber hinaus"
+	quest.5444F578B5F19070.quest_desc: [
+		"&eMekanism: More Machine&r ergänzt die Maschinen, die Mekanism vergessen hat: den Recycler, CNC-Maschinen, den Presser und die Planting Station, &a16 neue Fabriktypen&r, &eLarge&r-Maschinen und -Generatoren in einem einzigen Block sowie kabellose Energie und Logistik."
+		""
+		"Am Ende steht &dUU Matter&r: Stein wird zu Scrap, zu Kristallen und schließlich zu Barren, mit Fusionsbrennstoff und Antimatter auf dem Weg."
+		""
+		"&7&oDie frühen Reihen öffnen sich mit einem Stahlgehäuse, die Large-Maschinen und UU Matter brauchen das Ende von Kapitel 3.&r"
+	]
+	quest.5444F578B5F19070.quest_subtitle: "Du kannst das abholen, sobald du dieses Kapitel zu 100% abgeschlossen hast"
+	quest.5444F578B5F19070.title: "&#5975CFMekanism: More Machines"
 	quest.544969E2AE4AA190.quest_desc: [
 		"Ein &eAttuned Gold Ingot&r kostet am Tisch 30 Level. Hier sind es 6.000 mB XP und 1.500 Quelle, und du musst nicht danebenstehen."
 		""
@@ -2779,9 +3086,19 @@
 	]
 	quest.558CEA090EB409B4.quest_subtitle: "aus zwei Drucken wird einer"
 	quest.558CEA090EB409B4.title: "Ein neuer Druck"
+	quest.55B102A97C1BDD93.quest_desc: [
+		"&eAntiprotonischer Kernsynthesizer&r: &bHypercharged Alloy&r + &d25 mB Antimatter&r &7→&r &3Subatomic Alloy&r (1.000 Ticks)"
+		""
+		"Diesmal keine Infusionsanlage. Lass den Superkritischen Phasenverschieber weiterlaufen."
+	]
+	quest.55B102A97C1BDD93.quest_subtitle: "Hypercharged Alloy + Antimatter"
+	quest.55B102A97C1BDD93.title: "&3Subatomic Alloy"
 	quest.55B9C0236438F220.quest_desc: ["Die &eExperience Lantern&r zieht Erfahrungskugeln und Erfahrung von Spielern in der Nähe an und speichert sie als Flüssigkeit. Sie funktioniert auch an einer fahrenden Vorrichtung, damit wird ein XP-sammelnder Mob-Grinder ganz einfach."]
 	quest.55B9C0236438F220.quest_subtitle: "fang jede Kugel"
 	quest.55B9C0236438F220.title: "Experience Lantern"
+	quest.55CE9D69CDF22647.quest_desc: ["Werkbank: der &eQuantum Control Circuit&r in der Mitte, &e4 Singular Alloy&r drumherum."]
+	quest.55CE9D69CDF22647.quest_subtitle: "Singular x4"
+	quest.55CE9D69CDF22647.title: "&6Dense Control Circuit"
 	quest.561751CACD3738B3.quest_desc: [
 		"&eSekundenkleber&r: Zieh einen Rahmen über Blöcke, um sie zu einer Vorrichtung zu verkleben."
 		"&eGerüste&r: Schubgerüste und Drehgerüste ziehen die Blöcke neben sich mit, und Schleimbälle legen fest, an welchen Seiten sie greifen."
@@ -2815,6 +3132,16 @@
 	]
 	quest.564BA84B318FA5A2.quest_subtitle: "vier Urnen, eine Anforderung"
 	quest.564BA84B318FA5A2.title: "Hellwach"
+	quest.5679DFD172921B14.quest_desc: [
+		"Beide sind ein Stahlgehäuse mit einfachen Legierungen und Schaltkreisen, dazu Kolben (Stamper) oder zwei Robits (Lathe)."
+		""
+		"&eCNC Stamper&r: Gib ihm eine der &eAE2-Pressen&r als Form, und er druckt &egedruckte Schaltkreise&r und &eGedrucktes Silizium&r, wie der erste Schritt der Gravurmaschine."
+		"&eCNC Lathe&r: dreht Barren zu &eStäben aus Crafts and Additions&r, 2 Stäbe pro Barren."
+		""
+		"&7&oDie CNC Rolling Mill hat in Curate keine Rezepte, also bau keine.&r"
+	]
+	quest.5679DFD172921B14.quest_subtitle: "Stanzen und Drehen"
+	quest.5679DFD172921B14.title: "CNC-Werkstatt"
 	quest.567ADFD82CBA44D5.quest_desc: [
 		"AE2 beginnt mit einem &aMeteoriten&r. Sie hinterlassen große Krater und sind ziemlich häufig, vielleicht bist du sogar schon an einem vorbeigelaufen."
 		""
@@ -2874,7 +3201,7 @@
 	quest.57EAB5AAE45783F8.quest_subtitle: "dein erster Reaktor"
 	quest.57EAB5AAE45783F8.title: "&aKritisch werden!"
 	quest.5828B679AD674C1D.quest_desc: [
-		"Ein Unterkapitel, das von Kapitel 3: Gesegnet sei der Mekanismus abzweigt. Es wird dort mit &eEs werde Energie&r freigeschaltet."
+		"Ein Unterkapitel, das von Kapitel 3: Gesegnet seist du, Mekanism abzweigt. Es wird dort mit &eEs werde Energie&r freigeschaltet."
 		""
 		"Der Balken zählt seine abgeschlossenen Quests."
 	]
@@ -3021,7 +3348,7 @@
 		"&7&oHängst du fest? Jede Quest erklärt, was zu tun ist. JEI zeigt alle Rezepte, und Multiblöcke haben in JEI einen Vorschau-Knopf (Just Enough Mekanism Multiblocks).&r"
 	]
 	quest.5A7039EF72D9FA39.quest_subtitle: "Kannst du abholen, sobald du dieses Kapitel zu 100 % abgeschlossen hast"
-	quest.5A7039EF72D9FA39.title: "&#5975CFKapitel 3&r Gesegnet sei der Mekanismus"
+	quest.5A7039EF72D9FA39.title: "&#5975CFKapitel 3&r Gesegnet seist du, Mekanism"
 	quest.5ACC9EAC11EC3D5D.quest_desc: [
 		"Ein &eAndesit Terminal&r gibt einen Redstone-Impuls, wenn jemand den festgelegten Preis bezahlt."
 		""
@@ -3193,6 +3520,13 @@
 	]
 	quest.5E65CD0D3B24A17F.quest_subtitle: "XP als Flüssigkeit im ME"
 	quest.5E65CD0D3B24A17F.title: "Wissensdatenbank"
+	quest.5EB49C19E83E42F7.quest_desc: [
+		"&eKombinierer&r: ein &eEinfacher Steuerschaltkreis&r + &e4 HDPE Platten&r &7→&r &eBase Control Circuit&r"
+		""
+		"Jeder Hybrid-Schaltkreis braucht zwei davon. Mach gleich einen Stapel."
+	]
+	quest.5EB49C19E83E42F7.quest_subtitle: "der Kitt der Hybride"
+	quest.5EB49C19E83E42F7.title: "Base Control Circuit"
 	quest.5EBA8758954528E0.quest_desc: [
 		"&eCreate Hypertube&r schießt dich durch Glasröhren."
 		""
@@ -3223,6 +3557,16 @@
 	]
 	quest.5F78F089FF4EF632.quest_subtitle: "fünf mal fünf, vier hoch"
 	quest.5F78F089FF4EF632.title: "Höllengeschmiedeter Rahmen"
+	quest.5F9AA5660AEF8C33.quest_desc: [
+		"Stell sie aus &ebeiden&r Elternfabriken desselben Typs her, dazu die Extras-Legierung, der Hybrid-Schaltkreis, die Evolved-Legierung und ein Stahlgehäuse."
+		""
+		"&eWozu der Aufwand?&r In Curate haben Hybrid-Fabriken einen Prozess mehr als jede ihrer Elternfabriken &eund einen eingebauten Tempobonus&r (steht im Tooltip):"
+		"&aAbsolute Overclocked&r 2x  &cSupreme Quantum&r 3x  &9Cosmic Dense&r 4x  &dInfinite Multiversal&r 5x"
+		""
+		"Alle 26 Fabriktypen gibt es als Hybride, auch die 16 aus Mekanism: More Machines."
+	]
+	quest.5F9AA5660AEF8C33.quest_subtitle: "12 Prozesse, 2x Tempo"
+	quest.5F9AA5660AEF8C33.title: "Absolute Overclocked Factory"
 	quest.5FAB419D9EF3F4D6.quest_desc: [
 		"Jede Leitung bekommt vier neue Stufen. Stell sie als &68 der vorherigen Stufe um 1 Legierung&r her oder rechtsklicke eine platzierte Leitung mit der Legierung, um sie zu verbessern."
 		""
@@ -3246,6 +3590,26 @@
 	quest.60D5DF476E597465.title: "Holz besorgen"
 	quest.60E0386DC13C986B.quest_desc: ["Tippe \":\" und schau, was du findest! (Spoiler: ES GIBT UNMENGEN)"]
 	quest.60E0386DC13C986B.quest_subtitle: ":catjam: CATJAM IN MINECRAFT WOOOOOO :catjam:"
+	quest.60FCAA6CD409F41A.quest_desc: [
+		"Die Fabriken von Evolved gehen über die 9 Slots der Ultimativen Fabrik hinaus:"
+		"&bOverclocked&r 11  &3Quantum&r 13  &6Dense&r 15  &#E0409FMultiversal&r 17"
+		""
+		"Benutze den Overclocked Tier Installer an einer Ultimativen Fabrik oder stell eine her: die Ultimative Fabrik mit 4 Hypercharged Alloy, 2 Schaltkreisen und 2 Uranium Ingots."
+		""
+		"Jeder Fabriktyp bekommt diese Stufen: die 9 von Mekanism, die &eAlloying&r und &eChemixing&r Factories und die 16 Typen aus Mekanism: More Machines."
+	]
+	quest.60FCAA6CD409F41A.quest_subtitle: "11 Prozesse"
+	quest.60FCAA6CD409F41A.title: "&bOverclocked Factory"
+	quest.611EC8C301133522.quest_desc: [
+		"&eMid Chemical Tank&r: 7 Dynamische Tanks um einen Chemikalienbehälter derselben Stufe."
+		"&eMax Chemical Tank&r: 7 Dynamische Tanks um einen Mid Chemical Tank."
+		""
+		"Beide gibt es von Basic bis Ultimate. Ein &eUltimate Max Chemical Tank&r fasst etwa 33 Millionen mB."
+		""
+		"&7&oDie Large-Maschinen danach brauchen Ultimate Max Chemical Tanks.&r"
+	]
+	quest.611EC8C301133522.quest_subtitle: "Mid und Max"
+	quest.611EC8C301133522.title: "Größere Tanks"
 	quest.6123F043EAFF7CF7.quest_desc: [
 		"Die &eKabellose ME Anforderungskonsole&r besteht aus einem Drahtlosempfänger, der ME Anforderungskonsole und einer Dichten Energiezelle."
 		""
@@ -3260,6 +3624,9 @@
 	]
 	quest.614D5D17CCE97137.quest_subtitle: "Verliere dich in den stürmischen Gipfeln des Berges"
 	quest.614D5D17CCE97137.title: "&5World Tier: Pinnacle"
+	quest.61680A763EA58E2E.quest_desc: ["&eAlloyer&r: 2 Base Control Circuits + ein &9Cosmic&r Control Circuit + ein &6Dense&r Control Circuit &7→&r der Hybrid-Schaltkreis"]
+	quest.61680A763EA58E2E.quest_subtitle: "&9Cosmic&r + &6Dense&r"
+	quest.61680A763EA58E2E.title: "Cosmic Dense Circuit"
 	quest.61DE0699F529484F.quest_desc: [
 		"Der flache &eME Schablonen-Provider&r sitzt wie ein Bus auf einem Kabel, also passen mehrere auf ein Kabel, jeder mit eigenen 9 Schablonen."
 		""
@@ -3269,6 +3636,9 @@
 	]
 	quest.61DE0699F529484F.quest_subtitle: "Provider auf einem Kabel"
 	quest.61DE0699F529484F.title: "Ganz flach"
+	quest.620335EE908EDCA3.quest_desc: ["Werkbank: der &eOverclocked Control Circuit&r in der Mitte, &e4 Subatomic Alloy&r drumherum."]
+	quest.620335EE908EDCA3.quest_subtitle: "Subatomic x4"
+	quest.620335EE908EDCA3.title: "&3Quantum Control Circuit"
 	quest.620CC1C78152FD09.quest_desc: ["Ridiculite + &cMolten Rossinite&r &7→&r &eReprocessor&r &7→&r &aInanite&r. Coil Efficiency 9,8."]
 	quest.620CC1C78152FD09.title: "Inanite"
 	quest.62592CFD35A527D2.quest_desc: [
@@ -3301,6 +3671,16 @@
 	]
 	quest.62A3208CFB466344.quest_subtitle: "Rotation zu FE"
 	quest.62A3208CFB466344.title: "Wechselstrom"
+	quest.6316D79B12A056B6.quest_desc: [
+		"Der &eRecycler&r ist ein Zerkleinerer mit Osmium und fortschrittlichen Legierungen und Schaltkreisen drumherum."
+		"Er zerstört, was du hineingibst, und lässt manchmal &eScrap&r zurück:"
+		"&7-&r Stein oder Erde: 17% Chance"
+		"&7-&r &eSubstrat&r: 43% Chance"
+		""
+		"Scrap allein ist nutzlos. Es ist der Anfang der längsten Kette in diesem Kapitel."
+	]
+	quest.6316D79B12A056B6.quest_subtitle: "Dinge absichtlich zerstören"
+	quest.6316D79B12A056B6.title: "Scrap-Haufen"
 	quest.632146676F1ED729.quest_desc: [
 		"Kein Power Track am Bahnhof? Das &ePortable Power Interface&r lädt die Capacitor Banks eines Zugs, während er wartet, oder zieht wieder Strom aus ihnen."
 		""
@@ -3324,6 +3704,22 @@
 	]
 	quest.632637259293F732.quest_subtitle: "Spurs, Bevels und Cogs"
 	quest.632637259293F732.title: "&eGeld regiert die Welt"
+	quest.63464C305E55AB0F.quest_desc: [
+		"4 &6Singular Alloy Blocks&r, 4 &eRefined Redstone Ingots&r und ein Überhitzungselement."
+		"&7&oRefined Redstone: Redstone-Staub in einem Osmium Kompressor.&r"
+		""
+		"Bau sie in den APT ein: Je mehr Elemente, desto schneller arbeitet er. Der APT läuft auch ohne sie, nur langsam."
+	]
+	quest.63464C305E55AB0F.quest_subtitle: "ein schnellerer APT"
+	quest.63464C305E55AB0F.title: "Supercharging Element"
+	quest.63491F5E66547674.quest_desc: [
+		"&eThermalizer&r (Widerstandsfähige Heizer und Lava): schmilzt Barren, Staub und mehr zu &6geschmolzenem Metall&r."
+		"&eSolidification Chamber&r (Eimer und Blaueis): gießt geschmolzenes Metall mit &eGussformen&r wieder zu Barren, Platten, Zahnrädern, Stangen, Drähten oder Blöcken."
+		""
+		"&7&oGeschmolzenes Metall pumpst du wie jede andere Flüssigkeit herum.&r"
+	]
+	quest.63491F5E66547674.quest_subtitle: "alles geschmolzen"
+	quest.63491F5E66547674.title: "Schmelzen und Gießen"
 	quest.6352A27F9815E7B2.quest_desc: [
 		"Eine &eSchablone&r ist ein Rezept, das das Netzwerk wiederholen kann. Du schreibst sie in der &eME-Schablonenkonsole&r:"
 		""
@@ -3363,6 +3759,15 @@
 	]
 	quest.642707C024106C72.quest_subtitle: "Mythic-Material"
 	quest.642707C024106C72.title: "&#ED7014Godforged Pearl"
+	quest.64595FB78EAF9150.quest_desc: [
+		"&eMore Thermal Evaporation&r stuft die Thermische Verdampfungsanlage über Ultimativ hinaus auf, mit den Legierungen und Schaltkreisen von Evolved:"
+		"&7-&r Thermal Evaporation Block: der Block der vorherigen Stufe + 4 Legierungen + ein Schaltkreis (4 auf einmal)"
+		"&7-&r Controller und Valve: die der vorherigen Stufe, mit Schaltkreisen aufgerüstet"
+		""
+		"Jede Stufe erlaubt eine heißere Anlage: &bOverclocked&r 96.000, &3Quantum&r 192.000, &6Dense&r 384.000, &#E0409FMultiversal&r 768.000 Grad."
+	]
+	quest.64595FB78EAF9150.quest_subtitle: "Overclocked Thermal Evaporation"
+	quest.64595FB78EAF9150.title: "Heißere Verdampfung"
 	quest.649F2E83D3D447E9.quest_desc: [
 		"Verbinde eine &eSchaffnerpfeife&r, indem du sie an einem Zugführer benutzt, der in einem Zug mitfährt. Benutze sie dann an einem beliebigen Gleis oder Bahnhof, und der Zug kommt zu dir."
 		""
@@ -3399,6 +3804,16 @@
 	quest.64D7DB18B5D95969.quest_desc: ["Zählt die Kapitel, die du abgeschlossen hast (jede Quest darin erledigt)."]
 	quest.64D7DB18B5D95969.quest_subtitle: "Wie viele Kapitel du abgeschlossen hast"
 	quest.64D7DB18B5D95969.title: "Abgeschlossene Kapitel"
+	quest.64DDCAE116C12D57.quest_desc: [
+		"&eEvolved Mekanism&r fügt nach &5Ultimativ&r eigene Stufen hinzu: &bOverclocked&r, &3Quantum&r, &6Dense&r und &#E0409FMultiversal&r."
+		""
+		"Sie laufen &eparallel&r zu Mekanism: Extras. Jede Sprosse entspricht in ihrer Stärke einer Extras-Stufe (Overclocked = Absolute, Quantum = Supreme, Dense = Cosmic, Multiversal = Infinite), und du kannst jede der beiden Linien für sich hochklettern."
+		"&eEvolved Mekanism Extras&r kreuzt dann beide: Seine &eHybrid&r-Stufen rechts brauchen ein Teil aus jeder Linie."
+		""
+		"Los geht es mit Uran: Eine &eAnreicherungskammer&r macht aus Uranium Dust &eEnriched Uranium&r, das Infusionsmaterial für die erste Legierung."
+	]
+	quest.64DDCAE116C12D57.quest_subtitle: "ein zweiter Weg über Ultimativ hinaus"
+	quest.64DDCAE116C12D57.title: "Weiter mit Evolved"
 	quest.64EF38B6979DA42F.quest_desc: [
 		"Untere Ebene: 5×5 &eQuellstein&r mit der Source Hatch in der Mitte."
 		""
@@ -3489,7 +3904,7 @@
 	quest.669FDE689EA23586.quest_subtitle: "Du kannst das abholen, sobald du dieses Kapitel zu 100% abgeschlossen hast"
 	quest.669FDE689EA23586.title: "&dErz- und Beutesicht"
 	quest.66DE73F417A201AD.quest_desc: [
-		"Ein Unterkapitel, das von Kapitel 3: Gesegnet sei der Mekanismus abzweigt. Es wird dort mit &eUltimative Bauteile&r freigeschaltet."
+		"Ein Unterkapitel, das von Kapitel 3: Gesegnet seist du, Mekanism abzweigt. Es wird dort mit &eUltimative Bauteile&r freigeschaltet."
 		""
 		"Der Balken zählt seine abgeschlossenen Quests."
 	]
@@ -3516,6 +3931,15 @@
 	]
 	quest.67923D07757FA325.quest_subtitle: "Industrie-Chic"
 	quest.67923D07757FA325.title: "Create Deco"
+	quest.6795A9179CDA9204.quest_desc: [
+		"&eLunar Panel&r: Glas, Redstone, Infundierte Legierung und Noctis Rozuli. Drei davon, ein Energietablett, Eisen und Osmium ergeben den &eLunar Generator&r: einen Solargenerator, der nachts arbeitet."
+		""
+		"Kombiniere ihn mit einem Solargenerator für Energie rund um die Uhr. Lunar Generators lassen sich wie Solargeneratoren aufstufen (Advanced, Elite, Ultimate und die Evolved-Stufen)."
+		""
+		"&eLunar Neutron Activator&r: der nächtliche Zwilling des Solarneutronenaktivators."
+	]
+	quest.6795A9179CDA9204.quest_subtitle: "Energie und Polonium nach Einbruch der Dunkelheit"
+	quest.6795A9179CDA9204.title: "Nachtschicht"
 	quest.6814A2BC786A6D2D.quest_desc: [
 		"Ein &eGroßes Zahnrad&r, das diagonal in ein kleines greift, verdoppelt (oder halbiert) die Geschwindigkeit."
 		""
@@ -3576,6 +4000,13 @@
 	]
 	quest.68E0F9C270C32903.quest_subtitle: "Stufe 3: Eterna 60"
 	quest.68E0F9C270C32903.title: "&bRohdiamanten"
+	quest.68FB7A8E941A4A91.quest_desc: [
+		"Beide Elternfabriken (&9Cosmic&r und &6Dense&r) desselben Typs, die beiden Legierungen, der Hybrid-Schaltkreis und ein Stahlgehäuse."
+		""
+		"&e16 Prozesse mit 4x Tempo.&r"
+	]
+	quest.68FB7A8E941A4A91.quest_subtitle: "16 Prozesse, 4x Tempo"
+	quest.68FB7A8E941A4A91.title: "Cosmic Dense Factory"
 	quest.69359770F09E0CCA.quest_desc: [
 		"Gibt ein Redstone-Signal, wenn ein Item im Netzwerk über (oder unter) der eingestellten Menge liegt."
 		""
@@ -3602,6 +4033,13 @@
 	]
 	quest.69E8F3CC7E123845.quest_subtitle: "Stats  Power"
 	quest.69E8F3CC7E123845.title: "Industrielle Verkabelung"
+	quest.6A432C22378A8EC2.quest_desc: [
+		"Ein Unterkapitel, das von Kapitel 3: Gesegnet seist du, Mekanism abzweigt. Es wird dort mit &eUltimative Bauteile&r freigeschaltet."
+		""
+		"Der Balken zählt seine abgeschlossenen Quests."
+	]
+	quest.6A432C22378A8EC2.quest_subtitle: "Unterkapitel von Kapitel 3"
+	quest.6A432C22378A8EC2.title: "&#5975CFMekanism: Evolved"
 	quest.6A53B206FB87EFA9.quest_desc: [
 		"16 Verrottetes Fleisch oder 8 rohes Fleisch + 500k FE → &e1.000 mB Essentia Vitae&r in 10 Sekunden. Die Ausgangs-Hatch schiebt es in ein Rohr oder einen Tank daneben."
 		""
@@ -3609,6 +4047,16 @@
 	]
 	quest.6A53B206FB87EFA9.quest_subtitle: "Essentia Vitae vom Fass"
 	quest.6A53B206FB87EFA9.title: "Frisch gezapft"
+	quest.6AA0B8DE0BC0D674.quest_desc: [
+		"Mekanism hört nicht bei Ultimativ auf, und Mekanism: Extras ist nicht der einzige Weg nach oben."
+		""
+		"&eEvolved Mekanism&r fügt eine zweite Leiter hinzu (&bOverclocked&r, &3Quantum&r, &6Dense&r, &#E0409FMultiversal&r), mit neuen Materialien: Better Gold aus dem &6APT&r, Plaslitherite aus dem Chemixer und das rosa Noctis Rozuli."
+		"&eEvolved Mekanism Extras&r kreuzt sie mit Mekanism: Extras zu &eHybrid&r-Stufen, deren Fabriken die schnellsten im Pack sind."
+		""
+		"&7&oDie Hybrid-Quests brauchen auch die passenden Quests aus Mekanism: Extras.&r"
+	]
+	quest.6AA0B8DE0BC0D674.quest_subtitle: "Du kannst das abholen, sobald du dieses Kapitel zu 100% abgeschlossen hast"
+	quest.6AA0B8DE0BC0D674.title: "&#5975CFMekanism: Evolved"
 	quest.6AC29A0DB48B93B6.quest_desc: [
 		"Reaktoren verwandeln Uran in &3Cyanite&r. Wirf es nicht weg."
 		""
@@ -3646,6 +4094,13 @@
 	]
 	quest.6B774868C7492E2F.quest_subtitle: "Wasser zu Sole"
 	quest.6B774868C7492E2F.title: "Thermische Verdampfungsanlage"
+	quest.6B9E9A87F2362B4D.quest_desc: [
+		"4 Singular Alloy, 2 Dense Control Circuits, 2 &eBronze Ingots&r und Bretter."
+		""
+		"Klicke damit rechts auf eine platzierte ultimative oder Quantum-Maschine, -Fabrik oder einen Speicherblock, um sie an Ort und Stelle aufzurüsten."
+	]
+	quest.6B9E9A87F2362B4D.quest_subtitle: "Singular Alloy, Schaltkreise, Bronze"
+	quest.6B9E9A87F2362B4D.title: "&6Dense Tier Installer"
 	quest.6BBF1650E6DF5D04.quest_desc: [
 		"Create: Enchantment Industry macht Erfahrung zu einer Flüssigkeit."
 		""
@@ -3656,6 +4111,9 @@
 	quest.6BC31518CC0185B8.quest_desc: ["Verbessert ein einzelnes Affix eines Items oder würfelt es neu aus, statt das ganze Item. Braucht eine Godforged Pearl und einen Netherstern."]
 	quest.6BC31518CC0185B8.quest_subtitle: "Ein Affix weiter treiben"
 	quest.6BC31518CC0185B8.title: "Augmenting Table"
+	quest.6BE3B3112A91E0B7.quest_desc: ["Benutze den Dense Tier Installer an einer Quantum Factory oder stell eine her: die Quantum Factory mit 4 Singular Alloy, 2 Schaltkreisen und 2 Bronze Ingots."]
+	quest.6BE3B3112A91E0B7.quest_subtitle: "15 Prozesse"
+	quest.6BE3B3112A91E0B7.title: "&6Dense Factory"
 	quest.6BE87D8C8DA07311.quest_desc: [
 		"Glas, Shining Alloys und eine HDPE Platte."
 		""
@@ -3776,6 +4234,13 @@
 	]
 	quest.6DF216C33F8F3201.title: "Volldampf voraus"
 	quest.6E2047FEC33B0611.quest_subtitle: "ein Maßband, um alles zu messen!"
+	quest.6E4E267CB6540F16.quest_desc: [
+		"Ein &eOsmium Kompressor&r presst &e64 Scrap&r zu einer &eScrap Box&r. Er verbraucht dabei Osmium, wie beim Raffinierten Obsidian."
+		""
+		"&7&oDu brauchst viele davon: Der nächste Schritt frisst 64 Boxen auf einmal. Eine Recycling Factory an einem Steingenerator ist der beste Weg.&r"
+	]
+	quest.6E4E267CB6540F16.quest_subtitle: "64 auf einmal"
+	quest.6E4E267CB6540F16.title: "Scrap Box"
 	quest.6E51CB96F2F454B2.quest_desc: [
 		"Die &eMEGA Radioactive Chemical Cell&r speichert, was normale Zellen ablehnen: &aNuclear Waste&r, &aPolonium&r und &aPlutonium&r."
 		""
@@ -3833,6 +4298,13 @@
 		"Ihr Verhältnis und ihre Anordnung bestimmen, wie heiß der Reaktor läuft. Fahr mit der Maus über einen Stab, um seine Werte zu sehen."
 	]
 	quest.709C83DD6C163548.title: "Brennstäbe"
+	quest.70B6004022F7BB78.quest_desc: [
+		"Ein Stahlgehäuse mit einem Energiegeladenen Schmelzer, einem Kombinierer, einfachen Legierungen und fortschrittlichen Schaltkreisen."
+		""
+		"Eine Legierungsmaschine mit drei Eingängen. Die &eHybrid-Schaltkreise und -Installer&r rechts werden darin hergestellt, und sie kann auch &eAE2-Prozessoren&r und &eFluix&r machen, falls du die Gravurmaschine überspringen willst (die Pressen brauchst du für die Schaltkreise trotzdem)."
+	]
+	quest.70B6004022F7BB78.quest_subtitle: "drei Eingänge, eine Legierung"
+	quest.70B6004022F7BB78.title: "Alloyer"
 	quest.71243810CD668F3E.quest_desc: [
 		"Deine erste &eIndustrieturbine&r hast du in Kapitel 3 gebaut. Jetzt mach sie groß."
 		""
@@ -3897,6 +4369,9 @@
 	]
 	quest.71C1CD6AD0AE05D1.quest_subtitle: "Osmium Kompressor"
 	quest.71C1CD6AD0AE05D1.title: "Raffiniertes Obsidian"
+	quest.720DDAD5B7C36045.quest_desc: ["&eAlloyer&r: 2 Base Control Circuits + ein &cSupreme&r Control Circuit + ein &3Quantum&r Control Circuit &7→&r der Hybrid-Schaltkreis"]
+	quest.720DDAD5B7C36045.quest_subtitle: "&cSupreme&r + &3Quantum&r"
+	quest.720DDAD5B7C36045.title: "Supreme Quantum Circuit"
 	quest.736964FEDB10DA4B.quest_desc: ["Polierter Rosenquarz auf einem Eisenblech. Die meisten Messing-Maschinen brauchen eine davon."]
 	quest.7375D4D5516B6FE8.quest_desc: [
 		"Die Stufe &cSupreme&r läuft mit &cThermonuclear&r, das in einer &eDruckreaktionskammer&r beginnt:"
@@ -3911,6 +4386,21 @@
 	]
 	quest.7375D4D5516B6FE8.quest_subtitle: "eine Chemikalie: klick auf das Häkchen"
 	quest.7375D4D5516B6FE8.title: "&cMolten Thermonuclear"
+	quest.73DE4BBA7BA01061.quest_desc: [
+		"Zerkleinere es zu &ePlaslitherite Dust&r und reichere den für die &#E0409FExoversal Alloy&r an."
+		""
+		"&7&oAus Plaslitherite entstehen außerdem ein Werkzeug- und Rüstungsset und das Black-Hole QIO Drive.&r"
+	]
+	quest.73DE4BBA7BA01061.quest_subtitle: "Netherit, Lithium und Plastik"
+	quest.73DE4BBA7BA01061.title: "&#E0409FPlaslitherite"
+	quest.7419F54493974895.quest_desc: [
+		"Beide brauchen Noctis Rozuli, einen &bOverclocked Control Circuit&r, Refined Redstone und einen Einfachen Chemikalienbehälter."
+		""
+		"&eEnchanting Station&r: gebaut um einen Zaubertisch und eine Modifikationsstation."
+		"&eDisenchantment Laser&r: gebaut aus einem Laser und einem Laser-Traktorstrahl, nimmt Verzauberungen von Items ab."
+	]
+	quest.7419F54493974895.quest_subtitle: "Verzaubern auf Mekanism-Art"
+	quest.7419F54493974895.title: "Verzauberungsmaschinen"
 	quest.7424F1FA2DA46674.quest_desc: [
 		"Ein elektrischer Ofen. Stell ihn direkt hinter deine Anreicherungskammer und lass die Kammer ihren Staub automatisch direkt hineinwerfen."
 		""
@@ -3999,6 +4489,9 @@
 	quest.75B9AF4B8788EFD5.title: "&dAllsehend"
 	quest.75C40380D60A0EBB.quest_desc: ["Sie können zufällig in deiner Welt spawnen, sind aber auch nicht teuer, wenn du sie selbst baust! Richtig nützlich, um herumzukommen"]
 	quest.75C40380D60A0EBB.title: "Wegsteine"
+	quest.75DA145C589C834C.quest_desc: ["&eAlloyer&r: 2 Infinite Multiversal Circuits + der &dInfinite&r Tier Installer + der &#E0409FMultiversal&r Tier Installer."]
+	quest.75DA145C589C834C.quest_subtitle: "&dInfinite&r + &#E0409FMultiversal&r"
+	quest.75DA145C589C834C.title: "Infinite Multiversal Installer"
 	quest.75E139E88D431490.quest_desc: [
 		"Einer Verarbeitungsschablone ist egal, was passiert, nachdem die Zutaten den Provider verlassen und bevor das Ergebnis zurückkommt. Jeder Block, der Items aus Automatisierung annimmt, kann Teil eines Autocraftings sein."
 		""
@@ -4008,12 +4501,31 @@
 	]
 	quest.75E139E88D431490.quest_subtitle: "Schablonen jenseits des Rasters"
 	quest.75E139E88D431490.title: "Jede Maschine geht"
+	quest.7649B1458F97A15D.quest_desc: [
+		"Die &ePlanting Station&r läuft mit &aNutrient Solution&r:"
+		"&e2 Bio-Brennstoff&r + &eNutritional Paste&r &7→&r &eChemische Auflösungskammer&r &7→&r &a100 mB Nutrient Solution&r"
+		""
+		"&7-&r Bio-Brennstoff: Zerkleinere Pflanzen, Samen oder Setzlinge in einem &eZerkleinerer&r."
+		"&7-&r Nutritional Paste: Ein &eNährstoffverflüssiger&r macht aus Essen zuerst die Flüssigkeit Nährstoffpaste. Schick sie durch einen &eRotationskondensator&r, um die Chemikalie zu bekommen, die die Kammer braucht."
+	]
+	quest.7649B1458F97A15D.quest_subtitle: "eine Chemikalie: klick auf das Häkchen"
+	quest.7649B1458F97A15D.title: "Nutrient Solution"
 	quest.767306D373A320C4.quest_desc: [
 		"Die &eMessing-Weiche&r kann alles, was die Andesit-Weiche kann, und lässt sich außerdem für Züge mit Fahrplan &eautomatisch stellen&r."
 		""
 		"Benutze einen Schraubenschlüssel daran, um festzulegen, wer sie stellen darf: &eManual  Scheduled Trains&r oder &eManual Trains Only&r."
 	]
 	quest.767306D373A320C4.title: "Automatische Weichen"
+	quest.774E901BBFF931E9.quest_desc: [
+		"Der &eAntiprotonische Kernsynthesizer&r macht aus &e64 Empty Crystals&r und &d2 mB Antimatter&r ein &dUU Matter&r (5.000 Ticks)."
+		""
+		"Das sind 262.144 Scrap in einem Item. Ein &eChemischer Oxidierer&r macht daraus &d500 mB flüssiges UU Matter&r, mit dem die Replikatoren laufen."
+	]
+	quest.774E901BBFF931E9.quest_subtitle: "Materie, die noch keine Form hat"
+	quest.774E901BBFF931E9.title: "&dUU Matter"
+	quest.776C19FF3650C4E8.quest_desc: ["&eAlloyer&r: 2 Base Control Circuits + ein &dInfinite&r Control Circuit + ein &#E0409FMultiversal&r Control Circuit &7→&r der Hybrid-Schaltkreis"]
+	quest.776C19FF3650C4E8.quest_subtitle: "&dInfinite&r + &#E0409FMultiversal&r"
+	quest.776C19FF3650C4E8.title: "Infinite Multiversal Circuit"
 	quest.778DE869F73A5561.quest_desc: [
 		"Chemikalienzellen gibt es in denselben Größen wie Itemzellen: &64k&r, &616k&r, &664k&r und &6256k&r."
 		""
@@ -4067,6 +4579,13 @@
 	]
 	quest.79ABB52559033C6C.quest_subtitle: "eine, sie alle zu knechten"
 	quest.79ABB52559033C6C.title: "Eine Konsole"
+	quest.79BA526B5F2BE897.quest_desc: [
+		"Die &eLarge&r-Maschinen erledigen dieselben Rezepte wie die normale Maschine, schneller und in einem einzigen Block."
+		""
+		"Jede braucht Steel Blocks, einen Robit und Ultimate Max Chemical Tanks, dazu Ultimative Steuerschaltkreise, einen Ultimativen Flüssigkeitstank oder HDPE-Stangen."
+	]
+	quest.79BA526B5F2BE897.quest_subtitle: "ein Block, mehr Durchsatz"
+	quest.79BA526B5F2BE897.title: "Groß denken"
 	quest.79CF0CF92197B579.quest_desc: [
 		"Verbessert einen Spawner (rechtsklicke ihn mit der Rune). Jedes World Tier schaltet eine stärkere Rune frei; diese hier wird aus dem Frontier-Material gebaut."
 		""
@@ -4074,6 +4593,13 @@
 	]
 	quest.79CF0CF92197B579.quest_subtitle: "Spawner-Upgrade für Frontier"
 	quest.79CF0CF92197B579.title: "Frontiersman's Spawner Upgrade Rune"
+	quest.79FFEBC131F6A4AD.quest_desc: [
+		"4 Subatomic Alloy, 2 Quantum Control Circuits, 2 &eTin Ingots&r und Bretter."
+		""
+		"Klicke damit rechts auf eine platzierte ultimative oder Overclocked-Maschine, -Fabrik oder einen Speicherblock, um sie an Ort und Stelle aufzurüsten."
+	]
+	quest.79FFEBC131F6A4AD.quest_subtitle: "Subatomic Alloy, Schaltkreise, Zinn"
+	quest.79FFEBC131F6A4AD.title: "&3Quantum Tier Installer"
 	quest.7A2F11088D29B146.quest_desc: [
 		"Zinc Ore findest du tief unter der Erde. Durch Zerkleinern holst du noch mehr heraus."
 		""
@@ -4188,6 +4714,13 @@
 	]
 	quest.7D0434A53C3A8A22.quest_subtitle: "XP eimerweise"
 	quest.7D0434A53C3A8A22.title: "Flüssiges Wissen"
+	quest.7D159EE76FC7917A.quest_desc: [
+		"Ein CNC Stamper, aufgerüstet mit elitären Legierungen, elitären Schaltkreisen und Kolben."
+		""
+		"Er hat &e3 Eingänge&r und baut &eAE2-Prozessoren&r (Logik, Berechnung, Technik) und MEGAs &eAccumulation Processor&r aus ihren gedruckten Teilen zusammen. Zusammen mit dem Stamper ersetzt er die Gravurmaschine in einer automatischen Prozessorlinie."
+	]
+	quest.7D159EE76FC7917A.quest_subtitle: "die zweite Hälfte der Gravurmaschine"
+	quest.7D159EE76FC7917A.title: "Presser"
 	quest.7D3D1872C9CB36EE.quest_desc: [
 		"Kleine Teile, die einen Zug fertig wirken lassen:"
 		""
@@ -4207,6 +4740,9 @@
 	quest.7DA59595377C9466.quest_desc: ["Gegossene Kanonenteile kommen &eungebohrt&r heraus. Der &eKanonenbohrer&r bohrt sie zu brauchbaren Läufen und Rohren auf."]
 	quest.7DA59595377C9466.quest_subtitle: "glatte Läufe"
 	quest.7DA59595377C9466.title: "Aufbohren"
+	quest.7DDBDCD8687AFE99.quest_desc: ["Werkbank: der &eUltimative Steuerschaltkreis&r in der Mitte, &e4 Hypercharged Alloy&r drumherum."]
+	quest.7DDBDCD8687AFE99.quest_subtitle: "Hypercharged x4"
+	quest.7DDBDCD8687AFE99.title: "&bOverclocked Control Circuit"
 	quest.7DE5F8CDC27A404E.quest_desc: [
 		"Der Fertigungsspeicher von MEGA braucht eine eigene &eMEGA Crafting Unit&r: Fertigungseinheiten von AE2, Logikprozessoren und einen Accumulation Processor."
 		""
@@ -4214,6 +4750,13 @@
 	]
 	quest.7DE5F8CDC27A404E.quest_subtitle: "schwarz und schnell"
 	quest.7DE5F8CDC27A404E.title: "MEGA-CPU"
+	quest.7E3AD7F53F797212.quest_desc: [
+		"&eMetallurgische Infusionsanlage&r: &3Subatomic Alloy&r + &e160 mB Better Gold&r &7→&r &6Singular Alloy&r"
+		""
+		"Schick Better Gold Dust vorher durch eine &eAnreicherungskammer&r: Ein &eEnriched Better Gold&r sind 80 mB, also zwei pro Legierung."
+	]
+	quest.7E3AD7F53F797212.quest_subtitle: "Subatomic Alloy + Better Gold"
+	quest.7E3AD7F53F797212.title: "&6Singular Alloy"
 	quest.7E5F3CFB64DD2E7D.quest_desc: [
 		"Ein Blitz, der in &eGehärtete Erfahrung&r einschlägt, kann sie in einen &dSuper-Erfahrungsblock&r verwandeln (ein Blitzableiter hilft). Press ihn zu einer &eSuper Verzauberungsvorlage&r."
 		""
@@ -4305,28 +4848,39 @@
 	reward.1104BFE247A7CD3C.title: "5 Curator Tickets"
 	reward.110601319CA19A71.title: "10 Curator Tickets"
 	reward.11065C59F5FD3475.title: "1 Curator Ticket"
+	reward.113585DAA4782535.title: "1 Curator Ticket"
+	reward.114977294F63986F.title: "2 Curator Tickets"
+	reward.11956FC16F9DFE90.title: "2 Curator Tickets"
 	reward.11A5D77809D5A79D.title: "1 Curator Ticket"
 	reward.11B74D4403F565DF.title: "1 Curator Ticket"
 	reward.11BE9A2E5AE90719.title: "2 Curator Tickets"
+	reward.11C134432397570C.title: "1 Curator Ticket"
 	reward.11F64E426ACB54D4.title: "10 Curator Tickets"
 	reward.120AA46F4F095288.title: "5 Curator Tickets"
 	reward.1238FDD6DBD0D16B.title: "1 Curator Ticket"
+	reward.1314583649FF232A.title: "1 Curator Ticket"
 	reward.1319A23003B16353.title: "1 Curator Ticket"
 	reward.13489D9EFE6F6FB7.title: "3 Curator Tickets"
+	reward.135C064776922145.title: "2 Curator Tickets"
 	reward.13785AADA90C70AC.title: "1 Curator Ticket"
 	reward.13F3AF2D82C294F7.title: "3 Curator Tickets"
 	reward.1421529FFEBB851A.title: "2 Curator Tickets"
 	reward.142B9798791CEDFF.title: "3 Curator Tickets"
+	reward.14398DD443F8D8F3.title: "1 Curator Ticket"
 	reward.153A849498144900.title: "2 Curator Tickets"
 	reward.15F1C2E146866520.title: "1 Curator Ticket"
 	reward.164AF258388EDB0D.title: "3 Curator Tickets"
 	reward.173BCED57E23A71B.title: "1 Curator Ticket"
 	reward.17B195FDF4C895D7.title: "3 Curator Tickets"
+	reward.17E3AA313B145F24.title: "1 Curator Ticket"
 	reward.184DA9925575AC39.title: "1 Curator Ticket"
+	reward.185512E506389825.title: "1 Curator Ticket"
 	reward.18EAD06CCF239CD7.title: "1 Curator Ticket"
 	reward.18F031946854FB0C.title: "40 Curator Tickets"
 	reward.191F3ED189A3E0D1.title: "2 Curator Tickets"
 	reward.19510057E8614BCA.title: "2 Curator Tickets"
+	reward.198DE640690A8EA9.title: "2 Curator Tickets"
+	reward.19BA06B447138774.title: "3 Curator Tickets"
 	reward.19FBCFD62367F8C3.title: "1 Curator Ticket"
 	reward.1A3F2502395A4BCD.title: "2 Curator Tickets"
 	reward.1A4DBD5F65D7F17A.title: "1 Curator Ticket"
@@ -4338,7 +4892,10 @@
 	reward.1B5813A67327CAA4.title: "10 Curator Tickets"
 	reward.1B6D4C591A83EF5D.title: "2 Curator Tickets"
 	reward.1C0AE9A87893032B.title: "2 Curator Tickets"
+	reward.1C2850CE75E06579.title: "3 Curator Tickets"
 	reward.1C8D3536FD3EF9F9.title: "1 Curator Ticket"
+	reward.1CA8926321C9BD3E.title: "5 Curator Tickets"
+	reward.1CB0CB578BC24F8E.title: "40 Curator Tickets"
 	reward.1CB77D953DB141C2.title: "2 Curator Tickets"
 	reward.1CC5BA4563684343.title: "1 Curator Ticket"
 	reward.1CDD1A47455C0DC3.title: "3 Curator Tickets"
@@ -4352,15 +4909,20 @@
 	reward.1DD7CE6D5516DEE6.title: "1 Curator Ticket"
 	reward.1DEAE66101B58C02.title: "1 Curator Ticket"
 	reward.1F87F1F86AC8B7DA.title: "40 Curator Tickets"
+	reward.20067DB3B70F9393.title: "1 Curator Ticket"
 	reward.20482C1D31CEF534.title: "5 Curator Tickets"
 	reward.2054D185B57CBF14.title: "1 Curator Ticket"
+	reward.20621ECC51096E3C.title: "1 Curator Ticket"
+	reward.20735433DD883BD8.title: "3 Curator Tickets"
 	reward.207B9FDCAA620F23.title: "2 Curator Tickets"
 	reward.211652E61D3CA425.title: "3 Curator Tickets"
 	reward.21165CEE4298AA07.title: "1 Curator Ticket"
 	reward.215383DAAFB2F8FA.title: "10 Curator Tickets"
 	reward.2169C2DE5CFE67FB.title: "1 Curator Ticket"
+	reward.2186FAFAA11EC5DD.title: "1 Curator Ticket"
 	reward.219BD6A8BA924AA1.title: "2 Curator Tickets"
 	reward.21D4F3B36356F2F5.title: "1 Curator Ticket"
+	reward.22920C932B08DE12.title: "1 Curator Ticket"
 	reward.22A4B04BFAAB5597.title: "1 Curator Ticket"
 	reward.2319FC0FD6B2490D.title: "3 Curator Tickets"
 	reward.23637BBBEA0821D0.title: "1 Curator Ticket"
@@ -4368,14 +4930,19 @@
 	reward.23CF2534753C54E8.title: "1 Curator Ticket"
 	reward.24022FB7E94EB05C.title: "3 Curator Tickets"
 	reward.243A77155AEEC45E.title: "1 Curator Ticket"
+	reward.244C9F438A6E95A0.title: "1 Curator Ticket"
 	reward.249214BB28BA4153.title: "1 Curator Ticket"
 	reward.2548BABA65F4A33D.title: "1 Curator Ticket"
 	reward.25A2A07EE446386F.title: "1 Curator Ticket"
 	reward.26242EE809537B1E.title: "2 Curator Tickets"
 	reward.268DFA9DED7CD9D5.title: "3 Curator Tickets"
 	reward.26948E8AC362EB82.title: "2 Curator Tickets"
+	reward.26B786C627D30BE8.title: "2 Curator Tickets"
+	reward.26E7A38FCE6C80BC.title: "1 Curator Ticket"
+	reward.275ADC6437253751.title: "1 Curator Ticket"
 	reward.2784832DB94D4F4C.title: "3 Curator Tickets"
 	reward.278E9BBDEAA215F2.title: "50 Curator Tickets"
+	reward.279352A6C1154007.title: "1 Curator Ticket"
 	reward.27BDAD055B466754.title: "50 Curator Tickets"
 	reward.2820BC187566EA4D.title: "2 Curator Tickets"
 	reward.28222BF26E9970C1.title: "1 Curator Ticket"
@@ -4392,6 +4959,7 @@
 	reward.2BB3CED374923D51.title: "1 Curator Ticket"
 	reward.2BB44442B95555B0.title: "2 Curator Tickets"
 	reward.2BE37196D3A8922B.title: "2 Curator Tickets"
+	reward.2C04142E41A6A954.title: "1 Curator Ticket"
 	reward.2C2C5D524AD5537C.title: "1 Curator Ticket"
 	reward.2C953F07D49C876E.title: "1 Curator Ticket"
 	reward.2CDEC227654E4CD9.title: "1 Curator Ticket"
@@ -4404,6 +4972,7 @@
 	reward.2E83774D689BB25F.title: "1 Curator Ticket"
 	reward.2EC109324DF081F3.title: "1 Curator Ticket"
 	reward.2EC721E5E1FDAF30.title: "1 Curator Ticket"
+	reward.2F078F25F07FE030.title: "1 Curator Ticket"
 	reward.2FAE748682834302.title: "1 Curator Ticket"
 	reward.2FC5C8818EA172E3.title: "2 Curator Tickets"
 	reward.2FD897FAD704D2AC.title: "10 Curator Tickets"
@@ -4418,6 +4987,7 @@
 	reward.310AB72B4F12D68A.title: "1 Curator Ticket"
 	reward.3119742EF6C57ACF.title: "1 Curator Ticket"
 	reward.3134BD70F99E5E68.title: "2 Curator Tickets"
+	reward.3161900D4F4FFD6D.title: "1 Curator Ticket"
 	reward.3164C097D8749FA4.title: "1 Curator Ticket"
 	reward.31942B3A4922E5CA.title: "1 Curator Ticket"
 	reward.31A0965489D839B0.title: "2 Curator Tickets"
@@ -4428,9 +4998,11 @@
 	reward.32CD3967E748E4D8.title: "1 Curator Ticket"
 	reward.33037C4437CD9D49.title: "2 Curator Tickets"
 	reward.3306218770A1F1DA.title: "10 Curator Tickets"
+	reward.33C1AAB5B5DCFC52.title: "1 Curator Ticket"
 	reward.343C4E4059F58E6B.title: "2 Curator Tickets"
 	reward.34C3642FCA679DD5.title: "3 Curator Tickets"
 	reward.3520DD649FE47A13.title: "2 Curator Tickets"
+	reward.3560A6880BE67606.title: "3 Curator Tickets"
 	reward.3598C893C95931A6.title: "2 Curator Tickets"
 	reward.35EF1A7CF77C08F9.title: "2 Curator Tickets"
 	reward.36197E261D065429.title: "2 Curator Tickets"
@@ -4438,15 +5010,20 @@
 	reward.363BA8B9E42BBC44.title: "1 Curator Ticket"
 	reward.36617E8AD6156D64.title: "1 Curator Ticket"
 	reward.368B4EB663F2F8D2.title: "1 Curator Ticket"
+	reward.36B71C6185A8E02E.title: "2 Curator Tickets"
+	reward.371EE5D77E569BB4.title: "2 Curator Tickets"
+	reward.373A0D18E99A39CB.title: "75 Curator Tickets"
 	reward.3742E41393B62B21.title: "1 Curator Ticket"
 	reward.375D1E01CC44F40B.title: "2 Curator Tickets"
 	reward.37AA09EA4A740D8A.title: "20 Curator Tickets"
 	reward.37CD30E826117763.title: "2 Curator Tickets"
 	reward.37DD1FE430E4A8CD.title: "1 Curator Ticket"
 	reward.37E35FE09C195ACF.title: "1 Curator Ticket"
+	reward.384597A2206F8CFE.title: "1 Curator Ticket"
 	reward.3857BFCFE4206714.title: "1 Curator Ticket"
 	reward.3863E58B9CC70813.title: "2 Curator Tickets"
 	reward.3887DC5E05A992EE.title: "1 Curator Ticket"
+	reward.38CF406C76A52549.title: "3 Curator Tickets"
 	reward.39259FAC46ED5B09.title: "1 Curator Ticket"
 	reward.3936645B232A05B9.title: "2 Curator Tickets"
 	reward.3957BBCEDF343B30.title: "1 Curator Ticket"
@@ -4470,12 +5047,14 @@
 	reward.3D6EECB28B0EB2F1.title: "50 Curator Tickets"
 	reward.3D87875A71A95B18.title: "1 Curator Ticket"
 	reward.3DB07E0409F97ECD.title: "2 Curator Tickets"
+	reward.3DC4518FF6175601.title: "2 Curator Tickets"
 	reward.3DEADC7D1D2E1A2E.title: "2 Curator Tickets"
 	reward.3DF18FA1F65F7B0F.title: "1 Curator Ticket"
 	reward.3EA26577F7DF4210.title: "1 Curator Ticket"
 	reward.3EC792ED050E1F74.title: "1 Curator Ticket"
 	reward.3F03DFBB8F92F2DD.title: "1 Curator Ticket"
 	reward.3F64A2915CEC788A.title: "1 Curator Ticket"
+	reward.3F702B3AAC5DFB1F.title: "1 Curator Ticket"
 	reward.3F9B2BB468989555.title: "3 Curator Tickets"
 	reward.3FAF0478C0C52B53.title: "2 Curator Tickets"
 	reward.3FFEBD4E911B5E79.title: "1 Curator Ticket"
@@ -4493,14 +5072,18 @@
 	reward.41260C304F9BB5D3.title: "1 Curator Ticket"
 	reward.41327A3C4BBA99F5.title: "1 Curator Ticket"
 	reward.416D2DDA94390824.title: "1 Curator Ticket"
+	reward.4187C8338047ABBE.title: "1 Curator Ticket"
 	reward.41967C7E4E76B56F.title: "3 Curator Tickets"
 	reward.41C83D251250D85F.title: "2 Curator Tickets"
 	reward.41E9812F918120AF.title: "2 Curator Tickets"
 	reward.41E9F0DFC23D6F2B.title: "3 Curator Tickets"
 	reward.4215DC2F826688A0.title: "1 Curator Ticket"
+	reward.425ABD0278469DA0.title: "1 Curator Ticket"
 	reward.42731B091DEF1AE1.title: "2 Curator Tickets"
+	reward.42CB512F97BAD6E0.title: "1 Curator Ticket"
 	reward.42E14606DDDBC308.title: "2 Curator Tickets"
 	reward.42FED2724C03A2BF.title: "1 Curator Ticket"
+	reward.4305487EA60257B5.title: "1 Curator Ticket"
 	reward.4310BE70EA3ADAFA.title: "3 Curator Tickets"
 	reward.4311B009086C1A57.title: "1 Curator Ticket"
 	reward.43B7159F31ABD516.title: "2 Curator Tickets"
@@ -4516,6 +5099,7 @@
 	reward.459AD7E3982CF37D.title: "5 Curator Tickets"
 	reward.45ECF72D1686743F.title: "2 Curator Tickets"
 	reward.467C38B5A11AE93D.title: "1 Curator Ticket"
+	reward.4688BA456172E53F.title: "3 Curator Tickets"
 	reward.46A92FFE3A6E77A8.title: "1 Curator Ticket"
 	reward.46AD2BAB7A36A3FA.title: "2 Curator Tickets"
 	reward.46BC3BCF873BE9F1.title: "3 Curator Tickets"
@@ -4535,6 +5119,7 @@
 	reward.49528C498D8A7EB3.title: "10 Curator Tickets"
 	reward.49598F2A21395D91.title: "2 Curator Tickets"
 	reward.49BCD1189EA49A94.title: "2 Curator Tickets"
+	reward.49E9F2E4C5045F4A.title: "2 Curator Tickets"
 	reward.4A16F841138619B7.title: "1 Curator Ticket"
 	reward.4A61A51E36436BB1.title: "10 Curator Tickets"
 	reward.4A78502EA237DAA6.title: "1 Curator Ticket"
@@ -4563,16 +5148,19 @@
 	reward.4EFCADC0E3A01A63.title: "1 Curator Ticket"
 	reward.4F57E5C91C1008D5.title: "1 Curator Ticket"
 	reward.4F6F01842CC39122.title: "2 Curator Tickets"
+	reward.4FA81220458F4E1B.title: "3 Curator Tickets"
 	reward.4FAB42C8E54D9AB9.title: "2 Curator Tickets"
 	reward.4FF963E95DF28C72.title: "1 Curator Ticket"
 	reward.504EC44687C9C519.title: "1 Curator Ticket"
 	reward.50740578662FB29C.title: "3 Curator Tickets"
 	reward.509C9999941D32A6.title: "2 Curator Tickets"
+	reward.50BBB181C1BC968E.title: "2 Curator Tickets"
 	reward.50DE8AE5A333A621.title: "3 Curator Tickets"
 	reward.50DE8C76094FD511.title: "1 Curator Ticket"
 	reward.50EFAFF6ED93F4BA.title: "3 Curator Tickets"
 	reward.5164794BE25ACE5F.title: "1 Curator Ticket"
 	reward.51A05A7EAB5AAE45.title: "1 Curator Ticket"
+	reward.52244EAC274BDA7F.title: "3 Curator Tickets"
 	reward.524BBF63809D471B.title: "1 Curator Ticket"
 	reward.531B5AC2DDA060D5.title: "2 Curator Tickets"
 	reward.5382F0EE651F95B8.title: "1 Curator Ticket"
@@ -4580,13 +5168,16 @@
 	reward.53CDF8912AE057CB.title: "1 Curator Ticket"
 	reward.53E46E23D9D142F7.title: "1 Curator Ticket"
 	reward.54312B0295C8788D.title: "1 Curator Ticket"
+	reward.5436606FAE3E2FEF.title: "1 Curator Ticket"
 	reward.54DEF94770BB35C8.title: "1 Curator Ticket"
 	reward.54ED63F3D1DA1E3B.title: "1 Curator Ticket"
 	reward.54F1BA7BED731B59.title: "2 Curator Tickets"
 	reward.55A96B5C5362E7AC.title: "2 Curator Tickets"
 	reward.55B2C4F97ADE3395.title: "2 Curator Tickets"
+	reward.55B404502D63E229.title: "1 Curator Ticket"
 	reward.55B7A90BEEABC326.title: "1 Curator Ticket"
 	reward.5607FC1398B94E54.title: "2 Curator Tickets"
+	reward.561DE3D6910023C9.title: "3 Curator Tickets"
 	reward.565A4B5C919CD343.title: "1 Curator Ticket"
 	reward.5669837BD808CEDA.title: "2 Curator Tickets"
 	reward.56B87C6BDE5EF429.title: "1 Curator Ticket"
@@ -4602,6 +5193,7 @@
 	reward.595D597A0DC2291C.title: "1 Curator Ticket"
 	reward.59623EC232FD42D1.title: "1 Curator Ticket"
 	reward.59A93F5B6970F160.title: "3 Curator Tickets"
+	reward.59B1F2B90454E8DC.title: "1 Curator Ticket"
 	reward.59B72D422F5F5177.title: "1 Curator Ticket"
 	reward.59EFB2C2385E3563.title: "1 Curator Ticket"
 	reward.59F09516A4C5855B.title: "1 Curator Ticket"
@@ -4629,6 +5221,7 @@
 	reward.5E10445619255489.title: "2 Curator Tickets"
 	reward.5E1E6CB3544E4EF2.title: "2 Curator Tickets"
 	reward.5E4300F10CB1F25A.title: "2 Curator Tickets"
+	reward.5EB1F8C18002B9EA.title: "1 Curator Ticket"
 	reward.5F19CA5855DAF207.title: "1 Curator Ticket"
 	reward.5F74D3E45444C5C5.title: "1 Curator Ticket"
 	reward.60021212673EACE8.title: "2 Curator Tickets"
@@ -4645,17 +5238,21 @@
 	reward.623F5DEFA7EA1DFA.title: "1 Curator Ticket"
 	reward.624E7A9142DDE68A.title: "2 Curator Tickets"
 	reward.625880A61F619A52.title: "1 Curator Ticket"
+	reward.62840CFE5A73EBCC.title: "1 Curator Ticket"
 	reward.628887F68C3FDFBB.title: "5 Curator Tickets"
 	reward.62CCA99D8B2B00D8.title: "3 Curator Tickets"
 	reward.62E148AF1C519191.title: "1 Curator Ticket"
 	reward.62FED2724C03A2BF.title: "1 Curator Ticket"
 	reward.6338916211B2047D.title: "2 Curator Tickets"
 	reward.636595D8E917DA0A.title: "1 Curator Ticket"
+	reward.63752CD79C76AFD5.title: "2 Curator Tickets"
 	reward.64064AD757EDF90F.title: "3 Curator Tickets"
+	reward.6427C1C88B1B538E.title: "1 Curator Ticket"
 	reward.64702D711B2406A4.title: "2 Curator Tickets"
 	reward.649D5C266E8880CA.title: "1 Curator Ticket"
 	reward.64AAB3957D6BF9F7.title: "5 Curator Tickets"
 	reward.654397C50C857706.title: "3 Curator Tickets"
+	reward.65470DEAD40BAA76.title: "3 Curator Tickets"
 	reward.656498EF95DDFD9A.title: "25 Curator Tickets"
 	reward.658D1135F4B56F2C.title: "1 Curator Ticket"
 	reward.659289AD7424E980.title: "2 Curator Tickets"
@@ -4673,19 +5270,24 @@
 	reward.68648A09D261934F.title: "1 Curator Ticket"
 	reward.689E392B3A6C37A5.title: "1 Curator Ticket"
 	reward.68BB8551807B1021.title: "1 Curator Ticket"
+	reward.692C4040627CA450.title: "1 Curator Ticket"
 	reward.696C76D2F2CB7F16.title: "1 Curator Ticket"
 	reward.699114E598C5C6C1.title: "1 Curator Ticket"
 	reward.69ED347DA018DFFA.title: "1 Curator Ticket"
 	reward.69F782513B9629A9.title: "3 Curator Tickets"
+	reward.6A0C50BA637F2501.title: "2 Curator Tickets"
 	reward.6A1E74B58D781857.title: "75 Curator Tickets"
 	reward.6A294E7791D2D802.title: "2 Curator Tickets"
+	reward.6A3AB93B0B638FD9.title: "1 Curator Ticket"
 	reward.6A7D0B58A152AAB8.title: "1 Curator Ticket"
 	reward.6AAA2B0BEC632845.title: "3 Curator Tickets"
 	reward.6B008F4FD307F8D0.title: "1 Curator Ticket"
 	reward.6C3000B0F58A7AE8.title: "1 Curator Ticket"
 	reward.6C35DC834D837B93.title: "3 Curator Tickets"
 	reward.6C54E5017EA76EB3.title: "1 Curator Ticket"
+	reward.6C5CB197CA0C9D16.title: "2 Curator Tickets"
 	reward.6C622953B899B979.title: "1 Curator Ticket"
+	reward.6C6726ADB8D74BD3.title: "1 Curator Ticket"
 	reward.6C936F402816D403.title: "3 Curator Tickets"
 	reward.6CD64721F2C490C9.title: "2 Curator Tickets"
 	reward.6CE3F756894D8C64.title: "1 Curator Ticket"
@@ -4698,12 +5300,15 @@
 	reward.6E7795C4FA03392A.title: "1 Curator Ticket"
 	reward.6E83D904B4090D94.title: "1 Curator Ticket"
 	reward.6E8EDA90885F4A87.title: "2 Curator Tickets"
+	reward.6ECC2977B00474FE.title: "1 Curator Ticket"
 	reward.6EDCDA9821441E08.title: "2 Curator Tickets"
 	reward.6F36913804031059.title: "5 Curator Tickets"
 	reward.6F62088F12913BEA.title: "1 Curator Ticket"
 	reward.6F757DEF2EC6DD30.title: "2 Curator Tickets"
 	reward.6F7E6E8E6DFDCC5F.title: "1 Curator Ticket"
 	reward.6FC011499E0D707B.title: "1 Curator Ticket"
+	reward.6FCDF86B4FE377A0.title: "2 Curator Tickets"
+	reward.70029B5C0A245D9A.title: "1 Curator Ticket"
 	reward.702180305C2BE283.title: "1 Curator Ticket"
 	reward.702C5F7BDDE21918.title: "2 Curator Tickets"
 	reward.706C5A04B9760A4E.title: "1 Curator Ticket"
@@ -4717,6 +5322,7 @@
 	reward.715DD04BA5EB28A2.title: "3 Curator Tickets"
 	reward.71A2D95994B61060.title: "10 Curator Tickets"
 	reward.71B54A1527A1F1DD.title: "50 Curator Tickets"
+	reward.71C302C8982C1FE1.title: "3 Curator Tickets"
 	reward.72069928843D1515.title: "1 Curator Ticket"
 	reward.722305B5F061B9C3.title: "1 Curator Ticket"
 	reward.7239FC1AFE1F28F0.title: "3 Curator Tickets"
@@ -4728,18 +5334,24 @@
 	reward.73C440C68A2D204C.title: "3 Curator Tickets"
 	reward.73C88AF221167947.title: "1 Curator Ticket"
 	reward.744880B41667C626.title: "2 Curator Tickets"
+	reward.74B36802D841A331.title: "1 Curator Ticket"
 	reward.74C2898BA05B8590.title: "2 Curator Tickets"
 	reward.74D91F73F4E27466.title: "40 Curator Tickets"
 	reward.74F8759906B5381F.title: "1 Curator Ticket"
+	reward.75486B2F0AE20484.title: "1 Curator Ticket"
 	reward.75870D5C843CCEC8.title: "1 Curator Ticket"
 	reward.759F2297549888A3.title: "3 Curator Tickets"
 	reward.75C1D192A71BD908.title: "3 Curator Tickets"
 	reward.760C9B756320DBE3.title: "1 Curator Ticket"
 	reward.761552A0D4B637D3.title: "1 Curator Ticket"
+	reward.7627C06993FE0BE4.title: "5 Curator Tickets"
 	reward.76565D03FCDF8DDE.title: "3 Curator Tickets"
 	reward.76E832AC18F8969E.title: "5 Curator Tickets"
 	reward.7764B4B9CB97C1A0.title: "1 Curator Ticket"
+	reward.7765A121422DA7D4.title: "3 Curator Tickets"
 	reward.776899693A4AC407.title: "5 Curator Tickets"
+	reward.77A84CC4C24E361F.title: "1 Curator Ticket"
+	reward.77C23A5739F1785B.title: "1 Curator Ticket"
 	reward.77D12C9EEDE20B05.title: "1 Curator Ticket"
 	reward.7826294DF48FCF8D.title: "3 Curator Tickets"
 	reward.7865799F6FA759E7.title: "1 Curator Ticket"
@@ -4751,11 +5363,13 @@
 	reward.79DCB0B184C0D66F.title: "1 Curator Ticket"
 	reward.79FD76A257B12B45.title: "1 Curator Ticket"
 	reward.7AB6522DC300B6B9.title: "2 Curator Tickets"
+	reward.7B14764618497802.title: "1 Curator Ticket"
 	reward.7B604337824EEAEF.title: "1 Curator Ticket"
 	reward.7B692842A04C5195.title: "2 Curator Tickets"
 	reward.7B6C96ECAB2EA353.title: "5 Curator Tickets"
 	reward.7BA824CFB44C8844.title: "1 Curator Ticket"
 	reward.7BB061F21F11ABE1.title: "1 Curator Ticket"
+	reward.7C0A3F1A44D0AEEB.title: "2 Curator Tickets"
 	reward.7C44BD8A2A993D60.title: "1 Curator Ticket"
 	reward.7CC09172058E4B4F.title: "1 Curator Ticket"
 	reward.7D33A072A4507C21.title: "2 Curator Tickets"
@@ -4765,6 +5379,7 @@
 	reward.7EA370EC9D94E0A8.title: "1 Curator Ticket"
 	reward.7EAD83EC724DFE89.title: "2 Curator Tickets"
 	reward.7F05A5DB65DCDC46.title: "1 Curator Ticket"
+	reward.7F5761E77486300A.title: "1 Curator Ticket"
 	reward.7F73BC8844263FC3.title: "25 Curator Tickets"
 	reward.7FBFF5EC1BA85BDB.title: "1 Curator Ticket"
 	reward.7FC9138F557019D0.title: "2 Curator Tickets"
@@ -4778,6 +5393,7 @@
 	task.1432CA0ACA1DEF22.title: "Erwecktes Supremium per Autocrafting durch den Erweckungsaltar"
 	task.15C730F13FA5C76C.title: "Zoooooooooooooom"
 	task.17464CF2471ACC73.title: "Curatio IV per Autocrafting aus der Konsole"
+	task.1922197829B7A689.title: "Eine beliebige Absolute Overclocked Factory"
 	task.1FB799B2AE616E55.title: "Stimme einen P2P-Tunnel auf Chemikalien ab"
 	task.204B2D355CB76351.title: "Heb ein Affix-Item auf"
 	task.20DA5FE077ED9908.title: "Simple Voice Chat"
@@ -4785,20 +5401,25 @@
 	task.21984D49B132FEFB.title: "Potion of Inferium Vision"
 	task.21B866F8AC868040.title: "Rüste ein komplettes Set Common-Affix-Ausrüstung aus"
 	task.222FF287F8FD4D0B.title: "Zerkleinertes Erz per Autocrafting durch Mahlwerkräder"
+	task.22D6C94AD93BE9E1.title: "Abgeschlossene Quests"
 	task.23941AD78416D03F.title: "Create (etwas) Deko!"
 	task.266812350AE63734.title: "Fortschrittliche Maschinengehäuse per Autocrafting durch einen Auflösungsapparat"
 	task.26E1EEACECD06ECD.title: "Abgeschlossene Quests"
 	task.27F73A1AABE6AD54.title: "Curatio II per Autocrafting aus der Konsole"
+	task.28E5638F5CFA6125.title: "Black-Hole QIO Drive (Evolved Mekanism)"
+	task.2908A53C56ED0D40.title: "Eine beliebige Overclocked Factory"
 	task.295785EE1719B8F2.title: "Steel Ingots"
 	task.295F42147A8B6E58.title: "Versorge eine Maschine mit einem ME-Exportbus und einer Fertigungskarte"
 	task.2AAD2E23F18B488B.title: "Lass einen Barren über die 5x-Erzlinie autocraften"
 	task.2ABB018969CBE6EB.title: "Beliebiges Lager, Kolben oder Portalkran"
 	task.2AD0A58BCFBCF638.title: "Blockierungsmodus an einem Schablonen-Provider eingeschaltet"
 	task.2AE7F5ACA4BAD4C6.title: "Ein beliebiges Eisenwerkzeug"
+	task.2C89B29A1621BB5F.title: "Eine beliebige Alloying Factory"
 	task.2CBD3137211F804A.title: "Schließe das Gateway of the Apothic Pinnacle ab"
 	task.2CD84A8FC5340AA1.title: "Curatio I per Autocrafting aus der Konsole"
 	task.2D14A8ED0EA44E56.title: "Curatio III per Autocrafting aus der Konsole"
 	task.2D743AFECC933CCF.title: "Schließe das Gateway of the Sunlit Ascent ab"
+	task.2E6C6A84E7B9224B.title: "Abgeschlossene Quests"
 	task.305E89DF7BFC1D35.title: "Zahle 5 Curator Tickets pro Stufe"
 	task.32B0ED3AC4FEF0D9.title: "Schließe das Gateway of the Thundering Summit ab"
 	task.33C10419FA600207.title: "Abgeschlossene Quests"
@@ -4819,11 +5440,14 @@
 	task.44617FBA3F688D45.title: "Ein ME-Füllstandsemitter schaltet deinen Spawner ab, wenn ME genug hat"
 	task.44915C429B959608.title: "Compressed Iron per Autocrafting durch eine Pressure Chamber"
 	task.44DDD1EB30C56A3A.title: "Abgeschlossene Quests"
+	task.4540E36C7EFA4FE8.title: "Eine beliebige Alloying Factory von Extras"
+	task.46ED63025B6964CC.title: "Eine beliebige Multiversal Factory"
 	task.4799815649CCFF37.title: "Ein Autocrafting beauftragt und abgeschlossen"
 	task.485CDEC227654E4C.title: "Schließe das Gateway of the First Frontier ab"
 	task.4943AB58D89D805A.title: "Potion of Ancient Debris Vision"
 	task.495BBDF6E1583459.title: "Zahle 10 Curator Tickets pro Stufe"
 	task.4AB47F8846E6C94D.title: "Betreibe eine Mekanism-Fabrik mit einem Schablonen-Provider"
+	task.4C00E2C2D9DD16DA.title: "Singularity QIO Drive (Evolved Mekanism)"
 	task.4DB663FDAC4F9418.title: "Potion of Uranium Vision"
 	task.50D83D5916D6B422.title: "Potion of Gold Vision"
 	task.510BCB29736FC911.title: "Ein beliebiges Eisenrüstungsteil"
@@ -4836,6 +5460,8 @@
 	task.536EC408C3FD2323.title: "Zahle 20 Curator Tickets pro Stufe"
 	task.552BC6542EB91569.title: "Ein beliebiges Building Gadget"
 	task.55B159FFB7F3EB7F.title: "Ein beliebiger Stamm"
+	task.564AD1BE626DC9F3.title: "Eine beliebige Cosmic Dense Factory"
+	task.570BA12F45A59AF5.title: "Boosted QIO Drive"
 	task.590537D228003C26.title: "Abgeschlossene Quests"
 	task.5A2493FCBD36E6AB.title: "Teams"
 	task.5B729F3B36945A4A.title: "Ein beliebiger Wegstein"
@@ -4846,12 +5472,15 @@
 	task.5E2D320181E11FA4.title: "Ping!"
 	task.5EFE9EDE062531D6.title: "Kodiere eine Verarbeitungsschablone mit einer Chemikalie"
 	task.5F7E86B336392F41.title: "Zahle 5 Curator Tickets pro Stufe"
+	task.604FC071A743A0A3.title: "Hypra-Solidified QIO Drive"
 	task.628DAEADC3AC9BB2.title: "Potion of Iron Vision"
 	task.63B502C775579D0B.title: "Freigeschaltete Kapitel"
 	task.63BEDD3E52BE52D7.title: "Lass ein Polonium Pellet oder Plutonium Pellet autocraften"
+	task.64B734297176B638.title: "Eine beliebige Infinite Multiversal Factory"
 	task.652F581A1B910260.title: "Samen per Autocrafting durch den Infusionsaltar"
 	task.65582EDD57C58156.title: "Mob-Drops landen direkt in deinem ME-System"
 	task.6757F6AF5D4017B2.title: "Zahle 20 Curator Tickets pro Stufe"
+	task.691CA872914CCEBE.title: "Eine beliebige Quantum Factory"
 	task.6AC6A3169D512C9C.title: "Potion of Peridot Vision"
 	task.6BD648A55C40C5B9.title: "Subnetz aus Provider, Schnittstelle und Speicherbus gebaut"
 	task.6C24E82C6DBBAC73.title: "Eisenbleche"
@@ -4864,13 +5493,16 @@
 	task.72D07DEC2F6BC725.title: "Besiege den Wither und rüste Rare-Ausrüstung aus"
 	task.7434F4616C4454E3.title: "Besuche den Nether"
 	task.747E3C9054675905.title: "Versorge einen Fission Reaktor mit Fissile Fuel aus dem ME"
+	task.75231717968E5C66.title: "Eine beliebige Supreme Quantum Factory"
 	task.76F680E95E457AFE.title: "Zinc Ingots"
 	task.76F80D0D10B6689B.title: "Ein Mix- oder Komprimierrezept per Autocrafting durch ein Becken"
 	task.77C97CB11B38545F.title: "Potion of Loot Vision"
+	task.77FE0108A27FA6FD.title: "Eine beliebige neue Basic Factory"
 	task.78350EF4C2EAEF7E.title: "Potion of Sapphire Vision"
 	task.797DB47FDCE0583D.title: "Bewege eine Chemikalie mit einem ME-Import- oder ME-Exportbus"
 	task.7B5566777F72B7A1.title: "Abgeschlossene Quests"
 	task.7B866C72FD63D692.title: "Robuste Bleche per Autocrafting durch eine Förderbandlinie"
+	task.7DE3093EDDE2300D.title: "Eine beliebige Dense Factory"
 	task.7E47BAD2F8475557.title: "Energized Steel per Autocrafting durch einen Energizing Orb"
 	task.7EF9A482351F7D15.title: "Potion of Diamond Vision"
 	task.7F7171539F54A30F.title: "Ein beliebiges Holzwerkzeug"
