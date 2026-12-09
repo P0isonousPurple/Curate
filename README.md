@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.forgecdn.net/attachments/description/1818750/description_3c3a8eb9-e92e-45fe-a7a4-a11deacbddf8.png" alt="Curate Logo">
+  <img src="https://media.forgecdn.net/attachments/description/1818750/description_dc7cb603-8ad1-4709-871d-64eca7fd0845.png" alt="Curate Logo">
 </p>
 
 <p align="center">
@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <img src="https://media.forgecdn.net/attachments/description/1818750/description_4eeb12b3-d25e-4055-891a-05722dfa271f.png" alt="">
+  <img src="https://media.forgecdn.net/attachments/description/1818750/description_16fe482d-179b-48f7-9048-b121785b9267.png" alt="">
 </p>
 
-Complete **6 main chapters** and **20 sub-chapters** that will help you in finding your bearings as well as rewarding you with **Curator Tickets** that can be redeemed for **PERMANENT UPGRADES**!
+Complete **4 main chapters (2 more planned)** and **13 sub-chapters** that will help you in finding your bearings as well as rewarding you with **Curator Tickets** that can be redeemed for **PERMANENT UPGRADES**!
 
 Can you complete every chapter and collect all the required materials to satisfy **The Collective**?
 
