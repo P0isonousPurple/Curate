@@ -1298,7 +1298,7 @@ hash = "23088e3a58c12aca6332609ee778fccc445da5615ebd3f08897f753f29b944c7"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "1b8180fe804aa5add698c511e9b0bfcd112cda700734d79d1eecac57053d43d3"
+hash = "1da0d31a63518e0f3a93afa69774caf8ea57cae702e97383ad117d46e3867c0d"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -1910,7 +1910,7 @@ hash = "4ee7de2ed0230435c1331d601eaf02d75c18984fba73cac13fa0b2426ae37bd4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/de_de.snbt"
-hash = "9c9cd4cb6d80e771467974f085c86bcd4e8e6e6ea9f3e38f681380f5e6e5b204"
+hash = "697026e5a527d3e0e38e3bf35fb08e9adf514371a4b29f432043502685b85fb2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -4726,7 +4726,7 @@ hash = "9f261f381abc047949a7fd99373ac77c841914a50bc1db9f17169abc0f071d83"
 
 [[files]]
 file = "config/paxi/resourcepacks/Curate Assets/assets/curate/textures/logo/packlogo_large.png"
-hash = "a1d81717db365522fd41d80791e96f23b39d200a466cdc985b334eaa476e5775"
+hash = "203323ef07e3c7786dc0d957154dc159be53921390a2941852f9cc91b15645e4"
 
 [[files]]
 file = "config/paxi/resourcepacks/Curate Assets/assets/minecraft/textures/gui/sprites/widget/button.png"
@@ -4936,7 +4936,7 @@ hash = "e541822cf57bcdb29f3c6ff9921a375ec37b3f803378b89d7200f8e5b6e5c1a8"
 
 [[files]]
 file = "config/simple-custom-early-loading/packlogo_large.png"
-hash = "739b56c2e2ee8ba1345d53146d58ea2f1dfb7e1b5c0cdbc88df1885aa7e3bf5d"
+hash = "450a751428e8c2ab512d841673943c06e1d832a61f035c3de2606778659905aa"
 
 [[files]]
 file = "config/simulated-client.toml"
