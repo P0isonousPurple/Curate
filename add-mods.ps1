@@ -85,7 +85,8 @@ $curseforge = @(
     'industrial-foregoing-extra-upgrades','avaritia-expand','mekanism-extras',
     'morethermalevaporation','notrample',
     'just-enough-mekanism-multiblocks',   # needs Mekanism >= 7.23 (Modrinth stops at 7.21)
-    'mezzconfiggui'
+    'mezzconfiggui',
+    'immersive-ui'   # client-only UI animations, needs OctoLib (already in for NERB)
 )
 
 # --- Not found for 1.21.1: interactive search ---
@@ -115,6 +116,7 @@ Set-ClientSide mods/sound-physics-remastered.pw.toml
 Set-ClientSide mods/just-enough-professions-jep.pw.toml
 Set-ClientSide mods/just-enough-mekanism-multiblocks.pw.toml
 Set-ClientSide mods/mezzconfiggui.pw.toml
+Set-ClientSide mods/immersive-ui.pw.toml
 
 & $packwiz refresh
 if ($failed.Count) {
@@ -169,6 +171,37 @@ Set-ClientSide shaderpacks/complementary-reimagined.pw.toml
 # PneumaticCraft: Repressurized: pressure-based tech line (compressors, pressure chambers, plastic, drones,
 # programmable controller). Content mod; quest research still pending (docs/quest-plan/plan.md).
 & $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/pneumaticcraft-repressurized'
+
+# Carry On: sneak + right-click to carry chests (with contents) and passive mobs (multiplayer request). Was left out
+# for duping tech blocks; config/carryon-common.toml blacklists tech/multiblock/storage-network namespaces,
+# spawners, vaults, Lootr, graves and boss blocks, and disables picking up players.
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/carry-on'
+
+# Relics + Artifacts: loot-based Curios gear (Gear chapter "Relics & Artifacts"). Relics 0.12 needs OctoLib >= 0.6.3.3
+# (shatterbyte-lib). Reliquified Artifacts requires Artifacts exactly 13.2.5, so Artifacts is added by file and pinned.
+# Reliquified Twilight Forest / L_Ender's Cataclysm left out: built against Relics 0.10, incompatible with 0.11+.
+& $packwiz -y update shatterbyte-lib
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/relics-mod'
+& $packwiz -y curseforge add --addon-id 312353 --file-id 8791899
+& $packwiz pin artifacts
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/reliquified-artifacts'
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/reliquified-ars-nouveau'
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/reliquified-irons-spells-n-spellbooks'
+# Its CF dependency step replaces the Modrinth Iron's Spells entry: restore it.
+& $packwiz -y modrinth add irons-spells-n-spellbooks
+
+# Create Aeronautics (bundle: Simulated, Aeronautics, Offroad): physics contraptions (airships, balloons, cars).
+# Pulls in Sable (physics library, embeds Veil). Built against Create 6.0.10. Sub-chapter "Sky's the Limit".
+# Sable stays on CurseForge; Create Aeronautics itself is excluded from the CurseForge API (packwiz-installer
+# can't download it), so it comes from Modrinth (same jar). Export: tools/cf_excluded.json.
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/sable'
+& $packwiz -y modrinth add --project-id create-aeronautics --version-id demX2roU
+# Its Modrinth dependency step re-adds Create and Sable from Modrinth: put them back on CurseForge.
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/create'
+& $packwiz -y curseforge add 'https://www.curseforge.com/minecraft/mc-mods/sable'
+# Sodium pinned at 0.8.13 (CF file 8756580): Sable's embedded Veil crashes with Sodium 0.8.14 (sable issue #1686).
+# Unpin when Sable fixes it. (Sodium itself comes in via the Modrinth batch above and is switched to CF later.)
+& $packwiz pin sodium
 
 # Own helper mod (not on any platform): mods/cura-mek-upgrades-1.1.1.jar raises Mekanism's speed/energy upgrade
 # cap from 8 to 24. Source + build script in tools/cura-mek-upgrades/ (run its build.ps1; the jar ships as a file).

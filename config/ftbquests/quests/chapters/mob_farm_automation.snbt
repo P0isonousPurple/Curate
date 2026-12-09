@@ -44,7 +44,7 @@
 			y: -5.0d
 		}
 	]
-	order_index: 10
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
@@ -111,8 +111,8 @@
 				item: { count: 1, id: "mob_grinding_utils:spikes" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: 1.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["3D253586DAD5353B"]
@@ -140,8 +140,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 3.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["15F3820D3DFB435A"]
@@ -163,8 +163,8 @@
 				item: { count: 1, id: "mob_grinding_utils:saw" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 5.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["1FD3FE5BDAE8067A"]
@@ -191,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 7.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["4E7DB20CF79E3FCA"]
@@ -214,8 +214,8 @@
 				item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 9.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -242,8 +242,8 @@
 				id: "65582EDD57C58156"
 				type: "checkmark"
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: 11.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["11033B733D0DE5C6"]
@@ -271,8 +271,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 1.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["675214375505E0B5"]
@@ -292,8 +292,8 @@
 				item: { count: 1, id: "mob_grinding_utils:fluid_xp_bucket" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 2.0d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["7D0434A53C3A8A22"]
@@ -320,8 +320,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["4B31479D70653E23"]
@@ -342,8 +342,8 @@
 				item: { count: 1, id: "mob_grinding_utils:solid_xp_block" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 2.0d
+			x: 7.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -370,8 +370,8 @@
 				id: "34DE2712702EC96F"
 				type: "checkmark"
 			}]
-			x: 10.0d
-			y: 2.0d
+			x: 9.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["11033B733D0DE5C6"]
@@ -394,8 +394,8 @@
 				item: { count: 1, id: "mob_grinding_utils:entity_spawner" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 4.0d
+			x: 1.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["234276F5C67B82D5"]
@@ -422,8 +422,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3BAFD088F249FC1D"]
@@ -443,8 +443,8 @@
 				item: { count: 1, id: "mob_grinding_utils:mob_swab_used" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.0d
+			x: 5.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["162FEF2D01C33441"]
@@ -464,8 +464,8 @@
 				item: { count: 1, id: "mob_grinding_utils:gm_chicken_feed" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 4.0d
+			x: 7.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["71B22DC6D9DD7722"]
@@ -492,8 +492,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 4.0d
+			x: 9.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["11033B733D0DE5C6"]
@@ -514,8 +514,8 @@
 				item: { count: 1, id: "minecraft:spawner" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 6.0d
+			x: 1.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["78569F0D2A6E2B27"]
@@ -537,8 +537,8 @@
 				id: "3B52F2866AE28FF5"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 6.0d
+			x: 3.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["48DEB908AD8A3DC2"]
@@ -558,8 +558,8 @@
 				item: { count: 1, id: "apotheosis:spawner_rune" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: 5.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["3269F954A4B9C0AD"]
@@ -579,8 +579,8 @@
 				item: { count: 1, id: "apotheosis:infused_spawner_rune" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 6.0d
+			x: 7.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["6875179AF7E483D5"]
@@ -607,8 +607,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 6.0d
+			x: 9.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["309CA99AE3EFA2CC"]
@@ -628,8 +628,8 @@
 				item: { count: 1, id: "apotheosis:redstone_control_spawner_rune" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 11.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -656,8 +656,8 @@
 				id: "44617FBA3F688D45"
 				type: "checkmark"
 			}]
-			x: 14.0d
-			y: 6.0d
+			x: 13.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -683,8 +683,8 @@
 			}]
 			shape: "gear"
 			size: 2.0d
-			x: 18.0d
-			y: 3.0d
+			x: 17.0d
+			y: 2.0d
 		}
 	]
 }

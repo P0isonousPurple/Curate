@@ -44,7 +44,7 @@
 			y: -5.0d
 		}
 	]
-	order_index: 9
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
@@ -107,8 +107,8 @@
 			}]
 			shape: "hexagon"
 			size: 1.5d
-			x: 2.0d
-			y: 4.0d
+			x: 1.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["75E139E88D431490"]
@@ -130,8 +130,8 @@
 				id: "2AD0A58BCFBCF638"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: 3.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["64A2782A6992E2A9"]
@@ -154,8 +154,8 @@
 				item: { count: 1, id: "ae2:certus_quartz_wrench" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 5.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["3BC6415BF13CE295"]
@@ -178,8 +178,8 @@
 				item: { count: 1, id: "ae2:cable_pattern_provider" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 7.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["61DE0699F529484F"]
@@ -210,8 +210,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 9.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -237,8 +237,8 @@
 				id: "3513A49009C9FC31"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 2.0d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -264,8 +264,8 @@
 				id: "76F80D0D10B6689B"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 2.0d
+			x: 5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -290,8 +290,8 @@
 				id: "222FF287F8FD4D0B"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 2.0d
+			x: 7.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -320,8 +320,8 @@
 				id: "7B866C72FD63D692"
 				type: "checkmark"
 			}]
-			x: 10.0d
-			y: 2.0d
+			x: 9.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -346,8 +346,8 @@
 				id: "510C76B478D6559A"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 4.0d
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -372,8 +372,8 @@
 				id: "7E47BAD2F8475557"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 4.0d
+			x: 5.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2F93FB666B876467"]
@@ -402,8 +402,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.0d
-			y: 4.0d
+			x: 7.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3348B525E02AE4D9"]
@@ -435,8 +435,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
-			y: 4.0d
+			x: 9.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["75E139E88D431490"]
@@ -465,8 +465,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 3.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["6D2BB3C2C62AC668"]
@@ -495,8 +495,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 5.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["41BA0F69503E15CF"]
@@ -527,8 +527,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.0d
-			y: 6.0d
+			x: 7.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -553,8 +553,8 @@
 				id: "2CD84A8FC5340AA1"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 8.0d
+			x: 3.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["2A92122159D31170"]
@@ -576,8 +576,8 @@
 				id: "27F73A1AABE6AD54"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 8.0d
+			x: 5.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["35692B53CDE15FC9"]
@@ -599,8 +599,8 @@
 				id: "2D14A8ED0EA44E56"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 8.0d
+			x: 7.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["3CFE406A4DB8E618"]
@@ -624,8 +624,8 @@
 				id: "17464CF2471ACC73"
 				type: "checkmark"
 			}]
-			x: 10.0d
-			y: 8.0d
+			x: 9.0d
+			y: 7.0d
 		}
 		{
 			dependencies: [
@@ -652,8 +652,8 @@
 			}]
 			shape: "gear"
 			size: 2.0d
-			x: 14.0d
-			y: 4.0d
+			x: 13.0d
+			y: 3.0d
 		}
 	]
 }

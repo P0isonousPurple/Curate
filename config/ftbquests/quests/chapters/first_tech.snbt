@@ -51,8 +51,8 @@
 			image: "kubejs:textures/quests/chapters/chapter_2_bg.png"
 			order: -1
 			rotation: 0.0d
-			width: 32.0833d
-			x: 11.1786d
+			width: 36.75d
+			x: 13.1786d
 			y: 1.1786d
 		}
 		{
@@ -218,6 +218,30 @@
 			rotation: 0.0d
 			width: 2.5d
 			x: 23.0d
+			y: 8.0d
+		}
+		{
+			click_action: "none:"
+			color: 3355443
+			height: 2.5d
+			id: "1AE26688AA7FEAC3"
+			image: "kubejs:textures/quests/chapters/sub/skys_the_limit.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5d
+			x: 27.0d
+			y: 8.0d
+		}
+		{
+			click_action: "open_quest:1AE40087C23AC7E2"
+			dependency: "7CD8190E22FE1474"
+			height: 2.5d
+			id: "1AE2F313CF81B7AE"
+			image: "kubejs:textures/quests/chapters/sub/skys_the_limit.png"
+			order: 2
+			rotation: 0.0d
+			width: 2.5d
+			x: 27.0d
 			y: 8.0d
 		}
 	]

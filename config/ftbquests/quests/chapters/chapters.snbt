@@ -204,6 +204,28 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["7CD8190E22FE1474"]
+			icon: {
+				components: {
+					"ftbquests:icon": "kubejs:textures/quests/chapters/sub/skys_the_limit_small.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1AE087120B2E37C9"
+			shape: "rsquare"
+			size: 1.25d
+			tags: [
+				"cura_chapter_sub"
+				"cura_chapter_target_1ae40087c23ac7e2"
+			]
+			tasks: [{
+				id: "1AE34166B6E97133"
+				type: "custom"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
 			dependencies: ["11DC6F3FCB57D5D8"]
 			icon: {
 				components: {

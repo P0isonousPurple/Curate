@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2
+- The Mekanism: More Machine Replicator can no longer copy every ingot and ore. It still copies stone, logs, planks, the common metal and alloy ingots (iron, gold, copper, aluminum, lead, nickel, osmium, silver, tin, uranium, zinc, steel, bronze, brass, constantan, electrum, invar) and their ores plus coal, redstone and lapis ore. Neutronium, the Allthemodium metals, netherite and gems are off the list
+- The Mekanism: More Machine Large Wind Generator is disabled (no recipe, hidden in JEI): it made up to 1.5M FE/t without fuel
+- The Mekanism: More Machine Planting Station now grows Mystical Agriculture seeds into 1 essence per cycle (was 5 to 1 by tier), and higher-tier seeds use more Nutrient Solution: 5 / 10 / 20 / 40 / 80 mB per tick for tiers 1 to 5. The seed still isn't used up
+- New chapter 3 sub-chapter Mekanism: More Machines: 19 quests through the Recycler and Scrap, CNC machines and the Presser, Nutrient Solution and the Planting Station, the 16 new factory types, Large machines and generators, wireless charging and transmission, and UU Matter up to the Replicators. It unlocks with Steel Casing
+- New chapter 3 sub-chapter Mekanism: Evolved: 51 quests through Evolved Mekanism's Overclocked, Quantum, Dense and Multiversal tiers, the APT, Better Gold, Plaslitherite, Noctis Rozuli machines, the higher Thermal Evaporation tiers, and the hybrid tiers that mix them with Mekanism: Extras. It unlocks with Ultimate Components
+- The Mekanism: Extras factory quest no longer says the other factory types are missing: Mekanism: More Machine adds 16 more, with Extras tiers
+- Fusion Reactor ponder: the ignition chapter now says how much energy the laser shot needs (at least 400 MFE / 400,000,000 FE in one shot), how to fire the Laser Amplifier (redstone Normal + a signal, or Ignored with Min set to 400000000) and that the controller needs a full Hohlraum
+- Added **Carry On**: sneak + right-click with empty hands to pick up chests (with their contents) and passive mobs such as animals and villagers. Tech machines, multiblock parts, storage networks, spawners, vaults, Lootr chests, graves, boss blocks and Create Aeronautics blocks are blacklisted to prevent dupes and progression skips; players can't be picked up
+- Added **Relics** and **Artifacts**: wearable treasures you find in loot chests (artifacts also come from suspicious sand and gravel, mobs and mimics) and wear in Curios slots. With Reliquified Artifacts every artifact is a relic too: research its abilities with experience, level it up by using it and rank it up by shattering duplicates. Reliquified Ars Nouveau and Reliquified Iron's Spells 'n Spellbooks add more relics to those mods' structures
+- New Gear chapter Relics & Artifacts: 16 quests through finding relics in the Overworld, Nether and End, researching and ranking them up, the Ars Nouveau and Iron's Spells relics, a full set of artifacts, charms and bracelets, mimics and Mimi-Dust. It unlocks with Iron Armor in chapter 1
+- Added **Create Aeronautics** (with its physics library Sable): build airships, helicopters, hot air balloons, cars and tunnel borers that fly, fall and crash with real physics
+- New chapter 2 sub-chapter Sky's the Limit: 34 quests through Create Aeronautics, from the Physics Assembler through propellers, gyroscopes, hot air balloons, Levitite, flight controls, engines, Offroad wheels and ropes to a maiden voyage. It unlocks with Sequenced Assembly
+- Fixed: an Akashic Tome with a broken (empty) book entry no longer gets its owner kicked from the server with "Failed to encode packet". The pack now removes empty entries from tomes automatically
+- Added **Immersive UI** (client-side): smoother hotbar selector, wobbling carried items with a particle trail for rare items, hover scaling and floating matching items in inventories. Every effect can be turned off in its config
+
 ## 0.1.11
 - Renamed the German Second Sight chapter and its completion quest to "Erz- und Beutesicht" to better describe the vision potions
 - German quest book: every chapter is translated (first draft, still being reviewed). Items from mods without a German translation keep their English names, so you can still find them in JEI
@@ -8,12 +24,6 @@
 - Fixed the Ponder text helper failing to load in client scripts
 - Avaritia's Ultimate Stew now takes one of every raw fruit, berry, vegetable and mushroom in the pack (45, from vanilla and 9 mods), and Cosmic Meatballs one of every raw meat and fish (19, from vanilla and 5 mods). Processed and golden foods, grains and non-food plants were taken out
 - Fixed: the combined Mekanism factories (Evolved Mekanism Extras) now really run 2x / 3x / 4x / 5x faster. In 0.1.10 the bonus was shown in the tooltip but never applied
-- The Mekanism: More Machine Replicator can no longer copy every ingot and ore. It still copies stone, logs, planks, the common metal and alloy ingots (iron, gold, copper, aluminum, lead, nickel, osmium, silver, tin, uranium, zinc, steel, bronze, brass, constantan, electrum, invar) and their ores plus coal, redstone and lapis ore. Neutronium, the Allthemodium metals, netherite and gems are off the list
-- The Mekanism: More Machine Large Wind Generator is disabled (no recipe, hidden in JEI): it made up to 1.5M FE/t without fuel
-- The Mekanism: More Machine Planting Station now grows Mystical Agriculture seeds into 1 essence per cycle (was 5 to 1 by tier), and higher-tier seeds use more Nutrient Solution: 5 / 10 / 20 / 40 / 80 mB per tick for tiers 1 to 5. The seed still isn't used up
-- New chapter 3 sub-chapter Mekanism: More Machines: 19 quests through the Recycler and Scrap, CNC machines and the Presser, Nutrient Solution and the Planting Station, the 16 new factory types, Large machines and generators, wireless charging and transmission, and UU Matter up to the Replicators. It unlocks with Steel Casing
-- New chapter 3 sub-chapter Mekanism: Evolved: 51 quests through Evolved Mekanism's Overclocked, Quantum, Dense and Multiversal tiers, the APT, Better Gold, Plaslitherite, Noctis Rozuli machines, the higher Thermal Evaporation tiers, and the hybrid tiers that mix them with Mekanism: Extras. It unlocks with Ultimate Components
-- The Mekanism: Extras factory quest no longer says the other factory types are missing: Mekanism: More Machine adds 16 more, with Extras tiers
 
 ## 0.1.10
 - Mekanism machines now take up to 24 Speed and 24 Energy Upgrades (was 8). Each upgrade does less, but a full set is now 50x instead of 10x

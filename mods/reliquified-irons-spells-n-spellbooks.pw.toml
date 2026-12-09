@@ -1,0 +1,13 @@
+name = "Reliquified Iron's Spells 'n Spellbooks"
+filename = "reliquified_irons_spells_and_spellbooks-1.21.1-0.2.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3681e6c817b6710950a3bbacc81dfd7b3c0b8169"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9241204
+project-id = 1216851

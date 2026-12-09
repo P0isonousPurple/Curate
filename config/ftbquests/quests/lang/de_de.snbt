@@ -1,4 +1,5 @@
 {
+	chapter.1AE40087C23AC7E2.title: "&#59CFAAÜber den Wolken"
 	chapter.21B7E88CE1F7A07D.title: "&#9159CFZeit für ME"
 	chapter.220E527758F2FD17.subtitle: ["Abgestimmte Ressourcen, Vision Potions und Loot Vision"]
 	chapter.220E527758F2FD17.title: "&dErz- und Beutesicht"
@@ -22,6 +23,8 @@
 	chapter.52E05A75BF40A2A6.title: "Shop"
 	chapter.556322747D9AAB18.title: "Apotheosis"
 	chapter.575B8190311CBD9D.title: "&#9159CFAutocrafting überall"
+	chapter.5A1C018A6A31048E.subtitle: ["Tragbare Schätze, die mit dir wachsen"]
+	chapter.5A1C018A6A31048E.title: "&#CFA259Relics \& Artifacts"
 	chapter.5ADBE86127844F87.title: "Kapitel"
 	chapter.5C0E6BF28E25BEC9.title: "Kuration"
 	chapter.652671061B98137F.title: "World Tiers"
@@ -48,6 +51,8 @@
 	image.11244255EFE5DF38.title: "&#9159CFAutocrafting überall"
 	image.11BD282EEE16F2D4.title: "&8Mekanism: More Machines &7(gesperrt)"
 	image.199A89EBC07B8A7F.title: "&#5975CFMekanism: Extras"
+	image.1AE26688AA7FEAC3.title: "&8Über den Wolken &7(gesperrt)"
+	image.1AE2F313CF81B7AE.title: "&#59CFAAÜber den Wolken &7(zum Öffnen klicken)"
 	image.1B3CC97554C2173C.title: "Erkundung"
 	image.1CA1F6E2B13EDF36.title: "&8Mekanism: Extras &7(gesperrt)"
 	image.205316471C6A8934.title: "&8Kapitel 2: Zeit für Create &7(gesperrt)"
@@ -598,6 +603,226 @@
 	]
 	quest.1A950E1794DA2075.quest_subtitle: "für Curatio II"
 	quest.1A950E1794DA2075.title: "Infundiertes Gold, automatisch"
+	quest.1AE008670470A9AF.quest_desc: [
+		"Der &eSteam Vent&r füllt einen Ballon mit &eDampf&r statt mit heißer Luft. Wie eine Dampfmaschine sitzt er auf einem Kessel und braucht genug Wärme, Wasser und Kesselgröße."
+		""
+		"Sein Feld und die Redstone-Stärke legen die Leistung fest, genau wie beim Hot Air Burner. Mehrere Vents können sich einen Ballon teilen, wenn der Kessel groß genug für alle ist."
+	]
+	quest.1AE008670470A9AF.quest_subtitle: "Auftrieb mit Dampf"
+	quest.1AE008670470A9AF.title: "Volldampf nach oben"
+	quest.1AE01017D18322B9.quest_desc: [
+		"Der &ePlunger Launcher&r verschießt Saugnäpfe an einem Seil. Zwei Saugnäpfe verbinden sich und ziehen das, woran sie kleben, zueinander: Schlepp eine Vorrichtung ab oder zieh sie zurück auf den Boden. Schleichen + Rechtsklick entfernt alle."
+		""
+		"Solange du einen Rückentank trägst, nutzt er Luftdruck statt Haltbarkeit."
+	]
+	quest.1AE01017D18322B9.quest_subtitle: "zieht Dinge zusammen"
+	quest.1AE01017D18322B9.title: "Saugnapf"
+	quest.1AE016F8CAE2B16A.quest_desc: [
+		"Ein normales Propeller Bearing kippt mit deinem Fluggerät, also drückt dich ein Hubschrauberrotor zur Seite, sobald du dich neigst. Das &eGyroscopic Propeller Bearing&r versucht, seinen Propeller nach oben zu halten, und ein Redstone-Signal setzt seine Neigung auf null zurück."
+		""
+		"Nach unten zeigend kann es auch einen kopflastigen Bau vor dem Umkippen bewahren."
+	]
+	quest.1AE016F8CAE2B16A.quest_subtitle: "hält den Rotor aufrecht"
+	quest.1AE016F8CAE2B16A.title: "Hubschrauber"
+	quest.1AE023DE2E714EDB.quest_desc: [
+		"Windmühlen-Segel an einer fahrenden Simulated Contraption erzeugen &eAuftrieb&r, umso mehr, je schneller sie sich bewegen. &eSymmetric Sails&r erzeugen nur &eLuftwiderstand&r: parallel zur Bewegung tun sie nichts, schräg gestellt bremsen sie. Nutze sie als Ruder und Stabilisatoren."
+		""
+		"Zwei Windmühlen-Segel ergeben zwei Symmetric Sails. Sie eignen sich auch für schnelle Windmühlen, weil sie ohne Kleber an Blöcken und aneinander haften."
+	]
+	quest.1AE023DE2E714EDB.quest_subtitle: "Widerstand, kein Auftrieb"
+	quest.1AE023DE2E714EDB.title: "Auf Kurs bleiben"
+	quest.1AE035651430E1CB.quest_desc: [
+		"Das &eSwivel Bearing&r baut die verklebten Blöcke vor sich zu einer eigenen Simulated Contraption zusammen, sobald sein Zahnrad gedreht wird. Dieser Teil bleibt befestigt, dreht sich aber eigenständig: Geschütztürme, Kräne, drehbare Cockpits."
+		""
+		"Rotation von seiner Welle läuft direkt hindurch. Ein Redstone-Signal entriegelt es, dann dreht es sich frei."
+	]
+	quest.1AE035651430E1CB.quest_subtitle: "ein Teil, das sich dreht"
+	quest.1AE035651430E1CB.title: "Swivel Bearing"
+	quest.1AE0359B52D96461.quest_desc: [
+		"Mische 4 End Stone Powder, 2 Zinc Nuggets und 500 mB Wasser in einem &eerhitzten&r Mechanischen Mixer zu 500 mB &eLevitite Blend&r."
+		""
+		"Füll sie für diese Quest in einen Eimer. Als Nächstes gießt du sie in eine Form."
+	]
+	quest.1AE0359B52D96461.quest_subtitle: "erhitztes Mixen"
+	quest.1AE0359B52D96461.title: "Levitite Blend"
+	quest.1AE03E77F76D90C7.quest_desc: [
+		"Ohne Strom verhält sich die &eAnalog Transmission&r wie ein umrahmtes Zahnrad. Ein analoges Redstone-Signal bremst das Zahnrad gegenüber der Welle; kommt die Kraft über das Zahnrad herein, wird stattdessen die Welle schneller."
+		""
+		"Bei vollem Signal trennen sich beide und drehen sich unabhängig. Getriebe und Kupplung in einem Block, eingestellt mit einem Throttle Lever."
+	]
+	quest.1AE03E77F76D90C7.quest_subtitle: "Übersetzung per Redstone"
+	quest.1AE03E77F76D90C7.title: "Analog Transmission"
+	quest.1AE046B7773EB8AC.quest_desc: ["Motoren beginnen als Eisenblech beim &eSequentiellen Bauen&r: mit einer Mechanischen Säge schneiden, pressen, und das 8 Mal. Nur ein Teil davon wird ein fertiges &eEngine Assembly&r, der Rest ist Schrott."]
+	quest.1AE046B7773EB8AC.quest_subtitle: "acht Durchläufe"
+	quest.1AE046B7773EB8AC.title: "Engine Assembly"
+	quest.1AE04AA5A3486320.quest_desc: [
+		"&eOffroad&r, der dritte Teil von Create Aeronautics, stellt Simulated Contraptions auf Räder. Ein &eWheel Mount&r hält ein Rad."
+		""
+		"Redstone von oben &ebremst&r das Rad, Redstone von der Seite &elenkt&r es zu dieser Seite. Vier davon unter einem Rahmen sind der Anfang eines Autos."
+	]
+	quest.1AE04AA5A3486320.quest_subtitle: "vier Räder und ein Rahmen"
+	quest.1AE04AA5A3486320.title: "Wheel Mount"
+	quest.1AE04BAA4228D3F0.quest_desc: [
+		"Die &ePortable Engine&r verbrennt Brennstoff und erzeugt daraus Rotationskraft, in beide Richtungen. Befülle sie von Hand oder automatisch, und ein &eLohenkuchen&r überhitzt sie für mehr Leistung."
+		""
+		"Hergestellt aus einem Engine Assembly, einem Eisenblech und einem Schmelzofen. Jede Farbe zählt."
+	]
+	quest.1AE04BAA4228D3F0.quest_subtitle: "Brennstoff rein, Rotation raus"
+	quest.1AE04BAA4228D3F0.title: "Portable Engine"
+	quest.1AE05C23F2AF0EAE.quest_desc: [
+		"Gieß Levitite Blend in eine Form und erhitze es: eine Fackel, ein Lagerfeuer, Feuer, ein Magmablock oder ein Aktiver Lohenbrenner daneben startet die Reaktion, ebenso ein Feuerzeug oder eine Feuerkugel darauf. Der Kristall breitet sich dann durch die ganze Lache aus. Manche Blöcke der Form werden dabei zerstört."
+		""
+		"Genug &eLevitite&r an einer Vorrichtung hält sie in der Schwebe, aber allein steigt sie nicht: Zum Aufsteigen brauchst du weiterhin Propeller oder Ballons. Bei geringem Tempo bremst es Bewegungen stark. Einmal kristallisiert, wird es nie wieder zu Blend."
+	]
+	quest.1AE05C23F2AF0EAE.quest_subtitle: "schwebender Stein"
+	quest.1AE05C23F2AF0EAE.title: "Levitite"
+	quest.1AE05CCFC9BC969D.quest_desc: [
+		"Verbinde eine &eRope Winch&r und einen &eRope Connector&r, indem du beide mit einem &eRope Coupling&r rechtsklickst. Mit Rotation angetrieben, rollt die Winde das Seil ein und aus: Häng Fracht unter ein Luftschiff oder schlepp ein Auto ab."
+		""
+		"Zwei Connectors lassen sich auch verbinden, zwei Winden nicht. Eine Schere kappt das Seil; Rechtsklick mit einem Schraubenschlüssel lässt dich daran hinunterrutschen."
+	]
+	quest.1AE05CCFC9BC969D.quest_subtitle: "heben und schleppen"
+	quest.1AE05CCFC9BC969D.title: "Rope Winch"
+	quest.1AE0609FC8D2F35B.quest_desc: [
+		"Rechtsklicke den &eLinked Typewriter&r, um seine Tasten zu übernehmen: deine Bewegungstasten und jede Taste, die du belegst, senden jetzt Signale über &eRedstone-Verbindungen&r. Ein weiterer Rechtsklick lässt los."
+		""
+		"Um eine Taste zu belegen, benutze die Schreibmaschine an einer Redstone-Verbindung und drück die Taste. Schleichen + Rechtsklick öffnet die Einstellungen, und eine Fernsteuerung darauf kopiert deren Frequenzen."
+	]
+	quest.1AE0609FC8D2F35B.quest_subtitle: "Flugsteuerung per Tastatur"
+	quest.1AE0609FC8D2F35B.title: "Linked Typewriter"
+	quest.1AE064CFE62A06BB.quest_desc: ["Der &eGyroscopic Mechanism&r ist das Herz jedes selbstausrichtenden Teils. Er entsteht durch &eSequentielles Bauen&r auf einem Eisenblech: Einsatzgeräte fügen Zahnräder, Wellen und Brass Nuggets hinzu (die genaue Reihenfolge steht in JEI). Ein paar Durchläufe gehen schief und ergeben Schrott."]
+	quest.1AE064CFE62A06BB.quest_subtitle: "Sequentielles Bauen"
+	quest.1AE064CFE62A06BB.title: "Gyroscopic Mechanism"
+	quest.1AE06CBD20EDB279.quest_desc: [
+		"Der &eGimbal Sensor&r gibt ein Redstone-Signal je nach seiner Neigung aus, standardmäßig zur abfallenden Seite hin. Jede Achse arbeitet für sich, und der Winkel für ein volles Signal ist einstellbar."
+		""
+		"Verbinde ihn mit Propellern oder Brennern auf jeder Seite, und das Fluggerät richtet sich selbst aus."
+	]
+	quest.1AE06CBD20EDB279.quest_subtitle: "wo ist oben?"
+	quest.1AE06CBD20EDB279.title: "Gimbal Sensor"
+	quest.1AE077C71E32691A.quest_desc: [
+		"Ein &ePropeller Bearing&r macht aus den Blöcken vor sich einen Propeller. Jede Struktur mit mindestens &e2 segelartigen Blöcken&r zählt, und mehr Segel geben mehr Schub. An einer Simulated Contraption schiebt dieser Schub das ganze Fluggerät."
+		""
+		"Kehr die Drehrichtung um oder nimm einen Schraubenschlüssel, um den Schub umzukehren. Der Schub sinkt, wenn der Propeller sich schon schnell durch die Luft bewegt, und je höher du fliegst. Die Ingenieursbrille zeigt Schub und Luftstrom."
+	]
+	quest.1AE077C71E32691A.quest_subtitle: "Schub"
+	quest.1AE077C71E32691A.title: "Propeller hoch"
+	quest.1AE0793226123364.quest_desc: [
+		"Der &eSmart Propeller&r ist ein einzelner Block, der Schub erzeugt, wenn er gedreht wird, und sich dabei selbst nach oben auszurichten versucht. Ein Schraubenschlüssel kehrt seinen Schub um."
+		""
+		"Kleiner, selbstausrichtender Auftrieb für Drohnen und leichte Fluggeräte."
+	]
+	quest.1AE0793226123364.quest_subtitle: "ein Propeller, der mitdenkt"
+	quest.1AE0793226123364.title: "Smart Propeller"
+	quest.1AE07C91064932ED.quest_desc: ["Der &eThrottle Lever&r gibt ein genaues analoges Redstone-Signal: Rechtsklicken und ziehen zum Einstellen, ein Schraubenschlüssel kehrt es um. Ideal für die Leistung eines Brenners oder Vents oder die Übersetzung einer Analog Transmission."]
+	quest.1AE07C91064932ED.quest_subtitle: "analoges Redstone"
+	quest.1AE07C91064932ED.title: "Vollgas"
+	quest.1AE087120B2E37C9.quest_desc: [
+		"Ein Unterkapitel, das von Kapitel 2: Zeit für Create abzweigt. Es wird dort mit &eSequentielles Bauen&r freigeschaltet."
+		""
+		"Der Balken zählt seine abgeschlossenen Quests."
+	]
+	quest.1AE087120B2E37C9.quest_subtitle: "Unterkapitel von Kapitel 2"
+	quest.1AE087120B2E37C9.title: "&#59CFAAÜber den Wolken"
+	quest.1AE08B5E22A63454.quest_desc: ["&eCreate Aeronautics&r macht aus deinen Bauten &ePhysik-Vorrichtungen&r: Luftschiffe, Hubschrauber, Heißluftballons, Autos und Bohranlagen, die fliegen, fallen, umkippen und abstürzen wie echte Gegenstände. Dieses Kapitel behandelt den Physics Assembler, Propeller, Gyroskope, Ballons, &eLevitite&r, Steuerung, Motoren, Räder und Seile."]
+	quest.1AE08B5E22A63454.quest_subtitle: "Du kannst das abholen, sobald du dieses Kapitel zu 100% abgeschlossen hast"
+	quest.1AE08B5E22A63454.title: "&#59CFAAÜber den Wolken"
+	quest.1AE090BD5C7972F6.quest_desc: [
+		"Rechtsklicke eine Simulated Contraption mit einem &eContraption Diagram&r, um die Kräfte zu sehen, die auf sie wirken. Nimm es immer dann, wenn etwas nicht so fliegt wie erwartet."
+		""
+		"Hergestellt aus Papier und einem Physics Assembler."
+	]
+	quest.1AE090BD5C7972F6.quest_subtitle: "Kräfte sichtbar machen"
+	quest.1AE090BD5C7972F6.title: "Kräfteplan"
+	quest.1AE097197BB6B983.quest_desc: ["Der &eAndesite Propeller&r ist ein einzelner Block, der Schub erzeugt, wenn eine Welle ihn dreht: kein Lager, keine Segel. Stell ihn zum &eWooden Propeller&r um und zurück, je nach gewünschtem Aussehen. Beide zählen."]
+	quest.1AE097197BB6B983.quest_subtitle: "klein und einfach"
+	quest.1AE097197BB6B983.title: "Mini-Propeller"
+	quest.1AE0A7D8B90B47E4.quest_desc: [
+		"Zwei &eDocking Connectors&r fahren aus, richten sich aus und rasten zu einer starren Verbindung ein, während beide Seiten eigene Vorrichtungen bleiben. Angedockt wandern Gegenstände und Flüssigkeiten in beide Richtungen: auf einer Seite hinein, auf der anderen heraus."
+		""
+		"Zieh einen der beiden Connectors ein, um abzudocken. Ein Redstone-Komparator liest den Andockfortschritt aus."
+	]
+	quest.1AE0A7D8B90B47E4.quest_subtitle: "von Schiff zu Schiff"
+	quest.1AE0A7D8B90B47E4.title: "Docking Connector"
+	quest.1AE0AD2958677A13.quest_desc: [
+		"Leg einen Navigationsgegenstand in den &eNavigation Table&r, und er sendet ein Redstone-Signal in Richtung des Ziels, schwächer, wenn das Fluggerät nicht darauf zeigt. Das ist das Lenksignal für einen Autopiloten."
+		""
+		"Kompasse, Bergungskompasse, Karten, Redstone Magnets und der &eKompass der Natur&r und &eKompass des Entdeckers&r aus dem Pack funktionieren alle, jeder zeigt woandershin."
+	]
+	quest.1AE0AD2958677A13.quest_subtitle: "Autopilot"
+	quest.1AE0AD2958677A13.title: "Navigation Table"
+	quest.1AE0B1C85BE91CD0.quest_desc: [
+		"Bring alles zusammen: eine fliegende Simulated Contraption mit Auftrieb (Ballons, Levitite oder Propeller), Schub und Steuerung. Heb ab, flieg mindestens 200 Blöcke weit und lande in einem Stück."
+		""
+		"Klick auf das Häkchen, sobald du wieder am Boden bist."
+	]
+	quest.1AE0B1C85BE91CD0.quest_subtitle: "hin und zurück"
+	quest.1AE0B1C85BE91CD0.title: "&6Jungfernflug"
+	quest.1AE0B50E7012AD26.quest_desc: ["Der &eMonstrous Tire&r ist das größte Rad, aus Getrockneten Seetangblöcken um eine Welle. Es gibt auch einen &eSmall Tire&r und einen &eLarge Tire&r aus Förderbändern."]
+	quest.1AE0B50E7012AD26.quest_subtitle: "ganz groß"
+	quest.1AE0B50E7012AD26.title: "Monstertruck"
+	quest.1AE0C2ED0D8DBEA6.quest_desc: [
+		"Der &eAltitude Sensor&r gibt ein Redstone-Signal je nach seiner Höhe aus; die niedrigste und höchste Höhe stellst du in seinem Menü ein. Standardmäßig wird das Signal beim Steigen stärker, es lässt sich aber auch umgekehrt einstellen."
+		""
+		"Stell es so ein, dass es mit der Höhe schwächer wird, und leite es an einen Brenner: Der Ballon hält seine Höhe von selbst. Die Ingenieursbrille zeigt genaue Höhe und Luftdruck."
+	]
+	quest.1AE0C2ED0D8DBEA6.quest_subtitle: "wie hoch bin ich?"
+	quest.1AE0C2ED0D8DBEA6.title: "Altitude Sensor"
+	quest.1AE0C5F72E897137.quest_desc: ["Rechtsklicke ein Wheel Mount mit einem &eTire&r, um ihn aufzuziehen. Ein normaler Tire ist Getrockneter Seetang um eine Welle."]
+	quest.1AE0C5F72E897137.quest_subtitle: "wo der Gummi auf die Straße trifft"
+	quest.1AE0C5F72E897137.title: "Reifen"
+	quest.1AE0CAA8B6B4248B.quest_desc: [
+		"&eHoney Glue&r haftet nur an Simulated Contraptions, erwischt also nicht versehentlich deine anderen Create-Vorrichtungen. Klick zwei Ecken an, um einen Bereich zu markieren, Ctrl+scroll (Mausrad) vergrößert oder verkleinert ihn, mit gehaltener ALT-Taste setzt du eine Ecke mitten in die Luft."
+		""
+		"Befülle ein Eisenblech in einem Ausguss mit 500 mB Honig."
+	]
+	quest.1AE0CAA8B6B4248B.quest_subtitle: "Kleber für Physik"
+	quest.1AE0CAA8B6B4248B.title: "Klebrige Angelegenheit"
+	quest.1AE0CAB8FECC6BEA.quest_desc: [
+		"Das &eBorehead Bearing&r macht aus einer Vorrichtung mit &eRock Cutting Wheels&r und einem Lagerbehälter einen großen Bohrer. Die Räder brechen Blöcke rundherum ab und haften ohne Kleber; die Drops landen im Lager des Bohrers, das du über das Lager leeren kannst."
+		""
+		"Es dreht sich mit einem Viertel seiner Eingangsgeschwindigkeit und gräbt langsamer, je mehr Blöcke es auf einmal angreift, also nimm mehrere."
+	]
+	quest.1AE0CAB8FECC6BEA.quest_subtitle: "ein Bohrer, der fährt"
+	quest.1AE0CAB8FECC6BEA.title: "Tunnelbohrer"
+	quest.1AE0E5073D5B56C8.quest_desc: ["&eLevitite&r, der schwebende Stein, beginnt im End. Bring Endstein mit und zermahle ihn mit Mahlwerkrädern zu &eEnd Stone Powder&r."]
+	quest.1AE0E5073D5B56C8.quest_subtitle: "ein Ausflug ins End"
+	quest.1AE0E5073D5B56C8.title: "End Stone Powder"
+	quest.1AE0E50CCF62E26E.quest_desc: [
+		"Unter einem Ballon platziert und mit Redstone versorgt, füllt der &eHot Air Burner&r ihn von oben nach unten mit heißer Luft. Sein Feld legt die Höchstleistung fest, die Redstone-Stärke skaliert sie. Mehrere Brenner können sich einen Ballon teilen."
+		""
+		"Der Auftrieb ist durch die Ballongröße begrenzt und wird mit der Höhe schwächer, also pendelt sich ein Fluggerät dort ein, wo Auftrieb und Gewicht gleich sind. Änderst du den Auftrieb, änderst du die Höhe."
+	]
+	quest.1AE0E50CCF62E26E.quest_subtitle: "Auftrieb per Redstone"
+	quest.1AE0E50CCF62E26E.title: "Hot Air Burner"
+	quest.1AE0E58248523F16.quest_desc: [
+		"&eHot Air Envelopes&r umschließen ein Volumen, das mit heißer Luft gefüllt Auftrieb erzeugt. Der Ballon muss luftdicht sein, und Blöcke darin kosten Volumen. Ummantle eine Welle mit Envelope, um sie durch den Ballon zu führen."
+		""
+		"Vier Stück entstehen aus 2 Wolle und 2 Stöcken. Färb sie nach Belieben; jede Farbe zählt."
+	]
+	quest.1AE0E58248523F16.quest_subtitle: "bau einen Ballon"
+	quest.1AE0E58248523F16.title: "Heißluftballon"
+	quest.1AE0EAD75D97A850.quest_desc: ["Starte die Kristallisation stattdessen mit Seelenfeuer (einer Seelenfackel oder einem Seelenlagerfeuer), dann wird aus der Mischung &ePearlescent Levitite&r."]
+	quest.1AE0EAD75D97A850.quest_subtitle: "die Seelen-Variante"
+	quest.1AE0EAD75D97A850.title: "Pearlescent Levitite"
+	quest.1AE0F2CC16FE8F72.quest_desc: [
+		"Das &eSteering Wheel&r gibt genaue Rotation aus: Rechtsklick halten und die Maus bewegen, Schleichen rastet in 45°-Schritten ein. Sein Feld legt den Höchstwinkel fest, und Redstone-Komparatoren lesen den aktuellen Winkel oder ob gerade jemand lenkt."
+		""
+		"Stell die Lager, die es dreht, so ein, dass sie zusammengebaut bleiben, sonst bauen sie sich beim Loslassen ab."
+	]
+	quest.1AE0F2CC16FE8F72.quest_subtitle: "präzise Rotation"
+	quest.1AE0F2CC16FE8F72.title: "Ans Steuer"
+	quest.1AE0FFF136FBFAEE.quest_desc: [
+		"&eCreate Aeronautics&r fügt &eSimulated Contraptions&r hinzu: Blockgruppen mit echter Physik. Sie haben Gewicht, fallen, stoßen zusammen und bleiben voll benutzbar, während sie sich bewegen: Du kannst darauf herumlaufen, Truhen öffnen und Maschinen betreiben."
+		""
+		"Markiere die Blöcke mit Sekundenkleber oder Honey Glue, setz einen &ePhysics Assembler&r an die Struktur, dann halte Rechtsklick und leg seinen Hebel um. Jeder Physics Assembler kann sie wieder abbauen."
+		""
+		"Teile, die keine Verbindung mehr haben, werden zu einer eigenen Vorrichtung. Ein Schleimball verbindet zwei Vorrichtungen wieder."
+		""
+		"&7&oHängst du fest? Fahr mit der Maus über einen Block aus diesem Kapitel und halte &e[W]&7&o, um ihn per &dPonder&7&o anzusehen.&r"
+	]
+	quest.1AE0FFF136FBFAEE.quest_subtitle: "jetzt bewegt sich alles"
+	quest.1AE0FFF136FBFAEE.title: "&6Physikunterricht"
 	quest.1B4CE2427110889F.quest_desc: [
 		"Setz einen &eME-Importbus&r an den &eAbsorption Hopper&r oder lass den Hopper in eine &eME-Schnittstelle&r schieben, und jeder Drop landet in deinem ME-System."
 		""
@@ -3294,6 +3519,112 @@
 	]
 	quest.59ECF55235AA217A.quest_subtitle: "färben im Stapel"
 	quest.59ECF55235AA217A.title: "Massenfärben"
+	quest.5A1C13685121B412.quest_desc: ["Finde &6Relikte&r und &6Artefakte&r in Beutetruhen in allen Welten, trage sie in deinen &eCurios&r-Plätzen und trainiere sie zu etwas viel Stärkerem."]
+	quest.5A1C13685121B412.quest_subtitle: "Du kannst das abholen, sobald du dieses Kapitel zu 100% abgeschlossen hast"
+	quest.5A1C13685121B412.title: "&#CFA259Relics \& Artifacts"
+	quest.5A1C1DD76717406F.quest_desc: [
+		"&6Relikte&r sind tragbare Schätze aus Beutetruhen. Jedes gehört zu einer Region: Truhen in Dörfern und Wäldern enthalten andere Relikte als Netherfestungen oder Endsiedlungen."
+		""
+		"Ein Relikt ist anfangs schwach. Seine Fähigkeiten musst du erst &eerforschen&r. Danach sammeln sie &eRelic Experience&r, wann immer du sie für ihren Zweck einsetzt, und das Relikt steigt im Level auf."
+		""
+		"Relikte kommen in &eCurios&r-Plätze: Öffne dein Inventar und klicke auf den Curios-Knopf. Relics fügt Plätze für Rücken, Gürtel, Anhänger, Füße, Hände, Kopf, Halskette und Ring hinzu."
+	]
+	quest.5A1C1DD76717406F.quest_subtitle: "Schätze, die mit dir wachsen"
+	quest.5A1C1DD76717406F.title: "&6Relikte"
+	quest.5A1C1E51D10CF099.quest_desc: [
+		"Fahre im Inventar mit der Maus über ein Relikt und halte &e[Left Shift]&r, um seinen Forschungsbildschirm zu öffnen."
+		""
+		"Eine Fähigkeit zu erforschen kostet &aErfahrungslevel&r. Gesperrte Fähigkeiten zeigen, was ihnen noch fehlt: ein höheres Relikt-Level, ein höherer Rang oder die Forschung."
+		""
+		"&7&oHake das ab, sobald du deine erste Fähigkeit erforscht hast.&r"
+	]
+	quest.5A1C1E51D10CF099.quest_subtitle: "Wissen kostet Erfahrung"
+	quest.5A1C1E51D10CF099.title: "Erforschen"
+	quest.5A1C215106E99563.quest_desc: [
+		"Das gleiche Relikt zweimal gefunden? &eZerschmettere&r das überzählige in seinem Relikt-Bildschirm, um &eRank Points&r zu bekommen, und gib sie (plus etwas Erfahrung) aus, um den Rang des anderen zu erhöhen."
+		""
+		"Ein höherer Rang hebt das maximale Level des Relikts an und verändert, wie manche seiner Fähigkeiten funktionieren."
+		""
+		"&7&oHake das nach deinem ersten Rangaufstieg ab.&r"
+	]
+	quest.5A1C215106E99563.quest_subtitle: "Duplikate sind kein Müll"
+	quest.5A1C215106E99563.title: "Rangaufstieg"
+	quest.5A1C248FBDA80B8B.quest_desc: [
+		"Truhen in Dörfern und Plünderer-Außenposten verstecken den &6Hunting Belt&r, den &6Chef's Hat&r und die &6Rider Flute&r. Truhen in Wald- und Dschungelbiomen enthalten den &6Leafy Mantle&r, Truhen in Bergen den &6Springy Boot&r und Truhen in Ozean-, Strand- und Flussbiomen den &6Cut Glass Boot&r und die &6Jellyfish Necklace&r."
+		""
+		"Der &6Roller Skate&r kann in jeder Truhe der Oberwelt auftauchen, der &6Experience Disperser&r in jeder Truhe überhaupt."
+	]
+	quest.5A1C248FBDA80B8B.quest_subtitle: "Dörfer, Wälder und Küsten"
+	quest.5A1C248FBDA80B8B.title: "Relikte der Oberwelt"
+	quest.5A1C25BE2E405F69.quest_desc: [
+		"Jede Truhe im Nether und Truhen mit Nether-Thema anderswo, etwa in Portalruinen, können die &6Reflective Necklace&r, den &6Ring of the Seven Deadly Sins&r, den &6Ghostly Mantle&r, das &6Shield of Retaliation&r oder die &6Sphere of Self-Sacrifice&r enthalten."
+		""
+		"In Truhen von Bastionsruinen steckt außerdem die &6Piglin Mask&r."
+	]
+	quest.5A1C25BE2E405F69.quest_subtitle: "heiße Beute"
+	quest.5A1C25BE2E405F69.title: "Relikte des Nethers"
+	quest.5A1C2B8D8A9E7564.quest_desc: ["Jede Truhe im Ende und Truhen in Festungen können den &6Chorus Staff&r, den &6Kinetic Belt&r, den &6Midnight Mantle&r, den &6Glitchy Mantle&r oder den &6Clot of Time&r enthalten."]
+	quest.5A1C2B8D8A9E7564.quest_subtitle: "die Reise wert"
+	quest.5A1C2B8D8A9E7564.title: "Relikte des Endes"
+	quest.5A1C2D6413506A35.quest_desc: [
+		"&dReliquified Ars Nouveau&r fügt Relikte für Magier hinzu: Ringe, Embleme, Armschienen, Umhänge und Stäbe, die mit Mana und Zaubern spielen."
+		""
+		"Sie stecken in Truhen magischer Biome wie den Archwood-Wäldern und in Truhen von Strukturen mit arkanem Thema."
+	]
+	quest.5A1C2D6413506A35.quest_subtitle: "für Freunde des Manas"
+	quest.5A1C2D6413506A35.title: "Arkane Relikte"
+	quest.5A1C37AACDA35226.quest_desc: [
+		"&dReliquified Iron's Spells 'n Spellbooks&r fügt Relikte vom &6Ring of Blades&r bis zum &6Galaxy Devourer Diadem&r hinzu."
+		""
+		"Sie tauchen nur in den Truhen der Strukturen von &dIron's Spells 'n Spellbooks&r auf."
+	]
+	quest.5A1C37AACDA35226.quest_subtitle: "Blut, Klingen und Sterne"
+	quest.5A1C37AACDA35226.title: "Gebannte Relikte"
+	quest.5A1C3CEABC37D8C1.quest_desc: [
+		"&6Artefakte&r findest du in Truhen, in seltsamem Sand und Kies und bei Mobs, die mit einem spawnen. Besiege den Mob, um es zu bekommen."
+		""
+		"Mit &eReliquified Artifacts&r ist jedes Artefakt auch ein Relikt: Du erforschst es, levelst es und erhöhst seinen Rang wie bei den anderen."
+		""
+		"Artefakte kommen in dieselben &eCurios&r-Plätze wie Relikte, dazu ein &eArmreif&r-Platz."
+	]
+	quest.5A1C3CEABC37D8C1.quest_subtitle: "wer's findet, dem gehört's"
+	quest.5A1C3CEABC37D8C1.title: "&6Artefakte"
+	quest.5A1C3F1B796143EB.quest_desc: [
+		"Finde ein Artefakt für deinen Kopf, deinen Hals, deine Hände und deine Füße."
+		""
+		"Der Curios-Bildschirm zeigt, wie viele Plätze jeder Art du hast. Ein Artefakt wirkt nur, solange es in einem davon steckt."
+	]
+	quest.5A1C3F1B796143EB.quest_subtitle: "eins für jeden Platz"
+	quest.5A1C3F1B796143EB.title: "Voll ausgestattet"
+	quest.5A1C42C6770A3D2B.quest_desc: [
+		"Mit Reliquified Artifacts sind die meisten Gürtel-Artefakte (&6Wolke in einer Flasche&r, &6Obsidianschädel&r, &6Kristallenes Herz&r ...) in den &eAnhänger&r-Platz gewandert, und der &6Onion Ring&r und das &6Withered Bracelet&r in den &eArmreif&r-Platz. Nur der &6Helium Flamingo&r bleibt am Gürtel."
+		""
+		"Finde von jedem eins."
+	]
+	quest.5A1C42C6770A3D2B.quest_subtitle: "klein, aber oho"
+	quest.5A1C42C6770A3D2B.title: "Anhänger und Armreifen"
+	quest.5A1C4B55D0E994CD.quest_desc: ["&6Everlasting Beef&r und &6Eternal Steak&r sind Artefakte, die du immer wieder essen kannst. Finde eins und beiß ab."]
+	quest.5A1C4B55D0E994CD.quest_subtitle: "geht nie aus"
+	quest.5A1C4B55D0E994CD.title: "Zwischenmahlzeit"
+	quest.5A1C5783C7AE4153.quest_desc: [
+		"Unterirdische &eLagerplätze&r verstecken manchmal einen &cMimic&r statt einer Truhe. Er beißt zu, wenn du ihn öffnen willst, und lässt beim Tod ein Artefakt fallen."
+		""
+		"Besiege einen."
+	]
+	quest.5A1C5783C7AE4153.quest_subtitle: "diese Truhe hat Zähne"
+	quest.5A1C5783C7AE4153.title: "Mimic-Jäger"
+	quest.5A1C5E5B97DCC202.quest_desc: [
+		"Leuchtsteinstaub, Redstone-Staub und eine &bEchoscherbe&r aus dem Tiefen Dunkel ergeben &6Mimi-Dust&r."
+		""
+		"Lege überzählige Artefakte in eine normale Truhe und benutze den Staub darauf: Die Truhe wird zu einem Mimic, der so viele zufällige Artefakte fallen lässt, wie du hineingelegt hast. Je mehr es sind, desto härter kämpft er."
+		""
+		"&7&oSo tauschst du Duplikate, die du nicht brauchst.&r"
+	]
+	quest.5A1C5E5B97DCC202.quest_subtitle: "bau dir deine eigenen Mimics"
+	quest.5A1C5E5B97DCC202.title: "&6Mimi-Dust"
+	quest.5A1C5F0E65DAFF24.quest_desc: ["Relikte aus allen drei Dimensionen, voll belegte Curios-Plätze, ein Relikt mit höherem Rang und ein selbst gemachter Mimic. Der Kurator würde dich gern ausstellen."]
+	quest.5A1C5F0E65DAFF24.quest_subtitle: "ein Museum auf zwei Beinen"
+	quest.5A1C5F0E65DAFF24.title: "&6Kurator der Kuriositäten"
 	quest.5A46674A7865965C.quest_desc: [
 		"Zerlege &#5555FFRare&r-Ausrüstung im Salvaging Table, um &eLuminous Crystal Shard&r zu bekommen."
 		""
@@ -4887,6 +5218,41 @@
 	reward.1A87D98DB6DA1A97.title: "1 Curator Ticket"
 	reward.1AC263F433AE9E00.title: "1 Curator Ticket"
 	reward.1AC7F6AE02054BDD.title: "1 Curator Ticket"
+	reward.1AE1027FED25CA78.title: "1 Curator Ticket"
+	reward.1AE11F72C9C7ACED.title: "1 Curator Ticket"
+	reward.1AE11FCA85236DE5.title: "1 Curator Ticket"
+	reward.1AE12B5A6EE02A9F.title: "1 Curator Ticket"
+	reward.1AE12C466A9D1807.title: "1 Curator Ticket"
+	reward.1AE12D8C9F6F227D.title: "1 Curator Ticket"
+	reward.1AE1392383D2C87C.title: "1 Curator Ticket"
+	reward.1AE145F03C69BFEC.title: "1 Curator Ticket"
+	reward.1AE1467FF61A1F1E.title: "1 Curator Ticket"
+	reward.1AE1516A465D8C10.title: "1 Curator Ticket"
+	reward.1AE159660640FE43.title: "1 Curator Ticket"
+	reward.1AE15CF066B54806.title: "1 Curator Ticket"
+	reward.1AE15F6980DC66A4.title: "1 Curator Ticket"
+	reward.1AE163E2B29EC01F.title: "1 Curator Ticket"
+	reward.1AE16504BCA05644.title: "1 Curator Ticket"
+	reward.1AE16A4966843D92.title: "1 Curator Ticket"
+	reward.1AE16FF7DCE79DFA.title: "1 Curator Ticket"
+	reward.1AE1879E094C1565.title: "1 Curator Ticket"
+	reward.1AE188C40DAC3E74.title: "1 Curator Ticket"
+	reward.1AE1910B2B428AF8.title: "10 Curator Tickets"
+	reward.1AE198564DBA8A0A.title: "1 Curator Ticket"
+	reward.1AE1A145B8A76CA4.title: "1 Curator Ticket"
+	reward.1AE1ABA36744F79E.title: "1 Curator Ticket"
+	reward.1AE1AFF0871940A6.title: "25 Curator Tickets"
+	reward.1AE1B69AD55061E9.title: "1 Curator Ticket"
+	reward.1AE1C25C06E2662D.title: "1 Curator Ticket"
+	reward.1AE1CB42C6606E92.title: "1 Curator Ticket"
+	reward.1AE1CBBCCA89BC71.title: "1 Curator Ticket"
+	reward.1AE1D7ADBF7F6BC5.title: "1 Curator Ticket"
+	reward.1AE1DFE92D73828F.title: "1 Curator Ticket"
+	reward.1AE1E6853007C8B3.title: "1 Curator Ticket"
+	reward.1AE1E975D4C10B55.title: "1 Curator Ticket"
+	reward.1AE1EC7560DB9F9B.title: "1 Curator Ticket"
+	reward.1AE1F9C7BA64F8B6.title: "1 Curator Ticket"
+	reward.1AE1FC3549A0D8F3.title: "1 Curator Ticket"
 	reward.1B2A86C5AE897FB8.title: "2 Curator Tickets"
 	reward.1B35403574C9C9C4.title: "2 Curator Tickets"
 	reward.1B5813A67327CAA4.title: "10 Curator Tickets"
@@ -5199,6 +5565,22 @@
 	reward.59F09516A4C5855B.title: "1 Curator Ticket"
 	reward.59F6A3184C73F366.title: "3 Curator Tickets"
 	reward.5A17EB2E45FA5783.title: "5 Curator Tickets"
+	reward.5A1CC56917FF5E06.title: "10 Curator Tickets"
+	reward.5A1CC9FA09F28D6B.title: "1 Curator Ticket"
+	reward.5A1CCD4DB87E6A77.title: "1 Curator Ticket"
+	reward.5A1CCD6EE9E25958.title: "2 Curator Tickets"
+	reward.5A1CCE62DB769A52.title: "1 Curator Ticket"
+	reward.5A1CD70336A41269.title: "2 Curator Tickets"
+	reward.5A1CD831EE54062F.title: "3 Curator Tickets"
+	reward.5A1CE328CA73BE79.title: "2 Curator Tickets"
+	reward.5A1CECE5F6DDBA22.title: "2 Curator Tickets"
+	reward.5A1CF06DCDF3500F.title: "1 Curator Ticket"
+	reward.5A1CF1A3B2C4D501.title: "2 Curator Tickets"
+	reward.5A1CF2B4C3D5E612.title: "1 Curator Ticket"
+	reward.5A1CF3C5D4E6F723.title: "1 Curator Ticket"
+	reward.5A1CF4D6E5F70834.title: "2 Curator Tickets"
+	reward.5A1CF5E7F6081945.title: "1 Curator Ticket"
+	reward.5A1CF6F807192A56.title: "5 Curator Tickets"
 	reward.5A4B0FCDFECDA7F9.title: "5 Curator Tickets"
 	reward.5A4C86777E400E7F.title: "5 Curator Tickets"
 	reward.5A5BD47DC296A4BA.title: "3 Curator Tickets"
@@ -5463,6 +5845,18 @@
 	task.564AD1BE626DC9F3.title: "Eine beliebige Cosmic Dense Factory"
 	task.570BA12F45A59AF5.title: "Boosted QIO Drive"
 	task.590537D228003C26.title: "Abgeschlossene Quests"
+	task.5A1C606D0FCBF735.title: "Ein beliebiges Relikt"
+	task.5A1C6FC69458F216.title: "Ein beliebiges Relikt der Oberwelt"
+	task.5A1C75D72C561FB0.title: "Ein beliebiges Relikt des Nethers"
+	task.5A1C7BA7BE8A53CD.title: "Ein beliebiges Relikt des Endes"
+	task.5A1C7C8914299B76.title: "Ein beliebiges Ars-Nouveau-Relikt"
+	task.5A1C80E2491D9DE1.title: "Ein beliebiges Iron's-Spells-Relikt"
+	task.5A1C8B33CF78F44D.title: "Ein beliebiges Kopf-Artefakt"
+	task.5A1C915EFAACA817.title: "Ein beliebiges Halsketten-Artefakt"
+	task.5A1C987E8EA16E9E.title: "Ein beliebiges Hand-Artefakt"
+	task.5A1C997DED976EB3.title: "Ein beliebiges Fuß-Artefakt"
+	task.5A1CA0D80CDD1DB4.title: "Ein beliebiges Anhänger-Artefakt"
+	task.5A1CA2B7CD5446FD.title: "Ein beliebiges Armreif-Artefakt"
 	task.5A2493FCBD36E6AB.title: "Teams"
 	task.5B729F3B36945A4A.title: "Ein beliebiger Wegstein"
 	task.5C664E902DD88680.title: "Ein beliebiger Baustab"

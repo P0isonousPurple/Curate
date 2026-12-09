@@ -44,7 +44,7 @@
 			y: -5.0d
 		}
 	]
-	order_index: 8
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
@@ -121,8 +121,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3BB0CB86EAF48CAC"]
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 3.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["778DE869F73A5561"]
@@ -179,8 +179,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 5.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["7A601C3575886978"]
@@ -201,8 +201,8 @@
 				item: { count: 1, id: "megacells:sky_osmium_ingot" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 7.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -232,8 +232,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 9.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["54981407BA80DAB1"]
@@ -255,8 +255,8 @@
 				item: { count: 1, id: "megacells:chemical_storage_cell_256m" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: 11.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -279,8 +279,8 @@
 				item: { count: 1, id: "mekanism:basic_chemical_tank" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 2.0d
+			x: 1.0d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -305,8 +305,8 @@
 				id: "797DB47FDCE0583D"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 2.0d
+			x: 3.0d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -329,8 +329,8 @@
 				item: { count: 1, id: "ae2:void_card" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 2.0d
+			x: 5.0d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -355,8 +355,8 @@
 				id: "1FB799B2AE616E55"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 2.0d
+			x: 7.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["28CDF0B2734ACB25"]
@@ -376,8 +376,8 @@
 				item: { count: 1, id: "appmek:portable_chemical_cell_1k" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 2.0d
+			x: 9.0d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -404,8 +404,8 @@
 				id: "71EB5382E65DF3BD"
 				type: "checkmark"
 			}]
-			x: 12.0d
-			y: 2.0d
+			x: 11.0d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -430,8 +430,8 @@
 				id: "5EFE9EDE062531D6"
 				type: "checkmark"
 			}]
-			x: 2.0d
-			y: 4.0d
+			x: 1.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -454,8 +454,8 @@
 				item: { count: 1, id: "ae2:cable_pattern_provider" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 4.0d
+			x: 3.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -480,8 +480,8 @@
 				id: "4AB47F8846E6C94D"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 4.0d
+			x: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -508,8 +508,8 @@
 				id: "2AAD2E23F18B488B"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 4.0d
+			x: 7.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -534,8 +534,8 @@
 				id: "295F42147A8B6E58"
 				type: "checkmark"
 			}]
-			x: 10.0d
-			y: 4.0d
+			x: 9.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -560,8 +560,8 @@
 				id: "747E3C9054675905"
 				type: "checkmark"
 			}]
-			x: 2.0d
-			y: 6.0d
+			x: 1.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -594,8 +594,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6E51CB96F2F454B2"]
@@ -617,8 +617,8 @@
 				id: "6E18A1CA38CA6A56"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 6.0d
+			x: 5.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["15DA8BB0DC601CD0"]
@@ -642,8 +642,8 @@
 				id: "63BEDD3E52BE52D7"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 6.0d
+			x: 7.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -669,8 +669,8 @@
 			}]
 			shape: "gear"
 			size: 2.0d
-			x: 16.0d
-			y: 3.0d
+			x: 15.0d
+			y: 1.5d
 		}
 	]
 }

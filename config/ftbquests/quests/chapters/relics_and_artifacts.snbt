@@ -1,0 +1,700 @@
+{
+	autofocus_id: "5A1C13685121B412"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "relics_and_artifacts"
+	group: "36CD1EDB94236324"
+	icon: {
+		components: {
+			"relics:data": {
+				abilities: {
+					abilities: {
+						camouflage: {
+							stats: {
+								absorption: {
+									initialQuality: 9
+								}
+								cooldown: { }
+								heal: {
+									initialQuality: 2
+								}
+							}
+						}
+						revival: {
+							stats: {
+								damage: {
+									initialQuality: 10
+								}
+								heal: {
+									initialQuality: 9
+								}
+								paralysis: {
+									initialQuality: 5
+								}
+								radius: {
+									initialQuality: 7
+								}
+							}
+						}
+					}
+					synergies: { }
+				}
+				leveling: { }
+				statistic: { }
+			}
+		}
+		id: "relics:leafy_mantle"
+	}
+	id: "5A1C018A6A31048E"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5A1C1DD76717406F"
+				"5A1C1E51D10CF099"
+				"5A1C215106E99563"
+				"5A1C248FBDA80B8B"
+				"5A1C25BE2E405F69"
+				"5A1C2B8D8A9E7564"
+				"5A1C2D6413506A35"
+				"5A1C37AACDA35226"
+				"5A1C3CEABC37D8C1"
+				"5A1C3F1B796143EB"
+				"5A1C42C6770A3D2B"
+				"5A1C4B55D0E994CD"
+				"5A1C5783C7AE4153"
+				"5A1C5E5B97DCC202"
+				"5A1C5F0E65DAFF24"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								camouflage: {
+									stats: {
+										absorption: {
+											initialQuality: 1
+										}
+										cooldown: {
+											initialQuality: 3
+										}
+										heal: {
+											initialQuality: 6
+										}
+									}
+								}
+								revival: {
+									stats: {
+										damage: {
+											initialQuality: 1
+										}
+										heal: {
+											initialQuality: 5
+										}
+										paralysis: {
+											initialQuality: 9
+										}
+										radius: {
+											initialQuality: 7
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				id: "relics:leafy_mantle"
+			}
+			id: "5A1C13685121B412"
+			rewards: [{
+				command: "/cura_tickets give {p} 10"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CC56917FF5E06"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "none"
+			size: 2.0d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0BB75EEFE7A38C73"]
+			hide_until_deps_complete: true
+			id: "5A1C1DD76717406F"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CC9FA09F28D6B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5A1C606D0FCBF735"
+				item: { components: { "ftbfiltersystem:filter": "or(item(relics:roller_skate)item(relics:experience_disperser)item(relics:leafy_mantle)item(relics:springy_boot)item(relics:cut_glass_boot)item(relics:jellyfish_necklace)item(relics:hunting_belt)item(relics:chef_hat)item(relics:rider_flute)item(relics:reflective_necklace)item(relics:ring_of_the_seven_deadly_sins)item(relics:ghostly_mantle)item(relics:shield_of_retaliation)item(relics:sphere_of_self_sacrifice)item(relics:piglin_mask)item(relics:chorus_staff)item(relics:kinetic_belt)item(relics:midnight_mantle)item(relics:glitchy_mantle)item(relics:clot_of_time))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A1C1DD76717406F"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "5A1C1E51D10CF099"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CCD4DB87E6A77"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A1C6397A0D24942"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A1C1E51D10CF099"]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "5A1C215106E99563"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CCD6EE9E25958"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A1C68EA8E5E397F"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A1C1DD76717406F"]
+			id: "5A1C248FBDA80B8B"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CCE62DB769A52"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A1C6FC69458F216"
+				item: { components: { "ftbfiltersystem:filter": "or(item(relics:roller_skate)item(relics:experience_disperser)item(relics:leafy_mantle)item(relics:springy_boot)item(relics:cut_glass_boot)item(relics:jellyfish_necklace)item(relics:hunting_belt)item(relics:chef_hat)item(relics:rider_flute))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5A1C248FBDA80B8B"]
+			id: "5A1C25BE2E405F69"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CD70336A41269"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A1C75D72C561FB0"
+				item: { components: { "ftbfiltersystem:filter": "or(item(relics:reflective_necklace)item(relics:ring_of_the_seven_deadly_sins)item(relics:ghostly_mantle)item(relics:shield_of_retaliation)item(relics:sphere_of_self_sacrifice)item(relics:piglin_mask))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5A1C25BE2E405F69"]
+			id: "5A1C2B8D8A9E7564"
+			rewards: [{
+				command: "/cura_tickets give {p} 3"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CD831EE54062F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A1C7BA7BE8A53CD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(relics:chorus_staff)item(relics:kinetic_belt)item(relics:midnight_mantle)item(relics:glitchy_mantle)item(relics:clot_of_time))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5A1C248FBDA80B8B"]
+			id: "5A1C2D6413506A35"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CE328CA73BE79"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A1C7C8914299B76"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquified_ars_nouveau:cloak_of_concealment)item(reliquified_ars_nouveau:flaming_bracer)item(reliquified_ars_nouveau:staff_of_the_spectral_walker)item(reliquified_ars_nouveau:quantum_bubble)item(reliquified_ars_nouveau:emblem_of_defense)item(reliquified_ars_nouveau:emblem_of_assault)item(reliquified_ars_nouveau:mana_ring)item(reliquified_ars_nouveau:archmage_glove)item(reliquified_ars_nouveau:ring_of_thrift)item(reliquified_ars_nouveau:whirlisprig_petals)item(reliquified_ars_nouveau:spiked_cloak)item(reliquified_ars_nouveau:horn_of_the_wild_hunter)item(reliquified_ars_nouveau:wing_of_the_wild_stalker)item(reliquified_ars_nouveau:whirling_broom)item(reliquified_ars_nouveau:ballistarian_bracer)item(reliquified_ars_nouveau:ring_of_last_will)item(reliquified_ars_nouveau:illusionists_mantle)item(reliquified_ars_nouveau:architects_staff)item(reliquified_ars_nouveau:emblem_of_devotion))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5A1C248FBDA80B8B"]
+			id: "5A1C37AACDA35226"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CECE5F6DDBA22"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A1C80E2491D9DE1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(reliquified_irons_spells_and_spellbooks:hat_of_omniscience)item(reliquified_irons_spells_and_spellbooks:bloody_voodoo_doll)item(reliquified_irons_spells_and_spellbooks:cardiac_trap)item(reliquified_irons_spells_and_spellbooks:flask_of_the_red_mist)item(reliquified_irons_spells_and_spellbooks:living_flesh)item(reliquified_irons_spells_and_spellbooks:sinner_crown)item(reliquified_irons_spells_and_spellbooks:slicer)item(reliquified_irons_spells_and_spellbooks:cloak_of_the_bloody_feather)item(reliquified_irons_spells_and_spellbooks:mask_of_hunger)item(reliquified_irons_spells_and_spellbooks:ring_of_blades)item(reliquified_irons_spells_and_spellbooks:dimension_key)item(reliquified_irons_spells_and_spellbooks:dragon_blood_vial)item(reliquified_irons_spells_and_spellbooks:echo_glove)item(reliquified_irons_spells_and_spellbooks:ender_bow)item(reliquified_irons_spells_and_spellbooks:galaxy_devourer_diadem)item(reliquified_irons_spells_and_spellbooks:immaterial_disperser)item(reliquified_irons_spells_and_spellbooks:lunar_sextant)item(reliquified_irons_spells_and_spellbooks:sealed_sword)item(reliquified_irons_spells_and_spellbooks:sealed_rapier)item(reliquified_irons_spells_and_spellbooks:sealed_claymore)item(reliquified_irons_spells_and_spellbooks:mirror_of_transgression)item(reliquified_irons_spells_and_spellbooks:pulsar_mantle)item(reliquified_irons_spells_and_spellbooks:ring_of_elusiveness)item(reliquified_irons_spells_and_spellbooks:shadow_claws))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0BB75EEFE7A38C73"]
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								heart: {
+									stats: {
+										bonus_health: {
+											initialQuality: 7
+										}
+										cooldown: {
+											initialQuality: 1
+										}
+										full_health_resistance: {
+											initialQuality: 6
+										}
+										heavy_hit_threshold: {
+											initialQuality: 5
+										}
+										immortality_duration: {
+											initialQuality: 7
+										}
+										low_health_heal_bonus: {
+											initialQuality: 10
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				id: "artifacts:crystal_heart"
+			}
+			id: "5A1C3CEABC37D8C1"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CF06DCDF3500F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "artifacts:amateur_archaeologist"
+				criterion: ""
+				id: "5A1C81CDD8B479A5"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5A1C3CEABC37D8C1"]
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								runner: {
+									stats: {
+										jump_charge_bonus: {
+											initialQuality: 10
+										}
+										max_speed_bonus: {
+											initialQuality: 8
+										}
+										max_step_bonus: {
+											initialQuality: 7
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				id: "artifacts:running_shoes"
+			}
+			id: "5A1C3F1B796143EB"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CF1A3B2C4D501"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "5A1C8B33CF78F44D"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(artifacts:slot/head)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5A1C915EFAACA817"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(artifacts:slot/necklace)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5A1C987E8EA16E9E"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(artifacts:slot/hands)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5A1C997DED976EB3"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(artifacts:slot/feet)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5A1C3F1B796143EB"]
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								lava: {
+									stats: {
+										damage_reduction: {
+											initialQuality: 1
+										}
+										duration: {
+											initialQuality: 2
+										}
+										low_reserve_speed_bonus: {
+											initialQuality: 7
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				id: "artifacts:obsidian_skull"
+			}
+			id: "5A1C42C6770A3D2B"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CF2B4C3D5E612"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "5A1CA0D80CDD1DB4"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(artifacts:slot/charm)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5A1CA2B7CD5446FD"
+					item: { components: { "ftbfiltersystem:filter": "or(item(artifacts:onion_ring)item(artifacts:withered_bracelet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5A1C3CEABC37D8C1"]
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								meal: {
+									stats: {
+										consume_speed: {
+											initialQuality: 1
+										}
+										durability: { }
+										healing: {
+											initialQuality: 8
+										}
+										preservation_chance: {
+											initialQuality: 9
+										}
+										regeneration: {
+											initialQuality: 2
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				id: "artifacts:everlasting_beef"
+			}
+			id: "5A1C4B55D0E994CD"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CF3C5D4E6F723"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				advancement: "artifacts:adventurous_eater"
+				criterion: ""
+				id: "5A1CA2EA601CB0C2"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5A1C3CEABC37D8C1"]
+			icon: {
+				id: "artifacts:mimic_spawn_egg"
+			}
+			id: "5A1C5783C7AE4153"
+			rewards: [{
+				command: "/cura_tickets give {p} 2"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CF4D6E5F70834"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				advancement: "artifacts:chest_slayer"
+				criterion: ""
+				id: "5A1CAE2826EC24E8"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5A1C5783C7AE4153"]
+			id: "5A1C5E5B97DCC202"
+			rewards: [{
+				command: "/cura_tickets give {p} 1"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CF5E7F6081945"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5A1CB9ED0089D135"
+				item: { count: 1, id: "reliquified_artifacts:mimi_dust" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"5A1C215106E99563"
+				"5A1C2B8D8A9E7564"
+				"5A1C42C6770A3D2B"
+				"5A1C5E5B97DCC202"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								constellation: {
+									stats: {
+										constellation_radius: {
+											initialQuality: 4
+										}
+										explosion_damage: {
+											initialQuality: 2
+										}
+										explosion_radius: {
+											initialQuality: 8
+										}
+										star_chance: {
+											initialQuality: 5
+										}
+										star_lifetime: { }
+										stun_duration: {
+											initialQuality: 10
+										}
+										tremor_duration: {
+											initialQuality: 2
+										}
+									}
+								}
+								invisibility: {
+									stats: {
+										brightness: {
+											initialQuality: 9
+										}
+										cooldown: {
+											initialQuality: 4
+										}
+										damage: { }
+									}
+								}
+								phase: {
+									stats: {
+										attack_damage: {
+											initialQuality: 5
+										}
+										attack_speed: {
+											initialQuality: 6
+										}
+										duration: {
+											initialQuality: 7
+										}
+										health_regeneration: {
+											initialQuality: 3
+										}
+										max_health: {
+											initialQuality: 10
+										}
+										modifier: {
+											initialQuality: 2
+										}
+									}
+								}
+								starfall: {
+									stats: {
+										bounce_chance: {
+											initialQuality: 7
+										}
+										chance: {
+											initialQuality: 5
+										}
+										damage: {
+											initialQuality: 9
+										}
+										radius: {
+											initialQuality: 9
+										}
+										stun: {
+											initialQuality: 2
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				id: "relics:midnight_mantle"
+			}
+			id: "5A1C5F0E65DAFF24"
+			rewards: [{
+				command: "/cura_tickets give {p} 5"
+				icon: {
+					id: "kubejs:curator_ticket"
+				}
+				id: "5A1CF6F807192A56"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			x: 10.0d
+			y: 5.25d
+		}
+	]
+}

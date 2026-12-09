@@ -4,8 +4,11 @@
 // Port mode = `active` blockstate; power/steam only leave ports in output mode (TileEntityFusionReactorPort,
 // Configurator sneak + right-click). The power port was saved in input mode; chapter 7 switches it in-scene.
 // Logic adapter modes (jar): Disabled, Ready, Capacity, Depleted. Amplifier control_type 1 = Redstone NORMAL.
-// Ignition energy: ~1e9 internal units (ignition ~1e8 K, +0.1 K per unit before ignition); the display unit
-// wasn't checked, so the text gives no exact number.
+// Ignition energy (Mekanism 10.7.19 jar): the reactor lights when the plasma reaches 1e8 K (hard-coded in
+// FusionReactorMultiblockData.tick) with a full Hohlraum in the controller; before ignition each Joule into the
+// focus matrix adds 0.1 K, so one shot of 1e9 J = 400,000,000 FE (feConversionRate 2.5, config/Mekanism/
+// general.toml). The pack displays FE (common.toml energyType). Amplifier: holds 5e9 J = 2 GFE, fires
+// min(stored, Max) once stored >= Min and redstone allows; the GUI's Min/Max fields take the displayed unit.
 // The lever is switched with setBlocks + a state string: modifyBlock crashes on it (AttachFace prints
 // face=WALL, which the state parser rejects). Laser beams don't render in Ponder: drawn as red dust.
 // Wording follows the quests "Fusion", "D-T Fuel" and "Water-Cooled Fusion".
@@ -295,9 +298,18 @@
     // 11 Ignition
     scene.world.showSection(sel(util, L.lever), Facing.west)
     scene.idle(15)
-    scene.text(110, tr(12, 'Set the amplifier\'s redstone mode to {num|Normal} and let it charge: one shot must heat the plasma past the {num|ignition temperature} shown in the controller.'), centre(L.amplifier))
+    scene.overlay.showOutline(PonderPalette.RED, 'amp', sel(util, L.amplifier), 120)
+    scene.text(120, tr(12, 'Ignition needs at least {num|400 MFE} ({num|400,000,000 FE}) in one shot: that heats the plasma to {num|100 MK}. Let the {block|Laser Amplifier} charge that much first (it holds {num|2 GFE}).'), centre(L.amplifier))
       .placeNearTarget().attachKeyFrame()
-    scene.idle(120)
+    scene.idle(130)
+    scene.overlay.showOutline(PonderPalette.RED, 'amp', sel(util, L.amplifier), 120)
+    scene.text(120, tr(17, 'Either set its redstone mode to {num|Normal} and fire it with a signal, or leave it on {num|Ignored} and enter {num|400000000} as {num|Min} in its GUI: then it fires by itself once it is that full.'), centre(L.amplifier))
+      .placeNearTarget()
+    scene.idle(130)
+    scene.overlay.showOutline(PonderPalette.WHITE, 'ctrl', sel(util, L.controller), 90)
+    scene.text(90, tr(18, 'The shot only lights the reactor if the {block|Controller} holds a full {block|Hohlraum}: its {fuel|D-T Fuel} starts the burn.'), centre(L.controller))
+      .placeNearTarget()
+    scene.idle(100)
     scene.showControls(40, [7.5, 2.5, 4.5], 'down').rightClick()
     scene.idle(15)
     scene.world.setBlocks(sel(util, L.lever), 'minecraft:lever[face=wall,facing=east,powered=true]', false)

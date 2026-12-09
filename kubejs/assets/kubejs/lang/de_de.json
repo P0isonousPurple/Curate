@@ -195,7 +195,7 @@
   "kubejs.ponder_text.fusion_reactor.9": "Die {block|Laser-Fokusmatrix} in einer Fläche nimmt den {laser|Laser} zum Zünden auf.",
   "kubejs.ponder_text.fusion_reactor.10": "{block|Laser} laden einen {block|Laser-Verstärker} auf. {block|Laser-Traktorstrahlen} bündeln mehrere Strahlen und geben sie weiter.",
   "kubejs.ponder_text.fusion_reactor.11": "Versorge die {block|Laser} über Kabel mit Strom.",
-  "kubejs.ponder_text.fusion_reactor.12": "Stelle den Redstone-Modus des Verstärkers auf {num|Normal} und lass ihn aufladen: Ein Schuss muss das Plasma über die {num|Zündtemperatur} heizen, die die Steuerung anzeigt.",
+  "kubejs.ponder_text.fusion_reactor.12": "Zum Zünden braucht es mindestens {num|400 MFE} ({num|400.000.000 FE}) in einem Schuss: Das heizt das Plasma auf {num|100 MK}. Lass den {block|Laser-Verstärker} erst so weit aufladen (er fasst {num|2 GFE}).",
   "kubejs.ponder_text.fusion_reactor.13": "Leg den Hebel um: Der Verstärker feuert in die Matrix und der Reaktor {laser|zündet}.",
   "kubejs.ponder_text.fusion_reactor.14": "Der {block|Hohlraum} verbrennt, und der Reaktor läuft mit seinem Brennstoff weiter. Stelle in der Steuerung die {num|Injektionsrate} ein (gerade Zahlen): höher = heißer = mehr {power|Energie}.",
   "kubejs.ponder_text.fusion_reactor.15": "Leite {water|Wasser} in eine Schnittstelle und hol {steam|Steam} aus einer Ausgabe-Schnittstelle für deine Turbinen: etwa {num|3x} so viel Energie.",
@@ -334,5 +334,7 @@
   "kubejs.ponder_text.thermal_evaporation.17": "Mindestens {num|5} und bis zu {num|18} Blöcke hoch.",
   "kubejs.ponder_text.thermal_evaporation.18": "Oben sitzt ein {num|kleinerer Ring}. Die {block|Solargeneratoren} stehen auf seinen vier inneren Ecken.",
   "kubejs.ponder_text.thermal_evaporation.19": "Rohre, {num|Ziehen} am Ausgang und {heat|Wärme} funktionieren genau wie bei der kleinen Anlage.",
-  "kubejs.ponder_text.thermal_evaporation.20": "Du musst die Form nicht Block für Block nachbauen: Das {block|Multibau-Werkzeug} hat die große Anlage in jeder Stufe."
+  "kubejs.ponder_text.thermal_evaporation.20": "Du musst die Form nicht Block für Block nachbauen: Das {block|Multibau-Werkzeug} hat die große Anlage in jeder Stufe.",
+  "kubejs.ponder_text.fusion_reactor.17": "Stell entweder seinen Redstone-Modus auf {num|Normal} und feuere ihn mit einem Signal ab, oder lass ihn auf {num|Ignoriert} und trag in seiner GUI {num|400000000} als {num|Min} ein: Dann feuert er von selbst, sobald er so voll ist.",
+  "kubejs.ponder_text.fusion_reactor.18": "Der Schuss zündet den Reaktor nur, wenn in der {block|Fusionsreaktorsteuerung} ein voller {block|Hohlraum} steckt: Sein {fuel|D-T Fuel} startet die Fusion."
 }

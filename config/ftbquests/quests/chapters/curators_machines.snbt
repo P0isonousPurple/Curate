@@ -44,7 +44,7 @@
 			y: -5.0d
 		}
 	]
-	order_index: 11
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -111,8 +111,8 @@
 				item: { count: 1, id: "mm:alloy_kiln" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: 1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["202402D9E16B004A"]
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 3.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["5D1949BFE569C17F"]
@@ -178,8 +178,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 5.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["44EEE4C38EB8D330"]
@@ -203,8 +203,8 @@
 				id: "734A9B85FE0B9599"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 7.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["64F18BF809001B0D"]
@@ -227,8 +227,8 @@
 				item: { count: 1, id: "alltheores:enderium_ingot" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 9.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2AA316D470B30F9C"]
@@ -249,8 +249,8 @@
 				item: { count: 1, id: "alltheores:bronze_ingot" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: 11.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["45CDEC528B3E2575"]
@@ -271,8 +271,8 @@
 				item: { count: 1, id: "mm:arcane_infuser" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 2.0d
+			x: 1.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["2F2599646E1A9345"]
@@ -299,8 +299,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 3.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["0A9F1EBAE4FE5B25"]
@@ -335,8 +335,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 5.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["64EF38B6979DA42F"]
@@ -360,8 +360,8 @@
 				id: "2AE10E45213EC174"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 2.0d
+			x: 7.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["350863C1866738CA"]
@@ -382,8 +382,8 @@
 				item: { count: 1, id: "kubejs:attuned_gold_ingot" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 2.0d
+			x: 9.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["544969E2AE4AA190"]
@@ -406,8 +406,8 @@
 				item: { count: 1, id: "kubejs:infused_gold_ingot" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 2.0d
+			x: 11.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["45CDEC528B3E2575"]
@@ -428,8 +428,8 @@
 				item: { count: 1, id: "mm:stellar_crucible" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 4.0d
+			x: 1.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["37A191B5D4B2CCA7"]
@@ -456,8 +456,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 3.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5087129C7E0435F1"]
@@ -491,8 +491,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 4.0d
+			x: 5.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["188A4F96264B3284"]
@@ -516,8 +516,8 @@
 				id: "1BA5905752CB59FD"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 4.0d
+			x: 7.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["04ABD0EA890C953A"]
@@ -540,8 +540,8 @@
 				item: { count: 1, id: "minecraft:nether_star" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 4.0d
+			x: 9.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["360C7B639C2D183E"]
@@ -562,8 +562,8 @@
 				item: { count: 1, id: "allthetweaks:nether_star_block" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 4.0d
+			x: 11.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["45CDEC528B3E2575"]
@@ -585,8 +585,8 @@
 				item: { count: 1, id: "kubejs:tabula_aetherea_block" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 6.0d
+			x: 1.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6FF55A6B522C3DE0"]
@@ -607,8 +607,8 @@
 				item: { count: 1, id: "kubejs:curatio_block_5" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 6.0d
+			x: 3.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7D8FE6B51E66BF62"]
@@ -640,8 +640,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 5.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["30A69D6983E636B5"]
@@ -676,8 +676,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 6.0d
+			x: 7.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["5F78F089FF4EF632"]
@@ -701,8 +701,8 @@
 				id: "7F1E77EAA81799BE"
 				type: "checkmark"
 			}]
-			x: 10.0d
-			y: 6.0d
+			x: 9.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6A53B206FB87EFA9"]
@@ -725,8 +725,8 @@
 				item: { count: 1, id: "kubejs:curatio_5" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.0d
+			x: 11.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -752,8 +752,8 @@
 			}]
 			shape: "gear"
 			size: 2.0d
-			x: 16.0d
-			y: 3.0d
+			x: 15.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["45CDEC528B3E2575"]
@@ -763,8 +763,8 @@
 				item: { count: 1, id: "mbtool:mbtool" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: -0.5d
+			y: 1.5d
 		}
 	]
 }
