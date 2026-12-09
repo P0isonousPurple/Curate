@@ -1,22 +1,35 @@
-<p align="center">
+<p style="text-align: center;">
   <img src="https://media.forgecdn.net/attachments/description/1818750/description_dc7cb603-8ad1-4709-871d-64eca7fd0845.png" alt="Curate Logo">
 </p>
+<em>
+  This Modpack offers a ton of features that are custom-made just for this pack! Including a <b>BIG Questbook</b> and many <b>Ponder scenes</b> that explain everything from ore processing in Mekanism to automated mob/boss processing for late-game materials.
+</em>
 
-<p align="center">
-  <em>This Modpack offers a ton of features that are custom-made just for this pack! Including a <strong>BIG Questbook</strong> and many <strong>Ponder scenes</strong> that explain everything from ore processing in Mekanism to automated mob/boss processing for late-game materials.</em>
-</p>
+![](https://media.forgecdn.net/attachments/description/1818750/description_98d67b4c-74ac-4f4e-a239-9a892f881c97.png)![](https://media.forgecdn.net/attachments/description/1818750/description_16fe482d-179b-48f7-9048-b121785b9267.png)
 
-<p align="center">
-  <img src="https://media.forgecdn.net/attachments/description/1818750/description_81cb8d87-e5d2-44cf-9112-64e878f380e2.png" alt="">
-</p>
+Complete **4 main chapters (2 more planned)** and **13 sub-chapters** that will help you in finding your bearings as well as rewarding you with **Curator Tickets** that can be redeemed for **PERMANENT UPGRADES**! Can you complete every chapter and collect all the required materials to satisfy <span style="color: rgb(45, 194, 107);">The Collective</span>?
 
-<p align="center">
-  <img src="https://media.forgecdn.net/attachments/description/1818750/description_16fe482d-179b-48f7-9048-b121785b9267.png" alt="">
-</p>
+    
 
-Complete **4 main chapters (2 more planned)** and **13 sub-chapters** that will help you in finding your bearings as well as rewarding you with **Curator Tickets** that can be redeemed for **PERMANENT UPGRADES**!
+![](https://media.forgecdn.net/attachments/description/1818750/description_5ab5b3a0-385c-4ba5-8933-6ab8d58d79bc.png)
 
-Can you complete every chapter and collect all the required materials to satisfy **The Collective**?
+ 
+
+G1 and **12 GB or lower**
+
+`-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:+PerfDisableSharedMem`
+
+ 
+
+G1 and **above 12 GB**
+
+`-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:G1NewSizePercent=40 -XX:G1MaxNewSizePercent=50 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=15 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=20 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:+PerfDisableSharedMem`
+
+ 
+
+ZGC
+
+`-XX:+UseZGC -XX:+ZGenerational -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+PerfDisableSharedMem`
 
 ---
 
