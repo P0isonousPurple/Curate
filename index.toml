@@ -1810,7 +1810,7 @@ hash = "3c5a8d6ffe11cbfb3d9ba680a0424ed3420449962fe6a7039ab607c0b7d7b923"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/autocrafting_everywhere.snbt"
-hash = "43d8114b2e6848db7aa0b15fc041a80e6af049ac6f8824a5133d190d67c9da07"
+hash = "82db5c4ef0565482b87522b57d05be5af950325d12ed56457052e2acbacf4654"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/automations.snbt"
@@ -1830,7 +1830,7 @@ hash = "23639194cf4a149d7d832e0df4a78d1bc5ce370f6d4176aefc68eed88af33f27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/curators_machines.snbt"
-hash = "cf3901e518e2ee0d976d65bbec0389889b0eaa5d9e4f7aaffeb6d9097d8a833d"
+hash = "7497cde7849129018ab731ad85edaa6ac628f8dd460e09a9c292a61f9aba59e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/extra_powerful_mekanism.snbt"
@@ -1842,11 +1842,11 @@ hash = "9d341df6485200280c7347b8aed8e6ae5e331f868d60e03152c1c66b8c02ddbe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/i_got_the_power.snbt"
-hash = "0182b7b99bef1ce2f6fa8d860e6b91542f6a2d745e95c04b334837b2d4c16c30"
+hash = "b3d38abf9b7c4043b8159b07cdf826a02a29e4bc1f5e51132f3ecb1a5ac52365"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/i_like_trains.snbt"
-hash = "ab0deef2569a6a7b494a00ce22c283a4b40dccdf8436f1d607403319724ab93c"
+hash = "323679f0dd753bd91482f248531c73442fb552d56476ce2eff826a7ead3d752f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/its_some_kind_of_magic.snbt"
@@ -1858,7 +1858,7 @@ hash = "d17cf1017835b62318e1fa3fa8f99a2b8ed3ef4c1bcc3b3de12e18bc7db03677"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/me_meets_mekanism.snbt"
-hash = "df60f3cbbd30bb26d841c1f8b7e067f9df5a19b9f23b66d4cb0d93f4f14f95ec"
+hash = "313ef9147a7e14bdf50010114fdbae9bbdcf789bdc706ad852f241b634fb9aca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism_evolved.snbt"
@@ -1870,11 +1870,11 @@ hash = "56561e40a51c289aa10b2c9b833541eb040db8316424791fd2057c9b0d6ea6dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mob_farm_automation.snbt"
-hash = "b3af4f341f2934211e7e80c6b3d2e6c16b1fc81b710bb4e87c96e03fa932d2dd"
+hash = "b2ccb4f54e933e71d51243db42f5f1d9920a5daee302f755956631059d293ee1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/relics_and_artifacts.snbt"
-hash = "280dbc13fab4dc79ff1aa38fec3098332cf158947d1dcf7a79d43a101341b0ac"
+hash = "ccb11bc7a14f69132004765cf3fa79165572d4c05b70c4b9fc40f703b6064b84"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/second_sight.snbt"
@@ -1886,11 +1886,11 @@ hash = "ef4e0360c27edcb109215fa2b21d15b70d630ea7e81753c6d1fddc99e0ebf424"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/skys_the_limit.snbt"
-hash = "3c423ad493a9e7a5e8a60bcce7dd53c07206b37dff24db2bc743987ebffa7ffd"
+hash = "cb2778ffb5f59d3cda2dd3a187202bc5371b56828c0f4fbbc695a656723d141c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_scheme.snbt"
-hash = "a7834466a2b48224c6a3d646a505c3f22bf661772902b0bb287bfab19ec856f1"
+hash = "a923872233f64989d427918b2aaef49e3203a72b8fbca87b0e183959944feb7e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/time_to_get_creative.snbt"
