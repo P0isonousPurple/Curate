@@ -5,7 +5,10 @@
   This Modpack offers a ton of features that are custom-made just for this pack! Including a <b>BIG Questbook</b> and many <b>Ponder scenes</b> that explain everything from ore processing in Mekanism to automated mob/boss processing for late-game materials.
 </em>
 
-![](https://media.forgecdn.net/attachments/description/1818750/description_98d67b4c-74ac-4f4e-a239-9a892f881c97.png)![](https://media.forgecdn.net/attachments/description/1818750/description_16fe482d-179b-48f7-9048-b121785b9267.png)
+<p style="text-align: center;">
+  <img src="https://media.forgecdn.net/attachments/description/1818750/description_98d67b4c-74ac-4f4e-a239-9a892f881c97.png">
+  <img src="https://media.forgecdn.net/attachments/description/1818750/description_b91ffbd2-9c5f-4273-9bd2-792a8aa8cb84.png">
+</p>
 
 Complete **4 main chapters (2 more planned)** and **13 sub-chapters** that will help you in finding your bearings as well as rewarding you with **Curator Tickets** that can be redeemed for **PERMANENT UPGRADES**! Can you complete every chapter and collect all the required materials to satisfy <span style="color: rgb(45, 194, 107);">The Collective</span>?
 
