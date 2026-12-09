@@ -24,7 +24,7 @@
 	chapter.556322747D9AAB18.title: "Apotheosis"
 	chapter.575B8190311CBD9D.title: "&#9159CFAutocrafting überall"
 	chapter.5A1C018A6A31048E.subtitle: ["Tragbare Schätze, die mit dir wachsen"]
-	chapter.5A1C018A6A31048E.title: "&#CFA259Relics \& Artifacts"
+	chapter.5A1C018A6A31048E.title: "&#CFA259Relics \\& Artifacts"
 	chapter.5ADBE86127844F87.title: "Kapitel"
 	chapter.5C0E6BF28E25BEC9.title: "Kuration"
 	chapter.652671061B98137F.title: "World Tiers"
@@ -3521,7 +3521,7 @@
 	quest.59ECF55235AA217A.title: "Massenfärben"
 	quest.5A1C13685121B412.quest_desc: ["Finde &6Relikte&r und &6Artefakte&r in Beutetruhen in allen Welten, trage sie in deinen &eCurios&r-Plätzen und trainiere sie zu etwas viel Stärkerem."]
 	quest.5A1C13685121B412.quest_subtitle: "Du kannst das abholen, sobald du dieses Kapitel zu 100% abgeschlossen hast"
-	quest.5A1C13685121B412.title: "&#CFA259Relics \& Artifacts"
+	quest.5A1C13685121B412.title: "&#CFA259Relics \\& Artifacts"
 	quest.5A1C1DD76717406F.quest_desc: [
 		"&6Relikte&r sind tragbare Schätze aus Beutetruhen. Jedes gehört zu einer Region: Truhen in Dörfern und Wäldern enthalten andere Relikte als Netherfestungen oder Endsiedlungen."
 		""
