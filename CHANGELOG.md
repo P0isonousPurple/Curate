@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2
+## 0.2 - Airplanes and Artifacts
 - The Mekanism: More Machine Replicator can no longer copy every ingot and ore. It still copies stone, logs, planks, the common metal and alloy ingots (iron, gold, copper, aluminum, lead, nickel, osmium, silver, tin, uranium, zinc, steel, bronze, brass, constantan, electrum, invar) and their ores plus coal, redstone and lapis ore. Neutronium, the Allthemodium metals, netherite and gems are off the list
 - The Mekanism: More Machine Large Wind Generator is disabled (no recipe, hidden in JEI): it made up to 1.5M FE/t without fuel
 - The Mekanism: More Machine Planting Station now grows Mystical Agriculture seeds into 1 essence per cycle (was 5 to 1 by tier), and higher-tier seeds use more Nutrient Solution: 5 / 10 / 20 / 40 / 80 mB per tick for tiers 1 to 5. The seed still isn't used up
